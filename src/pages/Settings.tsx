@@ -1,0 +1,187 @@
+import { useMemo, useState, type ReactNode } from 'react'
+import { Link } from 'react-router-dom'
+import { PageHeader } from '@/components/ui'
+import { Icon, type IconName } from '@/components/Icon'
+import { useAuth } from '@/features/auth/auth'
+import { datesFor, preferences, useStoredPreferences, type Preferences, type Theme } from '@/features/preferences/preferences'
+import { allTimeZones, deviceTimeZone } from '@/lib/dates'
+import { useOnline } from '@/lib/online'
+
+/** Settings: appearance and regional preferences. Saved on this device and to the student's account. */
+export function Settings() {
+  const stored = useStoredPreferences()
+  const p = stored.prefs
+  const set = (patch: Partial<Preferences>) => preferences.update(patch)
+  const [confirmReset, setConfirmReset] = useState(false)
+
+  return (
+    <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:py-10">
+      <PageHeader eyebrow="Settings" title="Settings">
+        Choose how the Learning Hub looks and how it shows dates and times. Changes apply straight away.
+      </PageHeader>
+      <SaveStatus dirty={stored.dirty} />
+
+      <Section icon="sun" title="Appearance" id="appearance">
+        <Choice<Theme>
+          legend="Theme"
+          value={p.theme}
+          onChange={(theme) => set({ theme })}
+          options={[
+            { value: 'light', label: 'Light', hint: 'Dark text on a light background' },
+            { value: 'dark', label: 'Dark', hint: 'Light text on a dark background, easier at night' },
+            { value: 'system', label: 'System default', hint: "Follows your device's light or dark setting" },
+          ]}
+        />
+      </Section>
+
+      <Section icon="clock" title="Time and dates" id="regional">
+        <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">
+          Your time zone decides when a new day starts. Study streaks, daily goals, due flashcards and deadlines all use it.
+        </p>
+        <TimeZonePicker value={p.timeZone} onChange={(timeZone) => set({ timeZone })} />
+        <div className="mt-5 grid gap-5 sm:grid-cols-2">
+          <Choice<Preferences['dateFormat']>
+            legend="Date format"
+            value={p.dateFormat}
+            onChange={(dateFormat) => set({ dateFormat })}
+            options={(['auto', 'dmy', 'mdy', 'ymd'] as const).map((f) => ({ value: f, label: f === 'auto' ? 'Automatic' : sample({ ...p, dateFormat: f }).date, hint: DATE_HINT[f] }))}
+          />
+          <Choice<Preferences['timeFormat']>
+            legend="Time format"
+            value={p.timeFormat}
+            onChange={(timeFormat) => set({ timeFormat })}
+            options={(['auto', '12h', '24h'] as const).map((f) => ({ value: f, label: f === 'auto' ? 'Automatic' : sample({ ...p, timeFormat: f }).time, hint: TIME_HINT[f] }))}
+          />
+        </div>
+        <Preview p={p} />
+      </Section>
+
+      <Section icon="layers" title="More settings" id="more">
+        <p className="text-sm leading-6 text-slate-600 dark:text-slate-400">
+          Reading comfort, notifications, privacy and profile settings are being added in the next updates. Sign-in, sync and offline options are on your{' '}
+          <Link to="/account" className="font-semibold text-accent-700 underline-offset-2 hover:underline dark:text-accent-300">
+            Account page
+          </Link>
+          .
+        </p>
+      </Section>
+
+      <div className="mt-8 flex flex-wrap items-center gap-3">
+        {confirmReset ? (
+          <>
+            <span className="text-sm">Put every setting on this page back to its default?</span>
+            <button
+              type="button"
+              className="btn-primary"
+              onClick={() => {
+                preferences.restoreDefaults()
+                setConfirmReset(false)
+              }}
+            >
+              Yes, restore defaults
+            </button>
+            <button type="button" className="btn-ghost" onClick={() => setConfirmReset(false)}>
+              Cancel
+            </button>
+          </>
+        ) : (
+          <button type="button" className="btn-ghost" onClick={() => setConfirmReset(true)}>
+            <Icon name="redo" className="h-4 w-4" /> Restore default settings
+          </button>
+        )}
+      </div>
+    </div>
+  )
+}
+
+const DATE_HINT = { auto: "Follows your device's language", dmy: 'Day / month / year', mdy: 'Month / day / year', ymd: 'Year-month-day' } as const
+const TIME_HINT = { auto: "Follows your device's language", '12h': '12-hour clock with am/pm', '24h': '24-hour clock' } as const
+
+/** A fixed example moment, written with the given settings. */
+function sample(p: Preferences) {
+  const d = datesFor(p.timeZone ?? deviceTimeZone(), p.dateFormat, p.timeFormat)
+  const example = Date.UTC(2026, 11, 31, 6, 30)
+  return { date: d.date(example), time: d.time(example) }
+}
+
+function SaveStatus({ dirty }: { dirty: boolean }) {
+  const { configured, session } = useAuth()
+  const online = useOnline()
+  const text = !configured || !session ? 'Saved on this device.' : !dirty ? 'Saved to your account, so every device you sign in on uses these settings.' : online ? 'Saving to your account…' : 'Saved on this device. It will be saved to your account when you are back online.'
+  return (
+    <p role="status" className="-mt-4 mb-6 flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+      <Icon name={dirty && session ? 'clock' : 'check'} className="h-4 w-4" /> {text}
+    </p>
+  )
+}
+
+function Section({ icon, title, id, children }: { icon: IconName; title: string; id: string; children: ReactNode }) {
+  return (
+    <section className="card mb-5 p-5 sm:p-6" aria-labelledby={`${id}-h`}>
+      <h2 id={`${id}-h`} className="mb-4 flex items-center gap-2 text-lg font-bold">
+        <Icon name={icon} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
+      </h2>
+      {children}
+    </section>
+  )
+}
+
+function Choice<T extends string>({ legend, value, onChange, options }: { legend: string; value: T; onChange: (v: T) => void; options: { value: T; label: string; hint?: string }[] }) {
+  const name = legend.toLowerCase().replace(/\W+/g, '-')
+  return (
+    <fieldset>
+      <legend className="mb-2 text-sm font-bold">{legend}</legend>
+      <div className="grid gap-2">
+        {options.map((o) => (
+          <label
+            key={o.value}
+            className={`flex cursor-pointer items-start gap-3 rounded-xl border px-3 py-2.5 transition ${value === o.value ? 'border-accent-500 bg-accent-50 dark:border-accent-600 dark:bg-accent-900/30' : 'border-slate-200 hover:border-slate-300 dark:border-slate-700 dark:hover:border-slate-600'}`}
+          >
+            <input type="radio" name={name} value={o.value} checked={value === o.value} onChange={() => onChange(o.value)} className="mt-1 accent-[rgb(var(--accent-600))]" />
+            <span>
+              <span className="block text-sm font-semibold">{o.label}</span>
+              {o.hint && <span className="block text-xs text-slate-500 dark:text-slate-400">{o.hint}</span>}
+            </span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  )
+}
+
+function TimeZonePicker({ value, onChange }: { value: string | null; onChange: (tz: string | null) => void }) {
+  const zones = useMemo(allTimeZones, [])
+  const device = deviceTimeZone()
+  const list = value && !zones.includes(value) ? [value, ...zones] : zones
+  return (
+    <div>
+      <label htmlFor="tz" className="mb-1 block text-sm font-bold">
+        Time zone
+      </label>
+      <select id="tz" className="input" aria-describedby="tz-hint" value={value ?? ''} onChange={(e) => onChange(e.target.value || null)}>
+        <option value="">Use this device's time zone ({pretty(device)})</option>
+        {list.map((z) => (
+          <option key={z} value={z}>
+            {pretty(z)}
+          </option>
+        ))}
+      </select>
+      <p id="tz-hint" className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+        {value ? 'Fixed time zone: useful if you study in one place but travel, so your streak does not jump.' : 'Changes automatically if you travel with this device.'}
+      </p>
+    </div>
+  )
+}
+
+const pretty = (tz: string) => tz.replace(/_/g, ' ')
+
+function Preview({ p }: { p: Preferences }) {
+  const d = datesFor(p.timeZone ?? deviceTimeZone(), p.dateFormat, p.timeFormat)
+  const now = Date.now()
+  return (
+    <p className="mt-5 rounded-xl bg-slate-50 px-4 py-3 text-sm dark:bg-slate-800/60">
+      <span className="font-semibold">Right now it is </span>
+      {d.date(now)}, {d.time(now)} <span className="text-slate-500 dark:text-slate-400">({pretty(d.tz)})</span>
+    </p>
+  )
+}

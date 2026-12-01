@@ -3,6 +3,8 @@ import { useUnits } from '@/data/hooks'
 import { PageHeader, ProgressRing } from '@/components/ui'
 import { Icon } from '@/components/Icon'
 import { useProgress } from '@/features/progress/store'
+import { useDates } from '@/features/preferences/preferences'
+import { addDays, weekdayLetter } from '@/lib/dates'
 import { BREAK, focus, focusedMs, formatClock, remainingSeconds, useFocusFinished, useFocusTimer, useNow } from '@/features/focus/timer'
 
 const PRESETS = [15, 25, 45, 60]
@@ -18,12 +20,14 @@ export function Focus() {
   const [label, setLabel] = useState('')
   const [unitId, setUnitId] = useState('')
 
-  const dayStart = new Date(now).setHours(0, 0, 0, 0)
-  const today = sessions.filter((s) => s.startedAt >= dayStart).reduce((n, s) => n + s.focusedSeconds, 0)
+  const dates = useDates()
+  const todayKey = dates.today(now)
+  const today = sessions.filter((s) => dates.dayKey(s.startedAt) === todayKey).reduce((n, s) => n + s.focusedSeconds, 0)
+  // The last 7 calendar days in the student's time zone (a daylight-saving day is still one bar).
   const days = Array.from({ length: 7 }, (_, i) => {
-    const start = dayStart - (6 - i) * 86_400_000
-    const secs = sessions.filter((s) => s.startedAt >= start && s.startedAt < start + 86_400_000).reduce((n, s) => n + s.focusedSeconds, 0)
-    return { start, mins: Math.round(secs / 60) }
+    const key = addDays(todayKey, i - 6)
+    const secs = sessions.filter((s) => dates.dayKey(s.startedAt) === key).reduce((n, s) => n + s.focusedSeconds, 0)
+    return { key, mins: Math.round(secs / 60) }
   })
   const maxMins = Math.max(30, ...days.map((d) => d.mins))
   const unitName = (id: string | null) => units.data?.find((u) => u.id === id)?.code
@@ -141,9 +145,9 @@ export function Focus() {
             </div>
             <div className="mt-4 flex h-24 items-end gap-1.5" role="img" aria-label="Focus minutes for the last 7 days">
               {days.map((d) => (
-                <div key={d.start} className="flex flex-1 flex-col items-center gap-1">
+                <div key={d.key} className="flex flex-1 flex-col items-center gap-1">
                   <div className="w-full rounded-t bg-accent-500/80" style={{ height: `${Math.max(2, (d.mins / maxMins) * 72)}px` }} title={`${d.mins} min`} />
-                  <span className="text-[10px] text-slate-500">{new Date(d.start).toLocaleDateString([], { weekday: 'narrow' })}</span>
+                  <span className="text-[10px] text-slate-500">{weekdayLetter(d.key)}</span>
                 </div>
               ))}
             </div>

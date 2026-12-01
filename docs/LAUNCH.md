@@ -10,6 +10,7 @@
 Every migration in `supabase/migrations/` is applied to both projects, in order.
 
 ## Vercel settings
+- Preview deployments (every pull request) use the **development** Supabase project: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` and `VITE_CONTENT_SOURCE` are set separately for the Preview environment, so testing never touches live student data. The development project allows sign-in redirects back to `https://*-sandeepa6.vercel.app/**`.
 - Framework: Vite. Build command `npm run build`, output `dist` (also set in `vercel.json`).
 - Environment variables (public values only, never the service-role key):
   - `VITE_SUPABASE_URL` = `https://aderzaxcpiypknkcizts.supabase.co`
