@@ -11,6 +11,7 @@ Migrations are applied to the development project first and tested, then to prod
 | `…070300_release_functions` | The draft → review → publish workflow and the `content_publisher` role |
 | `…070400_foreign_key_indexes` | Indexes for foreign keys |
 | `…190000_spaced_repetition` | `personal_decks`, `personal_cards`, `card_schedules`, `card_reviews` (each visible only to its owner), starting schedules made from old "known / still learning" marks (the old rows are kept), and the `apply_flashcard_ops` / `my_flashcards` functions |
+| `…200000_notes_and_highlights` | `notes` (title, text, tags, pinned) and `highlights` (lesson key and version, quoted words with context, colour, note), each visible only to its owner, and the `apply_note_ops` / `my_notes` functions |
 
 ## How content gets published
 
