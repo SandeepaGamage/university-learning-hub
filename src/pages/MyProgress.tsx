@@ -461,14 +461,14 @@ function WeakTopics() {
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
-        <div role="group" aria-label="Time range" className="inline-flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+        <div role="group" aria-label="Time range" className="flex max-w-full flex-wrap rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
           {RANGES.map((r) => (
             <button
               key={r.id}
               type="button"
               aria-pressed={range === r.id}
               onClick={() => setRange(r.id)}
-              className={`whitespace-nowrap rounded-lg px-2.5 py-1 text-sm font-semibold sm:px-3 ${range === r.id ? 'bg-white shadow-sm dark:bg-slate-700' : 'text-slate-600 dark:text-slate-300'}`}
+              className={`whitespace-nowrap rounded-lg px-2 py-1 text-sm font-semibold sm:px-3 ${range === r.id ? 'bg-white shadow-sm dark:bg-slate-700' : 'text-slate-600 dark:text-slate-300'}`}
             >
               {r.label}
             </button>
