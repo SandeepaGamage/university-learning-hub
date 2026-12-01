@@ -1,0 +1,939 @@
+{
+  "unitId": "hrm200",
+  "week": 1,
+  "questions": [
+    {
+      "key": "hrm200.t1-a1",
+      "legacyId": "t1-a1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "In the Topic 1 activity you map HR roles to three levels. A payroll officer who processes fortnightly pays and checks award compliance works mainly at which level?",
+      "explanation": "Processing pay and checking compliance is routine administration and compliance work: the operational level.",
+      "source": "workshop",
+      "sourceRef": "Topic 1 activity, Step 2 (Map)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Strategic (business-linked)",
+        "Managerial (coordinating)",
+        "Operational (admin/compliance)",
+        "Executive counsel"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Strategic work shapes the future workforce to support business goals, which routine pay processing does not.",
+        "Managerial roles coordinate people or programs (e.g. organising recruitment or training).",
+        null,
+        "Executive counsel is part of the strategic partner role, advising the Board."
+      ]
+    },
+    {
+      "key": "hrm200.t1-a2",
+      "legacyId": "t1-a2",
+      "week": 1,
+      "type": "short",
+      "prompt": "Compare how HR roles might differ in a hospital, a tech startup and a retailer. What drives the differences, and what would make HR more strategic?",
+      "explanation": "Good answers name specific roles for each organisation, explain WHY they differ (regulation, labour market, workforce type) and suggest concrete moves towards strategic HR.",
+      "source": "workshop",
+      "sourceRef": "Topic 1 activity, Steps 3–4",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• Hospital: heavy regulation, so operational and compliance roles dominate (credential checks, WHS such as infection control and manual handling, rostering 24/7, payroll under awards).\n• Tech startup: competing for scarce engineers, so talent manager and culture roles are central (employer branding, fast hiring, equity and flexibility); fewer formal processes.\n• Retailer: high-volume, often casual workforce, so recruitment, rostering, training and award compliance dominate.\n• Drivers: industry regulation, size, workforce type (casual vs professional), labour market scarcity and strategy.\n• More strategic: join business planning, use HR analytics to link people data to results, plan the workforce ahead, and align HR programs with business goals."
+    },
+    {
+      "key": "hrm200.t1-m1",
+      "legacyId": "t1-m1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "According to the lecture, HRM is best defined as:",
+      "explanation": "This is the lecture definition word for word. Note the key words: strategic, workforce, business objectives, performance AND satisfaction.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the administration of payroll, leave and employee records.",
+        "the strategic management of an organisation’s workforce to achieve business objectives by optimising employee performance and satisfaction.",
+        "the process of negotiating with trade unions over wages.",
+        "the management of budgets, timelines and productivity metrics."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That describes 1950s personnel management, not modern HRM.",
+        null,
+        "Industrial relations is one historical part of HR, not the definition of HRM.",
+        "That is the general management focus (slide 10)."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m2",
+      "legacyId": "t1-m2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "High-performance work systems (HPWS) are described as:",
+      "explanation": "HPWS align HRM practices with strategy and build knowledge, skills and abilities, improving productivity, turnover and financial results.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "HR practices aligned with strategy that build employees’ knowledge, skills and abilities.",
+        "computer systems that monitor employee keystrokes.",
+        "a pay system based only on individual sales.",
+        "a legal requirement under the Fair Work Act."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "HPWS are bundles of HR practices, not monitoring software.",
+        "Pay may be one practice, but HPWS are a bundle aligned with strategy.",
+        "HPWS are a management approach, not a legal requirement."
+      ]
+    },
+    {
+      "key": "hrm200.t1-n1",
+      "legacyId": "t1-n1",
+      "week": 1,
+      "type": "num",
+      "prompt": "Research reports a correlation of 0.29 between HR practices and firm performance. Approximately what percentage of the variance in firm performance does this explain? (Round to the nearest whole number.)",
+      "explanation": "Squaring the correlation gives the share of variance explained: about 8%, as the slide says.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 8",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 8,
+      "tolerance": 0.6,
+      "unit": "%",
+      "steps": [
+        "Variance explained = r².",
+        "0.29 × 0.29 = 0.0841.",
+        "0.0841 × 100 ≈ 8%."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m3",
+      "legacyId": "t1-m3",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which era of HR focused on administrative tasks, compliance, industrial relations and record-keeping?",
+      "explanation": "Personnel management (1950s) was administrative and transactional.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Strategic HRM (1990s)",
+        "Digital & analytics HR (2010s)",
+        "Personnel management (1950s)",
+        "Emergence of HRM (1980s)"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Strategic HRM integrated HR with business strategy.",
+        "The 2010s added HR analytics and digital tools.",
+        null,
+        "The 1980s moved beyond transactional work towards development and engagement."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m4",
+      "legacyId": "t1-m4",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "HR practices first became “integrated with business strategy to build competitive advantage” in which era?",
+      "explanation": "Strategic HRM emerged in the 1990s.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "1950s",
+        "1980s",
+        "1990s",
+        "Today"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "1950s = personnel management.",
+        "1980s = emergence of HRM (development and engagement).",
+        null,
+        "Today = continuous improvement."
+      ]
+    },
+    {
+      "key": "hrm200.t1-t1",
+      "legacyId": "t1-t1",
+      "week": 1,
+      "type": "tf",
+      "prompt": "The 2010s era of HR is characterised by HR analytics and digital tools supporting workforce planning and leadership development.",
+      "explanation": "That is exactly how the slide describes “Digital & Analytics HR” (2010s).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-t2",
+      "legacyId": "t1-t2",
+      "week": 1,
+      "type": "tf",
+      "prompt": "The 1980s “emergence of HRM” was shaped by globalisation and technology and moved HR beyond transactional functions.",
+      "explanation": "Correct: a shift towards employee development and engagement, beyond transactional functions.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-m5",
+      "legacyId": "t1-m5",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is a MANAGEMENT focus rather than an HRM focus, according to the lecture?",
+      "explanation": "Budgets, timelines and productivity metrics belong to the management focus.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Prioritising engagement, talent acquisition and retention",
+        "Emphasising culture-building and leadership development",
+        "Managing budgets, timelines and productivity metrics",
+        "Building capability through a motivated, skilled workforce"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "This is an HRM focus.",
+        "This is an HRM focus.",
+        null,
+        "This is an HRM focus."
+      ]
+    },
+    {
+      "key": "hrm200.t1-t3",
+      "legacyId": "t1-t3",
+      "week": 1,
+      "type": "tf",
+      "prompt": "According to the lecture, management supports HR by providing structure and resources for talent to perform.",
+      "explanation": "Yes: the last row of the management column. HRM and management are partners.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-m6",
+      "legacyId": "t1-m6",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A logistics company tracks each worker’s pick rate by scanner, sets strict targets and cuts shifts whenever orders fall. Which HRM approach does this reflect?",
+      "explanation": "Treating employees mainly as resources, with cost control, productivity and strict monitoring, is hard HRM.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 11",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Soft HRM",
+        "Hard HRM",
+        "Evidence-based HRM",
+        "Strategic HRM"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Soft HRM prioritises development and wellbeing.",
+        null,
+        "Using scanner data is data, but the approach described is about control and cost; evidence-based HRM uses research and analytics to inform decisions.",
+        "Nothing here links HR practices to a broader business strategy."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m7",
+      "legacyId": "t1-m7",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A hospital introduces mentoring, counselling and flexible rosters to build nurses’ commitment. This is an example of:",
+      "explanation": "Development, wellbeing and positive relationships building commitment = soft HRM.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 11",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "hard HRM.",
+        "personnel management.",
+        "soft HRM.",
+        "retrenchment."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Hard HRM focuses on cost control and monitoring.",
+        "Personnel management is the 1950s administrative era.",
+        null,
+        "Retrenchment is a strategy of workforce reduction (Week 2)."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m8",
+      "legacyId": "t1-m8",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which approach “uses data analytics and research to inform HR decisions, applying measurable insights to recruitment, performance and workforce planning”?",
+      "explanation": "That is the lecture definition of evidence-based HRM.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Strategic HRM",
+        "Soft HRM",
+        "Hard HRM",
+        "Evidence-based HRM"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Strategic HRM is about aligning HR with business goals.",
+        "Soft HRM is about development and wellbeing.",
+        "Hard HRM is about efficiency and control.",
+        null
+      ]
+    },
+    {
+      "key": "hrm200.t1-t4",
+      "legacyId": "t1-t4",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Strategic HRM integrates HR practices with broader business goals, aligning talent management, culture and leadership development to drive long-term success.",
+      "explanation": "This is the lecture description of the strategic HRM approach.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-m9",
+      "legacyId": "t1-m9",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is NOT one of the eight roles of the HR manager in the lecture?",
+      "explanation": "The eight roles are: strategic partner, HR functional expert, employee advocate, change & cultural catalyst, talent manager, organisation ambassador, board & senior executive counsellor and legal adviser.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Talent manager",
+        "Organisation ambassador",
+        "Chief financial controller",
+        "Employee advocate"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Talent manager is one of the eight.",
+        "Organisation ambassador is one of the eight.",
+        null,
+        "Employee advocate is one of the eight."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m10",
+      "legacyId": "t1-m10",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "An HR director helps the CEO and Board design a five-year expansion plan and links all human capital initiatives to its financial goals. Which role is this?",
+      "explanation": "Contributing to the development and execution of strategy and aligning human capital with financial goals = strategic partner.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 13",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Strategic partner",
+        "Employee advocate",
+        "HR functional expert",
+        "Legal adviser"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The advocate role is about employee voice and welfare.",
+        "The functional expert role is about HR processes and technology.",
+        "The legal adviser role is about compliance."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m11",
+      "legacyId": "t1-m11",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "HR redesigns its onboarding workflow on a cloud platform and uses KPIs to show the cost and quality of the new process. Which role is HR playing?",
+      "explanation": "Process re-engineering, technology adoption and value measurement with KPIs are the HR functional expert role.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 14",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Organisation ambassador",
+        "HR functional expert",
+        "Change & cultural catalyst",
+        "Talent manager"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The ambassador represents HR and the organisation to others.",
+        null,
+        "The catalyst leads cultural transformation and helps people adapt.",
+        "The talent manager attracts, develops and retains talent."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m12",
+      "legacyId": "t1-m12",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "After staff report burnout, HR creates an anonymous feedback channel and introduces mental-health and work-life balance programs. Which role is this?",
+      "explanation": "Valuing employee feedback and promoting wellbeing initiatives are parts of the employee advocate role (employee voice and welfare).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 15",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Legal adviser",
+        "Talent manager",
+        "Employee advocate",
+        "Strategic partner"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Compliance is not the focus here.",
+        "Not about attracting or retaining high performers specifically.",
+        null,
+        "Not about business strategy alignment."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m13",
+      "legacyId": "t1-m13",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "HR prepares employees for a new AI-based scheduling tool, writes a communication plan to build buy-in and minimises resistance. This is the:",
+      "explanation": "Navigating technological disruption and effective communication during change are parts of the change & cultural catalyst role.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 16",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "change & cultural catalyst role.",
+        "organisation ambassador role.",
+        "legal adviser role.",
+        "board & senior executive counsellor role."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The ambassador represents the organisation externally and markets HR internally.",
+        "Not about compliance.",
+        "Not about confidential advice to the Board."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m14",
+      "legacyId": "t1-m14",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Predictive analytics, core staffing, proactive scouting, global mobility and pipeline development are all parts of which HR role?",
+      "explanation": "These five elements make up the talent manager role on slide 17.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 17",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Employee advocate",
+        "Legal adviser",
+        "Talent manager",
+        "HR functional expert"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The advocate covers feedback, wellbeing and trust.",
+        "The legal adviser covers EEO, WHS and Fair Work compliance.",
+        null,
+        "The functional expert covers process re-engineering, value measurement, data, attitudes and technology."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m15",
+      "legacyId": "t1-m15",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The legal adviser role ensures adherence to which requirements, according to the lecture?",
+      "explanation": "Slide 18: the legal adviser ensures adherence to EEO, WHS and Fair Work Commission requirements and monitors legal hazards.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "IFRS, GST and ATO requirements",
+        "EEO, WHS and Fair Work Commission requirements",
+        "Marketing and branding requirements",
+        "Only the organisation’s internal policies"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Those are accounting and tax rules, not HR law.",
+        null,
+        "Branding belongs to the ambassador role.",
+        "The role is about external legal requirements, not just internal policies."
+      ]
+    },
+    {
+      "key": "hrm200.t1-t5",
+      "legacyId": "t1-t5",
+      "week": 1,
+      "type": "tf",
+      "prompt": "The organisation ambassador role includes marketing HR’s strategic value internally to secure cross-functional buy-in.",
+      "explanation": "Yes. The ambassador represents the organisation externally AND markets HR’s value internally.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-m16",
+      "legacyId": "t1-m16",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which list contains the four drivers of change named in the lecture?",
+      "explanation": "The four drivers on slide 19 are technological advancements, globalisation impact, diversity and inclusion, and evolving employee expectations.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 19",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Technology, globalisation, diversity and inclusion, evolving employee expectations",
+        "Inflation, interest rates, tax and tariffs",
+        "Recruitment, selection, training and pay",
+        "Hard, soft, strategic and evidence-based HRM"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These are economic factors, not the lecture’s list.",
+        "These are HR activities.",
+        "These are HRM approaches."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m17",
+      "legacyId": "t1-m17",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "“Forecasting future talent needs so the right people are in place for evolving demands” describes which HRM activity?",
+      "explanation": "That is the lecture description of workforce planning (studied in depth in Week 2).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 22",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Performance management",
+        "Workforce planning",
+        "Rewards and recognition",
+        "Capability development"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Performance management sets expectations and gives feedback and appraisal.",
+        null,
+        "Rewards and recognition motivate and retain talent.",
+        "Capability development runs targeted programs to build skills."
+      ]
+    },
+    {
+      "key": "hrm200.t1-t6",
+      "legacyId": "t1-t6",
+      "week": 1,
+      "type": "tf",
+      "prompt": "According to the lecture, efficient workforce planning lifts productivity by aligning talent supply with organisational needs, putting the right people in the right roles.",
+      "explanation": "This is one of the five ways HRM drives productivity on slide 23.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-m18",
+      "legacyId": "t1-m18",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A team leader shares an employee’s medical diagnosis with the whole team without permission. Which ethical issue in HRM has been breached most directly?",
+      "explanation": "Safeguarding personal data and respecting confidentiality is the employee privacy protection issue.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 24",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Labour law compliance on wages",
+        "Promoting ethical leadership",
+        "Employee privacy protection",
+        "Avoiding bias in recruitment"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Wages are not involved.",
+        "The leader did behave unethically, but the specific issue breached is privacy.",
+        null,
+        "This is not about recruitment or promotion."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m19",
+      "legacyId": "t1-m19",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which is one of the five ethical issues in HRM listed in the lecture?",
+      "explanation": "The five are: privacy protection, fairness and transparency, labour law compliance, avoiding bias, and promoting ethical leadership.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 24",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Maximising shareholder dividends",
+        "Fairness and transparency",
+        "Minimising tax",
+        "Outsourcing payroll"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not an HRM ethical issue on the slide.",
+        null,
+        "Not an HRM ethical issue on the slide.",
+        "A business decision, not one of the listed ethical issues."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m20",
+      "legacyId": "t1-m20",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "What is the correct order of the strategic HRM flow diagram?",
+      "explanation": "Business strategy guides HR strategy; HR strategy drives HR practices; practices shape behaviour; performance impacts success (with feedback to adjust strategy).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 27",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "HR practices → business strategy → performance → HR strategy",
+        "Business strategy → HR strategy → HR practices → behaviour/performance",
+        "Performance → HR practices → business strategy → HR strategy",
+        "HR strategy → business strategy → HR practices → performance"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Business strategy must come first.",
+        null,
+        "Performance is the result, not the starting point.",
+        "HR strategy follows the business strategy, not the other way round."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m21",
+      "legacyId": "t1-m21",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "In the strategic HRM flow diagram, “recruitment plans, training programs and performance management systems” are typical outputs of which stage?",
+      "explanation": "Those are the typical outputs listed under “HR strategy drives HR practices”.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 27",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Business strategy guides HR",
+        "HR strategy drives HR practices",
+        "HR practices shape behaviour",
+        "Performance impacts success"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Outputs there are the HR strategic plan, alignment matrix and stakeholder input documentation.",
+        null,
+        "Outputs there are engagement surveys, behavioural feedback and recognition programs.",
+        "Outputs there are performance reports, outcome analysis and improvement plans."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m22",
+      "legacyId": "t1-m22",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Why is “measuring HR impact” listed as a challenge in strategy?",
+      "explanation": "Slide 28: quantifying HR’s contribution to business outcomes is difficult, which complicates the case for investment.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 28",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Because HR has no data at all",
+        "Because quantifying HR’s contribution to business outcomes is difficult, complicating the case for investment",
+        "Because the law forbids measuring employees",
+        "Because HR outcomes are always negative"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "HR does have data (metrics); the difficulty is linking it to outcomes.",
+        null,
+        "Measurement is allowed (with privacy safeguards).",
+        "Not true."
+      ]
+    },
+    {
+      "key": "hrm200.t1-t7",
+      "legacyId": "t1-t7",
+      "week": 1,
+      "type": "tf",
+      "prompt": "In the lecture, strategy is “a comprehensive plan to achieve the organisation’s short-term operational targets for the next month”.",
+      "explanation": "Strategy is a comprehensive plan to achieve LONG-TERM objectives and sustainable success.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 25",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t1-m23",
+      "legacyId": "t1-m23",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which ethical concerns about AI in HR does the lecture highlight?",
+      "explanation": "AI in HR raises bias, privacy, transparency and accountability issues, requiring governance.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 35",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Bias, privacy, transparency and accountability",
+        "Only the cost of software licences",
+        "Only electricity consumption",
+        "There are no ethical concerns with AI in HR"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Cost is not an ethical concern listed.",
+        "Not listed.",
+        "The slide explicitly lists ethical concerns."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m24",
+      "legacyId": "t1-m24",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which is identified as a CHALLENGE of hybrid work models?",
+      "explanation": "Team cohesion challenges mean engagement must be intentional.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 34",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Reduced commute stress",
+        "Team cohesion: relationships and culture are harder to sustain when teams are dispersed",
+        "Greater autonomy",
+        "Better work-life balance"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "This is a benefit.",
+        null,
+        "This is a benefit.",
+        "This is a benefit."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m25",
+      "legacyId": "t1-m25",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which law governs minimum employment standards, employee rights and employer obligations in Australian workplaces?",
+      "explanation": "The Fair Work Act governs minimum standards, rights and obligations (Week 3 goes deeper).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 30",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Privacy Act 1988",
+        "Fair Work Act",
+        "Corporations Act 2001",
+        "Competition and Consumer Act"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The Privacy Act covers personal information.",
+        null,
+        "The Corporations Act regulates companies.",
+        "That Act covers competition and consumers."
+      ]
+    },
+    {
+      "key": "hrm200.t1-t8",
+      "legacyId": "t1-t8",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Sustainability focus, data-driven HR decisions and remote/hybrid expansion are all listed as future trends in HR.",
+      "explanation": "Slide 38 lists increased AI use, employee experience design, remote/hybrid expansion, data-driven decisions and sustainability focus.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 38",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-t9",
+      "legacyId": "t1-t9",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Talent shortages are a strategic challenge because competitive markets and changing job requirements make skilled staff hard to find.",
+      "explanation": "That is the lecture’s description of talent shortages (slide 37).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 37",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t1-m26",
+      "legacyId": "t1-m26",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which set gives quantitative evidence of HR effectiveness, according to the lecture?",
+      "explanation": "HR metrics such as turnover, absenteeism and productivity give quantitative evidence of HR effectiveness.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 32",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Turnover, absenteeism and productivity",
+        "Logo, slogan and colours",
+        "Share price only",
+        "Number of HR policies written"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These are branding elements.",
+        "Share price is affected by many factors beyond HR.",
+        "The number of policies does not show effectiveness."
+      ]
+    },
+    {
+      "key": "hrm200.t1-n2",
+      "legacyId": "t1-n2",
+      "week": 1,
+      "type": "num",
+      "prompt": "A training program costs $40,000 and produces measurable benefits worth $70,000. What is the training ROI as a percentage?",
+      "explanation": "ROI compares the net benefit with the cost. (The formula is supplementary; the slide names “training effectiveness and ROI”.)",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 32 (training ROI)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 75,
+      "tolerance": 0,
+      "unit": "%",
+      "steps": [
+        "Net benefit = 70,000 − 40,000 = 30,000.",
+        "ROI = 30,000 ÷ 40,000 × 100 = 75%."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m27",
+      "legacyId": "t1-m27",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "In the lecture’s post-pandemic workforce rebuild case, which focus areas led to improved morale and performance?",
+      "explanation": "The case moves from Rebuild → Focus (engagement, training and retention) → Results (morale and performance improved).",
+      "source": "lecture",
+      "sourceRef": "Topic 1 lecture, slide 40 case study",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Cost cutting, redundancies and monitoring",
+        "Engagement, training and retention",
+        "Outsourcing and offshoring",
+        "Mergers and acquisitions"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That would be a hard HRM response, not the case described.",
+        null,
+        "Not mentioned in the case.",
+        "Not mentioned in the case."
+      ]
+    },
+    {
+      "key": "hrm200.t1-m28",
+      "legacyId": "t1-m28",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "How does reduced turnover benefit an organisation, according to the lecture?",
+      "explanation": "Cutting turnover saves the cost of replacing people and keeps their knowledge in the organisation.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 31",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It increases advertising costs",
+        "It saves costs and preserves knowledge",
+        "It reduces the need for any HR department",
+        "It guarantees higher share prices"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Lower turnover reduces, not increases, recruitment costs.",
+        null,
+        "HR is still needed.",
+        "No guarantee is made."
+      ]
+    },
+    {
+      "key": "hrm200.t1-s1",
+      "legacyId": "t1-s1",
+      "week": 1,
+      "type": "short",
+      "prompt": "Explain why HRM is described as “strategic” today, using the evolution of HRM to support your answer.",
+      "explanation": "Show the shift from administrative to strategic and give the reason: aligning people with business goals creates competitive advantage.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slides 8–9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "• In the 1950s, personnel management was administrative: records, compliance, industrial relations.\n• The 1980s moved beyond transactions to employee development and engagement.\n• In the 1990s, strategic HRM integrated HR practices with business strategy to build competitive advantage.\n• The 2010s added analytics and digital tools, and today the focus is continuous improvement.\n• So HRM is strategic because it now helps set and achieve business objectives (workforce planning, talent, culture, leadership), not just administer people. Evidence (e.g. HPWS research, r ≈ 0.29) links HR practices to firm performance."
+    },
+    {
+      "key": "hrm200.t1-s2",
+      "legacyId": "t1-s2",
+      "week": 1,
+      "type": "short",
+      "prompt": "Compare hard and soft HRM and give one risk of relying only on hard HRM.",
+      "explanation": "Define both clearly and give a consequence linked to HR outcomes (turnover, engagement, reputation).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 11",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• Hard HRM treats employees mainly as resources to be managed efficiently: cost control, productivity, strict performance monitoring.\n• Soft HRM prioritises development, wellbeing and positive relationships to build motivation and commitment.\n• Risk of hard HRM alone: low morale, disengagement and high turnover, which increase recruitment costs and lose knowledge, and can damage the employer brand."
+    },
+    {
+      "key": "hrm200.t1-s3",
+      "legacyId": "t1-s3",
+      "week": 1,
+      "type": "short",
+      "prompt": "List and briefly explain three challenges HR faces in implementing strategy.",
+      "explanation": "Name the challenge and say why it makes strategy harder.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 1 lecture, slide 28",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Any three of:\n• Resistance to change: culture resists new HR strategies, slowing adoption.\n• Resource limitations: limited budgets and staff restrict scope and speed.\n• Measuring HR impact: hard to quantify HR’s contribution, so hard to justify investment.\n• Rapid technological and market change: requires agile strategies.\n• Balancing short- and long-term goals: immediate operational needs vs sustainable future success."
+    }
+  ]
+}

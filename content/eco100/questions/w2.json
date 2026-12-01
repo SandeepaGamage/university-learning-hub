@@ -1,0 +1,577 @@
+{
+  "unitId": "eco100",
+  "week": 2,
+  "questions": [
+    {
+      "key": "eco100.t2-w1",
+      "legacyId": "t2-w1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which of the following is a characteristic of a competitive market?",
+      "explanation": "In a competitive market there are many buyers and sellers of a similar product, so no single one can influence the price: everyone is a price taker.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "One seller controls the price",
+        "Many buyers and sellers, each too small to influence the price",
+        "Products are very different from each other",
+        "The government sets the price"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That describes a monopoly.",
+        null,
+        "In a competitive market products are similar (identical in perfect competition).",
+        "Prices are set by supply and demand, not the government."
+      ]
+    },
+    {
+      "key": "eco100.t2-w2",
+      "legacyId": "t2-w2",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "What causes a movement ALONG the demand curve (a change in quantity demanded)?",
+      "explanation": "Only a change in the good’s OWN price moves you along the demand curve. Everything else shifts the whole curve.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q2i",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "A change in income",
+        "A change in the good’s own price",
+        "A change in tastes",
+        "A change in the price of a substitute"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Income is a determinant of demand, so it shifts the curve.",
+        null,
+        "Tastes shift the curve.",
+        "The price of a related good shifts the curve."
+      ]
+    },
+    {
+      "key": "eco100.t2-w2ii",
+      "legacyId": "t2-w2ii",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "On a demand curve, the price rises from $5 to $10 and quantity falls from 9 to 7 units. This is:",
+      "explanation": "A price change causes a movement along the curve, called a change in QUANTITY demanded. The inverse price–quantity link is the law of demand.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q2ii–iii",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "a decrease in demand, following the law of supply",
+        "a decrease in quantity demanded, following the law of demand",
+        "an increase in demand",
+        "a shift of the demand curve to the left"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "“Decrease in demand” means a shift, and this is the law of demand, not supply.",
+        null,
+        "Quantity fell, and it is a movement along, not an increase.",
+        "A shift happens only when a non-price factor changes."
+      ]
+    },
+    {
+      "key": "eco100.t2-w4a",
+      "legacyId": "t2-w4a",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Buyers expect the price of the latest electric cars to FALL in the future. What happens to today’s market for electric cars?",
+      "explanation": "If buyers expect cars to be cheaper later, they wait. Today’s demand shifts left, so both equilibrium price and quantity fall.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q4a",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Demand increases: Pe and Qe rise",
+        "Demand decreases: Pe and Qe fall",
+        "Supply increases: Pe falls, Qe rises",
+        "Supply decreases: Pe rises, Qe falls"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Expecting a lower future price makes people delay, not buy more now.",
+        null,
+        "Buyer expectations affect demand, not supply.",
+        "Buyer expectations affect demand, not supply."
+      ]
+    },
+    {
+      "key": "eco100.t2-w4b",
+      "legacyId": "t2-w4b",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "An improvement in the technology of producing electric cars will:",
+      "explanation": "Better technology lowers production costs, so firms supply more at every price. Supply shifts right, so price falls and quantity rises.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q4b",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "shift demand right: Pe rises, Qe rises",
+        "shift supply right: Pe falls, Qe rises",
+        "shift supply left: Pe rises, Qe falls",
+        "cause a movement along the supply curve only"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Technology is a supply factor, not a demand factor.",
+        null,
+        "Better technology increases supply.",
+        "Technology is a non-price factor, so the whole curve shifts."
+      ]
+    },
+    {
+      "key": "eco100.t2-w4c",
+      "legacyId": "t2-w4c",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "An increase in population will affect the demand for hospitals by:",
+      "explanation": "More people means more buyers. The number of buyers is a demand determinant, so demand shifts right and both Pe and Qe rise.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q4c",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "shifting demand right: Pe and Qe rise",
+        "shifting demand left: Pe and Qe fall",
+        "shifting supply right",
+        "no change, as population only affects supply"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "More buyers increases demand, not decreases it.",
+        "Population is a demand factor.",
+        "The number of buyers is one of the main determinants of demand."
+      ]
+    },
+    {
+      "key": "eco100.t2-w4d",
+      "legacyId": "t2-w4d",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The transport cost of imported machines rises. For the market for these machines:",
+      "explanation": "Transport is an input cost for sellers. Higher input costs reduce supply (shift left), which raises price and lowers quantity.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q4d",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Supply shifts left: Pe rises, Qe falls",
+        "Supply shifts right: Pe falls, Qe rises",
+        "Demand shifts right: Pe and Qe rise",
+        "Demand shifts left: Pe and Qe fall"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Higher costs reduce supply, not increase it.",
+        "Input costs affect supply, not demand.",
+        "Input costs affect supply, not demand."
+      ]
+    },
+    {
+      "key": "eco100.t2-w4e",
+      "legacyId": "t2-w4e",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The price of tomatoes rises. In the TOMATO market, this is:",
+      "explanation": "A change in a good’s own price never shifts its own curves. It is a movement along the demand curve (Qd falls) and along the supply curve (Qs rises).",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q4e",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "a shift of the demand curve to the left",
+        "a movement along the demand curve (quantity demanded falls)",
+        "a shift of the supply curve to the right",
+        "a shift of the demand curve to the right"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Own price does not shift the demand curve.",
+        null,
+        "Own price does not shift the supply curve.",
+        "Own price does not shift the demand curve."
+      ]
+    },
+    {
+      "key": "eco100.t2-w5a",
+      "legacyId": "t2-w5a",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The government announces that face masks are compulsory in public areas. In the face mask market:",
+      "explanation": "The rule changes what buyers want at every price (a non-price demand factor), so demand shifts right, raising both Pe and Qe.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q5a",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Demand increases (shifts right): Pe and Qe rise",
+        "Supply increases: Pe falls",
+        "Demand decreases: Pe and Qe fall",
+        "Quantity demanded rises but the curve does not move"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The rule affects buyers, not sellers.",
+        "Demand rises, not falls.",
+        "The price has not changed first, so this is a shift, not a movement along."
+      ]
+    },
+    {
+      "key": "eco100.t2-w5b",
+      "legacyId": "t2-w5b",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The price of “mask elastic”, an essential input, rises by 50%. In the face mask market:",
+      "explanation": "A higher input price raises production costs, so supply decreases (shifts left). Price rises and quantity falls.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q5b",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Supply shifts left: Pe rises, Qe falls",
+        "Supply shifts right: Pe falls, Qe rises",
+        "Demand shifts left: Pe falls, Qe falls",
+        "Demand shifts right: Pe rises, Qe rises"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Higher input costs reduce supply.",
+        "Input prices affect supply, not demand.",
+        "Input prices affect supply, not demand."
+      ]
+    },
+    {
+      "key": "eco100.t2-w6a",
+      "legacyId": "t2-w6a",
+      "week": 2,
+      "type": "num",
+      "prompt": "Fillet beef per kilo. Price: 75, 70, 65, 60, 55, 50, 45, 40. Qd: 400, 450, 500, 550, 600, 650, 700, 750. Qs: 800, 750, 700, 650, 600, 550, 500, 450. What is the equilibrium price (Pe)?",
+      "explanation": "Pe = $55, Qe = 600, because that is the only price at which quantity demanded equals quantity supplied.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q6a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 55,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Equilibrium is where Qd = Qs.",
+        "At $55, Qd = 600 and Qs = 600.",
+        "So Pe = $55 and Qe = 600 kg."
+      ]
+    },
+    {
+      "key": "eco100.t2-w6b",
+      "legacyId": "t2-w6b",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "In the fillet beef table, the price falls from $75 to $70 and Qs falls from 800 to 750. This is:",
+      "explanation": "The good’s own price changed, so this is a movement along the supply curve (a change in quantity supplied).",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q6b",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "a movement along the supply curve",
+        "a shift of the supply curve to the left",
+        "a shift of the demand curve",
+        "a decrease in supply"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "A shift needs a non-price factor such as input costs or technology.",
+        "Nothing about buyers changed.",
+        "“Decrease in supply” means a shift; here only quantity supplied changed."
+      ]
+    },
+    {
+      "key": "eco100.t2-w6c",
+      "legacyId": "t2-w6c",
+      "week": 2,
+      "type": "num",
+      "prompt": "Fillet beef again. At a price of $50, Qd = 650 and Qs = 550. How large is the shortage (in kg)?",
+      "explanation": "The price is below equilibrium, so buyers want more than sellers offer: a shortage of 100, which pushes the price back up to $55.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q6c",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 100,
+      "tolerance": 0,
+      "unit": "kg",
+      "steps": [
+        "At $50, Qd = 650 and Qs = 550.",
+        "Qd > Qs, so there is a shortage.",
+        "Shortage = 650 − 550 = 100 kg."
+      ]
+    },
+    {
+      "key": "eco100.t2-w7b",
+      "legacyId": "t2-w7b",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "In the strawberry market the equilibrium price is about $2. A new seller charges $1.50. What happens?",
+      "explanation": "Below equilibrium, Qd > Qs (about 11 vs 7 million kg on the chart), so there is a shortage. Buyers compete for scarce strawberries and the price rises back towards $2.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q7b–c",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "A surplus: price is pushed down",
+        "A shortage: price is pushed up towards $2",
+        "Nothing: the market is in equilibrium",
+        "A surplus: price is pushed up"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A surplus happens when the price is ABOVE equilibrium.",
+        null,
+        "$1.50 is not the equilibrium price.",
+        "A surplus pushes prices down, and this is not a surplus."
+      ]
+    },
+    {
+      "key": "eco100.t2-w8",
+      "legacyId": "t2-w8",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Ford and GM are substitutes. The price of GM vehicles falls. What happens in the FORD market?",
+      "explanation": "Cheaper GMs pull buyers away from Ford. Demand for Fords shifts left, so Ford’s equilibrium price and quantity both fall.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q8",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Demand for Fords rises: price and quantity rise",
+        "Demand for Fords falls: price and quantity fall",
+        "Supply of Fords falls",
+        "Quantity demanded of Fords rises along the curve"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is what happens with complements, not substitutes.",
+        null,
+        "Buyers’ choices affect demand, not supply.",
+        "Ford’s own price did not change, so the curve shifts."
+      ]
+    },
+    {
+      "key": "eco100.t2-w9",
+      "legacyId": "t2-w9",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Coke and Big Macs are complements. The price of Big Macs falls. What happens in the COKE market?",
+      "explanation": "Cheaper Big Macs mean more Big Macs sold, and people buy a Coke with them. Demand for Coke shifts right, raising its price and quantity.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q9",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Demand for Coke falls (shifts left)",
+        "Demand for Coke rises (shifts right): price and quantity rise",
+        "Supply of Coke rises",
+        "No change"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A fall in demand would happen if Big Macs got MORE expensive.",
+        null,
+        "This is about buyers, so demand changes, not supply.",
+        "Complements are linked: a change in one affects the other."
+      ]
+    },
+    {
+      "key": "eco100.t2-l1",
+      "legacyId": "t2-l1",
+      "week": 2,
+      "type": "num",
+      "prompt": "Market demand: Qd = 60 − 10P. Market supply: Qs = 15 + 5P. What is the equilibrium price?",
+      "explanation": "Pe = $3 and Qe = 30 units.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, slides 8 and 18 (equations)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 3,
+      "tolerance": 0.01,
+      "unit": "$",
+      "steps": [
+        "Set Qd = Qs: 60 − 10P = 15 + 5P.",
+        "Collect terms: 45 = 15P.",
+        "P = 3. Then Q = 60 − 10(3) = 30."
+      ]
+    },
+    {
+      "key": "eco100.t2-l2",
+      "legacyId": "t2-l2",
+      "week": 2,
+      "type": "tf",
+      "prompt": "If cinema ticket prices rise from $10 to $15, the quantity of tickets supplied will decrease.",
+      "explanation": "False. By the law of supply, a higher price means cinemas want to sell MORE tickets (20 → 30 on the lecture’s curve). This is a movement up along the supply curve.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, slide 20 (class exercise)",
+      "kind": "application",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "eco100.t2-l3",
+      "legacyId": "t2-l3",
+      "week": 2,
+      "type": "num",
+      "prompt": "Cinema market: equilibrium is $15 and 30 tickets. At $20, Qd = 20 and Qs = 40. How large is the surplus?",
+      "explanation": "A surplus of 20 tickets: cinemas cut prices until the market returns to $15.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, class exercise #3",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 20,
+      "tolerance": 0,
+      "unit": "tickets",
+      "steps": [
+        "At $20, Qs = 40 and Qd = 20.",
+        "Qs > Qd, so there is a surplus.",
+        "Surplus = 40 − 20 = 20 tickets."
+      ]
+    },
+    {
+      "key": "eco100.t2-l4",
+      "legacyId": "t2-l4",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Incomes rise and the demand for instant noodles FALLS. Instant noodles are:",
+      "explanation": "An inferior good is one whose demand falls when income rises, because people switch to better alternatives.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture (normal vs inferior goods)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a normal good",
+        "an inferior good",
+        "a complement",
+        "a luxury good"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Demand for a normal good RISES with income.",
+        null,
+        "Complements are about related goods, not income.",
+        "Demand for a luxury rises strongly with income."
+      ]
+    },
+    {
+      "key": "eco100.t2-e1",
+      "legacyId": "t2-e1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A cyclone destroys a large share of the banana crop. In the banana market:",
+      "explanation": "Weather is a supply factor. Fewer bananas can be grown, so supply shifts left: price rises and quantity falls.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Demand falls: price falls",
+        "Supply falls (shifts left): price rises, quantity falls",
+        "Supply rises: price falls",
+        "Demand rises: price rises, quantity rises"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Buyers still want bananas; it is the supply that changed.",
+        null,
+        "The cyclone reduces supply.",
+        "Quantity falls in this case, because supply fell."
+      ]
+    },
+    {
+      "key": "eco100.t2-e2",
+      "legacyId": "t2-e2",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A fall in the price of a good shifts its supply curve to the left.",
+      "explanation": "False. A change in the good’s own price causes a movement ALONG the supply curve (quantity supplied falls). Only non-price factors shift the curve.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "eco100.t2-e3",
+      "legacyId": "t2-e3",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Supply increases and demand increases at the same time. Which statement is definitely true?",
+      "explanation": "Both shifts push quantity up, so Qe rises for sure. Demand pushes price up while supply pushes it down, so the price change depends on which shift is bigger.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Price rises",
+        "Price falls",
+        "Equilibrium quantity rises; the price effect is uncertain",
+        "Both price and quantity are uncertain"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Only true if demand shifts by more than supply.",
+        "Only true if supply shifts by more than demand.",
+        null,
+        "Quantity is certain: both shifts increase it."
+      ]
+    },
+    {
+      "key": "eco100.t2-e4",
+      "legacyId": "t2-e4",
+      "week": 2,
+      "type": "num",
+      "prompt": "Qd = 100 − 4P and Qs = 20 + 4P. What is the equilibrium quantity?",
+      "explanation": "Pe = $10 and Qe = 60.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 60,
+      "tolerance": 0,
+      "unit": "units",
+      "steps": [
+        "Set Qd = Qs: 100 − 4P = 20 + 4P.",
+        "80 = 8P, so P = 10.",
+        "Q = 100 − 4(10) = 60."
+      ]
+    },
+    {
+      "key": "eco100.t2-e5",
+      "legacyId": "t2-e5",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A study shows that eating hot chips is very unhealthy. In the hot chips market:",
+      "explanation": "The study changes tastes/preferences, a demand factor. Demand shifts left, so both equilibrium price and quantity fall.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Demand shifts left: Pe and Qe fall",
+        "Supply shifts left: Pe rises",
+        "Demand shifts right: Pe rises",
+        "Movement along the demand curve"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Producers’ costs did not change.",
+        "The news makes people want chips less, not more.",
+        "The price did not change first, so the curve shifts."
+      ]
+    }
+  ]
+}

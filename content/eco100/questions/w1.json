@@ -1,0 +1,556 @@
+{
+  "unitId": "eco100",
+  "week": 1,
+  "questions": [
+    {
+      "key": "eco100.t1-w1",
+      "legacyId": "t1-w1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The most fundamental economic problem is:",
+      "explanation": "Scarcity is the basic problem every economy faces: wants are unlimited but resources are limited. Every other economic issue comes from it.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Inflation",
+        "Scarcity",
+        "Unemployment",
+        "Government debt"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Inflation is a macroeconomic issue, not the root problem.",
+        null,
+        "Unemployment is a macroeconomic issue that only exists because resources must be allocated in the first place.",
+        "Debt is a policy issue, not the fundamental problem."
+      ]
+    },
+    {
+      "key": "eco100.t1-w2",
+      "legacyId": "t1-w2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "In a world characterised by scarcity:",
+      "explanation": "Because we cannot have everything, we must choose. Choosing means giving something up, which is why scarcity and opportunity cost always go together.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "we are not limited by time",
+        "all goods are free",
+        "opportunity cost is zero",
+        "people must make choices among alternatives"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Time is one of the scarcest resources of all.",
+        "Scarce goods have a price because they are limited; free goods would mean no scarcity.",
+        "Scarcity means every choice has an opportunity cost greater than zero.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t1-w3",
+      "legacyId": "t1-w3",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is the best definition of economics?",
+      "explanation": "Economics is about choices under scarcity, made by everyone (individuals, firms, governments, societies), and the incentives behind those choices.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The study of how consumers and producers meet each other at the market",
+        "The study of how consumers spend their income",
+        "The study of how a provincial government allocates tax dollars",
+        "The study of how individuals, businesses, governments and entire societies make choices as they cope with scarcity and the incentives that influence those choices"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "This only describes markets, one part of economics.",
+        "This only covers consumers.",
+        "This only covers one government decision.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t1-w4",
+      "legacyId": "t1-w4",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The branch of economics that studies the choices of individuals and businesses is:",
+      "explanation": "“Micro” means small: microeconomics looks at individual households, firms and particular markets.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "macroeconomics",
+        "positive economics",
+        "microeconomics",
+        "normative economics"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Macroeconomics studies the whole economy (inflation, unemployment, growth).",
+        "Positive economics is about factual “what is” statements, not a level of study.",
+        null,
+        "Normative economics is about value judgements (“what should be”)."
+      ]
+    },
+    {
+      "key": "eco100.t1-w5",
+      "legacyId": "t1-w5",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Sally must decide whether to study for her economics test or her accounting test. If she chooses accounting, her opportunity cost is:",
+      "explanation": "Opportunity cost is the next-best alternative given up. If Sally studies accounting, the thing she gives up is studying economics.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q5",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "equal to the value of studying economics",
+        "less than the value of studying economics",
+        "studying economics",
+        "not comparable to the value of studying economics"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Tempting, but the opportunity cost is the activity given up itself (studying economics), not a statement comparing values.",
+        "There is no reason it must be “less”. Opportunity cost is simply the alternative given up.",
+        null,
+        "Opportunity costs are always comparable: that is how rational choices are made."
+      ]
+    },
+    {
+      "key": "eco100.t1-w6",
+      "legacyId": "t1-w6",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "When the Queensland government chooses to build more roads, the resources are no longer available for better healthcare. This illustrates:",
+      "explanation": "Better healthcare is the next-best use of those resources that was given up, so it is the opportunity cost of building roads.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q6",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "monetary cost",
+        "human capital",
+        "opportunity cost",
+        "marginal benefit"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Monetary cost is the dollar amount spent, not what was given up.",
+        "Human capital is the skills and knowledge of workers.",
+        null,
+        "Marginal benefit is the extra benefit of one more unit, not what is sacrificed."
+      ]
+    },
+    {
+      "key": "eco100.t1-w7",
+      "legacyId": "t1-w7",
+      "week": 1,
+      "type": "tf",
+      "prompt": "An opportunity cost is the total cost of all other alternatives foregone whenever a choice is made.",
+      "explanation": "False. Opportunity cost is the value of the NEXT-BEST alternative only, not the total of all alternatives.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "eco100.t1-w8",
+      "legacyId": "t1-w8",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "From 9 to 11 a.m. Candy can sleep in, go to her economics lecture, or go out with her boyfriend. She goes to the lecture, but if she hadn’t, she would have slept in. What is her opportunity cost?",
+      "explanation": "Candy tells us her next-best option was sleeping in, so that is her opportunity cost. The other option is not counted.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q8",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Sleeping in",
+        "Going out with her boyfriend",
+        "Sleeping in AND going out with her boyfriend",
+        "Nothing, because the lecture is free"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "This was not her next-best choice: she says she would have slept in.",
+        "Opportunity cost counts only the next-best alternative, not all of them.",
+        "Opportunity cost is not just money; she gives up her time."
+      ]
+    },
+    {
+      "key": "eco100.t1-w9",
+      "legacyId": "t1-w9",
+      "week": 1,
+      "type": "num",
+      "prompt": "Beer: MB of units 1–6 = 6, 5, 4, 3, 2, 1. MC of units 1–6 = 1.5, 2, 2.5, 3, 3.5, 4. How many units of beer give the highest satisfaction (efficient quantity)?",
+      "explanation": "The efficient quantity is 4 units, because that is where MB = MC = 3.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q9",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 4,
+      "tolerance": 0,
+      "unit": "units",
+      "steps": [
+        "The rule: keep consuming while MB ≥ MC; the best quantity is where MB = MC.",
+        "Unit 3: MB 4 > MC 2.5, so worth it.",
+        "Unit 4: MB 3 = MC 3, so this is the optimum.",
+        "Unit 5: MB 2 < MC 3.5, so it would make you worse off."
+      ]
+    },
+    {
+      "key": "eco100.t1-w10b",
+      "legacyId": "t1-w10b",
+      "week": 1,
+      "type": "num",
+      "prompt": "PPF: A (0 cheese, 50 butter), B (35, 40), C (55, 20), D (60, 0). Operating at C, the economy produces 20 more butter (moving to B). What is the opportunity cost of 1 unit of butter, in cheese?",
+      "explanation": "Each extra unit of butter costs 1 unit of cheese on this stretch of the PPF.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q10b",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 1,
+      "tolerance": 0.01,
+      "unit": "cheese per butter",
+      "steps": [
+        "Butter gained: 20 → 40, so +20.",
+        "Cheese given up: 55 → 35, so −20.",
+        "Opportunity cost = given up ÷ gained = 20 ÷ 20 = 1."
+      ]
+    },
+    {
+      "key": "eco100.t1-w10c",
+      "legacyId": "t1-w10c",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "On the cheese/butter PPF, point F lies outside (beyond) the curve. Point F is:",
+      "explanation": "Points outside the PPF cannot be produced with current resources and technology, so they are unattainable.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q10c",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "inefficient",
+        "most efficient",
+        "unattainable"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Inefficient points are INSIDE the PPF.",
+        "Efficient points are ON the PPF.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t1-w10d",
+      "legacyId": "t1-w10d",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Moving from A (0 cheese) to D (60 cheese) on the bowed-out cheese/butter PPF, the opportunity cost of cheese in terms of butter:",
+      "explanation": "A → B: 10 butter for 35 cheese (0.29 each). B → C: 20 for 20 (1 each). C → D: 20 for 5 (4 each). The cost rises: increasing opportunity cost, which is why the PPF bows outwards.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q10d",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "falls",
+        "remains unchanged",
+        "rises"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "It would fall only if the PPF bowed inwards.",
+        "It is constant only for a straight-line PPF.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t1-w11c",
+      "legacyId": "t1-w11c",
+      "week": 1,
+      "type": "num",
+      "prompt": "Coffee/mango PPF: A (0 coffee, 10 mango), B (1, 8), C (2, 6), D (3, 4), E (4, 2), F (5, 0). What is the opportunity cost of 1 coffee when moving from A to B (in mangos)?",
+      "explanation": "You give up 2 mangos for 1 cup of coffee.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q11c",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "mangos per coffee",
+      "steps": [
+        "Mangos given up: 10 → 8, so 2.",
+        "Coffee gained: 0 → 1, so 1.",
+        "Opportunity cost = 2 ÷ 1 = 2 mangos per coffee."
+      ]
+    },
+    {
+      "key": "eco100.t1-w11d",
+      "legacyId": "t1-w11d",
+      "week": 1,
+      "type": "num",
+      "prompt": "Same coffee/mango PPF. Moving from E (4 coffee, 2 mango) to C (2 coffee, 6 mango), what is the opportunity cost of 1 mango (in coffee)?",
+      "explanation": "Each extra mango costs half a cup of coffee.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q11d",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 0.5,
+      "tolerance": 0.01,
+      "unit": "coffee per mango",
+      "steps": [
+        "Coffee given up: 4 → 2, so 2.",
+        "Mangos gained: 2 → 6, so 4.",
+        "Opportunity cost = 2 ÷ 4 = 0.5 coffee per mango."
+      ]
+    },
+    {
+      "key": "eco100.t1-w12",
+      "legacyId": "t1-w12",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The coffee/mango PPF is a straight line. What does this tell us?",
+      "explanation": "A straight line has a constant slope, so the trade-off is the same everywhere: 2 mangos per coffee at every step. Resources are equally suited to both goods.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Increasing opportunity cost",
+        "Constant opportunity cost",
+        "Decreasing opportunity cost",
+        "The economy is inefficient"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Increasing opportunity cost gives a bowed-out (concave) PPF like cheese/butter.",
+        "A decreasing cost would bow inwards, which is not this shape.",
+        null,
+        "Shape says nothing about efficiency; points ON any PPF are efficient."
+      ]
+    },
+    {
+      "key": "eco100.t1-l1",
+      "legacyId": "t1-l1",
+      "week": 1,
+      "type": "num",
+      "prompt": "On the lecture’s PPF, the economy can make 50 pizzas and 0 beers (point A) or 0 pizzas and 25 beers (point C), with a straight-line PPF. What is the opportunity cost of 1 beer?",
+      "explanation": "Each beer costs 2 pizzas.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, slide 24 (pizza/beer PPF)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "pizzas per beer",
+      "steps": [
+        "Pizzas given up: 50.",
+        "Beers gained: 25.",
+        "Opportunity cost = 50 ÷ 25 = 2 pizzas per beer."
+      ]
+    },
+    {
+      "key": "eco100.t1-l2",
+      "legacyId": "t1-l2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is a MACROeconomic question?",
+      "explanation": "The national unemployment rate is about the whole economy, so it is macroeconomics.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture (micro vs macro)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Should Woolworths raise the price of milk?",
+        "Why has Australia’s unemployment rate risen this year?",
+        "How many baristas should a café hire?",
+        "Will a student buy a new laptop or a used one?"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "One firm’s pricing decision is micro.",
+        null,
+        "One firm’s hiring decision is micro.",
+        "One consumer’s choice is micro."
+      ]
+    },
+    {
+      "key": "eco100.t1-l3",
+      "legacyId": "t1-l3",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Allocative efficiency is achieved when:",
+      "explanation": "Allocative efficiency is about producing the RIGHT goods: the mix that society values most, found where marginal benefit equals marginal cost.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture (efficiency)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a firm produces at the lowest possible cost",
+        "the economy produces the mix of goods society wants most, where MB = MC",
+        "income is shared fairly",
+        "any point inside the PPF is chosen"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is productive efficiency.",
+        null,
+        "That is equity, not efficiency.",
+        "Points inside the PPF are inefficient."
+      ]
+    },
+    {
+      "key": "eco100.t1-l4",
+      "legacyId": "t1-l4",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The government places a tax on sugary drinks. According to the principle “people respond to incentives”, what is most likely?",
+      "explanation": "A tax raises the price (a cost), which discourages the behaviour, so people buy fewer sugary drinks.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture (incentives)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "People buy more sugary drinks",
+        "People buy fewer sugary drinks",
+        "Nothing changes, because taxes don’t affect behaviour",
+        "Producers make more sugary drinks"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A tax is a negative incentive, so purchases fall, not rise.",
+        null,
+        "The whole point of the principle is that incentives DO change behaviour.",
+        "A tax lowers what producers receive, which discourages production."
+      ]
+    },
+    {
+      "key": "eco100.t1-e1",
+      "legacyId": "t1-e1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of these is an example of CAPITAL as a factor of production?",
+      "explanation": "In economics, capital means man-made tools, machines and buildings used to produce goods and services, like a coffee machine.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "$50,000 in a business bank account",
+        "A coffee machine in a café",
+        "The barista’s skills",
+        "The land the café is built on"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Money is not capital in economics; it is only used to BUY capital.",
+        null,
+        "Skills are labour (sometimes called human capital), not physical capital.",
+        "Land is its own factor of production."
+      ]
+    },
+    {
+      "key": "eco100.t1-e2",
+      "legacyId": "t1-e2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A country gets new technology that improves production of BOTH goods on its PPF. What happens?",
+      "explanation": "Better technology (or more resources) means the economy can produce more of everything, so the whole PPF shifts outwards. This is economic growth.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "The economy moves along the PPF",
+        "The PPF shifts outwards",
+        "The PPF shifts inwards",
+        "The economy moves to a point inside the PPF"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Moving along the PPF is a change in the mix, not in what is possible.",
+        null,
+        "An inward shift happens when resources are lost (war, disaster).",
+        "Moving inside means resources are being wasted, such as unemployment."
+      ]
+    },
+    {
+      "key": "eco100.t1-e3",
+      "legacyId": "t1-e3",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A point inside the PPF is attainable but inefficient.",
+      "explanation": "True. The economy CAN produce there, but some resources are idle or wasted, so it could produce more of at least one good without giving up the other.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "eco100.t1-e4",
+      "legacyId": "t1-e4",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A bakery is deciding whether to stay open one more hour. That hour would bring in $120 of extra sales and cost $90 in extra wages and power. Thinking at the margin, the bakery should:",
+      "explanation": "Rational decision makers compare the marginal benefit with the marginal cost of one more unit. $120 > $90, so the extra hour adds $30 to profit.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Stay open, because MB ($120) > MC ($90)",
+        "Close, because the business already made a profit today",
+        "Close, because the extra hour has a cost",
+        "Stay open only if total daily profit is positive"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Past profit is irrelevant; only the extra benefit and extra cost of this decision matter.",
+        "Every choice has a cost; the question is whether the benefit is bigger.",
+        "Total profit is not the test; the marginal comparison is."
+      ]
+    },
+    {
+      "key": "eco100.t1-e5",
+      "legacyId": "t1-e5",
+      "week": 1,
+      "type": "num",
+      "prompt": "You quit a job paying $25,000 a year to study full time. Fees and books cost $15,000 a year. What is the total opportunity cost of one year of study?",
+      "explanation": "The opportunity cost includes the money spent AND the wages you gave up.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 40000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Money spent: $15,000 in fees and books.",
+        "Income given up: $25,000 of wages (the next-best use of your time).",
+        "Total opportunity cost = 15,000 + 25,000 = $40,000."
+      ]
+    },
+    {
+      "key": "eco100.t1-e6",
+      "legacyId": "t1-e6",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Equity is an objective measure, while efficiency is subjective.",
+      "explanation": "False. It is the other way around: efficiency (the size of the pie) can be measured objectively, while equity (how fairly the pie is shared) is subjective.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    }
+  ]
+}

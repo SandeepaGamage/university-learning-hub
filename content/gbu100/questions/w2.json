@@ -1,0 +1,499 @@
+{
+  "unitId": "gbu100",
+  "week": 2,
+  "questions": [
+    {
+      "key": "gbu100.t2-1",
+      "legacyId": "t2-1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Interpersonal communication is the process of exchanging messages between people whose lives:",
+      "explanation": "The lecture definition stresses mutual influence (interdependence) and a unique bond within a larger social and cultural context.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "never meet in person",
+        "mutually influence one another in unique ways in relation to social and cultural norms",
+        "are part of the same organisation",
+        "share the same culture"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Interpersonal communication can happen online or face to face.",
+        null,
+        "Being in the same organisation is not required.",
+        "People from different cultures can have interpersonal relationships."
+      ]
+    },
+    {
+      "key": "gbu100.t2-2",
+      "legacyId": "t2-2",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which is NOT a reason given in the lecture for why interpersonal skills are important?",
+      "explanation": "The lecture gives three reasons: survival of early humans in groups, better health, and employers seek them. It does not claim they guarantee a higher salary.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Early humans who lived in groups were more likely to survive",
+        "They are linked to better psychological and physical health",
+        "They are sought after by potential employers",
+        "They guarantee a higher salary"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "This is a lecture reason.",
+        "This is a lecture reason.",
+        "This is a lecture reason.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t2-3",
+      "legacyId": "t2-3",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Nikhil speaks confidently and uses industry terms in a job interview so the panel sees him as an expert. Which goal of interpersonal communication is he mainly pursuing?",
+      "explanation": "Self-presentation goals are about communicating to be perceived in a particular way.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Instrumental",
+        "Relational",
+        "Self-presentation",
+        "Organisational"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Instrumental is about getting things done.",
+        "Relational is about maintaining a positive relationship.",
+        null,
+        "Organisational is a type of communication, not one of the three goals."
+      ]
+    },
+    {
+      "key": "gbu100.t2-4",
+      "legacyId": "t2-4",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Maria messages the IT help desk to ask for access to a shared drive. Her main goal is:",
+      "explanation": "Instrumental goals are about communicating to “get things done”.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Instrumental",
+        "Relational",
+        "Self-presentation",
+        "Intrapersonal"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "She is not mainly maintaining a relationship.",
+        "She is not mainly trying to be seen a certain way.",
+        "Intrapersonal is a type of communication with yourself."
+      ]
+    },
+    {
+      "key": "gbu100.t2-5",
+      "legacyId": "t2-5",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "In relationship culture, our expectations of a relationship based on previous experience and the wider cultural and social context are called:",
+      "explanation": "Schemata are mental frameworks built from previous experience and the larger cultural and social context.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Norms",
+        "Schemata",
+        "Idioms",
+        "Rituals"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Norms are unwritten rules of a culture (Topic 3), not the lecture’s term here.",
+        null,
+        "Personal idioms are private words or phrases in a relationship.",
+        "Rituals are regular shared activities."
+      ]
+    },
+    {
+      "key": "gbu100.t2-6",
+      "legacyId": "t2-6",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which communicative act helps create PREDICTABILITY in relationships?",
+      "explanation": "Routines and rituals create predictability. Storytelling creates stability and belonging; personal idioms create solidarity.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Relational storytelling",
+        "Personal idioms",
+        "Routines and rituals",
+        "Self-presentation"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Storytelling helps people relate and creates stability, belonging and closeness.",
+        "Personal idioms create solidarity.",
+        null,
+        "Self-presentation is a goal, not a communicative act."
+      ]
+    },
+    {
+      "key": "gbu100.t2-7",
+      "legacyId": "t2-7",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Scarnati (2002) defines teamwork as “a cooperative process that allows ordinary people to achieve extraordinary results.”",
+      "explanation": "True. The lecture adds that teamwork requires a common goal and/or purpose.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t2-8",
+      "legacyId": "t2-8",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A group of five marketing students struggles because nobody can complete the financial analysis part of their assignment. According to Tarricone and Luca (2002), which attribute of effective teamwork is missing?",
+      "explanation": "Appropriate team composition means having the right mix of skills and people for the task.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Interdependence",
+        "Appropriate team composition",
+        "Open communication and positive feedback",
+        "Commitment to team success"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They do depend on each other; the problem is the missing skill.",
+        null,
+        "Nothing suggests they are not talking openly.",
+        "They may be committed; they just lack the skills."
+      ]
+    },
+    {
+      "key": "gbu100.t2-9",
+      "legacyId": "t2-9",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "In Tuckman’s model, which stage is described as “a stage of friction” where the team encounters differences?",
+      "explanation": "Storming is the friction stage. Forming = orientation; norming = fitting in; performing = getting things done.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Forming",
+        "Storming",
+        "Norming",
+        "Performing"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Forming is the orientation stage.",
+        null,
+        "Norming is fitting in and setting rules.",
+        "Performing is working efficiently toward goals."
+      ]
+    },
+    {
+      "key": "gbu100.t2-10",
+      "legacyId": "t2-10",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "According to the lecture, which is a reason a team may be unable to move past the STORMING stage?",
+      "explanation": "Teams get stuck in storming because of a conflict-averse leader, too many unaddressed hot-button issues, or members who can’t talk through conflict.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The project is complete",
+        "A conflict-averse leader",
+        "Members trust each other too much",
+        "The team meets too often"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Completion happens in adjourning.",
+        null,
+        "Trust is a sign of good norming.",
+        "Infrequent (not frequent) meetings are a forming-stage problem."
+      ]
+    },
+    {
+      "key": "gbu100.t2-11",
+      "legacyId": "t2-11",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Team members avoid raising problems and complain about each other privately instead of talking directly. The leader ignores it. This is an example of:",
+      "explanation": "The lecture describes bad norming as: members avoid raising issues, don’t talk directly to each other about an issue, the leader refuses to deal with a problem, and there is no cooperation.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Good norming",
+        "Bad norming",
+        "Performing",
+        "Adjourning"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Good norming involves responsibility, commitment, acceptance and trust.",
+        null,
+        "Performing teams work together efficiently.",
+        "Adjourning is the ending stage."
+      ]
+    },
+    {
+      "key": "gbu100.t2-12",
+      "legacyId": "t2-12",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Reflection is part of the adjourning stage of Tuckman’s model.",
+      "explanation": "True. Adjourning: the team completes the project, disbands, and reflects.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t2-13",
+      "legacyId": "t2-13",
+      "week": 2,
+      "type": "short",
+      "prompt": "List Tuckman’s five stages in order and describe each in a few words.",
+      "explanation": "A rhyme helps: Form, Storm, Norm, Perform, then Adjourn.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "Forming: orientation (who are we, why am I here?). Storming: friction as differences appear. Norming: fitting in; collaborating, resolving issues and setting rules. Performing: getting things done efficiently and effectively. Adjourning: the ending; completing, disbanding and reflecting.",
+      "keyPoints": [
+        "Correct order: forming, storming, norming, performing, adjourning",
+        "A short accurate description of each stage"
+      ]
+    },
+    {
+      "key": "gbu100.t2-14",
+      "legacyId": "t2-14",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "In managing group assignments, which belongs to Step 2 “Manage your group work”?",
+      "explanation": "Step 2 is: establish ground rules (group contract, team expectation survey); allocate tasks and monitor progress; attend meetings and maintain regular contact.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Reading the assessment task outline",
+        "Establishing ground rules and signing a group contract",
+        "Finding out how students are allocated to groups",
+        "Checking how the task links to learning outcomes"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "This is Step 1: understand the requirements.",
+        null,
+        "This is Step 1.",
+        "This is Step 1."
+      ]
+    },
+    {
+      "key": "gbu100.t2-15",
+      "legacyId": "t2-15",
+      "week": 2,
+      "type": "tf",
+      "prompt": "When understanding group assessment requirements, you should find out what proportion of the mark is based on the product of group work versus the process of group work.",
+      "explanation": "True. Step 1 includes understanding the split between group and individual marks, and between product and process.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t2-16",
+      "legacyId": "t2-16",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "In the slides’ Endangered Species Act example, where do the research questions mainly come from?",
+      "explanation": "The student lists what they know and don’t know; research questions such as “How does an animal get added/removed from the list?” come from the gaps.",
+      "source": "lecture",
+      "sourceRef": "Week 2 Video 4 (ESA example)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "From what the student already knows",
+        "From what the student doesn’t know about the topic",
+        "From the lecturer’s marking guide",
+        "From the reference list of a random article"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "What you know is background; the questions target gaps.",
+        null,
+        "Not mentioned in the example.",
+        "Reference lists help with keywords and background, not the core questions."
+      ]
+    },
+    {
+      "key": "gbu100.t2-17",
+      "legacyId": "t2-17",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Your search on “leadership” returns over a million results. According to the lecture, you should:",
+      "explanation": "Too much information means the topic is too broad, so narrow it by time, location, population, event/aspect or person/group.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Broaden the topic using synonyms",
+        "Narrow it, e.g. by time, location, population, event/aspect or person/group",
+        "Change to a more current topic",
+        "Give up and pick a new unit"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Synonyms broaden, which makes it worse.",
+        null,
+        "A topic that is too current gives TOO LITTLE information.",
+        "Not a lecture strategy!"
+      ]
+    },
+    {
+      "key": "gbu100.t2-18",
+      "legacyId": "t2-18",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which search would give the FEWEST results in a database?",
+      "explanation": "AND narrows the search: every result must include all the keywords. Each extra AND term reduces the results.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "teamwork OR collaboration",
+        "teamwork",
+        "teamwork AND communication AND conflict",
+        "collaboration"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "OR broadens, giving more results.",
+        "One keyword alone gives more results than three ANDed keywords.",
+        null,
+        "One keyword alone gives more results."
+      ]
+    },
+    {
+      "key": "gbu100.t2-19",
+      "legacyId": "t2-19",
+      "week": 2,
+      "type": "tf",
+      "prompt": "According to the lecture, databases are pickier with spelling than Google and don’t automatically truncate search terms.",
+      "explanation": "True. Databases differ from Google: they are pickier with spelling, don’t automatically truncate, and work best with keywords or subject headings.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t2-20",
+      "legacyId": "t2-20",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which is NOT one of the EBSCOhost databases offered at PIA, according to the lecture?",
+      "explanation": "The three EBSCOhost databases listed are Academic Search Premier, Business Source Premier, and Applied Science & Technology Source. They are found via Moodle → Virtual Library.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Academic Search Premier",
+        "Business Source Premier",
+        "Applied Science & Technology Source",
+        "Google Scholar"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Listed on the slide.",
+        "Listed on the slide.",
+        "Listed on the slide.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t2-21",
+      "legacyId": "t2-21",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A website about workplace stress has no author, no date, and is selling a $499 stress course. Which CRAAP criteria does it fail most clearly?",
+      "explanation": "No date = Currency problem; no author = Authority problem; selling a course = Purpose problem (commercial, possibly biased).",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Currency, Authority and Purpose",
+        "Relevance only",
+        "Accuracy only",
+        "None, because it is a website"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "It might be relevant to the topic, but that is not its main problem.",
+        "Accuracy might also be doubtful, but it is not the only issue.",
+        "CRAAP applies to any source, including websites."
+      ]
+    },
+    {
+      "key": "gbu100.t2-22",
+      "legacyId": "t2-22",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "In the CARS checklist for websites, “Support” asks:",
+      "explanation": "CARS = Credibility (author, expertise, .edu/.org/.gov), Accuracy (accurate, no errors or dead links), Reasonableness (no inappropriate ads, both sides, trust the author), Support (is there a reference list?).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Is there a reference list?",
+        "Does the website have a .gov ending?",
+        "Does it present both sides of an issue?",
+        "Is it free from spelling errors?"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is Credibility.",
+        "That is Reasonableness.",
+        "That is Accuracy."
+      ]
+    },
+    {
+      "key": "gbu100.t2-23",
+      "legacyId": "t2-23",
+      "week": 2,
+      "type": "short",
+      "prompt": "What does CRAAP stand for? Give one question you would ask for each letter.",
+      "explanation": "CRAAP is a memorable acronym for evaluating any source before using it.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Currency: When was it published, and has it been updated? Relevance: Does it answer my research question; is it scholarly or popular? Authority: Who is the author and are they an expert? Accuracy: Can the facts be verified in other sources? Purpose: Why was it written (to inform, sell, persuade)? Is it biased?",
+      "keyPoints": [
+        "Currency",
+        "Relevance",
+        "Authority",
+        "Accuracy",
+        "Purpose",
+        "A sensible question for each"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1011 @@
+{
+  "unitId": "acc100",
+  "week": 5,
+  "questions": [
+    {
+      "key": "acc100.t5-m1",
+      "legacyId": "t5-m1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A retailer buys and sells on 30 days credit, and it takes 14 days on average to sell inventory. What is the order of steps in its operating cycle? I Sell goods; II Collect cash from customer; III Pay supplier; IV Purchase goods.",
+      "explanation": "Day 0 buy (IV). Day 14 sell (I). Day 30 pay the supplier (III). Day 44 (14 + 30) collect from the customer (II).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 1",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "I, II, III, IV",
+        "I, IV, II, III",
+        "IV, I, III, II",
+        "IV, III, II, I"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "A retailer must buy before it sells.",
+        "A retailer must buy before it sells.",
+        null,
+        "The goods are sold (day 14) before the supplier is paid (day 30)."
+      ]
+    },
+    {
+      "key": "acc100.t5-m2",
+      "legacyId": "t5-m2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The main difference between a service and a retail business is that service businesses:",
+      "explanation": "Service businesses sell services; retailers buy and resell goods.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "sell directly to consumers.",
+        "convert raw materials into finished goods.",
+        "sell services rather than goods.",
+        "buy and sell goods in bulk."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Both can sell directly to consumers.",
+        "That describes a manufacturer.",
+        null,
+        "That describes a wholesaler."
+      ]
+    },
+    {
+      "key": "acc100.t5-m3",
+      "legacyId": "t5-m3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Inventory is reported on the statement of financial position as:",
+      "explanation": "Inventory is expected to be sold within 12 months: a current asset.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a current asset.",
+        "a liability.",
+        "a non-current asset.",
+        "property, plant and equipment."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "It is owned, not owed.",
+        "It is sold within the operating cycle.",
+        "PPE is used in the business, not sold."
+      ]
+    },
+    {
+      "key": "acc100.t5-m4",
+      "legacyId": "t5-m4",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which statement relating to inventory is NOT correct?",
+      "explanation": "Inventory is a CURRENT asset.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It makes up a significant portion of a retailer’s assets.",
+        "It is a very active asset, continually acquired, sold and replaced.",
+        "Another name for inventory is stock-in-trade.",
+        "It is classified as a non-current asset."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "True.",
+        "True.",
+        "True.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t5-m5",
+      "legacyId": "t5-m5",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is usually a retailer’s largest expense?",
+      "explanation": "The cost of the goods sold is normally the biggest expense for a retailer.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Selling expenses",
+        "Cost of sales",
+        "Administration expenses",
+        "Rent expenses"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Usually much smaller than cost of sales.",
+        null,
+        "Usually much smaller than cost of sales.",
+        "Usually much smaller than cost of sales."
+      ]
+    },
+    {
+      "key": "acc100.t5-m6",
+      "legacyId": "t5-m6",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The ___ is the average time it takes a retailer to acquire inventory, sell it and collect the cash.",
+      "explanation": "Cash → inventory → receivables → cash is the operating cycle.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "product cycle",
+        "inventory turnover",
+        "operating cycle",
+        "accounting cycle"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Not the term used.",
+        "Turnover measures how many times inventory is sold in a year.",
+        null,
+        "The accounting cycle is the recording process."
+      ]
+    },
+    {
+      "key": "acc100.t5-m7",
+      "legacyId": "t5-m7",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Goods held for sale by a retailer in the normal course of business are known as:",
+      "explanation": "All three names mean goods held for resale.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "inventory, stock, raw materials.",
+        "merchandise, inventory.",
+        "stock, inventory, work-in-process.",
+        "stock, inventory, stock-in-trade."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Raw materials belong to a manufacturer.",
+        "Not wrong, but (d) is the complete textbook list.",
+        "Work-in-process belongs to a manufacturer.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t5-m8",
+      "legacyId": "t5-m8",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Storage costs and advertising are classified as:",
+      "explanation": "Costs of storing, promoting and delivering goods are selling and distribution expenses.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Financial",
+        "Cost of sales",
+        "Administrative",
+        "Selling and distribution"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Financial expenses are interest and bank charges.",
+        "Cost of sales is the cost of the goods themselves.",
+        "Administrative expenses are office costs.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t5-m9",
+      "legacyId": "t5-m9",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A retailer’s statement of financial performance is set out in which format?",
+      "explanation": "Gross profit is shown first, then operating expenses are deducted to get profit.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Sales − cost of sales = gross profit − expenses = profit",
+        "Sales − cost of sales − expenses = gross profit",
+        "Sales − expenses = profit",
+        "Sales − cost of sales = gross profit"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That result is profit, not gross profit.",
+        "Too simple: a retailer shows gross profit.",
+        "Stops at gross profit."
+      ]
+    },
+    {
+      "key": "acc100.t5-m10",
+      "legacyId": "t5-m10",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Goods are sold for $798 including GST. How much GST is collected?",
+      "explanation": "GST in an inclusive price = price ÷ 11 = 798 ÷ 11 = $72.55.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 10",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "$98.00",
+        "Nil",
+        "$79.80",
+        "$72.55"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "No basis for this figure.",
+        "GST applies.",
+        "That is 10% of the INCLUSIVE price, a common mistake.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t5-m11",
+      "legacyId": "t5-m11",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is a selling and distribution expense?",
+      "explanation": "Paying sales staff is a cost of selling.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Sales salaries and commissions",
+        "Cash discounts",
+        "Depreciation on office furniture and equipment",
+        "Bad debts"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Discounts are financial items.",
+        "Office items are administrative.",
+        "Usually administrative or financial."
+      ]
+    },
+    {
+      "key": "acc100.t5-m12",
+      "legacyId": "t5-m12",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "GST legislation requires a tax invoice for all sales (GST inclusive) greater than:",
+      "explanation": "A tax invoice must be provided for taxable sales over $82.50 including GST ($75 excluding GST).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "$200",
+        "$50",
+        "$100",
+        "$82.50"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Too high.",
+        "$50 is the threshold for adjustment notes in MCQ 19.",
+        "Not the threshold.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t5-m13",
+      "legacyId": "t5-m13",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "What type of account is GST receivable?",
+      "explanation": "GST paid on purchases can be claimed back from the ATO: an amount owed TO the business, so an asset.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Expense",
+        "Contra liability",
+        "Asset",
+        "Contra expense"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "It is recoverable, so it is not an expense.",
+        "Arguably it offsets GST payable, but it is classified as an asset.",
+        null,
+        "Not an expense."
+      ]
+    },
+    {
+      "key": "acc100.t5-m14",
+      "legacyId": "t5-m14",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is NOT required on a tax invoice?",
+      "explanation": "A signature is not required. The words “tax invoice”, the ABN and the GST amount are.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The signature of the person authorising the invoice",
+        "The words “tax invoice”",
+        "The GST amount payable",
+        "The ABN of the issuing entity"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Required.",
+        "Required.",
+        "Required."
+      ]
+    },
+    {
+      "key": "acc100.t5-m15",
+      "legacyId": "t5-m15",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Cash (settlement) discounts are primarily offered to:",
+      "explanation": "A settlement discount rewards paying within the discount period.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 15",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "encourage customers to pay early.",
+        "encourage customers to pay in cash.",
+        "encourage purchases on credit.",
+        "reward bulk purchases."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "They apply to credit customers paying early.",
+        "They reward early payment, not buying on credit.",
+        "That is a trade (quantity) discount."
+      ]
+    },
+    {
+      "key": "acc100.t5-m16",
+      "legacyId": "t5-m16",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Bailey Ltd sold goods to Andrews Ltd for $1,000; Andrews paid 28 days later. Ignoring GST, Bailey’s entry for the payment is:",
+      "explanation": "The sale was already recorded. Collecting the money swaps accounts receivable for cash.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 16",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Cash at bank 1,000; Cr Accounts receivable 1,000",
+        "Dr Cash at bank 1,000; Cr Sales 1,000",
+        "Dr Accounts receivable 1,000; Cr Sales 1,000",
+        "Dr Accounts receivable 1,000; Cr Equity 1,000"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That would record the sale twice.",
+        "That is the entry for the original sale.",
+        "Meaningless entry."
+      ]
+    },
+    {
+      "key": "acc100.t5-m17",
+      "legacyId": "t5-m17",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Offering a credit customer a discount after the sale is a way to:",
+      "explanation": "That is the purpose of a settlement discount.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 17",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "put the customer in a good mood",
+        "avoid GST",
+        "encourage early payment of the amount owing",
+        "increase sales"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Not the accounting purpose.",
+        "GST is adjusted, not avoided.",
+        null,
+        "The sale has already happened."
+      ]
+    },
+    {
+      "key": "acc100.t5-m18",
+      "legacyId": "t5-m18",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Simon sold goods to Lawrence for $2,200 incl. GST. Lawrence paid within the discount period, receiving a 2% settlement discount. Using the gross method, Simon records:",
+      "explanation": "Discount = 2,200 × 2% = 44, of which 44 ÷ 11 = 4 is GST and 40 is the real discount. Cash received = 2,200 − 44 = 2,156. Debits 2,156 + 40 + 4 = 2,200.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 18",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "Dr Bank 2,156; Dr Discount allowed 40; Dr GST payable 4; Cr Accounts receivable 2,200",
+        "Dr Bank 2,160; Dr Discount allowed 40; Cr Accounts receivable 2,200",
+        "Dr Bank 2,156; Dr Discount allowed 44; Cr Accounts receivable 2,200",
+        "Dr Bank 2,156; Dr Discount allowed 44; Dr GST payable 4; Cr Accounts receivable 2,204"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Cash would be 2,156, and the GST adjustment is missing.",
+        "The $4 GST part of the discount must reduce GST payable.",
+        "Does not balance; AR is only 2,200."
+      ]
+    },
+    {
+      "key": "acc100.t5-m19",
+      "legacyId": "t5-m19",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "When goods are returned or the price is adjusted, GST law requires the retailer to issue ______ for amounts over $50.",
+      "explanation": "An adjustment note records the change in price and GST.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 19",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a negative tax invoice",
+        "a refund note",
+        "an invoice",
+        "an adjustment note"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Not the legal term.",
+        "Not the legal term.",
+        "An invoice is for the original sale.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t5-m20",
+      "legacyId": "t5-m20",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "GST is credited to GST payable when a sale occurs. If goods are returned or a discount allowed, the ______ account must be debited for the GST adjustment.",
+      "explanation": "The GST collected was overstated, so GST payable is reduced (debited).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Discount allowed",
+        "GST receivable",
+        "GST payable",
+        "Purchases"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That holds the net discount, not the GST.",
+        "GST receivable relates to purchases.",
+        null,
+        "Not related to sales."
+      ]
+    },
+    {
+      "key": "acc100.t5-m21",
+      "legacyId": "t5-m21",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A retailer will use which specific term for income?",
+      "explanation": "Retailers earn sales (sales revenue).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 21",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "service income",
+        "fees income",
+        "sales",
+        "revenue"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Service businesses.",
+        "Professional services.",
+        null,
+        "Too general: all businesses have revenue."
+      ]
+    },
+    {
+      "key": "acc100.t5-m22",
+      "legacyId": "t5-m22",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "James Ltd sold goods to Cameron Ltd on credit for $2,500. Ignoring GST and cost of sales, James records:",
+      "explanation": "Credit sale: the customer owes (AR ↑, debit) and revenue is earned (Sales ↑, credit).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 22",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Sales; Cr Accounts receivable",
+        "Dr Bank; Cr Sales",
+        "Dr Sales; Cr Cost of sales",
+        "Dr Accounts receivable 2,500; Cr Sales 2,500"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Reversed.",
+        "It was on credit, not cash.",
+        "Meaningless entry.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t5-m23",
+      "legacyId": "t5-m23",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "What does 5/7, n/30 mean?",
+      "explanation": "Discount % / discount days, n(et) / days until full payment is due.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "50% discount within 7 days, otherwise 30%.",
+        "Invoice due on 5 July or 30 November.",
+        "5% discount if paid within 7 days; otherwise the full amount is due within 30 days.",
+        "50% discount, 30 November."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The first number is a percent, not 50%.",
+        "They are not dates.",
+        null,
+        "Not a date."
+      ]
+    },
+    {
+      "key": "acc100.t5-m24",
+      "legacyId": "t5-m24",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "When the seller pays freight outwards, it is classified as a/an ____ expense.",
+      "explanation": "Delivering goods to customers is a cost of selling (delivery expense).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 24",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "selling",
+        "financial",
+        "administrative",
+        "cost of sales"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not interest-related.",
+        "Not an office cost.",
+        "Freight IN is part of the cost of inventory; freight OUT is a selling expense."
+      ]
+    },
+    {
+      "key": "acc100.t5-m25",
+      "legacyId": "t5-m25",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Brian sold goods to Mike on credit for $1,100 including GST. Brian records:",
+      "explanation": "The customer owes the full 1,100. Sales are net (1,100 ÷ 1.1 = 1,000) and GST (1,100 ÷ 11 = 100) is owed to the ATO.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), MCQ 25",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Accounts receivable 1,100; Cr Sales 1,000; Cr GST payable 100",
+        "Dr AR 1,000; Dr GST payable 100; Cr Sales 1,100",
+        "Dr AR 1,000; Cr Sales 1,000",
+        "Dr AR 1,100; Cr Sales 1,100"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "GST collected is a credit to GST payable.",
+        "The customer owes 1,100 including GST.",
+        "Sales must be recorded net of GST."
+      ]
+    },
+    {
+      "key": "acc100.t5-s1",
+      "legacyId": "t5-s1",
+      "week": 5,
+      "type": "short",
+      "prompt": "The Glistening Gold keeps a card for each type of jewellery, updated every time an item is bought or sold, and counts stock once a year. Explain the two inventory systems, say which one the shop has been using, and recommend one for the new computer system.",
+      "explanation": "Identify perpetual (cards updated every time) and justify perpetual for high-value items.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 5 (Ch 6), Decision analysis (Glistening Gold)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• Perpetual system: inventory and cost of sales are updated after EVERY purchase and sale, so the records always show what should be on hand. A yearly count checks for loss or theft.\n• Periodic system: purchases are recorded in a Purchases account; inventory and cost of sales are only worked out at the end of the period after a physical count (COS = opening inventory + net purchases − closing inventory).\n• The shop has been using a PERPETUAL system (manual cards updated for every purchase and sale).\n• Recommendation: keep a perpetual system on the computer. The items are expensive and limited, so the shop needs up-to-date, item-by-item records to control theft, know exactly what is on hand and reorder. Computers make perpetual records cheap to maintain."
+    },
+    {
+      "key": "acc100.t5-w-mcg1",
+      "legacyId": "t5-w-mcg1",
+      "week": 5,
+      "type": "num",
+      "prompt": "MCG Amusements buys supplies for $770 including GST. What amount is debited to Supplies?",
+      "explanation": "Assets and expenses are recorded net of GST.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q1 (MCG, 1 Nov)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 700,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "770 ÷ 1.1 = $700.",
+        "GST = 770 ÷ 11 = $70 (debited to GST clearing)."
+      ]
+    },
+    {
+      "key": "acc100.t5-w-mcg14",
+      "legacyId": "t5-w-mcg14",
+      "week": 5,
+      "type": "num",
+      "prompt": "MCG bought inventory for $10,560 (incl. GST) on terms 3/10, n/eom, then returned half. It pays within 10 days. How much cash is paid?",
+      "explanation": "The 158.40 discount is split: 144 reduces inventory and 14.40 reduces GST clearing.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q1 (MCG, 14 Nov)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 5121.6,
+      "tolerance": 0.01,
+      "unit": "$",
+      "steps": [
+        "Owed after return = 10,560 ÷ 2 = 5,280.",
+        "Discount = 5,280 × 3% = 158.40.",
+        "Cash = 5,280 − 158.40 = $5,121.60."
+      ]
+    },
+    {
+      "key": "acc100.t5-w-mcg26",
+      "legacyId": "t5-w-mcg26",
+      "week": 5,
+      "type": "num",
+      "prompt": "MCG bought inventory of $4,510 (incl. GST) on terms 2/10, n/30 on 18 Nov and paid on 26 Nov. How much cash was paid?",
+      "explanation": "Discount split: 82 inventory and 8.20 GST.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q1 (MCG, 26 Nov)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 4419.8,
+      "tolerance": 0.01,
+      "unit": "$",
+      "steps": [
+        "26 Nov is within 10 days, so the discount applies.",
+        "Discount = 4,510 × 2% = 90.20.",
+        "Cash = 4,510 − 90.20 = $4,419.80."
+      ]
+    },
+    {
+      "key": "acc100.t5-w-mcg28",
+      "legacyId": "t5-w-mcg28",
+      "week": 5,
+      "type": "num",
+      "prompt": "MCG sold goods on credit for $10,890 (incl. GST) on 13 Nov, terms 2/15, n/45. The customer returned $660 of goods on 17 Nov and paid on 28 Nov. How much cash did MCG receive?",
+      "explanation": "The discount must be calculated on the amount owing AFTER the return.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q1 (MCG, 28 Nov)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 10025.4,
+      "tolerance": 0.01,
+      "unit": "$",
+      "steps": [
+        "Amount owing = 10,890 − 660 = 10,230.",
+        "28 Nov is within 15 days of 13 Nov, so the 2% discount applies: 10,230 × 2% = 204.60.",
+        "Cash = 10,230 − 204.60 = $10,025.40."
+      ]
+    },
+    {
+      "key": "acc100.t5-w-geel-ns",
+      "legacyId": "t5-w-geel-ns",
+      "week": 5,
+      "type": "num",
+      "prompt": "Geelong Publishers: sales revenue $114,200; sales returns and allowances $3,000; sales discounts $2,400. What is net sales revenue?",
+      "explanation": "Returns and discounts are contra-revenue accounts.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q2 (Geelong Publishers)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 108800,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "114,200 − 3,000 − 2,400 = $108,800."
+      ]
+    },
+    {
+      "key": "acc100.t5-w-geel-gp",
+      "legacyId": "t5-w-geel-gp",
+      "week": 5,
+      "type": "num",
+      "prompt": "Geelong: net sales $108,800; cost of sales $53,000; selling expenses $18,100; general expenses $9,300. What is the profit?",
+      "explanation": "Functional format: gross profit first, then operating expenses.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q2 (Geelong Publishers)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 28400,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Gross profit = 108,800 − 53,000 = 55,800.",
+        "Profit = 55,800 − 18,100 − 9,300 = $28,400."
+      ]
+    },
+    {
+      "key": "acc100.t5-w-geel-ta",
+      "legacyId": "t5-w-geel-ta",
+      "week": 5,
+      "type": "num",
+      "prompt": "Geelong’s assets: cash $36,100; inventory $44,000; furniture $37,300 less accumulated depreciation $23,100. What are total assets?",
+      "explanation": "Check: liabilities 13,400 + 1,400 + 21,700 = 36,500, plus capital 57,800 = 94,300.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q2 (Geelong Publishers)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 94300,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Current = 36,100 + 44,000 = 80,100.",
+        "Furniture carrying amount = 37,300 − 23,100 = 14,200.",
+        "Total = 80,100 + 14,200 = $94,300."
+      ]
+    },
+    {
+      "key": "acc100.t5-w-geel-cap",
+      "legacyId": "t5-w-geel-cap",
+      "week": 5,
+      "type": "num",
+      "prompt": "In its first year, Geelong’s owner invested $29,400, profit was $28,400 and there were no drawings. What is closing capital?",
+      "explanation": "Opening capital was nil because it is the first year.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Q2 (Geelong Publishers)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 57800,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "0 + 29,400 + 28,400 − 0 = $57,800."
+      ]
+    },
+    {
+      "key": "acc100.t5-l1",
+      "legacyId": "t5-l1",
+      "week": 5,
+      "type": "num",
+      "prompt": "Net sales are $165,900 and cost of sales is $90,800. What is the gross profit percentage? (1 decimal place)",
+      "explanation": "Each $1 of sales leaves about 45 cents after the cost of the goods.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture, retail ratios",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 45.3,
+      "tolerance": 0.1,
+      "unit": "%",
+      "steps": [
+        "Gross profit = 165,900 − 90,800 = 75,100.",
+        "75,100 ÷ 165,900 = 0.4527 → 45.3%."
+      ]
+    },
+    {
+      "key": "acc100.t5-l2",
+      "legacyId": "t5-l2",
+      "week": 5,
+      "type": "num",
+      "prompt": "Cost of sales is $90,800 and average inventory is $37,600. What is inventory turnover? (2 decimal places)",
+      "explanation": "Days in inventory = 365 ÷ 2.41 ≈ 151 days.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture, retail ratios",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 2.41,
+      "tolerance": 0.01,
+      "steps": [
+        "90,800 ÷ 37,600 = 2.41 times."
+      ]
+    },
+    {
+      "key": "acc100.t5-l3",
+      "legacyId": "t5-l3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Under a perpetual system, freight IN paid by the buyer is recorded as:",
+      "explanation": "Getting the goods to your store is part of their cost, so freight in is debited to Inventory.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture, freight",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Delivery expense",
+        "Part of the cost of Inventory",
+        "Cost of sales immediately",
+        "A selling expense"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is freight OUT.",
+        null,
+        "It becomes cost of sales only when the goods are sold.",
+        "Freight out is a selling expense."
+      ]
+    },
+    {
+      "key": "acc100.t5-l4",
+      "legacyId": "t5-l4",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Buying new equipment for cash is classified in the statement of cash flows as:",
+      "explanation": "Buying and selling long-term assets are investing activities.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture, cash flow statement",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Operating",
+        "Investing",
+        "Financing",
+        "Not shown"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Operating covers day-to-day trading cash.",
+        null,
+        "Financing covers loans and owner contributions/drawings.",
+        "Cash moved, so it is shown."
+      ]
+    },
+    {
+      "key": "acc100.t5-l5",
+      "legacyId": "t5-l5",
+      "week": 5,
+      "type": "num",
+      "prompt": "Healy: opening cash $100m; net operating cash flow +$192m; investing −$71m; financing −$95m. What is closing cash ($m)?",
+      "explanation": "Closing cash = opening + operating + investing + financing.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture, Healy cash flow",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 126,
+      "tolerance": 0,
+      "unit": "$m",
+      "steps": [
+        "Net change = 192 − 71 − 95 = 26.",
+        "Closing = 100 + 26 = $126m."
+      ]
+    },
+    {
+      "key": "acc100.t5-l6",
+      "legacyId": "t5-l6",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Under the perpetual system, every sale needs two entries: one for the selling price and one for the cost of the goods sold.",
+      "explanation": "Entry 1: Dr AR/Cash; Cr Sales (and GST). Entry 2: Dr Cost of sales; Cr Inventory.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture, perpetual sales",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "acc100.t5-x1",
+      "legacyId": "t5-x1",
+      "week": 5,
+      "type": "num",
+      "prompt": "A retailer receives an invoice for $5,500 including GST. How much GST can it claim?",
+      "explanation": "Never take 10% of a GST-inclusive figure: 10% of 5,500 = 550 is wrong.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 500,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "5,500 ÷ 11 = $500."
+      ]
+    },
+    {
+      "key": "acc100.t5-x2",
+      "legacyId": "t5-x2",
+      "week": 5,
+      "type": "num",
+      "prompt": "Periodic system: opening inventory $20,000; net purchases $65,000; closing inventory (counted) $18,000. What is cost of sales?",
+      "explanation": "COS = opening + net purchases − closing.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 67000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Goods available = 20,000 + 65,000 = 85,000.",
+        "COS = 85,000 − 18,000 = $67,000."
+      ]
+    },
+    {
+      "key": "acc100.t5-x3",
+      "legacyId": "t5-x3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Perpetual records show inventory of $12,400, but a count finds $12,050 on hand. The adjusting entry is:",
+      "explanation": "Inventory shrinkage (loss/theft) of 350 is added to cost of sales and removed from inventory.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Dr Cost of sales 350; Cr Inventory 350",
+        "Dr Inventory 350; Cr Cost of sales 350",
+        "Dr Cash 350; Cr Inventory 350",
+        "No entry; the count is wrong"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Reversed: that would increase inventory.",
+        "No cash is involved.",
+        "The physical count is the more reliable figure."
+      ]
+    },
+    {
+      "key": "acc100.t5-x4",
+      "legacyId": "t5-x4",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Sales returns and allowances has a normal debit balance.",
+      "explanation": "It is a contra-revenue account: it reduces sales (a credit), so it has a debit balance.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "acc100.t5-x5",
+      "legacyId": "t5-x5",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The owner withdraws $5,000 cash from the business. Where does this appear in the statement of cash flows?",
+      "explanation": "Transactions with the owners (contributions and drawings) and lenders are financing activities.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Operating",
+        "Investing",
+        "Financing",
+        "It does not appear"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Drawings are not part of trading.",
+        "Not related to long-term assets.",
+        null,
+        "Cash left the business, so it appears."
+      ]
+    }
+  ]
+}

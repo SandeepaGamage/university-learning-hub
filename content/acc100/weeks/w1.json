@@ -1,0 +1,2269 @@
+{
+  "unitId": "acc100",
+  "number": 1,
+  "title": "The Role of Accounting in Decision Making",
+  "shortTitle": "Accounting & the equation",
+  "description": "What accounting is, who uses it, ALORE, the accounting equation, analysing transactions, the four financial statements, the rules that govern accounting and the three business structures.",
+  "sources": "Week 1 lecture (70 slides) · Reading: Miller-Noble et al., Ch. 1 · Week 1 workshop (SL Consulting) · Week 1 tutorial MCQs",
+  "topicTitle": "The Role of Accounting in Decision Making",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Imagine you open a small phone-repair shop. Within a week you have put in your savings, bought tools, paid rent, fixed phones for cash, fixed some on credit, and taken a little money home. Now a bank manager asks: *“Is your business making money? What do you own? What do you owe?”*You would need a **system** for recording every event and turning it into clear reports. That system is **accounting**."
+    },
+    {
+      "type": "paragraph",
+      "text": "This first topic builds the foundations for everything else in ACC100. You will learn the **five types of account (ALORE)**, the **accounting equation** (Assets = Liabilities + Owner’s equity), how every business transaction changes that equation, and the **four financial statements** that communicate the results. You will also meet the organisations and principles that make accounting trustworthy, and the three main ways a business can be organised."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Good news for beginners",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your lecturer says it directly (slide 4): most of you will *not* become accountants, but every business person needs the fundamentals of accounting for decision making. You do not need maths beyond adding, subtracting, multiplying and dividing. What you need is to understand the **logic**, and this page is built to teach it."
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Explain why accounting is important (slide 7, LO1)",
+    "Describe the accounting equation, and define assets, liabilities and equity (LO2)",
+    "Use the accounting equation to analyse transactions (LO3)",
+    "Describe the general purpose financial statements and how they are prepared (LO4–5)",
+    "Describe the organisations and principles that govern accounting (LO6)",
+    "Identify the three main types of business organisation (LO7)",
+    "Explain the role of ethics and sustainability in accounting (LO8)"
+  ],
+  "lessons": [
+    {
+      "key": "acc100.w1.what",
+      "legacySectionId": "what",
+      "title": "What is accounting, and why does it matter?",
+      "summary": "Accounting measures business activities, processes the data into reports and communicates them to decision makers. It is the language of business.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "From the lecture (slides 8–9)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Accounting is the information system that:"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**measures** business activities",
+                "**processes** the data into reports",
+                "**communicates** the results to decision makers"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "In short, accounting is **the language of business**. Put another way, accounting **identifies, records and communicates** the economic events of an organisation to interested users."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Let’s translate those three activities into plain English, using a café as an example:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Identify",
+              "Decide which events are economic events of the business that should be recorded.",
+              "Buying coffee beans: yes. The owner’s family holiday: no (personal, not the café’s)."
+            ],
+            [
+              "Record",
+              "Write each event down in a systematic, chronological way (this is the bookkeeping part).",
+              "Every sale, every bill, every wage payment is entered into the accounting system."
+            ],
+            [
+              "Communicate",
+              "Summarise the records into reports (financial statements) and explain them to users.",
+              "At the end of the month, a report shows sales $40,000, costs $33,000, profit $7,000."
+            ]
+          ],
+          "header": [
+            "Activity",
+            "What it means",
+            "At the café"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why “the language of business”? Because, just like a language, it lets people who have never met share precise information. A bank in Sydney can read the financial statements of a business in Perth and understand exactly how it is doing, because both follow the same rules."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Steps in decision making (slide 2)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture opens with four steps that any good decision follows. Accounting supplies the information for step 2 and helps with step 3:"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Goals**: What are we trying to achieve?",
+            "**Information**: What information do we need?",
+            "**Consequences**: What are the consequences of the different alternatives?",
+            "**Choose**: Which course of action should we choose?"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Financial accounting vs management accounting (slides 8 and 11)"
+        },
+        {
+          "type": "concept",
+          "title": "Two branches of accounting",
+          "source": "Week 1, slides 8 and 11",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "**Financial accounting** gives information to people **outside** the business (investors, lenders, the tax office). **Management accounting** gives information to people **inside** the business (managers) so they can plan and control it."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Outsiders and insiders need different things. An investor wants to know whether the business is profitable overall. A manager wants detailed budgets for next month. So the reports are different in who uses them, what they contain, their format and how often they are produced."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask *“Who is making the decision?”* Someone outside the business (Should I invest? Should I lend? Can they pay us back?) → **financial**. A manager inside (How much should we budget for production? Should we open a new location? How do actual costs compare to the budget?) → **management**."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A family deciding whether to lend money to a cousin’s business would look at its financial accounting reports. The cousin, planning next month’s stock order, uses management accounting."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Woolworths publishes an annual report (financial accounting, governed by accounting standards). Its store managers get weekly sales-versus-budget reports for their own store (management accounting, no external rules)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Which of the following are differences between management and financial accounting? I Types of reports, II Users, III Format, IV Frequency. (Week 1 tutorial, MCQ 7)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "**All of the above.** They differ in the types of reports, the users, the format and how often reports are produced. A related tutorial MCQ asks what governs the content of management accounting reports: the answer is that **there are no specific rules**; it is internal, so managers can design the reports however is most useful."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The role of big data (slide 13)"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Big data** means huge, complex collections of data, both structured (neat tables of sales figures) and unstructured (emails, social media, sensor data). Modern accounting systems produce enormous amounts of information. The challenge is to turn it into useful analysis *without overwhelming decision makers*. If done well, decision makers get better information and better analysis."
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.users",
+      "legacySectionId": "users",
+      "title": "Who uses accounting information?",
+      "summary": "External users (investors, creditors, tax authorities, employees, suppliers, consumer groups, the media) and internal users (senior and middle management).",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Decision makers: the users of accounting information (slide 12)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**External users:** individuals, businesses, investors, creditors, taxing authorities and other government agencies, employees and labour unions, consumer groups, suppliers and pressure groups, the media."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Internal users:** senior and middle management."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each user asks a different question, so they look at different parts of the reports. Knowing this helps with tutorial questions like “a supplier is most interested in…”."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Investor / owner",
+              "Is the business profitable? Should I invest more?",
+              "Profit, return on assets, growth"
+            ],
+            [
+              "Creditor / lender (bank)",
+              "Can the business pay us back, with interest?",
+              "Cash, debts, ability to pay debts as they fall due"
+            ],
+            [
+              "Supplier (selling on credit)",
+              "Will this customer pay our bills on time?",
+              "Ability to pay off debts as they fall due (short-term cash position)"
+            ],
+            [
+              "Tax authority (ATO)",
+              "How much tax is owed?",
+              "Taxable income"
+            ],
+            [
+              "Employees / unions",
+              "Is my job secure? Can the business afford a pay rise?",
+              "Profit and stability"
+            ],
+            [
+              "Customers / consumer groups",
+              "Will this business still be here to honour warranties?",
+              "Long-term survival"
+            ],
+            [
+              "Managers (internal)",
+              "How do we plan, control costs and grow?",
+              "Detailed budgets, cost reports, performance by department"
+            ]
+          ],
+          "header": [
+            "User",
+            "Main question",
+            "What they look at"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQs 4–6 (Week 1 tutorial sheet)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A **supplier** considering offering credit is most interested in the customer’s **ability to pay off debts as they fall due**. An **external** user is the **supplier** (the payroll officer, production manager and inventory clerk all work inside the business). The **internal** user is the **office manager** (customers, the local council and an ATO auditor are outside)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "An auditor from the Australian Taxation Office is **external**, even though they come inside the business to look at the records. “Internal” means they *work for and manage* the business."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.alore",
+      "legacySectionId": "alore",
+      "title": "ALORE: the five categories of accounts",
+      "summary": "Every account belongs to one of five categories: Assets, Liabilities, Owner’s equity, Revenue, Expenses. A, L and O build the balance sheet; R and E build the income statement.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every single item a business records falls into one of **five categories**. Your lecturer uses the memory aid **ALORE** (slides 14–15). Learn this now, because you will use it in every topic of this unit, especially when we get to debits and credits in Week 2."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "{{sky:A}}",
+              "Assets",
+              "What the business owns or controls",
+              "Cash, accounts receivable, supplies, equipment, land",
+              "Balance sheet"
+            ],
+            [
+              "{{amber:L}}",
+              "Liabilities",
+              "What the business owes to others",
+              "Accounts payable, loans (notes) payable, salaries payable",
+              "Balance sheet"
+            ],
+            [
+              "{{violet:O}}",
+              "Owner’s equity",
+              "The owner’s claim on the business",
+              "Capital, drawings",
+              "Balance sheet"
+            ],
+            [
+              "{{emerald:R}}",
+              "Revenue (income)",
+              "What the business earns from customers",
+              "Service revenue, sales, fees, commissions, interest, rent revenue",
+              "Income statement"
+            ],
+            [
+              "{{rose:E}}",
+              "Expenses",
+              "Costs used up to earn the revenue",
+              "Rent, salaries, utilities, advertising, tax expense",
+              "Income statement"
+            ]
+          ],
+          "header": [
+            "Letter",
+            "Category",
+            "Plain meaning",
+            "Examples",
+            "Goes in…"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 14–15",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Three account types (**ALO**) are used to prepare the **Statement of Financial Position (balance sheet)**, and the remaining two (**RE**) are used to prepare the **Income Statement**. The slide notes that “R” here stands for *income*, which includes revenue."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the key link that makes accounting hang together: **revenue and expenses are really part of owner’s equity**. Revenue makes the owner richer (equity goes up). Expenses make the owner poorer (equity goes down). We keep them in separate accounts during the year only so that we can see *how* the profit was made. At the end of the year they are moved into capital (that is “closing”, Week 4)."
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.AloreSorter",
+          "frame": "card",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.equation",
+      "legacySectionId": "equation",
+      "title": "The accounting equation",
+      "summary": "Assets = Liabilities + Owner’s equity. Resources = claims on those resources. Expanded: A = L + Capital − Drawings + Revenue − Expenses.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "formula",
+          "expression": "Assets = Liabilities + Owner’s Equity",
+          "explanation": "The basic accounting equation (slides 16–19)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The equation **measures the resources of a business and the claims to those resources** (slide 16). The left side lists what the business **has**. The right side shows **who has a claim** on those things: outsiders (creditors, through liabilities) and the owner (through equity)."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "An analogy: buying a car",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You buy a $30,000 car. You pay $10,000 of your own money and borrow $20,000 from a bank. The car (asset, $30,000) = the bank’s claim (liability, $20,000) + your claim (equity, $10,000). The equation balances because **every dollar of the car was financed by somebody**. That is true for every business, always."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Assets, liabilities and equity: the formal definitions",
+          "source": "Week 1, slides 17–19 and 24",
+          "meaning": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Assets** are resources a business owns that provide future services or benefits (cash, supplies, equipment). Formal: *a present economic resource controlled by the entity as a result of past events*, where an economic resource is a right that has the potential to produce economic benefits.",
+                "**Liabilities** are claims against assets: debts and obligations owed to creditors (accounts payable, notes payable, salaries and wages payable). Formal: *a present obligation of the entity to transfer an economic resource as a result of past events*.",
+                "**Owner’s equity** is the ownership claim on total assets, called the *residual* equity. Formal: *the residual interest in the assets of the entity after deducting all of its liabilities*."
+              ]
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "“Residual” means “what is left over”. If the business sold every asset and paid every debt, whatever remained would belong to the owner. That is why we can rearrange the equation: **Owner’s equity = Assets − Liabilities**."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask three questions about an item: Does the business control it and will it bring future benefit? → asset. Does the business have to give something up to someone because of something that already happened? → liability. Is it the owner’s stake? → equity."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Your own “equity”: you own a laptop ($1,500) and $500 cash, and owe $400 on a credit card. Your equity = $2,000 − $400 = $1,600."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A bakery has ovens and cash of $90,000 and a bank loan of $60,000. The owner’s equity is $30,000."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Minion Ltd: Cash $8,000; Accounts payable $15,000; Wages payable $2,000; Inventory $8,500; Accounts receivable $4,200; Equipment $14,500; Loan payable $15,000; Motor vehicles $22,000. What is equity? (Week 2 tutorial, MCQ 14)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Assets = 8,000 + 8,500 + 4,200 + 14,500 + 22,000 = **$57,200**. Liabilities = 15,000 + 2,000 + 15,000 = **$32,000**. Equity = 57,200 − 32,000 = **$25,200**."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The expanded accounting equation (slides 20–23)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Owner’s equity changes for four reasons. Two make it go up, two make it go down:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Investments by the owner: assets the owner puts into the business",
+              "Drawings: the owner withdraws cash or other assets for personal use"
+            ],
+            [
+              "Revenues: earned from business activities (sales, fees, services, commissions, interest, dividends, royalties, rent)",
+              "Expenses: the cost of assets consumed or services used to earn revenue (salaries, rent, utilities, tax)"
+            ]
+          ],
+          "header": [
+            "Increases owner’s equity (+)",
+            "Decreases owner’s equity (−)"
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Assets = Liabilities + Owner’s capital − Owner’s drawings + Revenues − Expenses",
+          "explanation": "Expanded accounting equation (Illustration 1-6)"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 25",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Equity increases with revenue and owner contributions. Equity decreases with expenses and owner drawings (withdrawals). **Profit = Revenues less Expenses.**"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Slide 23 classification exercise",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Classify each item and say whether it increases or decreases owner’s equity:"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Rent expense → **expense, decrease**",
+                "Service revenue → **revenue, increase**",
+                "Drawings → **owner’s drawings, decrease**",
+                "Salaries and wages expense → **expense, decrease**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "The most common beginner mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Drawings are **not an expense**. An expense is used up to earn revenue (rent, wages). Drawings are the owner taking money home, which has nothing to do with earning revenue. Both reduce equity, but drawings never appear on the income statement and never reduce profit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.transactions",
+      "legacySectionId": "transactions",
+      "title": "What counts as a business transaction?",
+      "summary": "A transaction involves at least two parties exchanging resources, can be measured reliably and affects the business’s financial position. Personal transactions of the owner are excluded.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 26 and 28",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A **transaction** is an event that involves at least two parties exchanging resources.",
+                "Transactions affect the financial position of the business and can be **measured reliably**.",
+                "Transactions affect at least one of assets, liabilities and equity. Some affect only one side of the equation; some affect both sides.",
+                "After each transaction, the accounting equation must be balanced. Each transaction affects at least two accounts.",
+                "Transactions may be external or internal. **Not all activities represent transactions.**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Is it a transaction? A three-question test"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Has something actually been exchanged yet?** Signing a contract to hire someone next week, negotiating with a supplier, sending a purchase order or meeting the bank manager: nothing has changed hands yet, so **no transaction**.",
+            "**Is it the business’s event, or the owner’s personal event?** Because of the **entity concept**, the business is separate from its owner. The owner buying a new home with their own money is **not** a business transaction.",
+            "**Can it be measured reliably in dollars?** A happier workforce is valuable but cannot be measured reliably, so it is not recorded."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "How this is tested (Week 1 tutorial MCQ 1; Week 2 tutorial MCQs 1–5)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Which is *not* a business transaction?” → **a business owner purchasing a new home** (personal); **signing a contract to hire a new employee** (no exchange yet). A purchase order for inventory has **no effect** until the inventory is received. Buying a new printer **is** a transaction."
+            },
+            {
+              "type": "paragraph",
+              "text": "Careful: if the owner pays **private** car insurance **from the business bank account**, business cash really did leave, so the business must record it, as **drawings**. It is a business transaction (the business’s cash fell), even though the item bought is personal. In Sheena Bright’s example (slide 42), a $40,000 personal transaction paid with her own money is **not** recorded at all."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Duality: why the equation always balances"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every transaction has a **dual effect** (slide 28): at least two things change. That gives rise to the term **double-entry accounting** (slide 43). Only four patterns are possible:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Asset ↑, Asset ↓",
+              "Buy equipment for cash",
+              "Left side swaps; totals unchanged"
+            ],
+            [
+              "Asset ↑, Liability or Equity ↑",
+              "Buy supplies on credit; owner invests cash; earn revenue in cash",
+              "Both sides up by the same amount"
+            ],
+            [
+              "Asset ↓, Liability or Equity ↓",
+              "Pay a supplier; pay an expense; owner withdraws cash",
+              "Both sides down by the same amount"
+            ],
+            [
+              "Liability/Equity ↑, Liability/Equity ↓",
+              "Receive an advertising bill (AP ↑, expense reduces equity)",
+              "Right side swaps; totals unchanged"
+            ]
+          ],
+          "header": [
+            "Pattern",
+            "Example",
+            "Effect on equation"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.analysis",
+      "legacySectionId": "analysis",
+      "title": "Analysing transactions with the accounting equation",
+      "summary": "For each transaction: identify the accounts, decide increase or decrease, record the change in the right column, and check that assets still equal liabilities plus equity.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Transaction analysis is the **first and most important step** of the accounting cycle (slide 27). Every later step depends on getting it right. Use this four-step routine for every transaction:"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**What happened?** Read the transaction slowly. Underline words like *cash*, *on credit / on account*, *for personal use*.",
+            "**Which accounts are affected?** Name at least two (cash, equipment, accounts payable, revenue…). Put each into its ALORE category.",
+            "**Up or down?** Decide whether each account increases or decreases, and by how much.",
+            "**Check the balance.** Total change on the left must equal total change on the right."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Key words to watch",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**“On credit” / “on account”** for something bought → Accounts payable ↑. For something sold → Accounts receivable ↑. **“Receives cash on account”** → cash ↑, accounts receivable ↓ (NO new revenue). **“Pays on account”** → cash ↓, accounts payable ↓ (NO new expense)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.EquationSimulator",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice transactions 8 and 9. Paying a bill that was already recorded does **not** create a new expense, and collecting from a customer who was already billed does **not** create new revenue. The expense or revenue was recorded when it happened (transactions 5 and 6). This idea is called **accrual accounting**, and it becomes central in Week 3."
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Transaction 10 on slide 38 says “Ray Neal withdraws $1,300”. In the rest of the example the owner is Dr Sudhir Lodh, so this is a leftover name from the textbook. Treat it as the owner withdrawing $1,300."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Second lecture example: Sheena Bright (slides 40–42)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Try analysing these yourself before opening the answer. Sheena starts Smart Touch Learning."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "1",
+              "Starts the business: deposits $30,000"
+            ],
+            [
+              "2",
+              "Purchases land, $20,000 cash"
+            ],
+            [
+              "3",
+              "Purchases office supplies on credit, $500"
+            ],
+            [
+              "4",
+              "Earns service revenue, $5,500 cash"
+            ],
+            [
+              "5",
+              "Earns service revenue on credit, $3,000"
+            ],
+            [
+              "6",
+              "Pays $3,300 cash expenses: $600 computer lease, $1,100 office rent, $1,200 salaries, $400 electricity and gas"
+            ],
+            [
+              "7",
+              "Partial payment on account, $300 (for the office supplies)"
+            ],
+            [
+              "8",
+              "Collection on account, $1,000"
+            ],
+            [
+              "9",
+              "Sale of land, $9,000"
+            ],
+            [
+              "10",
+              "Withdrawal of cash, $2,000"
+            ],
+            [
+              "11",
+              "Personal transaction, $40,000"
+            ]
+          ],
+          "header": [
+            "#",
+            "Transaction"
+          ],
+          "compact": true
+        },
+        {
+          "type": "collapsible",
+          "title": "Show the answer (slides 41–42)",
+          "tone": "answer",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "1",
+                  "+30,000",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "+30,000",
+                  "Owner investment"
+                ],
+                [
+                  "2",
+                  "−20,000",
+                  "+20,000",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "Purchase of land"
+                ],
+                [
+                  "3",
+                  "",
+                  "",
+                  "+500",
+                  "",
+                  "+500",
+                  "",
+                  "Credit purchase"
+                ],
+                [
+                  "4",
+                  "+5,500",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "+5,500",
+                  "Service revenue"
+                ],
+                [
+                  "5",
+                  "",
+                  "",
+                  "",
+                  "+3,000",
+                  "",
+                  "+3,000",
+                  "Service revenue"
+                ],
+                [
+                  "6",
+                  "−3,300",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "−3,300",
+                  "Expenses"
+                ],
+                [
+                  "7",
+                  "−300",
+                  "",
+                  "",
+                  "",
+                  "−300",
+                  "",
+                  "Paid on account"
+                ],
+                [
+                  "8",
+                  "+1,000",
+                  "",
+                  "",
+                  "−1,000",
+                  "",
+                  "",
+                  "Collected on account"
+                ],
+                [
+                  "9",
+                  "+9,000",
+                  "−9,000",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "Sale of land"
+                ],
+                [
+                  "10",
+                  "−2,000",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "−2,000",
+                  "Drawings"
+                ]
+              ],
+              "header": [
+                "#",
+                "Cash",
+                "Land",
+                "Office supplies",
+                "Accounts receivable",
+                "Accounts payable",
+                "Capital",
+                "Reason"
+              ],
+              "foot": [
+                "Bal.",
+                "19,900",
+                "11,000",
+                "500",
+                "2,000",
+                "200",
+                "33,200",
+                ""
+              ],
+              "numericColumns": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "compact": true
+            },
+            {
+              "type": "paragraph",
+              "text": "Transaction 11 is **not a transaction of the business** (entity concept), so it is not recorded. Check: assets 19,900 + 11,000 + 500 + 2,000 = **33,400**; liabilities + equity 200 + 33,200 = **33,400**. ✔"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Sudhir Lodh starts SL Consulting on 1 August 2022. Show the effect of each transaction on the accounting equation, then prepare the income statement and balance sheet."
+            },
+            {
+              "type": "paragraph",
+              "text": "Aug 1 invests $70,000 cash · 2 pays $9,000 office rent · 3 buys $6,000 supplies on account · 5 pays $1,250 advertising · 9 receives $40,000 cash for services · 12 withdraws $10,000 for personal use · 15 performs $54,000 services on account · 17 pays $25,000 salaries · 20 pays for the supplies bought on 3 August · 23 receives $40,000 from the 15 August customers · 26 borrows $50,000 on a note payable · 29 buys equipment $42,000 on account · 30 pays $2,750 utilities."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Cash: +70,000 − 9,000 − 1,250 + 40,000 − 10,000 − 25,000 − 6,000 + 40,000 + 50,000 − 2,750 = **$146,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Accounts receivable: +54,000 − 40,000 = **$14,000**. Supplies **$6,000**. Equipment **$42,000**. Total assets = **$208,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Notes payable **$50,000**. Accounts payable: +6,000 − 6,000 + 42,000 = **$42,000**. Total liabilities = $92,000."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Revenue: 40,000 + 54,000 = **$94,000**. Expenses: rent 9,000 + advertising 1,250 + salaries 25,000 + utilities 2,750 = **$38,000**. Profit = **$56,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Owner’s equity = capital 70,000 − drawings 10,000 + profit 56,000 = **$116,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Check: liabilities $92,000 + equity $116,000 = $208,000 = total assets. ✔"
+              }
+            ]
+          ],
+          "title": "SL Consulting, August 2022",
+          "source": "Week 1 workshop activity",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Net profit for August = $56,000. Total assets = $208,000 = liabilities $92,000 + owner’s equity $116,000. (Answers worked out for this site; the sheet gives a blank template only.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.cycle",
+      "legacySectionId": "cycle",
+      "title": "The accounting cycle: your roadmap for ACC100",
+      "summary": "Analyse transactions → journalise → post to ledger → trial balance → adjust → adjusted trial balance → financial statements → close the accounts.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The accounting cycle is the sequence of steps accountants follow every period. Your lecturer shows it at the start of almost every lecture because each week covers the next steps (slide 27):"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "1. Transaction analysis",
+              "Decide how each transaction affects the accounts (this topic)",
+              "Week 1"
+            ],
+            [
+              "2. Record in journals",
+              "Write each transaction as a journal entry (general and special journals)",
+              "Week 2"
+            ],
+            [
+              "3. Post to ledgers",
+              "Copy journal entries into the individual accounts",
+              "Week 2"
+            ],
+            [
+              "4. Prepare trial balance",
+              "List all account balances; check debits = credits",
+              "Week 2"
+            ],
+            [
+              "5. Adjust accounts",
+              "End-of-period adjusting entries (accruals and prepayments)",
+              "Week 3"
+            ],
+            [
+              "6. Adjusted trial balance",
+              "Trial balance after adjustments",
+              "Week 3"
+            ],
+            [
+              "7. Prepare financial statements",
+              "Income statement, changes in equity, balance sheet",
+              "Weeks 1, 3, 4"
+            ],
+            [
+              "8. Close accounts",
+              "Closing entries, post-closing trial balance, reversing entries",
+              "Week 4"
+            ]
+          ],
+          "header": [
+            "Step",
+            "What happens",
+            "Week"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory aid",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**A**nalyse, **J**ournalise, **P**ost, **T**rial balance, **A**djust, **A**djusted TB, **S**tatements, **C**lose. Some students remember it as “All Jolly People Try Applying Accounting Sensibly Correctly.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.statements",
+      "legacySectionId": "statements",
+      "title": "The four financial statements",
+      "summary": "Income statement (profit for a period) → statement of changes in equity (how capital changed) → balance sheet (position at a date). Plus the cash flow statement (cash in and out).",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 44–46: a complete set of financial statements",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Income statement (statement of profit or loss and other comprehensive income)",
+                  "“Is the business profitable?”",
+                  "A period of time"
+                ],
+                [
+                  "Statement of changes in equity (owner’s equity statement)",
+                  "“How does the business use its earnings?”",
+                  "A period of time"
+                ],
+                [
+                  "Balance sheet (statement of financial position)",
+                  "“What assets does the business have and who can claim those assets: creditors or owners?”",
+                  "A specific date"
+                ],
+                [
+                  "Cash flow statement (statement of cash flows)",
+                  "“How much cash has the business generated over a specific period of time?”",
+                  "A period of time"
+                ]
+              ],
+              "header": [
+                "Statement",
+                "Question it answers",
+                "Covers"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Every statement needs a three-line heading (slide 47): the **name of the business**, the **name of the statement**, and the **date or period** it covers. Notice the difference: an income statement says “*For the month ended* 30 September”, but a balance sheet says “*As at* 30 September”."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Video vs photo",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The **income statement** is like a **video**: it shows what happened over a period. The **balance sheet** is like a **photo**: a snapshot of the financial condition at one moment (slide 52)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why they are prepared in this order"
+        },
+        {
+          "type": "paragraph",
+          "text": "The statements are linked like a chain (slides 48–49):"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "The **income statement** gives you **profit**.",
+            "The **statement of changes in equity** needs that profit to work out **ending capital**.",
+            "The **balance sheet** needs ending capital so that it balances."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "SmartAus Inc, September 2021 (from the transactions above)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "SmartAus Inc",
+            "title": "Income Statement",
+            "period": "For the Month Ended 30 September 2021",
+            "lines": [
+              {
+                "label": "Revenues",
+                "head": true
+              },
+              {
+                "label": "Service revenue",
+                "amount": 4700,
+                "indent": 1
+              },
+              {
+                "label": "Expenses",
+                "head": true
+              },
+              {
+                "label": "Salaries and wages expense",
+                "sub": 900,
+                "indent": 1
+              },
+              {
+                "label": "Rent expense",
+                "sub": 600,
+                "indent": 1
+              },
+              {
+                "label": "Advertising expense",
+                "sub": 250,
+                "indent": 1
+              },
+              {
+                "label": "Utilities expense",
+                "sub": 200,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total expenses",
+                "amount": 1950,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Net income (profit)",
+                "amount": 2750,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "SmartAus Inc",
+            "title": "Owner’s Equity Statement",
+            "period": "For the Month Ended 30 September 2021",
+            "lines": [
+              {
+                "label": "Owner’s capital, 1 September",
+                "amount": 0
+              },
+              {
+                "label": "Add: Investments",
+                "sub": 15000,
+                "indent": 1
+              },
+              {
+                "label": "Net income",
+                "sub": 2750,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "",
+                "amount": 17750
+              },
+              {
+                "label": "Less: Drawings",
+                "amount": 1300,
+                "line": true
+              },
+              {
+                "label": "Owner’s capital, 30 September",
+                "amount": 16450,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "SmartAus Inc",
+            "title": "Balance Sheet",
+            "period": "As at 30 September 2021",
+            "lines": [
+              {
+                "label": "Assets",
+                "head": true
+              },
+              {
+                "label": "Cash",
+                "amount": 8050,
+                "indent": 1
+              },
+              {
+                "label": "Accounts receivable",
+                "amount": 1400,
+                "indent": 1
+              },
+              {
+                "label": "Supplies",
+                "amount": 1600,
+                "indent": 1
+              },
+              {
+                "label": "Equipment",
+                "amount": 7000,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total assets",
+                "amount": 18050,
+                "total": true,
+                "double": true
+              },
+              {
+                "label": "Liabilities and owner’s equity",
+                "head": true
+              },
+              {
+                "label": "Liabilities: Accounts payable",
+                "amount": 1600,
+                "indent": 1
+              },
+              {
+                "label": "Owner’s equity: Owner’s capital",
+                "amount": 16450,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total liabilities and owner’s equity",
+                "amount": 18050,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The balance sheet heading on slide 49 says “September 30, 2017”. Every other part of the example is September 2021, so read it as 30 September 2021. (Slides 53–56 also mention “Flanagan”, another leftover textbook name for SmartAus.)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Rules worth memorising (slides 50–52)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Income statement: revenues listed first, then expenses; shows net income (or net loss). It does **not** include investment and withdrawal transactions between the owner and the business.",
+                "Owner’s equity statement: same period as the income statement.",
+                "Balance sheet: assets at the top, then liabilities and owner’s equity. Total assets must equal total liabilities and owner’s equity."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Selected information for SmartAus at 31 December 2020 (it reports monthly):"
+            },
+            {
+              "type": "paragraph",
+              "text": "Equipment $10,000 · Utilities expense $4,000 · Cash 8,000 · Accounts receivable 9,000 · Service revenue 36,000 · Salaries and wages expense 7,000 · Rent expense 11,000 · Notes payable 16,500 · Accounts payable 2,000 · Owner’s drawings 5,000"
+            },
+            {
+              "type": "paragraph",
+              "text": "(a) Total assets? (b) Net income for December? (c) Owner’s equity at 31 December?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "(a) Pick out the assets only: Cash 8,000 + Accounts receivable 9,000 + Equipment 10,000 = **$27,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(b) Revenue 36,000 − expenses (utilities 4,000 + salaries 7,000 + rent 11,000 = 22,000) = **$14,000**. Drawings are not an expense, so they are left out."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(c) Owner’s equity = assets − liabilities = 27,000 − (notes payable 16,500 + accounts payable 2,000) = 27,000 − 18,500 = **$8,500**."
+              }
+            ]
+          ],
+          "title": "Financial statement items",
+          "source": "Week 1, slides 53–56",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Total assets $27,000; net income $14,000; owner’s equity $8,500."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Two proprietorships for 2020. Find (a)–(d)."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Beginning: Total assets",
+                  "110,000",
+                  "129,000"
+                ],
+                [
+                  "Beginning: Total liabilities",
+                  "85,000",
+                  "(c)"
+                ],
+                [
+                  "Beginning: Owner’s equity",
+                  "(a)",
+                  "80,000"
+                ],
+                [
+                  "End: Total assets",
+                  "160,000",
+                  "180,000"
+                ],
+                [
+                  "End: Total liabilities",
+                  "120,000",
+                  "50,000"
+                ],
+                [
+                  "End: Owner’s equity",
+                  "40,000",
+                  "130,000"
+                ],
+                [
+                  "Additional investment",
+                  "(b)",
+                  "25,000"
+                ],
+                [
+                  "Drawings",
+                  "37,000",
+                  "(d)"
+                ],
+                [
+                  "Total revenues",
+                  "220,000",
+                  "100,000"
+                ],
+                [
+                  "Total expenses",
+                  "175,000",
+                  "60,000"
+                ]
+              ],
+              "header": [
+                "",
+                "Sydney Store",
+                "Melbourne Store"
+              ],
+              "numericColumns": [
+                1,
+                2
+              ],
+              "compact": true
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "(a) Beginning equity = assets − liabilities = 110,000 − 85,000 = **$25,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Use: Ending equity = Beginning equity + Investment − Drawings + Revenue − Expenses. Sydney profit = 220,000 − 175,000 = 45,000."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(b) 40,000 = 25,000 + b − 37,000 + 45,000 → 40,000 = 33,000 + b → b = **$7,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(c) Beginning liabilities = 129,000 − 80,000 = **$49,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(d) Melbourne profit = 100,000 − 60,000 = 40,000. 130,000 = 80,000 + 25,000 − d + 40,000 = 145,000 − d → d = **$15,000**."
+              }
+            ]
+          ],
+          "title": "Finding missing amounts",
+          "source": "Week 1 workshop, Question 2",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "(a) $25,000 · (b) $7,000 · (c) $49,000 · (d) $15,000. (Worked out for this site; the sheet has no answer key.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.roa",
+      "legacySectionId": "roa",
+      "title": "Using financial statements to evaluate performance: return on assets",
+      "summary": "Comparing dollar profits is misleading when businesses differ in size. Return on assets (profit ÷ average assets) is a percentage, so it allows fairer comparison.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 57",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "One way to compare companies is to compare their profits. A better way might be to compare **return on assets**, which is a percentage rather than a dollar measure, so it allows better comparison of businesses of different sizes. Return on assets is calculated by dividing **profit by average assets**. There are many other factors involved in accurately assessing business performance."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Return on assets = Profit ÷ Average total assets × 100%",
+          "explanation": "Average assets = (assets at the start of the period + assets at the end) ÷ 2"
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Corner Café made a profit of $40,000 with average assets of $200,000. Mega Mart made $400,000 profit with average assets of $5,000,000. Which used its assets better?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Corner Café ROA = 40,000 ÷ 200,000 = 0.20 = **20%**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Mega Mart ROA = 400,000 ÷ 5,000,000 = 0.08 = **8%**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Mega Mart’s profit is 10 times bigger in dollars, but every dollar of the café’s assets earns 20 cents vs 8 cents."
+              }
+            ]
+          ],
+          "title": "Which business performed better?",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The café is using its assets more efficiently, even though its dollar profit is much smaller."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.govern",
+      "legacySectionId": "govern",
+      "title": "Organisations and standards that govern accounting",
+      "summary": "Professional bodies (CAANZ, CPA Australia, IPA, ACCA) qualify accountants. Accounting standards are set by the AASB, overseen by the FRC, based on IASB international standards (IFRS), and have the force of law.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Professional accounting bodies (slide 58)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Professionally qualified accountants have met the education and experience requirements of a professional body such as:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Chartered Accountants Australia and New Zealand (CAANZ)**",
+            "**CPA Australia**",
+            "**Institute of Public Accountants (IPA)**",
+            "**Association of Chartered Certified Accountants (ACCA)**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Their work includes auditing, tax planning and preparation, and management consulting. They work for government departments, accounting firms, individual firms and universities."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Accounting standards (slides 59–60, 65)"
+        },
+        {
+          "type": "paragraph",
+          "text": "All accountants follow general principles and detailed requirements called **accounting standards**. In Australia and New Zealand, standards are set by dedicated standard-setting bodies, overseen by bodies responsible to government, and this gives accounting standards **the force of law**. Both countries base their standards on the **conceptual framework** and international standards issued by the **International Accounting Standards Board (IASB)**."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "ASIC – Australian Securities and Investments Commission",
+              "Regulates the securities market; administers the Corporations (Companies) Act; companies must register with ASIC"
+            ],
+            [
+              "FRC – Financial Reporting Council",
+              "Broad oversight of the standard-setting process; oversees the AASB"
+            ],
+            [
+              "AASB – Australian Accounting Standards Board",
+              "Produces Australian accounting standards (based on international standards) following due process. Issues the legally enforceable standards for Australian companies"
+            ],
+            [
+              "IASB – International Accounting Standards Board",
+              "Issues International Financial Reporting Standards (IFRS)"
+            ],
+            [
+              "ASX – Australian Securities Exchange",
+              "The stock exchange where listed companies’ shares are traded"
+            ],
+            [
+              "IPSASB",
+              "International Public Sector Accounting Standards Board (government sector)"
+            ],
+            [
+              "CPA Australia, CAANZ",
+              "Professional bodies most concerned with applying standards; joint code of ethics"
+            ],
+            [
+              "New Zealand: FMA, XRB, NZASB",
+              "Same roles as ASIC, FRC and AASB"
+            ]
+          ],
+          "header": [
+            "Organisation",
+            "Role (Australia unless stated)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Exhibit 1-5: the cycle of standard setting",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Regulators (ASIC and the FRC) → standard setting (AASB produces standards based on international standards, following due process) → accounting standards → accountants apply the standards (CPA Australia, CAANZ) → back to the regulators."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQs 9, 10 and 17",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Legally enforceable standards for Australian companies are issued by the **AASB** (not the FRC, which only oversees it, and not ASIC, which regulates companies). A company must be registered with **ASIC**. Because Australian standards are IFRS-based, companies operating in Australia and overseas follow **IFRS**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.principles",
+      "legacySectionId": "principles",
+      "title": "Basic accounting concepts and qualitative characteristics",
+      "summary": "Entity concept, accounting period, accrual basis, matching, going concern. Information should be relevant, a faithful representation, comparable, verifiable, timely and understandable.",
+      "displayOrder": 11,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Accounting entity",
+              "An accounting entity is an organisation (or section of one) that stands apart as a separate economic unit.",
+              "The business’s money and the owner’s money are kept separate. The owner’s home loan is not in the business’s books."
+            ],
+            [
+              "Accounting period",
+              "Defines the unit of time for which data is collected. Most are one year; some businesses produce interim statements for shorter periods.",
+              "We measure profit “for the year ended 30 June”, so we can compare one year with the next."
+            ],
+            [
+              "Accrual basis",
+              "Effects of transactions are recognised when they occur, not when cash is received or paid (detail in Week 3).",
+              "Work done in June is June’s revenue even if the customer pays in July."
+            ],
+            [
+              "Matching principle",
+              "Relates inputs and outputs: match expenses with the revenues they helped earn. No longer a formal part of the standards, but essential to calculating profit.",
+              "The wages of the staff who did June’s jobs belong to June."
+            ],
+            [
+              "Going concern",
+              "Assumes the business will continue operating for the foreseeable future.",
+              "Equipment is recorded at cost and spread over its life, not at fire-sale value."
+            ]
+          ],
+          "header": [
+            "Concept",
+            "What it says (slides 61–62)",
+            "Everyday meaning"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Qualitative characteristics of useful information (slide 63)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Financial information should be:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Relevant**: capable of making a difference to users’ decisions.",
+            "**A faithful representation**: complete, unbiased (“neutral”) and free from error.",
+            "**Comparable**: over time and between organisations.",
+            "**Verifiable**: different independent people could agree it is a fair picture.",
+            "**Timely**: available in time to influence decisions.",
+            "**Understandable**: clearly classified and presented."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Tutorial question 1.13: relevance vs faithful representation",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Relevance and faithful representation are the two *fundamental* characteristics. Sometimes they pull against each other. A current market value of a building might be very **relevant**, but it is an estimate, so it may be less **faithful** (less verifiable) than its original cost. Releasing figures quickly (timely) may mean less checking (accuracy). Accountants must balance these trade-offs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.structures",
+      "legacySectionId": "structures",
+      "title": "Types of business organisation",
+      "summary": "Proprietorship (one owner), partnership (two or more), company (shareholders). Owners of proprietorships and partnerships have unlimited personal liability; shareholders do not. All are separate entities for accounting.",
+      "displayOrder": 12,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Comparison of the three forms of business organisation (slide 64)",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "1. Owner(s)",
+                  "Proprietor: one owner",
+                  "Partners: two or more owners",
+                  "Shareholders: generally many owners"
+                ],
+                [
+                  "2. Life of organisation",
+                  "Limited by owner’s choice or death",
+                  "Limited by owners’ choices or death",
+                  "Indefinite"
+                ],
+                [
+                  "3. Personal liability for business debts",
+                  "Proprietor is personally liable",
+                  "Partners are personally liable",
+                  "Shareholders are NOT personally liable"
+                ],
+                [
+                  "4. Accounting status",
+                  "Separate from the proprietor",
+                  "Separate from the partners",
+                  "Separate from the shareholders"
+                ]
+              ],
+              "header": [
+                "",
+                "Proprietorship",
+                "Partnership",
+                "Company"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Personal liability** means that if the business cannot pay its debts, creditors can go after the owner’s *personal* assets (house, car, savings). Shareholders of a company only risk the money they invested; this is called **limited liability**."
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Legal entity vs accounting entity",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "For **accounting**, every form is a separate entity (row 4). But **legally**, only a company is a separate legal entity. A sole trader’s business is legally just the owner, which is why the owner is personally liable. Tutorial MCQ 12: a sole trader “consists of one individual who controls and manages the business”; it is **not** a separate legal entity."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "More detail from the tutorial sheet (Week 1 tutorial MCQs 11–20)"
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "The tutorial adds trusts and some advantages/disadvantages",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The four for-profit structures in Australia: **sole trader, partnership, company and trust**.",
+                "Sole trader advantage: the owner keeps all the profits. (Disadvantages: unlimited liability, limited by the owner’s skill, time and money.) A sole trader is taxed at the **owner’s marginal tax rate**.",
+                "Partnership: **shared control, increased skills and resources**. Disadvantage: **mutual agency** = each partner has the right to enter into contracts on behalf of the partnership. Common among doctors, accountants and lawyers.",
+                "Company: owners have **limited liability**, it can **raise large amounts of capital**, has an indefinite life, and must be **registered with ASIC**. Disadvantages: more expensive, more regulation.",
+                "Trust: used where assets are **held for the benefit of other parties** (beneficiaries). Disadvantage: a **complex legal structure** (also costly to set up).",
+                "Retained earnings (in a company) = profit that has **not been distributed as a dividend**."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w1.ethics",
+      "legacySectionId": "ethics",
+      "title": "Ethics and sustainability in accounting",
+      "summary": "CAANZ and CPA Australia share a code of ethics: integrity, objectivity, professional competence and due care, confidentiality, professional behaviour. Sustainability: internally the going concern idea; externally meeting present needs without harming future generations.",
+      "displayOrder": 13,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Financial reports play a central part in financial decisions (slide 66). If they are wrong or misleading, investors lose money, lenders make bad loans and jobs are lost. That is why CAANZ and CPA Australia have a **joint code of ethics** with five principles:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Integrity",
+              "Be straightforward and honest in all professional relationships."
+            ],
+            [
+              "Objectivity",
+              "Do not let bias, conflicts of interest or pressure from others override your judgement."
+            ],
+            [
+              "Professional competence and due care",
+              "Keep your skills up to date and work carefully and thoroughly."
+            ],
+            [
+              "Confidentiality",
+              "Do not disclose information you learn at work without proper authority, and never use it for personal advantage."
+            ],
+            [
+              "Professional behaviour",
+              "Comply with laws and avoid anything that discredits the profession."
+            ]
+          ],
+          "header": [
+            "Principle",
+            "Meaning in plain English"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Sustainability (slide 67)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Internally**: can the business continue to be profitable in the future as well as now? This is assumed through the **going concern assumption**.",
+            "**Externally**: meeting the needs of the present without compromising the ability of future generations to meet their needs. Many businesses now report their progress towards sustainability goals."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Accounting identifies, records and communicates economic events: it is the language of business.",
+    "Financial accounting serves external users; management accounting serves internal managers.",
+    "ALORE: Assets, Liabilities, Owner’s equity → balance sheet; Revenue, Expenses → income statement.",
+    "Assets = Liabilities + Owner’s equity, and it must balance after every transaction (double entry).",
+    "Equity goes up with owner investment and revenue, and down with drawings and expenses.",
+    "Prepare statements in order: income statement → changes in equity → balance sheet.",
+    "Key concepts: entity, accounting period, accrual, matching, going concern.",
+    "Proprietorship and partnership owners are personally liable; company shareholders are not."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Drawings are an expense.",
+      "right": "Drawings reduce owner’s equity but are NOT expenses and never appear on the income statement."
+    },
+    {
+      "wrong": "Receiving cash from a customer on account is revenue.",
+      "right": "The revenue was recorded when the work was done. Collecting it just swaps accounts receivable for cash."
+    },
+    {
+      "wrong": "Paying an account payable is an expense.",
+      "right": "Paying a bill reduces cash and accounts payable. The expense (if any) was recorded when it was incurred."
+    },
+    {
+      "wrong": "Signing a contract or placing an order is a transaction.",
+      "right": "Nothing has been exchanged yet, so nothing is recorded."
+    },
+    {
+      "wrong": "The owner’s personal purchases go in the business’s books.",
+      "right": "Entity concept: only the business’s transactions are recorded. Business cash used for a personal item is recorded as drawings."
+    },
+    {
+      "wrong": "The balance sheet covers a period of time.",
+      "right": "The balance sheet is at a DATE (“as at”). The income statement covers a PERIOD (“for the month ended”)."
+    },
+    {
+      "wrong": "An ATO auditor visiting the business is an internal user.",
+      "right": "Internal users are the business’s own managers. The ATO is external."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Accounting",
+      "definition": "The information system that measures business activities, processes the data into reports and communicates the results to decision makers. “The language of business.”"
+    },
+    {
+      "term": "Financial accounting",
+      "definition": "Accounting that provides information for EXTERNAL decision makers (investors, lenders, government)."
+    },
+    {
+      "term": "Management (managerial) accounting",
+      "definition": "Accounting that provides information for INTERNAL decision makers (the business’s own managers)."
+    },
+    {
+      "term": "Bookkeeping",
+      "definition": "The recording part of accounting: keeping the day-to-day record of transactions."
+    },
+    {
+      "term": "Big data",
+      "definition": "Large, complex, structured and unstructured data collections. The challenge is to use it without overwhelming decision makers."
+    },
+    {
+      "term": "ALORE",
+      "definition": "Memory aid for the five categories of accounts: Assets, Liabilities, Owner’s equity, Revenue (income), Expenses."
+    },
+    {
+      "term": "Asset",
+      "definition": "A present economic resource controlled by the entity as a result of past events (something the business owns or controls that will give future benefits), e.g. cash, equipment."
+    },
+    {
+      "term": "Liability",
+      "definition": "A present obligation of the entity to transfer an economic resource as a result of past events (something the business owes), e.g. accounts payable, loans."
+    },
+    {
+      "term": "Owner’s equity",
+      "definition": "The residual interest in the assets after deducting all liabilities: the owner’s claim. Also called capital or net assets."
+    },
+    {
+      "term": "Revenue",
+      "definition": "Amounts received or receivable from ordinary activities, i.e. selling goods or services to customers. Increases owner’s equity."
+    },
+    {
+      "term": "Expense",
+      "definition": "The cost of assets consumed or services used in earning revenue. Decreases owner’s equity."
+    },
+    {
+      "term": "Drawings",
+      "definition": "Cash or other assets the owner takes out of the business for personal use. Decreases owner’s equity, but is NOT an expense."
+    },
+    {
+      "term": "Profit (net income)",
+      "definition": "Revenue minus expenses. If expenses are bigger, it is a loss."
+    },
+    {
+      "term": "Accounting equation",
+      "definition": "Assets = Liabilities + Owner’s equity. It must balance after every transaction."
+    },
+    {
+      "term": "Transaction",
+      "definition": "An event involving at least two parties exchanging resources, which affects the financial position of the business and can be measured reliably."
+    },
+    {
+      "term": "Double-entry (duality)",
+      "definition": "Every transaction affects at least two accounts / two parts of the equation, so the equation stays balanced."
+    },
+    {
+      "term": "Accounts receivable",
+      "definition": "Money customers owe the business for goods or services already supplied on credit (an asset)."
+    },
+    {
+      "term": "Accounts payable",
+      "definition": "Money the business owes suppliers for goods or services bought on credit (a liability)."
+    },
+    {
+      "term": "Income statement",
+      "definition": "Reports revenues and expenses and the resulting profit or loss for a PERIOD of time. Answers “Is the business profitable?”"
+    },
+    {
+      "term": "Statement of changes in equity",
+      "definition": "Shows how the owner’s capital changed during the period (owner’s equity statement)."
+    },
+    {
+      "term": "Balance sheet",
+      "definition": "Lists assets, liabilities and owner’s equity at a specific DATE. Also called the statement of financial position."
+    },
+    {
+      "term": "Cash flow statement",
+      "definition": "Reports cash coming in and going out during a period."
+    },
+    {
+      "term": "Return on assets (ROA)",
+      "definition": "Profit ÷ average assets, as a percentage. Lets you compare businesses of different sizes."
+    },
+    {
+      "term": "Accounting standards",
+      "definition": "Detailed rules accountants must follow when preparing financial statements. In Australia set by the AASB and given the force of law."
+    },
+    {
+      "term": "Accounting entity concept",
+      "definition": "The business is accounted for as a separate unit from its owner and other organisations."
+    },
+    {
+      "term": "Accounting period concept",
+      "definition": "Accounting information is collected for a defined unit of time, usually one year."
+    },
+    {
+      "term": "Accrual basis",
+      "definition": "Transactions are recognised when they occur, not when cash is received or paid."
+    },
+    {
+      "term": "Going concern assumption",
+      "definition": "Assumes the business will continue operating for the foreseeable future."
+    },
+    {
+      "term": "Sole proprietorship (sole trader)",
+      "definition": "A business with one owner, who is personally liable for its debts."
+    },
+    {
+      "term": "Partnership",
+      "definition": "A business with two or more owners (partners), who are personally liable for its debts."
+    },
+    {
+      "term": "Company",
+      "definition": "A business owned by shareholders, with an indefinite life; shareholders are not personally liable for its debts (limited liability)."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does ALORE stand for?",
+      "back": "Assets, Liabilities, Owner’s equity, Revenue (income), Expenses. ALO → balance sheet; RE → income statement."
+    },
+    {
+      "front": "The accounting equation",
+      "back": "Assets = Liabilities + Owner’s equity."
+    },
+    {
+      "front": "Four things that change owner’s equity",
+      "back": "Up: owner investment, revenue. Down: drawings, expenses."
+    },
+    {
+      "front": "Order of preparing statements",
+      "back": "Income statement → statement of changes in equity → balance sheet (each needs a figure from the one before)."
+    },
+    {
+      "front": "Is “paid cash on account” an expense?",
+      "back": "No. Cash ↓ and accounts payable ↓. The expense was recorded earlier."
+    },
+    {
+      "front": "Who sets legally enforceable accounting standards in Australia?",
+      "back": "The Australian Accounting Standards Board (AASB), overseen by the FRC, based on IASB standards (IFRS)."
+    },
+    {
+      "front": "Five ethical principles (CAANZ/CPA)",
+      "back": "Integrity, objectivity, professional competence and due care, confidentiality, professional behaviour."
+    },
+    {
+      "front": "Going concern assumption",
+      "back": "The business will continue operating for the foreseeable future."
+    },
+    {
+      "front": "Unlimited vs limited liability",
+      "back": "Sole proprietors and partners are personally liable for business debts; company shareholders are not (limited liability)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Accounting equation",
+      "formula": "Assets = Liabilities + Owner’s equity",
+      "use": "Always true; use it to check every transaction and to find a missing figure.",
+      "example": "Assets $27,000, liabilities $18,500 → equity $8,500."
+    },
+    {
+      "name": "Owner’s equity (residual)",
+      "formula": "Owner’s equity = Assets − Liabilities",
+      "use": "Finding equity from a list of balances.",
+      "example": "Minion Ltd: 57,200 − 32,000 = $25,200."
+    },
+    {
+      "name": "Expanded equation",
+      "formula": "A = L + Capital − Drawings + Revenue − Expenses",
+      "use": "Analysing transactions that affect equity.",
+      "example": "SmartAus: 18,050 = 1,600 + 15,000 − 1,300 + 4,700 − 1,950."
+    },
+    {
+      "name": "Profit",
+      "formula": "Profit = Revenue − Expenses",
+      "use": "Income statement. Drawings are NOT expenses.",
+      "example": "SmartAus September: 4,700 − 1,950 = $2,750."
+    },
+    {
+      "name": "Ending capital",
+      "formula": "Ending capital = Opening capital + Investments + Profit − Drawings",
+      "use": "Statement of changes in equity; missing-figure questions.",
+      "example": "SmartAus: 0 + 15,000 + 2,750 − 1,300 = $16,450."
+    },
+    {
+      "name": "Return on assets",
+      "formula": "ROA = Profit ÷ Average total assets × 100%",
+      "use": "Comparing performance of businesses of different sizes.",
+      "example": "$40,000 ÷ $200,000 = 20%."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "acc100.fin-mgmt",
+      "title": "Financial accounting vs Management accounting",
+      "a": "Financial accounting",
+      "b": "Management accounting",
+      "rows": [
+        [
+          "Users",
+          "External: investors, lenders, suppliers, ATO",
+          "Internal: managers and staff"
+        ],
+        [
+          "Rules",
+          "Must follow accounting standards (AASB / IFRS)",
+          "No required rules or format"
+        ],
+        [
+          "Timing",
+          "Usually yearly or half-yearly",
+          "Whenever managers need it"
+        ],
+        [
+          "Focus",
+          "Past performance of the whole business",
+          "Often the future: budgets, product costs, departments"
+        ],
+        [
+          "Examples",
+          "Income statement, balance sheet",
+          "Budget, cost per product, sales by store"
+        ]
+      ],
+      "tip": "Financial = for outsiders, follows the rulebook. Management = for insiders, anything goes."
+    },
+    {
+      "key": "acc100.structures",
+      "title": "Sole trader vs Partnership vs Company",
+      "a": "Sole trader / Partnership",
+      "b": "Company",
+      "rows": [
+        [
+          "Owners",
+          "One person / 2 or more partners",
+          "Shareholders"
+        ],
+        [
+          "Separate legal entity?",
+          "No",
+          "Yes"
+        ],
+        [
+          "Liability",
+          "Unlimited: personal assets at risk",
+          "Limited to the amount invested"
+        ],
+        [
+          "Tax",
+          "Owner’s (partners’) personal marginal rate",
+          "Company tax rate"
+        ],
+        [
+          "Set-up and regulation",
+          "Cheap and simple",
+          "Costly; register with ASIC; Corporations Act"
+        ],
+        [
+          "Equity accounts",
+          "Capital and drawings",
+          "Share capital and retained earnings"
+        ]
+      ],
+      "tip": "A trust is the fourth structure: a trustee holds assets for beneficiaries."
+    },
+    {
+      "key": "acc100.is-bs",
+      "title": "Income statement vs Balance sheet",
+      "a": "Income statement",
+      "b": "Balance sheet",
+      "rows": [
+        [
+          "Shows",
+          "Revenue − expenses = profit",
+          "Assets = liabilities + owner’s equity"
+        ],
+        [
+          "Time",
+          "A PERIOD (“for the month ended…”)",
+          "A single DATE (“as at…”)"
+        ],
+        [
+          "Like a…",
+          "Video of the period",
+          "Photo taken on one day"
+        ],
+        [
+          "Drawings?",
+          "Never",
+          "Reduce capital (via the statement of changes in equity)"
+        ]
+      ],
+      "tip": "Order of preparation: income statement → statement of changes in equity → balance sheet."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 1 lecture, slides 1–7",
+      "covers": "Unit overview, expectations, learning objectives",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 1 lecture, slides 8–11",
+      "covers": "Defining accounting; identify, record, communicate",
+      "lessonKey": "acc100.w1.what"
+    },
+    {
+      "material": "Week 1 lecture, slides 12–13",
+      "covers": "Users of accounting information; big data",
+      "lessonKey": "acc100.w1.users"
+    },
+    {
+      "material": "Week 1 lecture, slides 14–15",
+      "covers": "ALORE: the five categories of accounts",
+      "lessonKey": "acc100.w1.alore"
+    },
+    {
+      "material": "Week 1 lecture, slides 16–25",
+      "covers": "The accounting equation and its elements (investments, drawings, revenue, expenses)",
+      "lessonKey": "acc100.w1.equation"
+    },
+    {
+      "material": "Week 1 lecture, slides 26–28",
+      "covers": "Business transactions and the accounting cycle",
+      "lessonKey": "acc100.w1.transactions"
+    },
+    {
+      "material": "Week 1 lecture, slides 29–43",
+      "covers": "Transaction analysis: SmartAus transactions 1–10",
+      "lessonKey": "acc100.w1.analysis"
+    },
+    {
+      "material": "Week 1 lecture, slides 44–56",
+      "covers": "The four financial statements and how they link",
+      "lessonKey": "acc100.w1.statements"
+    },
+    {
+      "material": "Week 1 lecture, slide 57",
+      "covers": "Evaluating performance: return on assets",
+      "lessonKey": "acc100.w1.roa"
+    },
+    {
+      "material": "Week 1 lecture, slides 58–60, 65",
+      "covers": "Organisations that govern accounting; reporting environment",
+      "lessonKey": "acc100.w1.govern"
+    },
+    {
+      "material": "Week 1 lecture, slides 61–63",
+      "covers": "Basic concepts, principles and qualitative characteristics",
+      "lessonKey": "acc100.w1.principles"
+    },
+    {
+      "material": "Week 1 lecture, slide 64",
+      "covers": "Forms of business organisation",
+      "lessonKey": "acc100.w1.structures"
+    },
+    {
+      "material": "Week 1 lecture, slides 66–67",
+      "covers": "Ethics and sustainability",
+      "lessonKey": "acc100.w1.ethics"
+    },
+    {
+      "material": "Week 1 lecture, slides 68–70",
+      "covers": "Summary and next week",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 1 workshop, Q1 (SL Consulting)",
+      "covers": "Transaction analysis, income statement and balance sheet",
+      "lessonKey": "acc100.w1.analysis"
+    },
+    {
+      "material": "Week 1 workshop, Q2 (Sydney & Melbourne Stores)",
+      "covers": "Finding missing amounts",
+      "lessonKey": "acc100.w1.statements"
+    },
+    {
+      "material": "Tutorial 1, MCQ 1–10 and Ch 1 exercises",
+      "covers": "Transactions, users, standards (Quiz practice)",
+      "lessonKey": "acc100.w1.users"
+    },
+    {
+      "material": "Tutorial 1, MCQ 11–20 and Ch 3 exercises",
+      "covers": "Business structures (Quiz practice)",
+      "lessonKey": "acc100.w1.structures"
+    }
+  ]
+}

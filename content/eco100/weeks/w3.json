@@ -1,0 +1,1586 @@
+{
+  "unitId": "eco100",
+  "number": 3,
+  "title": "Elasticity and its Applications",
+  "shortTitle": "Elasticity",
+  "description": "How strongly buyers and sellers respond to changes in price, income and the prices of other goods, and what that means for revenue.",
+  "sources": "Week 3 lecture (43 slides) · Week 3 workshop",
+  "topicTitle": "Elasticity and its Applications",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "In Topic 2 you learned the *direction* of change: if price goes up, quantity demanded goes down. But a business needs to know **by how much**. If a café raises its coffee price by 10%, will it lose 2% of its customers or 30%? The answer decides whether the price rise makes the café richer or poorer."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Elasticity** measures that sensitivity. The lecture puts it in one line: *“An elasticity measures the sensitivity of one variable with respect to another.”* You’ll learn four elasticities, each answering a business question:"
+    },
+    {
+      "type": "table",
+      "header": [
+        "Elasticity",
+        "Measures how Qd/Qs responds to…",
+        "Helps managers…"
+      ],
+      "rows": [
+        [
+          "PED: price elasticity of demand",
+          "the good’s own price",
+          "predict the impact of price changes on sales and total revenue"
+        ],
+        [
+          "IED: income elasticity of demand",
+          "consumers’ income",
+          "understand which income groups to target"
+        ],
+        [
+          "CED: cross elasticity of demand",
+          "the price of another good",
+          "identify their closest competitors (and complements)"
+        ],
+        [
+          "PES: price elasticity of supply",
+          "the good’s own price (for sellers)",
+          "understand how quickly supply can respond"
+        ]
+      ]
+    }
+  ],
+  "objectives": [
+    "Define, calculate and interpret price elasticity of demand (PED) using the midpoint formula",
+    "Classify demand as elastic, inelastic, unit elastic, perfectly elastic or perfectly inelastic, and draw each curve",
+    "List and explain the four factors that determine PED",
+    "Use the total revenue test and explain why PED changes along a demand curve",
+    "Calculate and interpret income elasticity (IED): normal vs inferior goods",
+    "Calculate and interpret cross elasticity (CED): substitutes vs complements",
+    "Explain price elasticity of supply (PES) and what determines it"
+  ],
+  "lessons": [
+    {
+      "key": "eco100.w3.ped",
+      "legacySectionId": "ped",
+      "title": "Price elasticity of demand (PED)",
+      "summary": "PED = %ΔQd ÷ %ΔP. It is always negative (law of demand), so we look at its absolute value. Bananas: 15% ÷ 10% = 1.5 → elastic.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Price elasticity of demand",
+          "source": "Week 3, slides 3–5",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "PED tells you how much buyers react when a product’s price changes. Big reaction = elastic (stretchy, like a rubber band). Small reaction = inelastic (stiff)."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The law of demand only says quantity falls when price rises. Firms need the SIZE of the response to decide prices. PED measures it in percentages so you can compare totally different products (bananas vs cars)."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Any question that mentions a % change in price and a % change in quantity demanded of the SAME good is a PED question."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "If petrol rises 10%, most people still drive to work: quantity falls only a little (inelastic). If one brand of chocolate rises 10%, people just buy another brand (elastic)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A manager deciding whether a sale will boost revenue needs PED: a discount only pays off if customers respond strongly."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "PED (Ep) = % change in quantity demanded ÷ % change in price = %ΔQd ÷ %ΔP",
+          "explanation": "Week 3, slide 4"
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The price of bananas rises by 10% and the quantity demanded falls by 15%. Calculate the PED."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "%ΔQd = −15% (quantity fell) and %ΔP = +10%."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "PED = −15% ÷ 10% = −1.5."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Take the absolute value: |−1.5| = 1.5, which is greater than 1."
+              }
+            ]
+          ],
+          "title": "Bananas",
+          "source": "Week 3 lecture, slide 5",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "PED = 1.5 (in absolute value) → bananas are **price elastic**. Quantity responded more than price."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Own-price elasticity is always negative (slide 7)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Because of the law of demand, price and quantity demanded move in opposite directions, so PED is always a negative number. To classify it we use the **absolute value** (ignore the minus sign): |−3.8| = 3.8."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Workshop 3 quick ones",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Q1: iPhone price +12%, quantity demanded −3% → PED = 3 ÷ 12 = **0.25 → inelastic**."
+            },
+            {
+              "type": "paragraph",
+              "text": "Q3: hamburger price +25%, quantity demanded −50% → PED = 50 ÷ 25 = **2 → elastic**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.midpoint",
+      "legacySectionId": "midpoint",
+      "title": "Calculating PED with the midpoint formula",
+      "summary": "Midpoint PED = \\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(P2 + P1) ÷ (P2 − P1)\\]. $10→$9 with Q 2→3 gives −3.8 → elastic.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When you’re given actual prices and quantities instead of percentages, you need to work out the percentage changes yourself. The lecture uses the **midpoint (arc) method**."
+        },
+        {
+          "type": "formula",
+          "expression": "PED = \\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(P2 + P1) ÷ (P2 − P1)\\]",
+          "explanation": "Week 3, slides 6–7"
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Why the midpoint? (supplementary)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ordinary % changes depend on where you start. Going from $10 to $9 is a 10% cut, but going from $9 back to $10 is an 11.1% rise. That would give two different elasticities for the same stretch of curve. The midpoint method divides by the *average* of the two values, so you get the same answer in either direction."
+            },
+            {
+              "type": "paragraph",
+              "text": "The full version is \\[(Q2 − Q1) ÷ ((Q2 + Q1)/2)\\] ÷ \\[(P2 − P1) ÷ ((P2 + P1)/2)\\]. The “/2”s cancel out, which gives the shorter formula above. Notice the price fraction is **flipped** (sum on top, difference underneath) because we are dividing by it."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "P1 = $10, P2 = $9, Q1 = 2, Q2 = 3. Calculate PED and the total revenues TR1 and TR2."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Quantity part: (Q2 − Q1) ÷ (Q2 + Q1) = (3 − 2) ÷ (3 + 2) = 1 ÷ 5 = 0.2"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Price part: (P2 + P1) ÷ (P2 − P1) = (9 + 10) ÷ (9 − 10) = 19 ÷ (−1) = −19"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "PED = 0.2 × (−19) = −3.8 → |−3.8| = 3.8 > 1 → price elastic"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "TR1 = P1 × Q1 = $10 × 2 = $20. TR2 = $9 × 3 = $27."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Price fell and TR rose (opposite directions), which confirms elastic demand."
+              }
+            ]
+          ],
+          "title": "$10 → $9",
+          "source": "Week 3 lecture, slide 7",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "PED = **−3.8 (elastic)**. TR rises from **$20 to $27**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Try any example yourself. The calculator shows every step and runs the total revenue test for you:"
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.ElasticityCalculator",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Quantity demanded of running shoes falls from 300 to 280 when the price rises from $140 to $160. What is the PED?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "(Q2 − Q1) ÷ (Q2 + Q1) = (280 − 300) ÷ (280 + 300) = −20 ÷ 580 = −0.0345"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(P2 + P1) ÷ (P2 − P1) = (160 + 140) ÷ (160 − 140) = 300 ÷ 20 = 15"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "PED = −0.0345 × 15 = −0.52 → |0.52| < 1"
+              }
+            ]
+          ],
+          "title": "Running shoes",
+          "source": "Week 3 workshop, Q2",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "PED ≈ **−0.52 → price inelastic**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistakes with the midpoint formula",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Writing the price part the same way as the quantity part. Remember: quantity is difference ÷ sum, price is **sum ÷ difference**.",
+                "Mixing up which is 1 and which is 2. Use the order the question gives (from = 1, to = 2) and keep it consistent for P and Q.",
+                "Forgetting to take the absolute value before classifying."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.classify",
+      "legacySectionId": "classify",
+      "title": "Elastic, inelastic and the five curve shapes",
+      "summary": "|PED| > 1 elastic (flat curve); < 1 inelastic (steep); = 1 unit elastic; = 0 perfectly inelastic (vertical); = ∞ perfectly elastic (horizontal).",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "header": [
+            "|PED|",
+            "Name",
+            "What it means",
+            "Curve"
+          ],
+          "rows": [
+            [
+              "> 1",
+              "Price elastic",
+              "%ΔQd > %ΔP. Buyers respond strongly.",
+              "Flat"
+            ],
+            [
+              "< 1",
+              "Price inelastic",
+              "%ΔQd < %ΔP. Buyers don’t respond strongly.",
+              "Steep"
+            ],
+            [
+              "= 1",
+              "Unit (unitary) elastic",
+              "%ΔQd = %ΔP",
+              "Curved (bowed in to the origin)"
+            ],
+            [
+              "= 0",
+              "Perfectly inelastic",
+              "Quantity doesn’t change at all",
+              "Vertical"
+            ],
+            [
+              "= ∞",
+              "Perfectly elastic",
+              "Only one price is possible",
+              "Horizontal"
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.ElasticityShapes",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: slide 12 speaker notes",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The notes for the third case say “Demand is perfectly *inelastic* if PED = ∞”. That is a typo: PED = ∞ is perfectly **elastic** (horizontal curve), as the slide heading itself shows."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory trick (supplementary)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**I**nelastic curves stand up like the letter **I** (steep/vertical). **E**lastic curves lie flat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.determinants",
+      "legacySectionId": "determinants",
+      "title": "What determines PED? (four factors)",
+      "summary": "1) Necessity (inelastic) vs luxury (elastic). 2) Close substitutes → elastic. 3) Bigger share of income → elastic. 4) Longer time period → more elastic.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Slide 9 lists four factors. Each one is really asking: “How easily can buyers react to a price change?”"
+        },
+        {
+          "type": "concept",
+          "title": "1. Necessities vs luxuries",
+          "source": "Week 3, slide 9",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Necessities (things you must have) are more price inelastic; luxuries are more price elastic."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "You can’t easily give up a necessity when its price rises, but you can postpone or skip a luxury."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Would people still buy it if the price jumped? Yes → necessity → inelastic."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Seeing a dentist for a toothache (necessity, inelastic) vs a box of teabags… see the workshop question below."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Pharmacies can raise prices on essential medicines with little drop in sales; a jewellery shop raising prices would lose many customers."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "2. Closeness of substitutes",
+          "source": "Week 3, slides 9–10",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "The more close substitutes a product has, the more price elastic its demand."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "If there are good alternatives, buyers can switch easily when the price rises."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask whether the product is a broad category (few substitutes → inelastic) or a specific brand (many substitutes → elastic)."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Fruit in general is inelastic (a necessity), but bananas specifically are more elastic, because you can swap to apples (lecture notes, slide 10)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Cars in general are inelastic, but a specific brand like GM Holden had a PED of −2.32 (elastic) because buyers can choose Toyota, Ford, Mazda…"
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "3. Proportion of income",
+          "source": "Week 3, slide 9",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Goods that take a high proportion of income are more price elastic, and vice versa."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "A 10% rise on something tiny (salt) barely matters; a 10% rise on a big purchase (a car, rent) hurts and makes people look for alternatives."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Is it a big-ticket item relative to the buyer’s budget? → more elastic."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "You won’t notice salt going from $1.00 to $1.10, but a holiday going from $3,000 to $3,300 might change your plans."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Furniture retailers see large swings in sales when they change prices; convenience stores selling matches don’t."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "4. Time period",
+          "source": "Week 3, slide 9",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Demand is more inelastic in the short run and more elastic in the long run."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Right after a price change, people are stuck with their habits and equipment. Given time, they find substitutes."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for words like ‘immediately’, ‘in the short run’, or ‘over several years’."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "When petrol prices rise, you still drive to work this week (inelastic), but over a few years you might buy an electric car or move closer to work (more elastic)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Electricity companies know a price rise barely changes usage this month, but over years households install solar panels."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Lecture examples (slide 10)"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Product",
+            "PED",
+            "|PED|",
+            "Classification",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Cereal",
+              "−0.55",
+              "0.55 < 1",
+              "Inelastic",
+              "A diet staple"
+            ],
+            [
+              "Fish",
+              "−0.29",
+              "0.29 < 1",
+              "Inelastic",
+              "A staple for many (like rice for Asian households)"
+            ],
+            [
+              "GM Holden cars",
+              "−2.32",
+              "2.32 > 1",
+              "Elastic",
+              "A particular brand with plenty of substitutes and competitors"
+            ],
+            [
+              "Orange juice",
+              "−1.39",
+              "1.39 > 1",
+              "Elastic",
+              "Many other drinks can replace it"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Which is more elastic: seeing a dentist or a box of teabags? Which has the steeper demand curve?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Seeing a dentist (for treatment you need) is close to a necessity with few substitutes → less elastic → STEEPER demand curve."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Teabags: many brands and substitutes (coffee, other drinks) and you can easily cut back → more elastic → FLATTER curve."
+              }
+            ]
+          ],
+          "title": "Dentist vs teabags",
+          "source": "Week 3 workshop, Q5",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Teabags are **more elastic**; the dentist has the **steeper** (inelastic) demand curve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.tr",
+      "legacySectionId": "tr",
+      "title": "Total revenue and the total revenue test",
+      "summary": "TR = P × Q. Elastic: P and TR move in opposite directions (cut price to raise TR). Inelastic: same direction (raise price to raise TR). Unit elastic: TR unchanged and at its maximum.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Slide 13 defines three revenue ideas you need for this topic and Topic 5:"
+        },
+        {
+          "type": "formula",
+          "expression": "Total revenue TR = P × Q"
+        },
+        {
+          "type": "formula",
+          "expression": "Average revenue AR = TR ÷ Q (= the price)"
+        },
+        {
+          "type": "formula",
+          "expression": "Marginal revenue MR = ΔTR ÷ ΔQ (extra revenue from one more unit)"
+        },
+        {
+          "type": "concept",
+          "title": "The total revenue test",
+          "source": "Week 3, slides 14–15",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "When a firm cuts its price it sells more units but earns less on each one. PED tells you which effect wins."
+            }
+          ],
+          "why": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "If demand is **elastic**, the % increase in quantity is bigger than the % fall in price → **a price cut raises TR**.",
+                "If demand is **inelastic**, the % increase in quantity is smaller than the % fall in price → **a price cut lowers TR**.",
+                "If demand is unit elastic, a price change doesn’t change TR."
+              ]
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Compare the direction of P and TR. **Opposite directions → elastic (PED > 1). Same direction → inelastic (PED < 1).**"
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A cinema halves its Tuesday ticket price and fills the room. Revenue goes up, so demand for Tuesday tickets is elastic."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Governments tax cigarettes heavily. Demand is inelastic, so higher prices still bring in more total revenue."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Sydney Trains: at $4.40, 100K tickets are sold daily; at $6.00, sales fall to 80K. What is the PED, and what should Sydney Trains do to raise revenue? (Week 3 workshop, Q6)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "PED = \\[(80 − 100) ÷ (80 + 100)\\] × \\[(6 + 4.4) ÷ (6 − 4.4)\\] = (−20 ÷ 180) × (10.4 ÷ 1.6) = −0.111 × 6.5 = **−0.72 → inelastic**. TR rises from $440K to $480K. Since demand is inelastic, Sydney Trains should **raise** fares to increase revenue (P and TR move in the same direction)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The fare is $0.50 and 1,000 tickets are sold a day. If the fare rises to $1.00, sales fall to 600. (a) Calculate PED. (b) Calculate TR at both fares. (c) Should the council raise fares?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "(Q2 − Q1) ÷ (Q2 + Q1) = (600 − 1000) ÷ (600 + 1000) = −400 ÷ 1600 = −0.25"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(P2 + P1) ÷ (P2 − P1) = (1.00 + 0.50) ÷ (1.00 − 0.50) = 1.5 ÷ 0.5 = 3"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "PED = −0.25 × 3 = −0.75 → |0.75| < 1 → inelastic"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "TR1 = $0.50 × 1,000 = $500. TR2 = $1.00 × 600 = $600."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Price ↑ and TR ↑ (same direction) → consistent with inelastic demand."
+              }
+            ]
+          ],
+          "title": "City council bus fares",
+          "source": "Week 3 lecture, slide 17",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "PED = **−0.75 (inelastic)**. TR rises from $500 to $600, so **yes**, raising fares increases revenue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.along-curve",
+      "legacySectionId": "along-curve",
+      "title": "Why PED changes along a straight demand curve",
+      "summary": "On a straight-line demand curve, the top part is elastic, the middle is unit elastic (TR is at its maximum) and the bottom part is inelastic. As price goes down, PED decreases.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A common surprise: a straight demand curve has the same *slope* everywhere but **not** the same elasticity. Slide 16 shows that the top half is elastic, the middle point is unit elastic, and the bottom half is inelastic."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "The lecture’s reasoning (slide 15 notes)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At the top of the demand curve, prices are high and quantities are low. A given change in price is a **small percentage**, but the change in quantity is a **large percentage**, so PED is high (elastic). At the bottom, the opposite happens, so PED is low (inelastic)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.ElasticityAlongDemand",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "paragraph",
+          "text": "This gives the **hill-shaped total revenue curve**: TR rises while demand is elastic, reaches its **maximum where |PED| = 1**, and then falls when demand becomes inelastic. So a firm wanting the most revenue should not cut its price into the inelastic part of its demand curve."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.ied",
+      "legacySectionId": "ied",
+      "title": "Income elasticity of demand (IED)",
+      "summary": "IED = %ΔQd ÷ %ΔIncome. Positive → normal good; negative → inferior good. Wine: income $600→$800, bottles 7→5, IED = −1.17 → inferior.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "formula",
+          "expression": "IED = %ΔQd ÷ %ΔIncome = \\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(Y2 + Y1) ÷ (Y2 − Y1)\\]",
+          "explanation": "Week 3, slide 20"
+        },
+        {
+          "type": "paragraph",
+          "text": "(Y or I stands for income.) Unlike PED, **the sign matters** for IED, so never drop the minus sign."
+        },
+        {
+          "type": "concept",
+          "title": "Income elasticity: normal vs inferior goods",
+          "source": "Week 3, slides 20–22, 33–35",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "IED tells you whether people buy more or less of something when they get richer, and how strongly."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "It connects to Topic 2: normal goods (IED positive) and inferior goods (IED negative). Managers use it to decide which income groups to target, and to predict sales in booms and recessions."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "IED > 0 (positive) → **normal good** (quantity moves in the same direction as income)",
+                "IED < 0 (negative) → **inferior good** (quantity moves in the opposite direction)"
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Lecture examples of normal goods: cream (+1.72), apples (+1.32), potatoes (+0.15). Textbook inferior good: chicken (−0.106), as people switch to beef, lamb or lobster when income rises."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Luxury brands (LV handbags, IED +2.4 in the workshop) grow fast when the economy booms. Discount stores may do better in a downturn."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Income rises from $600 to $800 per week and your wine consumption falls from 7 to 5 bottles. Calculate IED. Is wine a normal or inferior good? (Week 3 lecture, slide 23)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "IED = \\[(5 − 7) ÷ (5 + 7)\\] × \\[(800 + 600) ÷ (800 − 600)\\] = (−2 ÷ 12) × (1400 ÷ 200) = −0.1667 × 7 = **−1.17**. It is negative, so for you wine is an **inferior good**: when your income rose 1%, you bought about 1.17% less wine (perhaps switching to something you consider better)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Income rises from $30,000 to $50,000. Good X: 2 → 5 units. Good Y: 20 → 10 units. Calculate the IED of Good Y and classify both goods."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Good Y quantity part: (10 − 20) ÷ (10 + 20) = −10 ÷ 30 = −0.333"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Income part: (50,000 + 30,000) ÷ (50,000 − 30,000) = 80,000 ÷ 20,000 = 4"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "IED(Y) = −0.333 × 4 = −1.33 → negative → inferior"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Good X: quantity rises as income rises → positive IED → normal good (IED = (3 ÷ 7) × 4 = 1.71)."
+              }
+            ]
+          ],
+          "title": "Goods X and Y",
+          "source": "Week 3 lecture, slide 35",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "IED(Y) = **−1.33 → inferior good**. Good X is a **normal good**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 22’s example works the same way: income $80,000 → $120,000; Good X 12 → 4 gives IED = −2.50 (inferior); Good Y 4 → 5 gives IED = 0.56 (normal)."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.ced",
+      "legacySectionId": "ced",
+      "title": "Cross elasticity of demand (CED)",
+      "summary": "CED = %ΔQd of good X ÷ %ΔP of good Y. Positive → substitutes; negative → complements. Mutton price $15→$18, beef 100→150 kg: CED = +2.2 → substitutes.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "formula",
+          "expression": "CED = %ΔQx ÷ %ΔPy = \\[(Qx2 − Qx1) ÷ (Qx2 + Qx1)\\] × \\[(Py2 + Py1) ÷ (Py2 − Py1)\\]",
+          "explanation": "Week 3, slides 24–25, 36"
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: slide 25",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The midpoint version on slide 25 shows (Qy2 + Qy1) underneath the quantity change. It should be (Qx2 + Qx1), the same good as the top line, as in the formula above and on slide 36."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Cross elasticity: substitutes vs complements",
+          "source": "Week 3, slides 24–27, 36–39",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "CED measures how the demand for one good reacts when the price of a DIFFERENT good changes."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "It shows how goods are related. Managers use it to find their closest competitors (high positive CED) and products that sell together (negative CED)."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "CED > 0 (positive) → **substitutes**: other good dearer → buy more of this one",
+                "CED < 0 (negative) → **complements**: other good dearer → buy less of this one",
+                "The bigger the number (ignoring sign), the stronger the relationship."
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Substitutes: bananas vs apples, scallops vs prawns, beef vs chicken (textbook: broiler chickens and beef 0.20; chickens and pork 0.28). Complements: Big Mac & Coke, beer & chips, computers & printers, cars & GPS (textbook: bread & eggs −0.03)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "If Coles sees a high positive CED between its home-brand cola and Coke, it knows Coke is its closest competitor in that aisle."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "The CED between beer and peanuts is −1.8. Beer and peanuts are ______. (Week 3 workshop, Q8)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Complements, because the CED is negative: when the price of beer rises, people buy less beer and so fewer peanuts. (Not ‘inelastic’ or ‘inferior’: those words describe PED and IED, not CED.)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The price of mutton rises from $15 to $18 per kg. Demand for beef rises from 100 kg to 150 kg, while quantity demanded of mutton falls from 50 kg to 30 kg. (i) CED between mutton and beef? (ii) What are they? (iii) PED of mutton? (iv) TR for mutton at $15 and $18?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "CED: beef quantity part (150 − 100) ÷ (150 + 100) = 50 ÷ 250 = 0.2. Mutton price part (18 + 15) ÷ (18 − 15) = 33 ÷ 3 = 11."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "CED = 0.2 × 11 = +2.2 → positive → substitutes. (Normal/inferior is irrelevant: there is no information about income.)"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "PED of mutton: (30 − 50) ÷ (30 + 50) = −20 ÷ 80 = −0.25; × 11 = −2.75 → |2.75| > 1 → elastic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "TR at $15 = 15 × 50 = $750. TR at $18 = 18 × 30 = $540. Price ↑, TR ↓ → opposite directions → elastic ✔ (total revenue test)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Supply & demand: beef demand shifts right (higher P and Q of beef); in the mutton market, the price rise is a movement along mutton’s demand curve."
+              }
+            ]
+          ],
+          "title": "Mutton and beef",
+          "source": "Week 3 lecture, slides 27 and 40",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "CED = **+2.2 (substitutes)**, PED of mutton = **−2.75 (elastic)**, TR falls from **$750 to $540**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The price of X rises from $2 to $3 and the quantity demanded of Y rises from 100 to 200. Calculate CED and say how X and Y are related."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "(200 − 100) ÷ (200 + 100) = 100 ÷ 300 = 0.333"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(3 + 2) ÷ (3 − 2) = 5 ÷ 1 = 5"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "CED = 0.333 × 5 = +1.67 → positive"
+              }
+            ]
+          ],
+          "title": "Goods X and Y",
+          "source": "Week 3 lecture, slide 39",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "CED ≈ **+1.67 → substitutes**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Workshop 3, Q11: scallops and prawns",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A 14% rise in the price of scallops cuts quantity demanded of scallops by 24% and raises quantity demanded of prawns by 20%. PED of scallops = −24 ÷ 14 = **−1.71 (elastic)**. CED (prawns w.r.t. scallop price) = +20 ÷ 14 = **+1.43 → substitutes**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.pes",
+      "legacySectionId": "pes",
+      "title": "Price elasticity of supply (PES)",
+      "summary": "PES = %ΔQs ÷ %ΔP (positive). Supply is elastic when producers have spare capacity, high inventories and time to add inputs; inelastic when at full capacity, low stock, short run.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "formula",
+          "expression": "PES = %ΔQs ÷ %ΔP",
+          "explanation": "Week 3, slide 30"
+        },
+        {
+          "type": "paragraph",
+          "text": "PES is **positive** because of the law of supply (price and quantity supplied move together). The higher the PES, the more sensitive quantity supplied is to price (elastic); the lower the PES, the less sensitive (inelastic)."
+        },
+        {
+          "type": "concept",
+          "title": "What makes supply elastic or inelastic?",
+          "source": "Week 3, slides 31–32",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "PES shows a producer’s ABILITY to respond when the price changes."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Some producers can ramp up quickly; others are physically stuck."
+            }
+          ],
+          "identify": [
+            {
+              "type": "table",
+              "header": [
+                "Supply is ELASTIC when producers…",
+                "Supply is INELASTIC when producers…"
+              ],
+              "rows": [
+                [
+                  "are not operating close to full capacity",
+                  "are already operating close to full capacity"
+                ],
+                [
+                  "have high levels of inventory (stock)",
+                  "have low levels of inventory"
+                ],
+                [
+                  "can increase factors of production (capital, labour, fixed assets) more easily in the long term",
+                  "cannot increase factors of production in the short term"
+                ]
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A T-shirt printer with idle machines can double output next week (elastic). A vineyard can’t produce more wine this year, because the vines take years to grow (inelastic)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Concert venues have fixed seats: if ticket prices soar, supply of seats can’t increase (perfectly inelastic in the short run)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Quantity supplied changes by 12% when the price changes by 9%. What is PES? Is supply elastic or inelastic? (Week 3 workshop, Q7)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "PES = 12 ÷ 9 = 1.33 > 1 → supply is elastic: the % response in quantity supplied is larger than the % change in price. The supply curve is upward sloping (relatively flat)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Supply curve shapes (supplementary, mirrors the demand shapes)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perfectly inelastic supply (PES = 0) is a vertical line, e.g. the number of seats at a sold-out stadium. Perfectly elastic supply (PES = ∞) is horizontal. In between, a flatter supply curve is more elastic and a steeper one is more inelastic. Slide 41 mentions drawing these, though the curves are not shown in the slides."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w3.summary",
+      "legacySectionId": "summary",
+      "title": "Putting it all together: the elasticity summary table",
+      "summary": "PED: use absolute value, > 1 elastic, < 1 inelastic. CED: + substitutes, − complements. IED: + normal, − inferior. PES: + always.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Your lecturer’s tip (slide 43 notes)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“This is an excellent table that summarises… It is a great table to study when you are getting ready for the test.”"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "Elasticity",
+            "Value",
+            "Meaning",
+            "Type"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Price (PED): always negative, use |PED|",
+                "rowSpan": 2
+              },
+              "|PED| > 1",
+              "Qd very responsive to price",
+              "Price elastic"
+            ],
+            [
+              "|PED| < 1",
+              "Qd not very responsive",
+              "Price inelastic"
+            ],
+            [
+              {
+                "text": "Cross (CED)",
+                "rowSpan": 2
+              },
+              "Positive (> 0)",
+              "Qd of B changes in the SAME direction as the price of A",
+              "Substitutes"
+            ],
+            [
+              "Negative (< 0)",
+              "Qd of B changes in the OPPOSITE direction",
+              "Complements"
+            ],
+            [
+              {
+                "text": "Income (IED)",
+                "rowSpan": 2
+              },
+              "Positive (> 0)",
+              "Qd changes in the SAME direction as income",
+              "Normal (or superior)"
+            ],
+            [
+              "Negative (< 0)",
+              "Qd changes in the OPPOSITE direction to income",
+              "Inferior"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "The vocabulary trap",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Each elasticity has its own vocabulary. Don’t say “complements” for an IED or “inferior” for a CED. Elastic/inelastic ↔ PED (and PES). Normal/inferior ↔ IED. Substitutes/complements ↔ CED. In the mutton question, “normal goods” and “inferior goods” are wrong options because CED tells you nothing about income."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Workshop 3, Q9–10",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "IED for LV handbags = +2.4 → LV handbags are **normal goods** (in fact strongly normal, often called luxury goods)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Your demand for brandy rises when whisky gets dearer → CED is **positive** → brandy and whisky are **substitutes**."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Elasticity measures how sensitive one variable is to another, in % terms.",
+    "PED = %ΔQd ÷ %ΔP; use the midpoint formula with raw numbers; classify with the absolute value.",
+    "Necessities, few substitutes, a small share of income and the short run → inelastic demand.",
+    "Total revenue test: elastic → P and TR move in opposite directions; inelastic → same direction.",
+    "IED: + normal, − inferior. CED: + substitutes, − complements.",
+    "PES depends on spare capacity, inventory levels and time to adjust inputs."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "A steep demand curve is elastic.",
+      "right": "Steep = inelastic; flat = elastic."
+    },
+    {
+      "wrong": "Ignoring the sign for IED and CED.",
+      "right": "Only PED uses the absolute value. For IED and CED, the sign IS the answer (normal/inferior, substitutes/complements)."
+    },
+    {
+      "wrong": "Cutting price always increases revenue because you sell more.",
+      "right": "Only if demand is elastic. If demand is inelastic, cutting price lowers TR."
+    },
+    {
+      "wrong": "Writing the price part of the midpoint formula as difference ÷ sum.",
+      "right": "Quantity part: difference ÷ sum. Price part: sum ÷ difference."
+    },
+    {
+      "wrong": "A straight demand curve has the same elasticity everywhere.",
+      "right": "Elastic at the top, unit elastic in the middle, inelastic at the bottom."
+    },
+    {
+      "wrong": "Using “inferior” to describe a CED result.",
+      "right": "Inferior/normal comes from IED. CED gives substitutes/complements."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Elasticity",
+      "definition": "A measure of how sensitive one variable is to a change in another."
+    },
+    {
+      "term": "Price elasticity of demand (PED, Ep)",
+      "definition": "The % change in quantity demanded of a good divided by the % change in its own price, all else constant."
+    },
+    {
+      "term": "Midpoint (arc) formula",
+      "definition": "Calculates elasticity using the average of the start and end values, so the answer is the same whichever direction the change goes."
+    },
+    {
+      "term": "Price elastic demand",
+      "definition": "|PED| > 1: quantity demanded changes by a larger % than price. Buyers respond strongly."
+    },
+    {
+      "term": "Price inelastic demand",
+      "definition": "|PED| < 1: quantity demanded changes by a smaller % than price. Buyers do not respond strongly."
+    },
+    {
+      "term": "Unit elastic demand",
+      "definition": "|PED| = 1: quantity demanded changes by the same % as price."
+    },
+    {
+      "term": "Perfectly inelastic demand",
+      "definition": "PED = 0: quantity demanded doesn’t change at all when price changes. Vertical demand curve."
+    },
+    {
+      "term": "Perfectly elastic demand",
+      "definition": "PED = ∞: buyers will only buy at one price. Horizontal demand curve."
+    },
+    {
+      "term": "Total revenue (TR)",
+      "definition": "Price × quantity sold (TR = P × Q)."
+    },
+    {
+      "term": "Average revenue (AR)",
+      "definition": "Revenue per unit: AR = TR ÷ Q, which equals the price."
+    },
+    {
+      "term": "Marginal revenue (MR)",
+      "definition": "The change in total revenue from selling one more unit: MR = ΔTR ÷ ΔQ."
+    },
+    {
+      "term": "Total revenue test",
+      "definition": "If P and TR move in opposite directions demand is elastic; if they move in the same direction demand is inelastic."
+    },
+    {
+      "term": "Income elasticity of demand (IED, Ey)",
+      "definition": "% change in quantity demanded ÷ % change in income. Positive = normal good; negative = inferior good."
+    },
+    {
+      "term": "Cross elasticity of demand (CED, Exy)",
+      "definition": "% change in quantity demanded of one good ÷ % change in the price of another. Positive = substitutes; negative = complements."
+    },
+    {
+      "term": "Price elasticity of supply (PES, Es)",
+      "definition": "% change in quantity supplied ÷ % change in price. Shows how easily producers can respond to price changes."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Midpoint PED formula",
+      "back": "\\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(P2 + P1) ÷ (P2 − P1)\\]"
+    },
+    {
+      "front": "Total revenue test: P↓ and TR↑",
+      "back": "Opposite directions → demand is ELASTIC (|PED| > 1)."
+    },
+    {
+      "front": "Total revenue test: P↑ and TR↑",
+      "back": "Same direction → demand is INELASTIC (|PED| < 1)."
+    },
+    {
+      "front": "Four determinants of PED",
+      "back": "1) Necessity vs luxury 2) Closeness of substitutes 3) Proportion of income 4) Time period."
+    },
+    {
+      "front": "IED negative means…",
+      "back": "Inferior good (buy less as income rises)."
+    },
+    {
+      "front": "CED positive means…",
+      "back": "Substitutes (other good dearer → buy more of this one)."
+    },
+    {
+      "front": "Perfectly inelastic demand looks like…",
+      "back": "A vertical line. PED = 0 (e.g. life-saving medicine)."
+    },
+    {
+      "front": "Perfectly elastic demand looks like…",
+      "back": "A horizontal line. PED = ∞ (a single firm in perfect competition)."
+    },
+    {
+      "front": "Where is TR maximised on a straight demand curve?",
+      "back": "At the midpoint, where |PED| = 1 (unit elastic)."
+    },
+    {
+      "front": "Supply is elastic when…",
+      "back": "Producers have spare capacity, high inventories, and can increase inputs (long run)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "PED (simple)",
+      "formula": "PED = %ΔQd ÷ %ΔP",
+      "use": "When % changes are given.",
+      "example": "Bananas: 15% ÷ 10% = 1.5 (elastic)."
+    },
+    {
+      "name": "PED (midpoint)",
+      "formula": "PED = \\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(P2 + P1) ÷ (P2 − P1)\\]",
+      "use": "When prices and quantities are given.",
+      "example": "$10→$9, 2→3: 0.2 × (−19) = −3.8."
+    },
+    {
+      "name": "IED (midpoint)",
+      "formula": "IED = \\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(Y2 + Y1) ÷ (Y2 − Y1)\\]",
+      "use": "Income changes; sign tells normal (+) vs inferior (−).",
+      "example": "Wine: (−2/12) × 7 = −1.17 (inferior)."
+    },
+    {
+      "name": "CED (midpoint)",
+      "formula": "CED = \\[(Qx2 − Qx1) ÷ (Qx2 + Qx1)\\] × \\[(Py2 + Py1) ÷ (Py2 − Py1)\\]",
+      "use": "Price of ANOTHER good changes; + substitutes, − complements.",
+      "example": "Mutton → beef: 0.2 × 11 = +2.2."
+    },
+    {
+      "name": "PES",
+      "formula": "PES = %ΔQs ÷ %ΔP",
+      "use": "How responsive supply is.",
+      "example": "12% ÷ 9% = 1.33 (elastic)."
+    },
+    {
+      "name": "Total revenue",
+      "formula": "TR = P × Q",
+      "use": "Total revenue test.",
+      "example": "Bus: $0.50 × 1000 = $500."
+    },
+    {
+      "name": "Average revenue",
+      "formula": "AR = TR ÷ Q = P",
+      "use": "Revenue per unit.",
+      "example": "TR $600 ÷ 600 = $1."
+    },
+    {
+      "name": "Marginal revenue",
+      "formula": "MR = ΔTR ÷ ΔQ",
+      "use": "Extra revenue from one more unit (used again in Topic 5).",
+      "example": "TR 400 → 700 over 50 units: MR = 300 ÷ 50 = $6."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "eco100.elastic-inelastic",
+      "title": "Elastic vs Inelastic demand",
+      "a": "Elastic (|PED| > 1)",
+      "b": "Inelastic (|PED| < 1)",
+      "rows": [
+        [
+          "Meaning",
+          "Buyers are very responsive to price",
+          "Buyers are not very responsive"
+        ],
+        [
+          "%ΔQd vs %ΔP",
+          "%ΔQd is BIGGER than %ΔP",
+          "%ΔQd is SMALLER than %ΔP"
+        ],
+        [
+          "Curve shape",
+          "Relatively flat",
+          "Relatively steep"
+        ],
+        [
+          "Raise the price → TR",
+          "Falls",
+          "Rises"
+        ],
+        [
+          "Typical goods",
+          "Luxuries, many substitutes, big share of income",
+          "Necessities, few substitutes, small share of income"
+        ]
+      ],
+      "tip": "Elastic: price and revenue move in OPPOSITE directions. Inelastic: they move in the SAME direction."
+    },
+    {
+      "key": "eco100.four-elasticities",
+      "title": "The four elasticities",
+      "a": "Formula",
+      "b": "How to read the result",
+      "rows": [
+        [
+          "PED (price elasticity of demand)",
+          "%ΔQd ÷ %ΔP",
+          "Use the absolute value: > 1 elastic, < 1 inelastic, = 1 unit elastic"
+        ],
+        [
+          "IED (income elasticity)",
+          "%ΔQd ÷ %ΔIncome",
+          "+ normal (> 1 luxury), − inferior"
+        ],
+        [
+          "CED (cross elasticity)",
+          "%ΔQx ÷ %ΔPy",
+          "+ substitutes, − complements"
+        ],
+        [
+          "PES (price elasticity of supply)",
+          "%ΔQs ÷ %ΔP",
+          "> 1 elastic supply, < 1 inelastic supply"
+        ]
+      ],
+      "tip": "For PED, the sign is always negative (law of demand), so it is the SIZE that matters. For IED and CED, the SIGN is the answer."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 3 lecture, slides 1–5",
+      "covers": "What elasticity is; price elasticity of demand",
+      "lessonKey": "eco100.w3.ped"
+    },
+    {
+      "material": "Week 3 lecture, slides 6–7",
+      "covers": "Arc (midpoint) elasticity calculation",
+      "lessonKey": "eco100.w3.midpoint"
+    },
+    {
+      "material": "Week 3 lecture, slides 8–12",
+      "covers": "Elastic vs inelastic, the five cases, examples",
+      "lessonKey": "eco100.w3.classify"
+    },
+    {
+      "material": "Week 3 lecture, slide 10",
+      "covers": "Determinants of PED",
+      "lessonKey": "eco100.w3.determinants"
+    },
+    {
+      "material": "Week 3 lecture, slides 13–18",
+      "covers": "Elasticity and total revenue; bus fare exercise",
+      "lessonKey": "eco100.w3.tr"
+    },
+    {
+      "material": "Week 3 lecture, slide 13",
+      "covers": "Elasticity along a linear demand curve",
+      "lessonKey": "eco100.w3.along-curve"
+    },
+    {
+      "material": "Week 3 lecture, slides 19–23, 33–35",
+      "covers": "Income elasticity; normal and inferior goods; wine example",
+      "lessonKey": "eco100.w3.ied"
+    },
+    {
+      "material": "Week 3 lecture, slides 24–29, 36–40",
+      "covers": "Cross elasticity; substitutes and complements; mutton example",
+      "lessonKey": "eco100.w3.ced"
+    },
+    {
+      "material": "Week 3 lecture, slides 30–32",
+      "covers": "Price elasticity of supply",
+      "lessonKey": "eco100.w3.pes"
+    },
+    {
+      "material": "Week 3 lecture, slides 41–43",
+      "covers": "Summary of PED, IED and CED",
+      "lessonKey": "eco100.w3.summary"
+    },
+    {
+      "material": "Week 3 workshop, Q1–Q6",
+      "covers": "PED calculations, Sydney Trains, dentist vs teabags",
+      "lessonKey": "eco100.w3.midpoint"
+    },
+    {
+      "material": "Week 3 workshop, Q7",
+      "covers": "PES calculation",
+      "lessonKey": "eco100.w3.pes"
+    },
+    {
+      "material": "Week 3 workshop, Q8–Q11",
+      "covers": "CED and IED interpretation; scallops and prawns",
+      "lessonKey": "eco100.w3.ced"
+    }
+  ]
+}

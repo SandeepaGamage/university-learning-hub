@@ -1,0 +1,32 @@
+{
+  "id": "eco100",
+  "code": "ECO100",
+  "slug": "eco100",
+  "name": "Economics for Business",
+  "provider": "Polytechnic Institute Australia",
+  "description": "How people, firms and markets make choices under scarcity: supply and demand, elasticity, costs and market structures.",
+  "accent": "indigo",
+  "periodLabel": "Topic",
+  "displayOrder": 1,
+  "quizzes": [
+    {
+      "id": "eco100.q1",
+      "title": "Quiz 1",
+      "description": "Topic 1 (Economics & the PPF) and Topic 2 (Supply & Demand).",
+      "weekNumbers": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "eco100.q2",
+      "title": "Quiz 2",
+      "description": "Topic 3 (Elasticity), Topic 4 (Production & Costs) and Topic 5 (Market Structures).",
+      "weekNumbers": [
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

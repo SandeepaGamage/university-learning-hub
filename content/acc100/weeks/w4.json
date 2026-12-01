@@ -1,0 +1,1491 @@
+{
+  "unitId": "acc100",
+  "number": 4,
+  "title": "Completing the Accounting Cycle",
+  "shortTitle": "Worksheet & closing",
+  "description": "The accounting worksheet, closing entries and the Income summary account, temporary vs permanent accounts, the post-closing trial balance, reversing entries, the classified balance sheet, and the current and debt ratios.",
+  "sources": "Week 4 lecture (28 slides) · Reading: Miller-Noble et al., Ch. 4 · Week 4 workshop (Frank Investment Advisers) · Week 4 tutorial (Ch. 5 MCQs, Exercises 5.5 and 5.8)",
+  "topicTitle": "Completing the Accounting Cycle",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "By the end of Week 3 you could adjust the accounts and prepare the financial statements. But the year is not finished yet. Revenue, expense and drawings accounts still hold this year’s totals. If we left them alone, next year’s revenue would be added on top of this year’s, and we could never measure one year’s profit on its own."
+    },
+    {
+      "type": "paragraph",
+      "text": "Think of a **scoreboard** at a sports match. At the end of each match the score is written into the season record, then the scoreboard is reset to 0–0 for the next match. **Closing entries** do exactly that: they record the year’s profit into the owner’s capital (the season record) and reset revenue, expenses and drawings to zero."
+    },
+    {
+      "type": "paragraph",
+      "text": "This week also covers the **worksheet** (a one-page summary tool), the **post-closing trial balance**, the **classified balance sheet** (current vs non-current), and two ratios lenders use: the **current ratio** and the **debt ratio**."
+    }
+  ],
+  "objectives": [
+    "Prepare an accounting worksheet",
+    "Use the worksheet to prepare financial statements",
+    "Close the revenue, expense and drawings accounts",
+    "Prepare the post-closing trial balance",
+    "Present the balance sheet in accordance with the requirements of accounting standards (classified balance sheet)",
+    "Use the current ratio and debt ratio in decision making"
+  ],
+  "lessons": [
+    {
+      "key": "acc100.w4.cycle",
+      "legacySectionId": "cycle",
+      "title": "The complete accounting cycle",
+      "summary": "Opening balances → analyse, journalise, post → trial balance → adjust → statements → close → (post-closing trial balance) → next period.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 6",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The accounting cycle starts with the beginning asset, liability and owner’s equity balances from the preceding period. Transactions during the period are analysed, journalised and posted. A trial balance is drawn up and adjusting entries are made. Then the financial statements are prepared and the accounts are closed, ready for the next period."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "1. Analyse transactions",
+              "Week 1"
+            ],
+            [
+              "2. Journalise · 3. Post to ledger · 4. Trial balance",
+              "Week 2"
+            ],
+            [
+              "5. Adjust · 6. Adjusted trial balance · 7. Financial statements",
+              "Week 3 (worksheet this week)"
+            ],
+            [
+              "8. Close: closing entries → post-closing trial balance → reversing/subsequent entries",
+              "This week"
+            ]
+          ],
+          "header": [
+            "Step",
+            "Covered in"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQ 2: put the steps in order",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "III Record transactions in the journal → IV Post to the ledger → I Prepare adjusting entries → II Prepare financial statements → V Journalise closing entries."
+            },
+            {
+              "type": "paragraph",
+              "text": "Heads-up: on the tutorial sheet none of the four options lists exactly this order (option (d) puts closing entries before the financial statements). If you meet this in a quiz, choose the option that matches the order above. For MCQ 1 the correct sequence is: adjusting entries → adjusted trial balance → financial statements → closing entries → reversing entries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w4.worksheet",
+      "legacySectionId": "worksheet",
+      "title": "The accounting worksheet",
+      "summary": "A 10-column internal summary: Trial balance, Adjustments, Adjusted TB, Income statement, Balance sheet. Five steps to complete it; profit is the balancing figure.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 7–8",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Accountants often use a worksheet to summarise data for the financial statements. It is a summary device that helps identify the accounts needing adjustment. The worksheet is an **internal document**; it is not presented to external users."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The five steps (slides 9–11):"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Enter the account titles and **unadjusted balances** in the Trial balance columns (1–2) and total them.",
+            "Enter the **adjusting entries** in the Adjustments columns (3–4) and total them.",
+            "Calculate each account’s **adjusted balance** and enter it in the Adjusted trial balance columns (5–6).",
+            "Draw an imaginary line above the first revenue account. Copy every account **above** the line (assets, liabilities, equity) to the **Balance sheet** columns (9–10), and every account **below** it (revenues, expenses) to the **Income statement** columns (7–8).",
+            "Profit (loss) = total revenues − total expenses. Enter it as the **balancing amount** in the Income statement columns and in the Balance sheet columns, then total columns 7–10."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.WorksheetStepper",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "concept",
+          "title": "Reading the profit off the worksheet",
+          "source": "Week 4, slide 11 · tutorial MCQ 18",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Before profit is entered, the Income statement credit column holds revenues and the debit column holds expenses. The difference is profit (if credits are bigger) or a loss (if debits are bigger)."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Revenues have credit balances and expenses have debit balances. So: credits > debits means revenue > expenses = profit."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Profit: entered in the Income statement DEBIT column and the Balance sheet CREDIT column. A loss goes the other way round."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Before calculating profit, the income statement columns of a worksheet total: debits $70,000 and credits $60,000. Profit or loss? (Week 4 tutorial MCQ 18)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Debits (expenses) exceed credits (revenue) by $10,000, so a **$10,000 loss**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 12: after the worksheet",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Using the worksheet data: journalise all adjusting entries and post them to the ledger, then prepare the income statement, statement of changes in equity and balance sheet. An advantage of the worksheet is that a small business can see the complete results of a period on one page, and may only journalise and post adjusting entries at the end of the year (the worksheet is often used for **interim** statements, tutorial MCQ 21)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "What is NOT recorded on a worksheet? (tutorial MCQ 20)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Closing entries.** The worksheet contains the trial balance, adjustments, profit and drawings, but closing happens afterwards in the journal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w4.temp-perm",
+      "legacySectionId": "temp-perm",
+      "title": "Temporary vs permanent accounts",
+      "summary": "Temporary (nominal) accounts (revenues, expenses, drawings) are closed to zero each period. Permanent (real) accounts (assets, liabilities, capital) carry forward.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 13–14",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Closed at the end of the period",
+                  "Not closed at the end of the period"
+                ],
+                [
+                  "Revenues, Expenses, Drawings",
+                  "Assets, Liabilities, Capital"
+                ],
+                [
+                  "Start next period with a zero balance",
+                  "Ending balance carries forward to next period as the opening balance"
+                ]
+              ],
+              "header": [
+                "Temporary accounts",
+                "Permanent accounts"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why is it this way? Temporary accounts measure **one period’s activity**: “how much did we earn *this year*?” Permanent accounts measure **what exists right now**: the cash in the bank on 30 June is still there on 1 July. You cannot “reset” your bank balance, but you *can* start counting a new year’s sales from zero."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Quick test",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ask: “Does this account appear on the **balance sheet**?” If yes (and it isn’t drawings) → permanent. If it is on the **income statement**, or is drawings → temporary. Prepaid rent, interest payable and accumulated depreciation are all balance sheet accounts, so they are **permanent**, even though they came from adjusting entries."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQs 3, 5 and 12",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Not temporary: **Cash at bank**. Permanent: **Prepaid rent**. Prince Ltd’s accounts (Cash, Sales revenue, Accounts receivable, Owner’s capital, Interest expense, Interest payable, Prepayments): the temporary ones are **Sales revenue and Interest expense only** (option a)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w4.closing",
+      "legacySectionId": "closing",
+      "title": "Closing entries",
+      "summary": "Four steps: (1) close revenues to Income summary, (2) close expenses to Income summary, (3) close Income summary (profit) to Capital, (4) close Drawings to Capital.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 13",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Closing occurs at the end of the period (usually the end of the financial year), **even if financial statements are prepared each month**. Closing consists of journalising and posting the closing entries to get the accounts ready for the next period. It **zeroes out all revenues and expenses** so that each period’s profit is measured separately, and **updates the Capital account** balance."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "The four steps (slide 15)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "number",
+              "items": [
+                "Make the **revenue** accounts equal zero via the Income summary account (credit side of Income summary).",
+                "Make the **expense** accounts equal zero via the Income summary account (debit side).",
+                "Make the **Income summary** account equal zero via the Capital account (transfer profit or loss to Capital).",
+                "Make the **Drawings** account equal zero via the Capital account (debit side of Capital)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "How to work out each entry: “do the opposite”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "To make an account zero, you post its balance on the **opposite** side. Revenue has a credit balance → **debit** it. Expenses have debit balances → **credit** them. Drawings has a debit balance → **credit** it. The other side of each entry goes to Income summary (steps 1–2) or Capital (step 4)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.ClosingStepper",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Drawings never go through Income summary",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Income summary collects revenues and expenses, so its balance equals **profit**. Drawings are not an expense, so they must not affect profit. They are closed **directly to Capital** (step 4)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What if there is a loss?"
+        },
+        {
+          "type": "paragraph",
+          "text": "If expenses are bigger than revenues, Income summary ends with a **debit** balance (a loss). Step 3 then becomes: **Dr Capital, Cr Income summary**, which reduces capital."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Adjusted balances at 30 June 2021: Service revenue $102,100; Salaries expense $37,000; Rent $8,000; Depreciation $7,000; Interest $4,000; Insurance $3,000; Supplies $1,000; Frank, withdrawals $27,000; Frank, capital $31,000."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Step 1",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Service revenue",
+                          "dr": 102100
+                        },
+                        {
+                          "acc": "Income summary",
+                          "cr": 102100
+                        }
+                      ],
+                      "note": "To close revenue."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Step 2",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Income summary",
+                          "dr": 60000
+                        },
+                        {
+                          "acc": "Salaries expense",
+                          "cr": 37000
+                        },
+                        {
+                          "acc": "Rent expense",
+                          "cr": 8000
+                        },
+                        {
+                          "acc": "Depreciation expense—equipment",
+                          "cr": 7000
+                        },
+                        {
+                          "acc": "Interest expense",
+                          "cr": 4000
+                        },
+                        {
+                          "acc": "Insurance expense",
+                          "cr": 3000
+                        },
+                        {
+                          "acc": "Supplies expense",
+                          "cr": 1000
+                        }
+                      ],
+                      "note": "To close expenses."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Step 3: Income summary = 102,100 − 60,000 = 42,100 (profit)",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Income summary",
+                          "dr": 42100
+                        },
+                        {
+                          "acc": "Frank, capital",
+                          "cr": 42100
+                        }
+                      ],
+                      "note": "To close Income summary."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Step 4",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Frank, capital",
+                          "dr": 27000
+                        },
+                        {
+                          "acc": "Frank, withdrawals",
+                          "cr": 27000
+                        }
+                      ],
+                      "note": "To close withdrawals."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Closing entries for Frank Investment Advisers",
+          "source": "Week 3–4 workshop, Requirement 3",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Capital = 31,000 + 42,100 − 27,000 = **$46,100**, matching the statement of changes in equity."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQs 7–11, 13–15, 23, 25",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Entries that reduce temporary accounts to zero = **closing entries**. Closing an account means **reducing its balance to zero** (not removing it from the ledger).",
+                "The accounts closed: **all income and expense accounts** (plus drawings). The profit or loss summary account is itself a **temporary** account.",
+                "Closing entries are made **at the end of the accounting year** (your slide: even if statements are prepared monthly). Computers have *not* removed the need to close.",
+                "Depreciation expense is closed to profit or loss summary; accrued wages, GST receivable and drawings are not.",
+                "Telephone expense of $13,200 ($12,500 paid + $700 accrued) → the full **$13,200** is closed."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w4.post-closing",
+      "legacySectionId": "post-closing",
+      "title": "The post-closing trial balance",
+      "summary": "Optional final step: lists only permanent accounts after closing, to check debits = credits before the new period starts.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 17",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The accounting cycle can end with a **post-closing trial balance**. This optional step lists the accounts and their balances after closing. **Only assets, liabilities and capital** appear; no temporary accounts are included."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Cash",
+              "4,800",
+              ""
+            ],
+            [
+              "Accounts receivable",
+              "2,600",
+              ""
+            ],
+            [
+              "Supplies",
+              "600",
+              ""
+            ],
+            [
+              "Prepaid rent",
+              "2,000",
+              ""
+            ],
+            [
+              "Furniture",
+              "18,000",
+              ""
+            ],
+            [
+              "Accumulated depreciation—furniture",
+              "",
+              "300"
+            ],
+            [
+              "Building",
+              "48,000",
+              ""
+            ],
+            [
+              "Accumulated depreciation—building",
+              "",
+              "200"
+            ],
+            [
+              "Accounts payable",
+              "",
+              "18,200"
+            ],
+            [
+              "Salary payable",
+              "",
+              "900"
+            ],
+            [
+              "Interest payable",
+              "",
+              "100"
+            ],
+            [
+              "Unearned service revenue",
+              "",
+              "400"
+            ],
+            [
+              "Loans payable",
+              "",
+              "20,000"
+            ],
+            [
+              "Sheena Bright, capital",
+              "",
+              "35,900"
+            ]
+          ],
+          "header": [
+            "Account",
+            "Debit $",
+            "Credit $"
+          ],
+          "foot": [
+            "Total",
+            "76,000",
+            "76,000"
+          ],
+          "caption": "Smart Touch Learning, post-closing trial balance at 30 June 2021 (Exhibit 11)",
+          "numericColumns": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Totals worked out from the Week 3–4 figures. Notice capital is the updated $35,900, and there are no revenue, expense or drawings accounts."
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQ 24",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A post-closing trial balance is prepared so that **the equality of debits and credits in the ledger can be tested, to ensure the opening position is correct for the next period**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Debits: Cash at bank 20,400; Accounts receivable 25,200; GST receivable 2,160; Fishing supplies 6,000; Prepaid insurance 3,000; Boat 36,000; Fred Thomas, drawings 14,400; Salaries expense 14,040; Insurance expense 1,080; Interest expense 600; Depreciation expense 4,200; Fishing supplies expense 2,040; Rent expense 4,800. Credits: Accumulated depreciation – boat 18,000; Accounts payable 6,000; Salaries payable 2,040; Interest payable 3,120; Mortgage payable 7,800; Unearned revenue 6,720; GST payable 3,600; Fred Thomas, capital 18,000; Sales 68,640. (Totals $133,920.)"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "1. Close revenue",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Sales",
+                          "dr": 68640
+                        },
+                        {
+                          "acc": "Income summary",
+                          "cr": 68640
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "2. Close expenses (total 26,760)",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Income summary",
+                          "dr": 26760
+                        },
+                        {
+                          "acc": "Salaries expense",
+                          "cr": 14040
+                        },
+                        {
+                          "acc": "Insurance expense",
+                          "cr": 1080
+                        },
+                        {
+                          "acc": "Interest expense",
+                          "cr": 600
+                        },
+                        {
+                          "acc": "Depreciation expense",
+                          "cr": 4200
+                        },
+                        {
+                          "acc": "Fishing supplies expense",
+                          "cr": 2040
+                        },
+                        {
+                          "acc": "Rent expense",
+                          "cr": 4800
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "3. Profit = 68,640 − 26,760 = 41,880",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Income summary",
+                          "dr": 41880
+                        },
+                        {
+                          "acc": "Fred Thomas, capital",
+                          "cr": 41880
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "4. Close drawings",
+                  "entries": [
+                    {
+                      "date": "Jun 30",
+                      "lines": [
+                        {
+                          "acc": "Fred Thomas, capital",
+                          "dr": 14400
+                        },
+                        {
+                          "acc": "Fred Thomas, drawings",
+                          "cr": 14400
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "New capital = 18,000 + 41,880 − 14,400 = **$45,480**. Post-closing TB debits: 20,400 + 25,200 + 2,160 + 6,000 + 3,000 + 36,000 = **$92,760**. Credits: 18,000 + 6,000 + 2,040 + 3,120 + 7,800 + 6,720 + 3,600 + 45,480 = **$92,760**. ✔"
+              }
+            ]
+          ],
+          "title": "Fred’s Fishing Supplies: closing and post-closing trial balance",
+          "source": "Week 4 tutorial, Exercise 5.5 (adjusted trial balance at 30 June 2023)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Profit $41,880; closing capital $45,480; post-closing trial balance $92,760 = $92,760. (Worked out for this site; no answer key provided.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w4.reversing",
+      "legacySectionId": "reversing",
+      "title": "Reversing and subsequent entries",
+      "summary": "When the cash for an accrual is paid next period, you either split the payment (subsequent entry) or first reverse the accrual on day 1 (reversing entry) and then record the payment normally.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your accounting cycle slide lists **reversing/subsequent entries** as the last part of step 8. The lecture doesn’t go into detail, but the workshop (Laroche, Week 3) and the tutorial (Exercise 5.8) test it, so here is the idea."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Two ways to handle a payment that was accrued last year",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Option 1: subsequent entry (what the workshop uses).** When paying, split the payment: debit the liability for the accrued part and debit the expense for the new part."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Option 2: reversing entry.** On the first day of the new period, reverse the accrual adjustment (swap its debit and credit). Then record the whole payment as an expense, as normal. The expense account ends up with only the new period’s share, automatically."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "At 30 June 2022, one month’s interest of $420 has accrued on a bank loan. On 30 September 2022 an interest payment of $1,600 is made. Give the adjusting, closing, reversing and payment entries."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Adjusting entry",
+                  "entries": [
+                    {
+                      "date": "30 Jun 2022",
+                      "lines": [
+                        {
+                          "acc": "Interest expense",
+                          "dr": 420
+                        },
+                        {
+                          "acc": "Interest payable",
+                          "cr": 420
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Closing entry (with the other expenses)",
+                  "entries": [
+                    {
+                      "date": "30 Jun 2022",
+                      "lines": [
+                        {
+                          "acc": "Income summary",
+                          "dr": 420
+                        },
+                        {
+                          "acc": "Interest expense",
+                          "cr": 420
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Reversing entry",
+                  "entries": [
+                    {
+                      "date": "1 Jul 2022",
+                      "lines": [
+                        {
+                          "acc": "Interest payable",
+                          "dr": 420
+                        },
+                        {
+                          "acc": "Interest expense",
+                          "cr": 420
+                        }
+                      ],
+                      "note": "Interest expense now has a $420 CREDIT balance."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Payment",
+                  "entries": [
+                    {
+                      "date": "30 Sep 2022",
+                      "lines": [
+                        {
+                          "acc": "Interest expense",
+                          "dr": 1600
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 1600
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Interest expense for the new year = 1,600 − 420 = **$1,180** (July to September), which is exactly right."
+              }
+            ]
+          ],
+          "title": "Nigel the Maintenance Man: accrued interest",
+          "source": "Week 4 tutorial, Exercise 5.8",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Without the reversing entry you would instead record: Dr Interest payable 420, Dr Interest expense 1,180, Cr Cash 1,600. Same result."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQ 17",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Salaries expense on the worksheet starts at $15,000. A reversing entry for $1,800 of salaries *prepaid* last year adds $1,800 to the expense (the prepaid asset becomes expense), and $1,400 is accrued this year. Balance transferred = 15,000 + 1,800 + 1,400 = **$18,200**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w4.classified",
+      "legacySectionId": "classified",
+      "title": "The classified balance sheet",
+      "summary": "Assets and liabilities are split into current (within 12 months or the operating cycle) and non-current, and listed in order of decreasing liquidity.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 19",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Assets and liabilities are usually classified as **current or non-current**, and listed in order of **decreasing liquidity**. Liquidity is how quickly an item can be converted to cash, the most liquid asset. Accounts receivable are more liquid than supplies, and much more liquid than furniture and buildings. Accounts payable are usually more liquid than loans. AASB 101 / NZ IAS 1 also allows listing by liquidity without the current/non-current split."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Assets (slide 20)",
+              "Expected to be converted to cash, sold or consumed within the next 12 months (or the operating cycle if longer): cash, accounts receivable, inventory, prepaid expenses, loans receivable within the period",
+              "All other assets: land, buildings, plant and equipment, furniture and fixtures, some investments, intangibles"
+            ],
+            [
+              "Liabilities (slide 21)",
+              "Due within one year (or the operating cycle if longer): accounts payable, loans payable within the period, salaries payable, unearned revenue, interest payable",
+              "All others: long-term loans or instalments, mortgages, debentures"
+            ]
+          ],
+          "header": [
+            "",
+            "Current",
+            "Non-current"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **operating cycle** is the time it takes to (1) use cash to acquire goods and services, (2) sell them to customers, and (3) collect the cash."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "Smart Touch Learning",
+            "title": "Classified balance sheet (report format; Exhibits 12–13)",
+            "period": "As at 30 June 2021",
+            "lines": [
+              {
+                "label": "Current assets",
+                "head": true
+              },
+              {
+                "label": "Cash",
+                "sub": 4800,
+                "indent": 1
+              },
+              {
+                "label": "Accounts receivable",
+                "sub": 2600,
+                "indent": 1
+              },
+              {
+                "label": "Supplies",
+                "sub": 600,
+                "indent": 1
+              },
+              {
+                "label": "Prepaid rent",
+                "sub": 2000,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total current assets",
+                "amount": 10000,
+                "indent": 1
+              },
+              {
+                "label": "Non-current assets",
+                "head": true
+              },
+              {
+                "label": "Furniture 18,000 less acc. depn 300",
+                "sub": 17700,
+                "indent": 1
+              },
+              {
+                "label": "Building 48,000 less acc. depn 200",
+                "sub": 47800,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total non-current assets",
+                "amount": 65500,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total assets",
+                "amount": 75500,
+                "total": true,
+                "double": true
+              },
+              {
+                "label": "Current liabilities",
+                "head": true
+              },
+              {
+                "label": "Accounts payable",
+                "sub": 18200,
+                "indent": 1
+              },
+              {
+                "label": "Salary payable",
+                "sub": 900,
+                "indent": 1
+              },
+              {
+                "label": "Interest payable",
+                "sub": 100,
+                "indent": 1
+              },
+              {
+                "label": "Unearned service revenue",
+                "sub": 400,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total current liabilities",
+                "amount": 19600,
+                "indent": 1
+              },
+              {
+                "label": "Non-current liabilities",
+                "head": true
+              },
+              {
+                "label": "Loans payable",
+                "amount": 20000,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total liabilities",
+                "amount": 39600,
+                "total": true
+              },
+              {
+                "label": "Owners’ equity: Sheena Bright, capital",
+                "amount": 35900,
+                "line": true
+              },
+              {
+                "label": "Total liabilities and owners’ equity",
+                "amount": 75500,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "**Account format** (Exhibit 12) puts assets on the left and liabilities and equity on the right, like the accounting equation. **Report format** (Exhibit 13) lists assets first, then liabilities and equity underneath. Same numbers, different layout."
+        }
+      ]
+    },
+    {
+      "key": "acc100.w4.ratios",
+      "legacySectionId": "ratios",
+      "title": "Using accounting information: current ratio and debt ratio",
+      "summary": "Current ratio = current assets ÷ current liabilities (1.5 strong, 1.0 risky). Debt ratio = total liabilities ÷ total assets (below 60% safe, above 80% high risk).",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 24",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The **current ratio** measures a firm’s ability to pay its current liabilities with its current assets. Rule of thumb: **1.5 is strong** ($1.50 of current assets for every $1.00 of current liabilities); **1.0 is low and somewhat risky**."
+            },
+            {
+              "type": "paragraph",
+              "text": "The **debt ratio** measures the overall ability to pay total liabilities. Rule of thumb: **below 60% (0.6) is considered safe**; **above 80% (0.8) borders on high risk**."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Current ratio = Total current assets ÷ Total current liabilities"
+        },
+        {
+          "type": "formula",
+          "expression": "Debt ratio = Total liabilities ÷ Total assets"
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Current assets $10,000; current liabilities $19,600; total liabilities $39,600; total assets $75,500."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Current ratio = 10,000 ÷ 19,600 = **0.51**. Well below 1.0: it has only 51 cents of current assets for every dollar due soon."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Debt ratio = 39,600 ÷ 75,500 = 0.524 = **52.4%**. Below 60%, so overall debt is at a safe level."
+              }
+            ]
+          ],
+          "title": "Smart Touch Learning’s ratios",
+          "source": "Extra example (using the Week 4 balance sheet)",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Overall debt is fine, but the business may struggle to pay its short-term bills (mostly the $18,200 accounts payable) on time."
+            }
+          ]
+        },
+        {
+          "type": "collapsible",
+          "title": "Frank Investment Advisers ratios (from the workshop balance sheet)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Current ratio = 86,000 ÷ 19,900 = **4.32** (very strong). Debt ratio = 42,900 ÷ 89,000 = **48.2%** (safe)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "The worksheet summarises TB → adjustments → adjusted TB → income statement → balance sheet on one page.",
+    "Temporary accounts (revenue, expenses, drawings) are closed; permanent accounts (A, L, capital) carry forward.",
+    "Closing: revenue → Income summary; expenses → Income summary; Income summary → Capital; Drawings → Capital.",
+    "After closing, capital equals the ending capital on the statement of changes in equity.",
+    "The post-closing trial balance lists only assets, liabilities and capital.",
+    "A classified balance sheet splits current and non-current, listed by decreasing liquidity.",
+    "Current ratio 1.5 = strong, 1.0 = risky. Debt ratio < 60% safe, > 80% high risk."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Closing Drawings to Income summary.",
+      "right": "Drawings are closed directly to Capital (debit Capital, credit Drawings)."
+    },
+    {
+      "wrong": "Closing assets and liabilities at year end.",
+      "right": "Only temporary accounts (revenue, expenses, drawings, Income summary) are closed."
+    },
+    {
+      "wrong": "Closing means deleting the account.",
+      "right": "Closing means reducing the balance to zero; the account stays in the ledger."
+    },
+    {
+      "wrong": "Including revenue or expense accounts in the post-closing trial balance.",
+      "right": "Only permanent accounts appear after closing."
+    },
+    {
+      "wrong": "The worksheet is a financial statement for users.",
+      "right": "It is an internal working document."
+    },
+    {
+      "wrong": "Unearned revenue is a non-current liability.",
+      "right": "It is usually a current liability: the work is normally done within the year."
+    },
+    {
+      "wrong": "Putting profit in the balance sheet DEBIT column of the worksheet.",
+      "right": "Profit goes in the income statement debit column and the balance sheet CREDIT column (it increases capital)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Accounting worksheet",
+      "definition": "An internal, multi-column summary device (TB, adjustments, adjusted TB, income statement, balance sheet) that helps identify adjustments and prepare the statements. Not given to external users."
+    },
+    {
+      "term": "Closing entries",
+      "definition": "Entries at the end of the period that reduce the temporary accounts to zero and transfer profit (or loss) and drawings to the Capital account."
+    },
+    {
+      "term": "Temporary (nominal) accounts",
+      "definition": "Revenues, expenses and drawings: closed (zeroed) at the end of each period and start the next period at zero."
+    },
+    {
+      "term": "Permanent (real) accounts",
+      "definition": "Assets, liabilities and capital: not closed; their ending balance carries forward as next period’s opening balance."
+    },
+    {
+      "term": "Income summary",
+      "definition": "A temporary account used only during closing to collect revenues (credit) and expenses (debit). Its balance equals profit or loss, which is then moved to Capital. Also called the profit or loss summary."
+    },
+    {
+      "term": "Post-closing trial balance",
+      "definition": "An optional trial balance after closing. Contains only permanent accounts (assets, liabilities, capital)."
+    },
+    {
+      "term": "Reversing entry",
+      "definition": "An optional entry on the first day of the new period that reverses an accrual adjustment, so the later payment can be recorded normally."
+    },
+    {
+      "term": "Liquidity",
+      "definition": "How quickly an item can be converted to cash. Cash is the most liquid asset."
+    },
+    {
+      "term": "Current asset",
+      "definition": "An asset expected to be converted to cash, sold or consumed within 12 months (or the operating cycle if longer): cash, receivables, inventory, prepaid expenses."
+    },
+    {
+      "term": "Non-current asset",
+      "definition": "Any asset that is not current: land, buildings, plant and equipment, furniture, some investments, intangibles."
+    },
+    {
+      "term": "Current liability",
+      "definition": "A debt due within one year (or the operating cycle if longer): accounts payable, salaries payable, unearned revenue, interest payable, the current part of loans."
+    },
+    {
+      "term": "Non-current liability",
+      "definition": "A liability that is not current: long-term loans, mortgages, debentures."
+    },
+    {
+      "term": "Operating cycle",
+      "definition": "The time to (1) use cash to acquire goods and services, (2) sell them to customers and (3) collect the cash."
+    },
+    {
+      "term": "Classified balance sheet",
+      "definition": "A balance sheet that groups assets and liabilities into current and non-current. Account format (side by side) or report format (top to bottom)."
+    },
+    {
+      "term": "Current ratio",
+      "definition": "Total current assets ÷ total current liabilities. Ability to pay current liabilities. 1.5 is strong; 1.0 is low and somewhat risky."
+    },
+    {
+      "term": "Debt ratio",
+      "definition": "Total liabilities ÷ total assets. Ability to pay total debts. Below 60% is considered safe; above 80% borders on high risk."
+    },
+    {
+      "term": "Interim statements",
+      "definition": "Financial statements prepared for periods shorter than a year (monthly, quarterly, half-yearly)."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "The four closing steps",
+      "back": "1 Revenue → Income summary. 2 Expenses → Income summary. 3 Income summary (profit) → Capital. 4 Drawings → Capital."
+    },
+    {
+      "front": "Temporary vs permanent accounts",
+      "back": "Temporary (closed): revenues, expenses, drawings. Permanent (carried forward): assets, liabilities, capital."
+    },
+    {
+      "front": "What appears on a post-closing trial balance?",
+      "back": "Only permanent accounts: assets, liabilities and capital."
+    },
+    {
+      "front": "Worksheet columns",
+      "back": "Trial balance, Adjustments, Adjusted trial balance, Income statement, Balance sheet (each with Dr and Cr)."
+    },
+    {
+      "front": "Current asset definition",
+      "back": "Expected to be converted to cash, sold or consumed within 12 months (or the operating cycle if longer)."
+    },
+    {
+      "front": "Current ratio rule of thumb",
+      "back": "1.5 is strong; 1.0 is low and somewhat risky."
+    },
+    {
+      "front": "Debt ratio rule of thumb",
+      "back": "Below 60% safe; above 80% borders on high risk."
+    },
+    {
+      "front": "Purpose of a reversing entry",
+      "back": "Reverses an accrual on day 1 of the new period so the later payment can be recorded as a normal expense."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Profit on the worksheet",
+      "formula": "Profit = Income statement credits − Income statement debits",
+      "use": "Step 5 of the worksheet; a negative answer is a loss.",
+      "example": "$7,600 − $3,900 = $3,700."
+    },
+    {
+      "name": "Closing capital",
+      "formula": "Closing capital = Opening capital + Profit − Drawings",
+      "use": "After closing entries; post-closing trial balance.",
+      "example": "33,200 + 3,700 − 1,000 = $35,900."
+    },
+    {
+      "name": "Current ratio",
+      "formula": "Current ratio = Total current assets ÷ Total current liabilities",
+      "use": "Short-term ability to pay. 1.5 strong; 1.0 low and risky.",
+      "example": "10,000 ÷ 19,600 = 0.51."
+    },
+    {
+      "name": "Debt ratio",
+      "formula": "Debt ratio = Total liabilities ÷ Total assets",
+      "use": "Overall debt level. < 60% safe; > 80% high risk.",
+      "example": "39,600 ÷ 75,500 = 52.4%."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "acc100.temp-perm",
+      "title": "Temporary vs Permanent accounts",
+      "a": "Temporary (nominal)",
+      "b": "Permanent (real)",
+      "rows": [
+        [
+          "Which accounts",
+          "Revenue, expenses, drawings, income summary",
+          "Assets, liabilities, owner’s capital"
+        ],
+        [
+          "At year end",
+          "Closed to zero",
+          "Balance carried forward"
+        ],
+        [
+          "In post-closing TB?",
+          "No",
+          "Yes"
+        ],
+        [
+          "Statement",
+          "Income statement (and drawings)",
+          "Balance sheet"
+        ]
+      ],
+      "tip": "If it measures “this year only”, it is temporary."
+    },
+    {
+      "key": "acc100.adj-close-rev",
+      "title": "Adjusting vs Closing vs Reversing entries",
+      "a": "Adjusting / Closing",
+      "b": "Reversing",
+      "rows": [
+        [
+          "When",
+          "Adjusting: end of period, before statements. Closing: after statements.",
+          "First day of the next period"
+        ],
+        [
+          "Purpose",
+          "Adjusting: correct timing of revenue/expenses. Closing: zero temporary accounts.",
+          "Undo certain accruals so later entries are simple"
+        ],
+        [
+          "Required?",
+          "Both required",
+          "Optional"
+        ]
+      ],
+      "tip": "Adjust → prepare statements → close → (optionally) reverse."
+    },
+    {
+      "key": "acc100.current-noncurrent",
+      "title": "Current vs Non-current",
+      "a": "Current",
+      "b": "Non-current",
+      "rows": [
+        [
+          "Assets",
+          "Used, sold or turned into cash within 12 months (cash, AR, inventory, prepaids)",
+          "Used for more than 12 months (equipment, buildings, land)"
+        ],
+        [
+          "Liabilities",
+          "Due within 12 months (AP, salaries payable, unearned revenue)",
+          "Due after 12 months (long-term loans, mortgage)"
+        ],
+        [
+          "Ratio",
+          "Current ratio = current assets ÷ current liabilities",
+          "Debt ratio = total liabilities ÷ total assets"
+        ]
+      ],
+      "tip": "A loan can be split: the part due in the next 12 months is current."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 4 lecture, slides 1–5",
+      "covers": "Introduction, ALORE rules, objectives",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 4 lecture, slide 6",
+      "covers": "The accounting cycle",
+      "lessonKey": "acc100.w4.cycle"
+    },
+    {
+      "material": "Week 4 lecture, slides 7–11",
+      "covers": "The accounting worksheet",
+      "lessonKey": "acc100.w4.worksheet"
+    },
+    {
+      "material": "Week 4 lecture, slide 12",
+      "covers": "Completing the accounting cycle",
+      "lessonKey": "acc100.w4.temp-perm"
+    },
+    {
+      "material": "Week 4 lecture, slides 13–16",
+      "covers": "Closing the accounts",
+      "lessonKey": "acc100.w4.closing"
+    },
+    {
+      "material": "Week 4 lecture, slides 17–18",
+      "covers": "Post-closing trial balance",
+      "lessonKey": "acc100.w4.post-closing"
+    },
+    {
+      "material": "Week 4 lecture, slides 19–23",
+      "covers": "Classified balance sheet: current and non-current",
+      "lessonKey": "acc100.w4.classified"
+    },
+    {
+      "material": "Week 4 lecture, slide 24",
+      "covers": "Accounting ratios for decision making",
+      "lessonKey": "acc100.w4.ratios"
+    },
+    {
+      "material": "Week 4 lecture, slides 25–28",
+      "covers": "Summary and next week",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 4 workshop (Frank Investment Advisers)",
+      "covers": "Worksheet, statements, closing entries",
+      "lessonKey": "acc100.w4.closing"
+    },
+    {
+      "material": "Tutorial 4, MCQ 1–25",
+      "covers": "Cycle order, temporary accounts, closing, worksheet (Quiz practice)",
+      "lessonKey": "acc100.w4.temp-perm"
+    },
+    {
+      "material": "Tutorial 4, Ex 5.5 (Fred’s Fishing Supplies)",
+      "covers": "Closing entries and post-closing trial balance",
+      "lessonKey": "acc100.w4.post-closing"
+    },
+    {
+      "material": "Tutorial 4, Ex 5.8 (Nigel the Maintenance Man)",
+      "covers": "Reversing entries for accrued interest",
+      "lessonKey": "acc100.w4.reversing"
+    },
+    {
+      "material": "Tutorial 4, discussion questions",
+      "covers": "Purpose of each step; adjusting vs closing vs reversing",
+      "lessonKey": "acc100.w4.reversing"
+    }
+  ]
+}

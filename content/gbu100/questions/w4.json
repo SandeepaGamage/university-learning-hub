@@ -1,0 +1,472 @@
+{
+  "unitId": "gbu100",
+  "week": 4,
+  "questions": [
+    {
+      "key": "gbu100.t4-1",
+      "legacyId": "t4-1",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is NOT a feature of professional and academic writing listed in the lecture?",
+      "explanation": "Professional/academic writing is more formal, objective (impersonal), technical in some cases, and explicit. It is different from texting a friend.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "More formal",
+        "Objective (impersonal)",
+        "Explicit",
+        "Casual and full of slang"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "This is a listed feature.",
+        "This is a listed feature.",
+        "This is a listed feature.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t4-2",
+      "legacyId": "t4-2",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "According to the lecture, good writing is:",
+      "explanation": "Good writing is clear, accurate, concise and coherent. Bad writing has ambiguity, vagueness, confusion and wordiness.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Long, detailed and complex",
+        "Clear, accurate, concise and coherent",
+        "Personal, emotional and creative",
+        "Ambiguous, so readers can interpret it"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Length and complexity are not the goal; conciseness and clarity are.",
+        null,
+        "Professional writing is objective.",
+        "Ambiguity is a feature of BAD writing."
+      ]
+    },
+    {
+      "key": "gbu100.t4-3",
+      "legacyId": "t4-3",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "“In my personal opinion, I personally believe the final outcome was a free gift.” This sentence mainly needs to improve its:",
+      "explanation": "Tautology is needless repetition (“personal opinion… personally”, “final outcome”, “free gift”). Conciseness means getting to the point without tautology or verbosity.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Accuracy",
+        "Conciseness (it has tautology)",
+        "Coherence",
+        "Visibility"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Nothing here is imprecise; it is repetitive.",
+        null,
+        "Coherence is about linking ideas; this is one sentence with repetition.",
+        "Visibility (mental pictures) is part of clarity, not the main problem."
+      ]
+    },
+    {
+      "key": "gbu100.t4-4",
+      "legacyId": "t4-4",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "In the lecture, “clarity” is made up of:",
+      "explanation": "Clarity = simplicity (getting to the point), familiarity (easily recognised ideas), visibility (creating mental pictures with words).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Simplicity, familiarity and visibility",
+        "Precision, exactness and attention to detail",
+        "Brevity and succinctness",
+        "Unity and emphasis"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These describe accuracy.",
+        "These describe conciseness.",
+        "These describe coherence."
+      ]
+    },
+    {
+      "key": "gbu100.t4-5",
+      "legacyId": "t4-5",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Coherence includes the idea that the placement of ideas can alter their impact.",
+      "explanation": "True. Coherence (unity and emphasis): shaping sentences to emphasise ideas, linking thoughts, smooth linking of ideas, and placement of ideas altering their impact.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t4-6",
+      "legacyId": "t4-6",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "What is the correct order of the writing process?",
+      "explanation": "Step 1 prewriting, Step 2 drafting, Step 3 revising, Step 4 edit and proofread.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Drafting → Prewriting → Editing → Revising",
+        "Prewriting → Drafting → Revising → Editing & proofreading",
+        "Prewriting → Editing → Drafting → Revising",
+        "Revising → Drafting → Prewriting → Editing"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Prewriting comes first.",
+        null,
+        "Editing comes last.",
+        "Prewriting comes first."
+      ]
+    },
+    {
+      "key": "gbu100.t4-7",
+      "legacyId": "t4-7",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "When creating an outline, what should you write at the beginning?",
+      "explanation": "Write your thesis statement at the beginning, then list the major points that support it, then supporting ideas for each point.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The reference list",
+        "Your thesis statement",
+        "The conclusion",
+        "The appendices"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "References come at the end.",
+        null,
+        "The conclusion comes last.",
+        "Appendices are part of a report, at the end."
+      ]
+    },
+    {
+      "key": "gbu100.t4-8",
+      "legacyId": "t4-8",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Kim reads her draft, moves two paragraphs into a more logical order, adds transitions and asks a friend for feedback. Which step is she doing?",
+      "explanation": "Revising: rearranging into a clear, logical order, adding/removing parts, more research if needed, changing unclear words, adding transitions and getting feedback.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Prewriting",
+        "Drafting",
+        "Revising",
+        "Proofreading"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Prewriting is topic, research, evaluating sources and outlining.",
+        "Drafting is writing the first version from the outline.",
+        null,
+        "Proofreading checks spelling, punctuation, grammar and formatting."
+      ]
+    },
+    {
+      "key": "gbu100.t4-9",
+      "legacyId": "t4-9",
+      "week": 4,
+      "type": "tf",
+      "prompt": "According to the lecture, your first draft should be perfect before you move on.",
+      "explanation": "False. When drafting, keep writing; it doesn’t have to be perfect. Improvements happen in revising and editing.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t4-10",
+      "legacyId": "t4-10",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which statement describes a REPORT rather than an essay?",
+      "explanation": "Reports are highly structured into headed sections; readers can dip in and out. Essays present an argument, are read from start to finish, and are for a generalised audience.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Presents a particular writer’s claim or argument",
+        "Read from beginning to end, paragraphs read in the context of the whole",
+        "Highly structured into sections with headings that can be read in isolation",
+        "Written for a generalised audience"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That is an essay.",
+        "That is an essay.",
+        null,
+        "Essays are for a generalised audience; reports are for a specific audience."
+      ]
+    },
+    {
+      "key": "gbu100.t4-11",
+      "legacyId": "t4-11",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "According to the lecture, which is usually TRUE of reports?",
+      "explanation": "Reports usually include a summary (executive summary) and recommendations; opinions are reserved for conclusions and recommendations; authorship is often collective.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Recommendations are not usually made",
+        "Opinions are expressed throughout",
+        "A summary is usually given, mentioning key conclusions and recommendations",
+        "They are usually written by one person"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That describes essays.",
+        "That describes essays.",
+        null,
+        "Reports often have collective authorship."
+      ]
+    },
+    {
+      "key": "gbu100.t4-12",
+      "legacyId": "t4-12",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Essays usually use more primary data than reports.",
+      "explanation": "False. In essays, secondary data tend to predominate and referencing may be extensive. Reports may use primary data as much as secondary data, and referencing is usually light.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t4-13",
+      "legacyId": "t4-13",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which three things belong in a report’s INTRODUCTION, according to the slides?",
+      "explanation": "Introduction = background (circumstances that led to the report), purpose, scope (issues discussed).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Background, purpose, scope",
+        "Aim, findings, recommendations",
+        "Method, results, discussion",
+        "Thesis, body, conclusion"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "This is closer to the executive summary.",
+        "These are the middle sections.",
+        "This is essay structure."
+      ]
+    },
+    {
+      "key": "gbu100.t4-14",
+      "legacyId": "t4-14",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which report section is described as the largest section, determining the quality of the report?",
+      "explanation": "The discussion is the largest section. It develops the argument clearly and logically, interprets the results, and links them to other research.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Executive summary",
+        "Introduction",
+        "Discussion",
+        "Recommendations"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The executive summary is a short version of the report.",
+        "The introduction sets up background, purpose and scope.",
+        null,
+        "Recommendations are the final, usually short, section."
+      ]
+    },
+    {
+      "key": "gbu100.t4-15",
+      "legacyId": "t4-15",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "“The company should introduce a customer loyalty app by March.” In which report section does this sentence belong?",
+      "explanation": "Recommendations suggest specific actions, based on the conclusions.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Method",
+        "Results",
+        "Recommendations",
+        "Introduction"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Method describes how data was collected.",
+        "Results present the findings.",
+        null,
+        "The introduction gives background, purpose and scope."
+      ]
+    },
+    {
+      "key": "gbu100.t4-16",
+      "legacyId": "t4-16",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "An executive summary (abstract) should contain:",
+      "explanation": "The executive summary is a quick version of the report: it summarises the main points and contains the aim, scope and main findings without supporting evidence.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The full supporting evidence for every finding",
+        "The aim, scope and main findings without supporting evidence",
+        "Only the background to the report",
+        "The reference list"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Evidence belongs in the body.",
+        null,
+        "Background belongs in the introduction.",
+        "References come at the end."
+      ]
+    },
+    {
+      "key": "gbu100.t4-17",
+      "legacyId": "t4-17",
+      "week": 4,
+      "type": "short",
+      "prompt": "Describe the structure of an essay (introduction, body, conclusion) and what goes in each part.",
+      "explanation": "Compare with a report, which uses many headed sections and usually adds a summary and recommendations.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Introduction: introduce the topic, state your argument (thesis statement) and outline the main points. Body: main ideas with supporting evidence. Conclusion: restate the argument, sum up the main points covered, and relate them to the broader topic or “big picture”.",
+      "keyPoints": [
+        "Introduction: topic + thesis/argument + outline of main points",
+        "Body: main ideas + supporting evidence",
+        "Conclusion: restate argument + sum up + big picture"
+      ]
+    },
+    {
+      "key": "gbu100.t4-18",
+      "legacyId": "t4-18",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "The “2 Stars & 1 Wish” peer feedback technique means:",
+      "explanation": "Two stars = two positive comments; one wish = one constructive comment.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Two grades and one comment",
+        "Two positive comments and one constructive comment",
+        "Two criticisms and one compliment",
+        "Two questions and one answer"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Peer feedback is not about grades.",
+        null,
+        "It is two positives and one constructive comment.",
+        "Not the technique."
+      ]
+    },
+    {
+      "key": "gbu100.t4-19",
+      "legacyId": "t4-19",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "In “Plus, minus, what’s next”, the “what’s next” part:",
+      "explanation": "Plus = what was done well; minus = a misconception or misunderstanding; what’s next = a suggested strategy.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Gives a mark",
+        "Points out a misconception",
+        "Suggests a strategy to improve",
+        "Praises what was done well"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Peer feedback is not about grades.",
+        "That is the “minus”.",
+        null,
+        "That is the “plus”."
+      ]
+    },
+    {
+      "key": "gbu100.t4-20",
+      "legacyId": "t4-20",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Peer feedback is mainly about giving your classmates a grade.",
+      "explanation": "False. The lecture says peer feedback is not about judgments (not giving grades). Specific comments pinpoint areas for development.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t4-21",
+      "legacyId": "t4-21",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "When receiving feedback, Tom immediately interrupts to explain why each comment is wrong. Which tip from the lecture is he ignoring?",
+      "explanation": "When receiving feedback: be Explicit, Attentive, Aware and Silent. Silent means refrain from responding, listen carefully, and if you need to explain, wait.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Be explicit",
+        "Be silent: refrain from responding and listen carefully",
+        "Be descriptive",
+        "Don’t compare"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Explicit means being clear about what feedback you want.",
+        null,
+        "Being descriptive is a tip for GIVING feedback.",
+        "“Don’t compare” is a tip for GIVING feedback."
+      ]
+    },
+    {
+      "key": "gbu100.t4-22",
+      "legacyId": "t4-22",
+      "week": 4,
+      "type": "short",
+      "prompt": "A classmate asks you to comment on their report draft. Write a short piece of feedback using “2 Stars & 1 Wish”, and name two of the lecture’s tips for giving feedback that you followed.",
+      "explanation": "Good peer feedback is specific and descriptive so the writer knows exactly what to keep and what to change.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "Example: “Star 1: Your headings make the report easy to follow. Star 2: The chart in the results section clearly shows the sales trend. Wish: I wish your executive summary included your main findings and recommendations, not just the background.” Tips followed: be specific, be descriptive, be positive, be non-judgmental, be sensitive to the person’s goals.",
+      "keyPoints": [
+        "Two specific positive comments",
+        "One specific constructive comment",
+        "Names two valid tips (e.g. realistic & specific, descriptive, non-judgmental, positive, direct, don’t compare)"
+      ]
+    }
+  ]
+}

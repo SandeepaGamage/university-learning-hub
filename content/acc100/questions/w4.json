@@ -1,0 +1,972 @@
+{
+  "unitId": "acc100",
+  "week": 4,
+  "questions": [
+    {
+      "key": "acc100.t4-m1",
+      "legacyId": "t4-m1",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "In which order do these steps occur? i Prepare reversing entries; ii Prepare financial statements; iii Prepare closing entries; iv Prepare an adjusted trial balance; v Prepare adjusting entries.",
+      "explanation": "Adjusting entries (v) → adjusted trial balance (iv) → financial statements (ii) → closing entries (iii) → reversing entries at the start of the next period (i).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 1 (adapted)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "note": "None of the options on the tutorial sheet is exactly right (option a reads “iv, iv, iii, ii, i”, which looks like a typo). The options here have been adapted so the correct order v, iv, ii, iii, i can be chosen.",
+      "options": [
+        "iii, v, i, iv, ii",
+        "v, iv, ii, iii, i",
+        "v, iii, iv, i, ii",
+        "v, iii, i, ii, iv"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Closing cannot come first; the statements need the balances.",
+        null,
+        "Closing entries come after the statements.",
+        "The adjusted trial balance must come before the statements."
+      ]
+    },
+    {
+      "key": "acc100.t4-m2",
+      "legacyId": "t4-m2",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "In which order do these occur? I Prepare adjusting entries; II Prepare financial statements; III Record transactions in the journal; IV Post to the ledger; V Journalise closing entries.",
+      "explanation": "The intended answer is (d) because it is the only option that starts journal → ledger → adjustments. The strictly correct order is III, IV, I, II, V: financial statements are prepared BEFORE closing entries.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "note": "Option (d) puts closing (V) before statements (II). The true order is III, IV, I, II, V. (d) is the closest option and is most likely the intended answer.",
+      "options": [
+        "III, II, IV, V, I",
+        "I, II, III, IV, V",
+        "IV, II, I, III, V",
+        "III, IV, I, V, II"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Statements cannot come before posting.",
+        "Transactions are journalised first, not adjustments.",
+        "You journalise before posting.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m3",
+      "legacyId": "t4-m3",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which of the following is NOT a temporary account?",
+      "explanation": "Cash is a balance sheet (permanent) account; its balance carries into the next period.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Drawings",
+        "Rent expense",
+        "Cash at bank",
+        "Interest revenue"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Drawings is closed to capital each year: temporary.",
+        "Expenses are temporary.",
+        null,
+        "Revenue is temporary."
+      ]
+    },
+    {
+      "key": "acc100.t4-m4",
+      "legacyId": "t4-m4",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "The correct order of the closing process is: I Close drawings to capital; II Balance the capital account; III Transfer the profit or loss to capital; IV Close income and expense accounts to the profit or loss summary.",
+      "explanation": "Close revenue and expenses to the summary (IV), close the summary (profit) to capital (III), close drawings to capital (I), then balance capital (II).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "note": "On the tutorial sheet options (c) and (d) are identical (both “IV, III, I, II”). Option (d) has been changed here so only one option is correct.",
+      "options": [
+        "III, IV, II, I",
+        "IV, III, II, I",
+        "IV, III, I, II",
+        "IV, I, III, II"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "You must close income and expenses before you know the profit.",
+        "Drawings must be closed before capital is balanced.",
+        null,
+        "The profit is transferred before drawings in the textbook order."
+      ]
+    },
+    {
+      "key": "acc100.t4-m5",
+      "legacyId": "t4-m5",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which of the following is a permanent account?",
+      "explanation": "Prepaid rent is an asset, a balance sheet account, so it is permanent.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Depreciation",
+        "Sales revenue",
+        "Prepaid rent",
+        "Rent expense"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Depreciation expense is temporary.",
+        "Revenue is temporary.",
+        null,
+        "Expenses are temporary."
+      ]
+    },
+    {
+      "key": "acc100.t4-m6",
+      "legacyId": "t4-m6",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Income and expense accounts can be referred to as:",
+      "explanation": "They measure one period only and are closed to zero at the end of it.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "temporary accounts.",
+        "normal accounts.",
+        "profit accounts.",
+        "permanent accounts."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not a standard term.",
+        "Not a standard term.",
+        "Permanent accounts are balance sheet accounts."
+      ]
+    },
+    {
+      "key": "acc100.t4-m7",
+      "legacyId": "t4-m7",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Entries made to reduce the temporary accounts to zero are known as:",
+      "explanation": "Closing entries zero the temporary accounts and move profit and drawings into capital.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "adjusting entries.",
+        "closing entries.",
+        "reversing entries.",
+        "correcting entries."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Adjusting entries update balances for the period.",
+        null,
+        "Reversing entries undo certain adjustments at the start of the next period.",
+        "Correcting entries fix errors."
+      ]
+    },
+    {
+      "key": "acc100.t4-m8",
+      "legacyId": "t4-m8",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Income and expenses are accumulated for only one year and are therefore known as:",
+      "explanation": "Temporary (nominal) accounts start each year at zero.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "temporary accounts",
+        "current accounts",
+        "yearly accounts",
+        "short-term accounts"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "“Current” refers to the balance sheet classification.",
+        "Not a standard term.",
+        "Not a standard term."
+      ]
+    },
+    {
+      "key": "acc100.t4-m9",
+      "legacyId": "t4-m9",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which accounts are closed in the closing process?",
+      "explanation": "Income and expense accounts (plus drawings and the summary account) are closed. Assets, liabilities and capital are not.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "All ledger accounts",
+        "All income and expense accounts",
+        "All unadjusted accounts",
+        "All statement of financial position accounts"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Permanent accounts stay open.",
+        null,
+        "Not a category used in closing.",
+        "Balance sheet accounts are permanent."
+      ]
+    },
+    {
+      "key": "acc100.t4-m10",
+      "legacyId": "t4-m10",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Closing an account means:",
+      "explanation": "The account stays in the ledger, ready for next year, but its balance is brought to zero.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "removing the account from the ledger.",
+        "transferring the balance to the trial balance.",
+        "transferring the balance to the statement of financial position.",
+        "reducing the balance to zero."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "The account is reused next year.",
+        "Listing in a trial balance does not change the balance.",
+        "The balance moves to the profit or loss summary, not straight to the balance sheet.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m11",
+      "legacyId": "t4-m11",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "__________ entries are recorded at the end of a financial year to reduce expense and income accounts to zero.",
+      "explanation": "Closing entries.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "correcting",
+        "adjusting",
+        "end of period",
+        "closing"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "They fix errors.",
+        "They update balances, not zero them.",
+        "Too vague: adjusting entries are also end-of-period.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m12",
+      "legacyId": "t4-m12",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Prince Ltd’s trial balance includes: I Cash; II Sales revenue; III Accounts receivable; IV Owner’s capital; V Interest expense; VI Interest payable; VII Prepayments. Which are temporary?",
+      "explanation": "Only revenue (II) and expense (V) accounts are temporary. The rest are balance sheet accounts.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "II and V only",
+        "III and VI only",
+        "III, VI and VII only",
+        "II, V and VII only"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These are an asset and a liability.",
+        "These are balance sheet accounts.",
+        "Prepayments (VII) are an asset."
+      ]
+    },
+    {
+      "key": "acc100.t4-m13",
+      "legacyId": "t4-m13",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which statement about closing entries is correct?",
+      "explanation": "In the textbook, closing entries are made once, at the end of the financial year. Interim (monthly/quarterly) statements are prepared from a worksheet without closing the books.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Computerised systems have eliminated the need to close income and expense accounts.",
+        "Closing entries are only made at the end of the accounting year.",
+        "The profit or loss summary is used regularly when processing sales and expenses.",
+        "Closing entries are made at the end of each accounting period whatever its length."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Software still performs the closing; it just does it automatically.",
+        null,
+        "The summary account is used only at closing.",
+        "Interim periods are not closed; only the year end is."
+      ]
+    },
+    {
+      "key": "acc100.t4-m14",
+      "legacyId": "t4-m14",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Closing entries refer to:",
+      "explanation": "This describes the full process: income and expenses → summary → capital.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "establishing a zero balance in cash at bank.",
+        "transferring income and expense balances to the profit or loss summary, which is then closed to equity.",
+        "establishing zero balances in the statement of financial performance accounts.",
+        "establishing zero balances in all ledger accounts."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Cash is never closed.",
+        null,
+        "Partly right but incomplete: it does not say where the balances go.",
+        "Permanent accounts are not closed."
+      ]
+    },
+    {
+      "key": "acc100.t4-m15",
+      "legacyId": "t4-m15",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "The Profit or Loss Summary account is what type of account?",
+      "explanation": "It exists only during closing and ends at zero.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 15",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "current account",
+        "short-term account",
+        "asset account",
+        "temporary account"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Not a classification of accounts.",
+        "Not a classification of accounts.",
+        "It is not an asset.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m16",
+      "legacyId": "t4-m16",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Statement of financial position accounts are known as ___ accounts because their ending balance becomes next period’s opening balance.",
+      "explanation": "Permanent (real) accounts carry their balances forward.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "permanent",
+        "open",
+        "carry forward",
+        "long-term"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not the term used.",
+        "Descriptive, but not the term used.",
+        "Long-term refers to non-current items."
+      ]
+    },
+    {
+      "key": "acc100.t4-m17",
+      "legacyId": "t4-m17",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Salaries expense on the worksheet shows $15,000. There is a reversing entry of $1,800 for salaries prepaid in the previous year and $1,400 for salaries accrued this year. What balance goes to the income statement column?",
+      "explanation": "Reversing last year’s prepaid salaries puts $1,800 back into this year’s expense, and the accrual adds $1,400: 15,000 + 1,800 + 1,400 = 18,200.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 17",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "$15,400",
+        "$18,200",
+        "$14,600",
+        "$11,800"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That treats the 1,800 as a reduction and the 1,400 as an addition.",
+        null,
+        "That subtracts the accrual instead of adding it.",
+        "Both items should be ADDED to the expense."
+      ]
+    },
+    {
+      "key": "acc100.t4-m18",
+      "legacyId": "t4-m18",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "On the worksheet, the income statement columns total: debits $70,000 and credits $60,000. The result is:",
+      "explanation": "Debits are expenses, credits are revenue. Expenses (70,000) exceed revenue (60,000), so there is a $10,000 loss.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 18",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "$70,000 profit",
+        "$60,000 profit",
+        "$10,000 profit",
+        "$10,000 loss"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "That is just the expense total.",
+        "That is just the revenue total.",
+        "Expenses are bigger than revenue, so it is a loss.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m19",
+      "legacyId": "t4-m19",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Interim statements are:",
+      "explanation": "“Interim” means in between: statements prepared during the year.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 19",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "used by creditors in an emergency.",
+        "prepared between the annual reports, usually monthly, quarterly or half-yearly.",
+        "only prepared for external users.",
+        "summary financial statements."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "No.",
+        null,
+        "Managers use them too.",
+        "They are full statements for a shorter period."
+      ]
+    },
+    {
+      "key": "acc100.t4-m20",
+      "legacyId": "t4-m20",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is NOT recorded on a worksheet?",
+      "explanation": "The worksheet ends with the income statement and balance sheet columns. Closing entries are journalised afterwards.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Profit or loss for the period",
+        "Adjusting entries",
+        "Drawings",
+        "Closing entries"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Profit is the balancing figure on the worksheet.",
+        "The worksheet has an adjustments column.",
+        "Drawings appear in the trial balance and balance sheet columns.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m21",
+      "legacyId": "t4-m21",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Adjusting entries prepared for interim financial statements are:",
+      "explanation": "For interim statements, adjustments are usually done on the worksheet only, without journalising and posting them.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 21",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "always recorded in the ledger.",
+        "often recorded on a worksheet.",
+        "never made for interim statements.",
+        "always recorded in the journal."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They are often NOT posted for interim periods.",
+        null,
+        "Interim statements still need adjustments to be accurate.",
+        "Often they are not journalised for interim periods."
+      ]
+    },
+    {
+      "key": "acc100.t4-m22",
+      "legacyId": "t4-m22",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is the correct worksheet treatment?",
+      "explanation": "Profit is the amount needed to balance the income statement columns (added on the debit side) and it increases equity (added on the credit side of the balance sheet columns).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 22",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Profit earned: debit the income statement column and credit the balance sheet column.",
+        "Depreciation: debit the balance sheet column and credit the adjustments.",
+        "Cash at bank: credit the adjustments and debit the balance sheet.",
+        "GST payable: credit the income statement and credit the balance sheet."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Depreciation expense is an income statement item and is a debit in the adjustments.",
+        "Adjustments never touch cash.",
+        "GST payable is a liability, only in the balance sheet columns."
+      ]
+    },
+    {
+      "key": "acc100.t4-m23",
+      "legacyId": "t4-m23",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which account is closed to the profit or loss summary account?",
+      "explanation": "Expenses (and revenue) are closed to the summary account.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Accrued wages",
+        "GST receivable",
+        "Owner’s drawings",
+        "Depreciation expense"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "A liability: not closed.",
+        "An asset: not closed.",
+        "Drawings are closed DIRECTLY to capital, not to the summary.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m24",
+      "legacyId": "t4-m24",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A post-closing trial balance is prepared so that:",
+      "explanation": "After closing, only permanent accounts remain. The post-closing trial balance checks they balance before the new year starts.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 24",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "all pre-closing balances can be confirmed.",
+        "the adjusting entries can be completed.",
+        "the entity can find missed adjusting entries.",
+        "debits and credits can be tested to ensure the opening position for next period is correct."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Pre-closing balances are checked by the adjusted trial balance.",
+        "Adjustments are done before closing.",
+        "It cannot reveal missed adjustments.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t4-m25",
+      "legacyId": "t4-m25",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Telephone expenses for the year are $13,200: cash paid $12,500 plus $700 accrued. What amount is closed to the profit or loss summary?",
+      "explanation": "The whole adjusted balance of the expense account is closed.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), MCQ 25",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "$13,200",
+        "$12,500",
+        "$700",
+        "Nil"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That ignores the accrual.",
+        "That is only the accrual.",
+        "Expenses are always closed."
+      ]
+    },
+    {
+      "key": "acc100.t4-s1",
+      "legacyId": "t4-s1",
+      "week": 4,
+      "type": "short",
+      "prompt": "Compare and contrast the purposes of adjusting entries, closing entries and reversing entries.",
+      "explanation": "Mention timing, purpose and whether each is required or optional.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), Discussion Q2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "• Adjusting entries (end of period, before statements): update balances so revenue earned and expenses incurred are in the right period. Always one income statement and one balance sheet account; never cash. Required.\n• Closing entries (after statements): reduce revenue, expense and drawings accounts to zero and transfer profit and drawings into capital, ready for the next period. Required.\n• Reversing entries (first day of the next period): the exact opposite of certain adjusting entries (usually accruals) so the later payment or receipt can be recorded normally. Optional."
+    },
+    {
+      "key": "acc100.t4-s2",
+      "legacyId": "t4-s2",
+      "week": 4,
+      "type": "short",
+      "prompt": "For a sole trader, which accounts are generally involved in closing entries, and why are they closed?",
+      "explanation": "Temporary accounts are closed; capital receives the result.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), Discussion Q3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Revenue accounts, expense accounts, the profit or loss summary (income summary) account, drawings and the owner’s capital account. Revenue, expenses and drawings are temporary: they measure one period only. Closing them to zero lets next year’s figures start fresh, and moves the year’s profit and drawings into capital so capital shows the correct ending balance."
+    },
+    {
+      "key": "acc100.t4-s3",
+      "legacyId": "t4-s3",
+      "week": 4,
+      "type": "short",
+      "prompt": "On 30 June 2022, $420 interest had accrued on a bank loan. $1,600 interest was paid on 30 September 2022. Give the adjusting entry, the closing entry, the reversing entry on 1 July and the 30 September entry.",
+      "explanation": "The reversing entry lets the bookkeeper record the full $1,600 payment as normal without splitting it.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), Ex 5.8 (Nigel the Maintenance Man)",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "30 Jun (adjusting): Dr Interest expense 420; Cr Interest payable 420.\n30 Jun (closing): Dr Profit or loss summary 420 (with other expenses); Cr Interest expense 420.\n1 Jul (reversing): Dr Interest payable 420; Cr Interest expense 420.\n30 Sep (payment): Dr Interest expense 1,600; Cr Cash 1,600.\nResult: interest expense for the new year = 1,600 − 420 = $1,180 and interest payable is back to zero."
+    },
+    {
+      "key": "acc100.t4-w-frank-p",
+      "legacyId": "t4-w-frank-p",
+      "week": 4,
+      "type": "num",
+      "prompt": "Frank Investment Advisers: adjusted service revenue $102,100 and adjusted expenses $60,000. Opening capital $31,000, no contributions, withdrawals $27,000. What is Frank, capital at 30 June 2021?",
+      "explanation": "This is also the figure after closing entries are posted.",
+      "source": "workshop",
+      "sourceRef": "Week 3–4 workshop, Frank Investment Advisers",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 46100,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Profit = 102,100 − 60,000 = 42,100.",
+        "Capital = 31,000 + 0 + 42,100 − 27,000 = $46,100."
+      ]
+    },
+    {
+      "key": "acc100.t4-w-frank-ca",
+      "legacyId": "t4-w-frank-ca",
+      "week": 4,
+      "type": "num",
+      "prompt": "Frank at 30 June 2021 after adjustments: cash $29,000; accounts receivable $53,000; office supplies $4,000. What are total current assets?",
+      "explanation": "AR = 47,000 + 6,000 accrued revenue; supplies = 5,000 − 1,000 used.",
+      "source": "workshop",
+      "sourceRef": "Week 3–4 workshop, Frank Investment Advisers",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 86000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "29,000 + 53,000 + 4,000 = $86,000."
+      ]
+    },
+    {
+      "key": "acc100.t4-w-frank-cl",
+      "legacyId": "t4-w-frank-cl",
+      "week": 4,
+      "type": "num",
+      "prompt": "Frank’s current liabilities after adjustments: accounts payable $16,000; salaries payable $2,000; unearned revenue $1,900. What is the current ratio if current assets are $86,000? (2 decimal places)",
+      "explanation": "Frank has $4.32 of current assets for every $1 of current liabilities: very liquid.",
+      "source": "workshop",
+      "sourceRef": "Week 3–4 workshop, Frank Investment Advisers",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 4.32,
+      "tolerance": 0.01,
+      "steps": [
+        "Current liabilities = 16,000 + 2,000 + 1,900 = 19,900.",
+        "Current ratio = 86,000 ÷ 19,900 = 4.32."
+      ]
+    },
+    {
+      "key": "acc100.t4-w-fred-p",
+      "legacyId": "t4-w-fred-p",
+      "week": 4,
+      "type": "num",
+      "prompt": "Fred’s Fishing Supplies: sales $68,640. Expenses: salaries $14,040, insurance $1,080, interest $600, depreciation $4,200, fishing supplies $2,040, rent $4,800. What profit is closed to capital?",
+      "explanation": "Closing entry: Dr Profit or loss summary 41,880; Cr Fred Thomas, Capital 41,880.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), Ex 5.5 (Fred’s Fishing Supplies)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 41880,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Expenses = 14,040 + 1,080 + 600 + 4,200 + 2,040 + 4,800 = 26,760.",
+        "Profit = 68,640 − 26,760 = $41,880."
+      ]
+    },
+    {
+      "key": "acc100.t4-w-fred-cap",
+      "legacyId": "t4-w-fred-cap",
+      "week": 4,
+      "type": "num",
+      "prompt": "Fred’s capital before closing is $18,000; profit is $41,880; drawings are $14,400. What is capital in the post-closing trial balance?",
+      "explanation": "Drawings are closed directly to capital (Dr Capital 14,400; Cr Drawings 14,400).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), Ex 5.5 (Fred’s Fishing Supplies)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 45480,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "18,000 + 41,880 − 14,400 = $45,480."
+      ]
+    },
+    {
+      "key": "acc100.t4-w-fred-tb",
+      "legacyId": "t4-w-fred-tb",
+      "week": 4,
+      "type": "num",
+      "prompt": "Fred’s post-closing debit balances: cash $20,400; accounts receivable $25,200; GST receivable $2,160; fishing supplies $6,000; prepaid insurance $3,000; boat $36,000. What is the post-closing trial balance total?",
+      "explanation": "Only permanent accounts remain. The credit side (accumulated depreciation, liabilities and capital of $45,480) also totals $92,760.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 4 (Ch 5), Ex 5.5 (Fred’s Fishing Supplies)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 92760,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "20,400 + 25,200 + 2,160 + 6,000 + 3,000 + 36,000 = $92,760."
+      ]
+    },
+    {
+      "key": "acc100.t4-l1",
+      "legacyId": "t4-l1",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which entry closes the Drawings account?",
+      "explanation": "Drawings has a debit balance, so it is credited to bring it to zero, and capital is debited (reduced).",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture, closing entries",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Drawings; Cr Capital",
+        "Dr Capital; Cr Drawings",
+        "Dr Income summary; Cr Drawings",
+        "Dr Drawings; Cr Income summary"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Reversed: this would increase capital.",
+        null,
+        "Drawings are not an expense, so they bypass the income summary.",
+        "Drawings bypass the income summary."
+      ]
+    },
+    {
+      "key": "acc100.t4-l2",
+      "legacyId": "t4-l2",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A loan repayable in 5 years, with $10,000 due in the next 12 months, is shown on the classified balance sheet as:",
+      "explanation": "The part due within 12 months is a current liability; the rest is non-current.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture, classified balance sheet",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "All non-current",
+        "All current",
+        "$10,000 current; the rest non-current",
+        "In owner’s equity"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The portion due within a year is current.",
+        "Only the next 12 months’ portion is current.",
+        null,
+        "A loan is a liability."
+      ]
+    },
+    {
+      "key": "acc100.t4-l3",
+      "legacyId": "t4-l3",
+      "week": 4,
+      "type": "num",
+      "prompt": "Total liabilities are $39,600 and total assets are $75,500. What is the debt ratio (%)? (1 decimal place)",
+      "explanation": "About 52% of assets are financed by debt.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture, debt ratio",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 52.5,
+      "tolerance": 0.1,
+      "unit": "%",
+      "steps": [
+        "39,600 ÷ 75,500 = 0.5245.",
+        "× 100 = 52.5%."
+      ]
+    },
+    {
+      "key": "acc100.t4-l4",
+      "legacyId": "t4-l4",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Reversing entries are compulsory and are made on the last day of the financial year.",
+      "explanation": "Reversing entries are OPTIONAL and are made on the FIRST day of the new period.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture, reversing entries",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "acc100.t4-l5",
+      "legacyId": "t4-l5",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A worksheet is an internal tool and is not a financial statement.",
+      "explanation": "The worksheet (often a spreadsheet) helps the accountant organise data; the statements are prepared from it.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture, worksheet",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "acc100.t4-x1",
+      "legacyId": "t4-x1",
+      "week": 4,
+      "type": "num",
+      "prompt": "Current assets are $45,000 and current liabilities are $30,000. What is the current ratio? (2 decimal places)",
+      "explanation": "The business has $1.50 of current assets for every $1 of current liabilities.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 1.5,
+      "tolerance": 0.01,
+      "steps": [
+        "45,000 ÷ 30,000 = 1.50."
+      ]
+    },
+    {
+      "key": "acc100.t4-x2",
+      "legacyId": "t4-x2",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "After closing, the income summary account has a CREDIT balance of $12,000 before it is closed. This means:",
+      "explanation": "Revenue (credits) exceeded expenses (debits), leaving a credit balance: profit. It is closed with Dr Income summary 12,000; Cr Capital 12,000.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "A loss of $12,000",
+        "A profit of $12,000",
+        "Drawings of $12,000",
+        "An error"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A loss would leave a debit balance.",
+        null,
+        "Drawings do not go through the income summary.",
+        "A credit balance is normal when there is a profit."
+      ]
+    },
+    {
+      "key": "acc100.t4-x3",
+      "legacyId": "t4-x3",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which account would appear in a post-closing trial balance?",
+      "explanation": "Only permanent accounts remain after closing. Accumulated depreciation is a (contra) asset account.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Service revenue",
+        "Rent expense",
+        "Accumulated depreciation",
+        "Drawings"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Closed to zero.",
+        "Closed to zero.",
+        null,
+        "Closed to capital."
+      ]
+    },
+    {
+      "key": "acc100.t4-x4",
+      "legacyId": "t4-x4",
+      "week": 4,
+      "type": "num",
+      "prompt": "Opening capital $50,000; revenue $90,000; expenses $65,000; drawings $18,000. What is capital after closing?",
+      "explanation": "Closing entries move profit and drawings into capital.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 57000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Profit = 90,000 − 65,000 = 25,000.",
+        "50,000 + 25,000 − 18,000 = $57,000."
+      ]
+    },
+    {
+      "key": "acc100.t4-x5",
+      "legacyId": "t4-x5",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Prepaid insurance due to be used within the next 12 months is a current asset.",
+      "explanation": "It will be used up within a year, so it is current.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    }
+  ]
+}
