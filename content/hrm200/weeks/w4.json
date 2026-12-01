@@ -1401,204 +1401,254 @@
   ],
   "glossary": [
     {
+      "key": "hrm200.w4.term-1",
       "term": "Job analysis",
       "definition": "A systematic process for determining the skills, duties and knowledge required for a job. Answers: “What does this person actually do?”"
     },
     {
+      "key": "hrm200.w4.term-2",
       "term": "Job design",
       "definition": "Using job analysis data to structure tasks and responsibilities, aiming for efficiency, satisfaction and alignment with strategy."
     },
     {
+      "key": "hrm200.w4.term-3",
       "term": "Task",
       "definition": "A distinct work activity carried out for a distinct purpose; the smallest unit of work."
     },
     {
+      "key": "hrm200.w4.term-4",
       "term": "Duty",
       "definition": "A larger segment of work made up of several related tasks, aimed at a specific result."
     },
     {
+      "key": "hrm200.w4.term-5",
       "term": "Position",
       "definition": "The collection of duties and responsibilities performed by ONE person."
     },
     {
+      "key": "hrm200.w4.term-6",
       "term": "Job",
       "definition": "A group of positions with the same main duties (a job is a group of duties; a position is one person’s duties)."
     },
     {
+      "key": "hrm200.w4.term-7",
       "term": "Job family",
       "definition": "A group of jobs involving similar work at different skill levels."
     },
     {
+      "key": "hrm200.w4.term-8",
       "term": "Incumbent",
       "definition": "The person currently doing the job."
     },
     {
+      "key": "hrm200.w4.term-9",
       "term": "De-jobbing",
       "definition": "Broadening responsibilities away from rigid job descriptions so employees take on varied tasks."
     },
     {
+      "key": "hrm200.w4.term-10",
       "term": "KSAs / KSAOs",
       "definition": "Knowledge, skills and attitudes (lecture). The activity uses KSAO: knowledge, skills, abilities and other characteristics."
     },
     {
+      "key": "hrm200.w4.term-11",
       "term": "Triangulation",
       "definition": "Combining several data collection methods so each one’s weaknesses are covered by the others."
     },
     {
+      "key": "hrm200.w4.term-12",
       "term": "Hawthorne effect",
       "definition": "People change their behaviour when they know they are being watched."
     },
     {
+      "key": "hrm200.w4.term-13",
       "term": "Position Analysis Questionnaire (PAQ)",
       "definition": "A standardised, quantitative questionnaire with 194 items in six divisions, allowing statistical comparison of different jobs."
     },
     {
+      "key": "hrm200.w4.term-14",
       "term": "Functional Job Analysis (FJA)",
       "definition": "Classifies jobs by their interactions with Data, People and Things, scoring each for complexity."
     },
     {
+      "key": "hrm200.w4.term-15",
       "term": "Critical Incident Technique (CIT)",
       "definition": "Records specific behaviours that led to highly effective or ineffective performance."
     },
     {
+      "key": "hrm200.w4.term-16",
       "term": "Diary / log method",
       "definition": "Job holders record their daily activities and time spent on each task."
     },
     {
+      "key": "hrm200.w4.term-17",
       "term": "Organisational Network Analysis (ONA)",
       "definition": "Uses email traffic and calendar data to reveal real collaboration patterns."
     },
     {
+      "key": "hrm200.w4.term-18",
       "term": "Job description",
       "definition": "A written statement of what the job holder does, how they do it and under what conditions."
     },
     {
+      "key": "hrm200.w4.term-19",
       "term": "Job specification",
       "definition": "The human qualifications needed for the job, split into essential and desirable criteria."
     },
     {
+      "key": "hrm200.w4.term-20",
       "term": "Essential criteria",
       "definition": "Must-have qualifications needed on day one that cannot be trained into the person."
     },
     {
+      "key": "hrm200.w4.term-21",
       "term": "Desirable criteria",
       "definition": "Nice-to-have, trainable qualities or certifications that add value."
     },
     {
+      "key": "hrm200.w4.term-22",
       "term": "Miscellaneous clause",
       "definition": "A line such as “other duties as assigned” that keeps flexibility in a job description."
     },
     {
+      "key": "hrm200.w4.term-23",
       "term": "Competency",
       "definition": "A cluster of related knowledge, skills and attitudes needed for high performance."
     },
     {
+      "key": "hrm200.w4.term-24",
       "term": "BFOQ",
       "definition": "Bona fide occupational qualification: a genuine, job-related requirement that can lawfully be used in selection."
     },
     {
+      "key": "hrm200.w4.term-25",
       "term": "Realistic job preview",
       "definition": "Giving candidates an honest picture of the job (good and bad) to reduce early turnover."
     },
     {
+      "key": "hrm200.w4.term-26",
       "term": "Role ambiguity",
       "definition": "Uncertainty about what is expected in a role; increases stress."
     },
     {
+      "key": "hrm200.w4.term-27",
       "term": "Job specialisation (simplification)",
       "definition": "Breaking work into small, repetitive tasks (Taylorism) for efficiency."
     },
     {
+      "key": "hrm200.w4.term-28",
       "term": "Job rotation",
       "definition": "Moving employees systematically between different jobs."
     },
     {
+      "key": "hrm200.w4.term-29",
       "term": "Job enlargement",
       "definition": "Horizontal loading: adding more tasks at the same level of difficulty."
     },
     {
+      "key": "hrm200.w4.term-30",
       "term": "Job enrichment",
       "definition": "Vertical loading: adding responsibility, autonomy and control."
     },
     {
+      "key": "hrm200.w4.term-31",
       "term": "Herzberg’s Two-Factor Theory",
       "definition": "Motivators (achievement, responsibility, growth) create satisfaction; hygiene factors (pay, conditions) only prevent dissatisfaction."
     },
     {
+      "key": "hrm200.w4.term-32",
       "term": "Job Characteristics Model (JCM)",
       "definition": "Five core characteristics (skill variety, task identity, task significance, autonomy, feedback) → three psychological states → outcomes."
     },
     {
+      "key": "hrm200.w4.term-33",
       "term": "Socio-technical systems (STS)",
       "definition": "Designing jobs to balance technical efficiency with social needs, often using autonomous work teams."
     },
     {
+      "key": "hrm200.w4.term-34",
       "term": "Quality of work life (QWL)",
       "definition": "The extent to which employees satisfy personal needs through their work."
     },
     {
+      "key": "hrm200.w4.term-35",
       "term": "Ergonomics",
       "definition": "Designing the physical environment to fit the human body and its movements."
     },
     {
+      "key": "hrm200.w4.term-36",
       "term": "Flextime / compressed workweek / job sharing / telecommuting",
       "definition": "Flexible arrangements: choose start/finish around core hours; full hours in fewer days; two people share one role; working remotely."
     }
   ],
   "flashcards": [
     {
+      "key": "hrm200.w4.card-1",
       "front": "Define job analysis",
       "back": "A systematic process for determining the skills, duties and knowledge required for a job (“What does this person actually do?”)."
     },
     {
+      "key": "hrm200.w4.card-2",
       "front": "Job analysis vs job design",
       "back": "Analysis gathers facts about existing jobs. Design uses that data to structure tasks and responsibilities."
     },
     {
+      "key": "hrm200.w4.card-3",
       "front": "Task, duty, position, job family",
       "back": "Task: smallest unit. Duty: related tasks for a result. Position: one person’s duties. Job family: similar jobs at different skill levels."
     },
     {
+      "key": "hrm200.w4.card-4",
       "front": "Six steps of job analysis",
       "back": "Review background → select jobs → collect data → verify data → develop job descriptions → maintain & update."
     },
     {
+      "key": "hrm200.w4.card-5",
       "front": "Hawthorne effect",
       "back": "Employees change their behaviour when they know they are being watched (a limitation of observation)."
     },
     {
+      "key": "hrm200.w4.card-6",
       "front": "PAQ",
       "back": "Position Analysis Questionnaire: 194 items, six divisions, standardised and quantitative; compares different jobs statistically."
     },
     {
+      "key": "hrm200.w4.card-7",
       "front": "Functional Job Analysis",
       "back": "Classifies jobs by interactions with Data, People and Things, each with a complexity score."
     },
     {
+      "key": "hrm200.w4.card-8",
       "front": "Critical Incident Technique",
       "back": "Records behaviours behind highly effective or ineffective performance: what happened, what the employee did, the outcome."
     },
     {
+      "key": "hrm200.w4.card-9",
       "front": "Essential vs desirable criteria",
       "back": "Essential: must-have on day one, not trainable. Desirable: nice to have, trainable."
     },
     {
+      "key": "hrm200.w4.card-10",
       "front": "Job enlargement vs enrichment",
       "back": "Enlargement: horizontal, more same-level tasks. Enrichment: vertical, more responsibility, autonomy and control."
     },
     {
+      "key": "hrm200.w4.card-11",
       "front": "Five core job characteristics (JCM)",
       "back": "Skill variety, task identity, task significance, autonomy, feedback."
     },
     {
+      "key": "hrm200.w4.card-12",
       "front": "Three psychological states (JCM)",
       "back": "Meaningfulness of work, responsibility for outcomes, knowledge of results."
     },
     {
+      "key": "hrm200.w4.card-13",
       "front": "Quality of work life",
       "back": "The extent to which employees satisfy personal needs through work: fair pay, safety, social integration, work-life balance."
     },
     {
+      "key": "hrm200.w4.card-14",
       "front": "Four flexible work arrangements",
       "back": "Flextime, compressed workweek, job sharing, telecommuting."
     }

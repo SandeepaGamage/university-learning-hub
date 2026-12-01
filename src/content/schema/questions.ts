@@ -4,8 +4,8 @@ import { Inline } from './blocks'
 /** Where a question came from. Generated questions are never presented as real university questions. */
 export const QUESTION_SOURCES = ['workshop', 'lecture', 'extra'] as const
 export const SOURCE_LABEL: Record<(typeof QUESTION_SOURCES)[number], string> = {
-  workshop: 'From your workshop / tutorial sheet',
-  lecture: 'Based on a lecture example',
+  workshop: 'From your tutorial / activity sheet',
+  lecture: 'Based on a lecture example (worded by Claude)',
   extra: 'Extra practice (written by Claude)',
 }
 

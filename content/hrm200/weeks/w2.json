@@ -1495,200 +1495,249 @@
   ],
   "glossary": [
     {
+      "key": "hrm200.w2.term-1",
       "term": "Human resource planning (HRP)",
       "definition": "Having the right people in the right place at the right time to meet organisational needs."
     },
     {
+      "key": "hrm200.w2.term-2",
       "term": "Strategic HRP",
       "definition": "Long-term workforce planning focused on future capability needs and the organisation’s strategic objectives."
     },
     {
+      "key": "hrm200.w2.term-3",
       "term": "Operational HRP",
       "definition": "Short-term planning for immediate staffing needs, day-to-day scheduling and urgent hiring."
     },
     {
+      "key": "hrm200.w2.term-4",
       "term": "Growth / stability / retrenchment",
       "definition": "Three strategic phases: expand the workforce; maintain it; reduce, realign or redeploy it."
     },
     {
+      "key": "hrm200.w2.term-5",
       "term": "Demand forecast",
       "definition": "A prediction of the number and types of employees the organisation will NEED to meet its goals."
     },
     {
+      "key": "hrm200.w2.term-6",
       "term": "Supply forecast",
       "definition": "A prediction of the employees that will be AVAILABLE, from inside (internal supply) and outside (external supply)."
     },
     {
+      "key": "hrm200.w2.term-7",
       "term": "Qualitative forecasting",
       "definition": "Forecasting based on expert judgement and consensus techniques (expert opinion, Delphi, nominal group)."
     },
     {
+      "key": "hrm200.w2.term-8",
       "term": "Quantitative forecasting",
       "definition": "Forecasting using historical data and statistical models (trend projection, regression)."
     },
     {
+      "key": "hrm200.w2.term-9",
       "term": "Delphi technique",
       "definition": "Anonymous experts give forecasts, receive feedback and revise them over several rounds until they agree."
     },
     {
+      "key": "hrm200.w2.term-10",
       "term": "Nominal group technique",
       "definition": "Participants generate ideas individually, share and discuss them, then privately rank or vote on the most important forecasts."
     },
     {
+      "key": "hrm200.w2.term-11",
       "term": "Trend projection",
       "definition": "Using past staffing patterns to forecast future HR needs."
     },
     {
+      "key": "hrm200.w2.term-12",
       "term": "Regression modelling",
       "definition": "A statistical method linking staffing levels to business drivers such as sales volume."
     },
     {
+      "key": "hrm200.w2.term-13",
       "term": "Skills inventory",
       "definition": "A detailed database of employees’ qualifications and competencies."
     },
     {
+      "key": "hrm200.w2.term-14",
       "term": "Replacement chart",
       "definition": "A visual map of potential successors for key roles and how ready each one is."
     },
     {
+      "key": "hrm200.w2.term-15",
       "term": "Succession planning",
       "definition": "Identifying and developing high-potential employees to fill key leadership roles in future."
     },
     {
+      "key": "hrm200.w2.term-16",
       "term": "Turnover analysis",
       "definition": "Examining historical turnover patterns and causes to predict resignations."
     },
     {
+      "key": "hrm200.w2.term-17",
       "term": "Markov analysis",
       "definition": "Tracks employee movements between job categories over time (stay, promoted, transferred, leave) to forecast internal supply."
     },
     {
+      "key": "hrm200.w2.term-18",
       "term": "FIFO workforce",
       "definition": "Fly-in fly-out: workers flown to remote or project sites (common in mining) and home again."
     },
     {
+      "key": "hrm200.w2.term-19",
       "term": "Casualisation",
       "definition": "The growth of casual, flexible employment instead of permanent jobs."
     },
     {
+      "key": "hrm200.w2.term-20",
       "term": "Gig work",
       "definition": "Short-term, task-based work (often via apps): flexible but with less stability and fewer benefits."
     },
     {
+      "key": "hrm200.w2.term-21",
       "term": "HR analytics (HRA)",
       "definition": "Using data to improve HR decision quality through evidence-based insights."
     },
     {
+      "key": "hrm200.w2.term-22",
       "term": "Descriptive analytics",
       "definition": "Level 1: What happened? Summarises historical data (e.g. turnover rate)."
     },
     {
+      "key": "hrm200.w2.term-23",
       "term": "Diagnostic analytics",
       "definition": "Level 2: Why did it happen? Investigates root causes and correlations."
     },
     {
+      "key": "hrm200.w2.term-24",
       "term": "Predictive analytics",
       "definition": "Level 3: What will happen? Forecasts future outcomes (e.g. flight risk)."
     },
     {
+      "key": "hrm200.w2.term-25",
       "term": "Prescriptive analytics",
       "definition": "Level 4: What should we do? Recommends actions (e.g. specific retention interventions)."
     },
     {
+      "key": "hrm200.w2.term-26",
       "term": "Flight risk",
       "definition": "The likelihood that a particular employee will leave soon."
     },
     {
+      "key": "hrm200.w2.term-27",
       "term": "Four S framework",
       "definition": "People analytics framework: Strategy, Science, Systems, Statistics."
     },
     {
+      "key": "hrm200.w2.term-28",
       "term": "Segmentation",
       "definition": "Breaking the workforce into meaningful groups (demographics, role, performance) for analysis."
     },
     {
+      "key": "hrm200.w2.term-29",
       "term": "Correlation analysis",
       "definition": "Finding relationships between variables, e.g. training hours and productivity."
     },
     {
+      "key": "hrm200.w2.term-30",
       "term": "HRIS",
       "definition": "Human resource information system: a digital system that manages HR data such as payroll, recruitment and learning."
     },
     {
+      "key": "hrm200.w2.term-31",
       "term": "Self-service portal",
       "definition": "Part of an HRIS where employees and managers access and update HR information themselves."
     },
     {
+      "key": "hrm200.w2.term-32",
       "term": "Routine / exception / on-demand / forecasting reports",
       "definition": "The four HRIS report types: scheduled; anomalies; customised when needed; predictions of future trends."
     },
     {
+      "key": "hrm200.w2.term-33",
       "term": "Big data",
       "definition": "Large, diverse datasets beyond traditional HRIS that enable predictive analytics."
     },
     {
+      "key": "hrm200.w2.term-34",
       "term": "SaaS (cloud HRIS)",
       "definition": "Software as a service: an HRIS hosted online by a vendor and accessed over the internet."
     },
     {
+      "key": "hrm200.w2.term-35",
       "term": "Legacy system",
       "definition": "Old technology that limits analytics capability and is hard to integrate."
     },
     {
+      "key": "hrm200.w2.term-36",
       "term": "Data silo",
       "definition": "Data trapped in one system that does not connect to others, preventing a complete picture."
     }
   ],
   "flashcards": [
     {
+      "key": "hrm200.w2.card-1",
       "front": "Define strategic HRP",
       "back": "Having the right people in the right place at the right time to meet organisational needs."
     },
     {
+      "key": "hrm200.w2.card-2",
       "front": "Strategic vs operational HRP",
       "back": "Strategic: long-term capability, aligned with strategic objectives. Operational: short-term staffing, scheduling and urgent hiring."
     },
     {
+      "key": "hrm200.w2.card-3",
       "front": "Three strategy phases HRP must match",
       "back": "Growth (expand), stability (maintain, retain), retrenchment (reduce, realign, redeploy)."
     },
     {
+      "key": "hrm200.w2.card-4",
       "front": "Delphi technique",
       "back": "Anonymous experts forecast independently, get feedback, and revise over multiple rounds until consensus."
     },
     {
+      "key": "hrm200.w2.card-5",
       "front": "Nominal group technique",
       "back": "Individuals generate ideas, share and discuss them, then privately rank or vote."
     },
     {
+      "key": "hrm200.w2.card-6",
       "front": "Two quantitative forecasting methods",
       "back": "Trend projection (past staffing patterns) and regression modelling (staffing linked to business drivers like sales)."
     },
     {
+      "key": "hrm200.w2.card-7",
       "front": "Four internal supply tools",
       "back": "Skills inventory, replacement charts, succession planning, flow analysis (turnover and Markov analysis)."
     },
     {
+      "key": "hrm200.w2.card-8",
       "front": "Markov analysis",
       "back": "Tracks employee movements between job categories (stay, promote, transfer, leave) to forecast internal supply."
     },
     {
+      "key": "hrm200.w2.card-9",
       "front": "Four levels of HR analytics",
       "back": "Descriptive (what happened?), diagnostic (why?), predictive (what will happen?), prescriptive (what should we do?)."
     },
     {
+      "key": "hrm200.w2.card-10",
       "front": "Four S framework",
       "back": "Strategy, Science, Systems, Statistics."
     },
     {
+      "key": "hrm200.w2.card-11",
       "front": "Four HRIS report types",
       "back": "Routine, exception, on-demand, forecasting."
     },
     {
+      "key": "hrm200.w2.card-12",
       "front": "Five steps to implement an HRIS",
       "back": "Identify needs → system selection → integration → user training → change management."
     },
     {
+      "key": "hrm200.w2.card-13",
       "front": "Three analytics challenges",
       "back": "Systems & integration (legacy, silos), skills & insights gaps, data quality issues."
     }

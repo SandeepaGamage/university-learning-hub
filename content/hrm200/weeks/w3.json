@@ -1170,200 +1170,249 @@
   ],
   "glossary": [
     {
+      "key": "hrm200.w3.term-1",
       "term": "Legislation (statute)",
       "definition": "Laws made by Parliament (Acts), e.g. the Fair Work Act 2009 (Cth). The primary source of employment law."
     },
     {
+      "key": "hrm200.w3.term-2",
       "term": "Common law",
       "definition": "Judge-made rules from court decisions; especially governs forming and ending employment contracts."
     },
     {
+      "key": "hrm200.w3.term-3",
       "term": "Industrial instruments",
       "definition": "Modern Awards and Enterprise Agreements that set specific pay and conditions for industries or workplaces."
     },
     {
+      "key": "hrm200.w3.term-4",
       "term": "Modern Award",
       "definition": "An industry- or occupation-wide document setting minimum pay rates and conditions (e.g. General Retail Industry Award)."
     },
     {
+      "key": "hrm200.w3.term-5",
       "term": "Enterprise Agreement",
       "definition": "An agreement negotiated (bargained) between an employer and its employees setting conditions for that workplace."
     },
     {
+      "key": "hrm200.w3.term-6",
       "term": "National Employment Standards (NES)",
       "definition": "Statutory minimum entitlements for national system employees (hours, leave, notice, redundancy, FWIS, etc.) that contracts cannot undercut."
     },
     {
+      "key": "hrm200.w3.term-7",
       "term": "(Cth)",
       "definition": "Commonwealth: a federal law that applies across Australia."
     },
     {
+      "key": "hrm200.w3.term-8",
       "term": "Fair Work Act 2009 (Cth)",
       "definition": "The core law governing the national workplace relations system: rights, obligations, NES, unfair dismissal, bullying orders."
     },
     {
+      "key": "hrm200.w3.term-9",
       "term": "Fair Work Commission (FWC)",
       "definition": "The national workplace tribunal: hears unfair dismissal claims, issues stop-bullying orders, authorises protected industrial action."
     },
     {
+      "key": "hrm200.w3.term-10",
       "term": "Fair Work Ombudsman (FWO)",
       "definition": "The regulator that gives advice (fairwork.gov.au) and enforces workplace laws."
     },
     {
+      "key": "hrm200.w3.term-11",
       "term": "Protected attribute",
       "definition": "A characteristic the law protects from discrimination, e.g. sex, race, age, disability, religion, sexual orientation."
     },
     {
+      "key": "hrm200.w3.term-12",
       "term": "Direct discrimination",
       "definition": "Explicitly treating someone less favourably because of a protected attribute."
     },
     {
+      "key": "hrm200.w3.term-13",
       "term": "Indirect discrimination",
       "definition": "A neutral-looking rule or policy that unfairly disadvantages a particular group, even if unintentional."
     },
     {
+      "key": "hrm200.w3.term-14",
       "term": "Genuine occupational requirement",
       "definition": "A real, essential requirement of the job that can justify asking about or considering an attribute."
     },
     {
+      "key": "hrm200.w3.term-15",
       "term": "Positive duty",
       "definition": "An employer’s legal duty under the Sex Discrimination Act to take proactive, reasonable and proportionate steps to prevent sexual harassment."
     },
     {
+      "key": "hrm200.w3.term-16",
       "term": "Vicarious liability",
       "definition": "An employer being legally responsible for its employees’ actions (e.g. harassment) unless it took all reasonable steps to prevent them."
     },
     {
+      "key": "hrm200.w3.term-17",
       "term": "Privacy Act 1988 & APPs",
       "definition": "Federal law and its Australian Privacy Principles regulating how personal information is collected, used, stored and disclosed."
     },
     {
+      "key": "hrm200.w3.term-18",
       "term": "GDPR",
       "definition": "The EU’s General Data Protection Regulation: strict rules requiring consent or a lawful basis for processing personal data."
     },
     {
+      "key": "hrm200.w3.term-19",
       "term": "Express terms",
       "definition": "Terms clearly written or stated in an employment contract: salary, job title, duties, hours."
     },
     {
+      "key": "hrm200.w3.term-20",
       "term": "Implied terms",
       "definition": "Terms included by law even if not written, e.g. the duty of mutual trust and confidence and the duty of care."
     },
     {
+      "key": "hrm200.w3.term-21",
       "term": "Fair Work Information Statement (FWIS)",
       "definition": "A document every new employee must receive explaining their rights, including the NES. Casuals also get the Casual Employment Information Statement."
     },
     {
+      "key": "hrm200.w3.term-22",
       "term": "PCBU",
       "definition": "Person Conducting a Business or Undertaking: holds the primary, non-delegable WHS duty of care."
     },
     {
+      "key": "hrm200.w3.term-23",
       "term": "So far as is reasonably practicable",
       "definition": "The WHS standard: do what is reasonably able to be done to ensure health and safety, weighing risk and the means to control it."
     },
     {
+      "key": "hrm200.w3.term-24",
       "term": "Psychosocial hazard",
       "definition": "A hazard from work design or management (stress, bullying, fatigue, high demands, low support) that can cause psychological harm."
     },
     {
+      "key": "hrm200.w3.term-25",
       "term": "Officer due diligence",
       "definition": "Senior leaders’ legal duty to actively ensure the business complies with WHS law."
     },
     {
+      "key": "hrm200.w3.term-26",
       "term": "Workplace bullying",
       "definition": "Under the FW Act: repeated, unreasonable behaviour towards a worker that creates a risk to health and safety."
     },
     {
+      "key": "hrm200.w3.term-27",
       "term": "Reasonable management action",
       "definition": "Fair, properly carried-out management action (e.g. performance management) which is NOT bullying."
     },
     {
+      "key": "hrm200.w3.term-28",
       "term": "Stop bullying order",
       "definition": "An FWC order to prevent ongoing or future bullying."
     },
     {
+      "key": "hrm200.w3.term-29",
       "term": "Procedural fairness (natural justice)",
       "definition": "A fair process: tell the person the allegations, give a genuine chance to respond, allow a support person, decide on evidence."
     },
     {
+      "key": "hrm200.w3.term-30",
       "term": "Victimisation",
       "definition": "Punishing or retaliating against someone because they raised a complaint or grievance."
     },
     {
+      "key": "hrm200.w3.term-31",
       "term": "Protected industrial action",
       "definition": "Lawful industrial action (e.g. a strike) taken during enterprise agreement bargaining and authorised under FWC rules."
     },
     {
+      "key": "hrm200.w3.term-32",
       "term": "Unfair dismissal",
       "definition": "A dismissal the FWC finds harsh, unjust or unreasonable."
     },
     {
+      "key": "hrm200.w3.term-33",
       "term": "Minimum employment period",
       "definition": "Service required before claiming unfair dismissal: usually 6 months, or 12 months for small businesses."
     },
     {
+      "key": "hrm200.w3.term-34",
       "term": "Serious misconduct",
       "definition": "Behaviour (e.g. theft, fraud, serious safety breach) justifying instant dismissal without notice."
     },
     {
+      "key": "hrm200.w3.term-35",
       "term": "Genuine redundancy",
       "definition": "The job is no longer required to be done by anyone, consultation obligations were met, and redeployment was not reasonable."
     },
     {
+      "key": "hrm200.w3.term-36",
       "term": "Payment in lieu of notice",
       "definition": "Paying the employee for the notice period instead of having them work it."
     },
     {
+      "key": "hrm200.w3.term-37",
       "term": "General protections",
       "definition": "Fair Work Act provisions protecting workplace rights (e.g. against adverse action for making a complaint)."
     }
   ],
   "flashcards": [
     {
+      "key": "hrm200.w3.card-1",
       "front": "Four sources of employment law",
       "back": "Legislation, common law, industrial instruments (Modern Awards, Enterprise Agreements), National Employment Standards."
     },
     {
+      "key": "hrm200.w3.card-2",
       "front": "Direct vs indirect discrimination",
       "back": "Direct: explicit less favourable treatment because of a protected attribute. Indirect: a neutral rule that unfairly disadvantages a group, even unintentionally."
     },
     {
+      "key": "hrm200.w3.card-3",
       "front": "Express vs implied terms",
       "back": "Express: clearly stated (salary, title, duties, hours). Implied: added by law (mutual trust and confidence, duty of care)."
     },
     {
+      "key": "hrm200.w3.card-4",
       "front": "What is a PCBU?",
       "back": "Person Conducting a Business or Undertaking: holds the primary, non-delegable WHS duty of care."
     },
     {
+      "key": "hrm200.w3.card-5",
       "front": "Legal definition of workplace bullying",
       "back": "Repeated, unreasonable behaviour directed towards a worker that creates a risk to health and safety (Fair Work Act)."
     },
     {
+      "key": "hrm200.w3.card-6",
       "front": "Vicarious liability",
       "back": "The employer is responsible for employees’ conduct (e.g. harassment) unless it took all reasonable steps to prevent it."
     },
     {
+      "key": "hrm200.w3.card-7",
       "front": "Elements of procedural fairness",
       "back": "Notify the specific allegations, genuine opportunity to respond, right to a support person, decide on the evidence."
     },
     {
+      "key": "hrm200.w3.card-8",
       "front": "Unfair dismissal: minimum employment period",
       "back": "6 months, or 12 months for small businesses (fewer than 15 employees)."
     },
     {
+      "key": "hrm200.w3.card-9",
       "front": "Unfair dismissal remedies",
       "back": "Reinstatement or compensation (capped at six months’ pay)."
     },
     {
+      "key": "hrm200.w3.card-10",
       "front": "Three requirements of genuine redundancy",
       "back": "Job no longer required by anyone; consultation obligations met; redeployment not reasonable."
     },
     {
+      "key": "hrm200.w3.card-11",
       "front": "NES redundancy pay exceptions",
       "back": "Small business (<15 employees), serious misconduct, suitable alternative employment found."
     },
     {
+      "key": "hrm200.w3.card-12",
       "front": "Protected industrial action",
       "back": "Only during enterprise agreement bargaining and authorised by the FWC. Other action is unprotected and may attract penalties."
     }

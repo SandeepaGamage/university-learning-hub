@@ -1179,220 +1179,274 @@
   ],
   "glossary": [
     {
+      "key": "hrm200.w5.term-1",
       "term": "Recruitment",
       "definition": "Identifying, pre-screening and attracting qualified candidates to fill vacancies."
     },
     {
+      "key": "hrm200.w5.term-2",
       "term": "Selection",
       "definition": "A series of steps used to decide which recruits should be hired."
     },
     {
+      "key": "hrm200.w5.term-3",
       "term": "Employer branding",
       "definition": "A differentiated image of the organisation as a place to work, conveying its values and culture."
     },
     {
+      "key": "hrm200.w5.term-4",
       "term": "Greenwashing",
       "definition": "Claiming to be more environmentally or socially responsible than you really are."
     },
     {
+      "key": "hrm200.w5.term-5",
       "term": "Gamification / serious games",
       "definition": "Game-like apps or assessments used to engage candidates and match skills with requirements."
     },
     {
+      "key": "hrm200.w5.term-6",
       "term": "Recruitment policy",
       "definition": "A framework for consistent, legally compliant hiring: internal vs external focus, diversity, merit and candidate care."
     },
     {
+      "key": "hrm200.w5.term-7",
       "term": "Reasonable adjustments",
       "definition": "Changes to the recruitment process that let candidates with disability compete fairly."
     },
     {
+      "key": "hrm200.w5.term-8",
       "term": "Affirmative action",
       "definition": "Programs supporting disadvantaged groups to improve workforce diversity."
     },
     {
+      "key": "hrm200.w5.term-9",
       "term": "Unconscious bias",
       "definition": "Automatic, unintended attitudes or stereotypes that affect judgements."
     },
     {
+      "key": "hrm200.w5.term-10",
       "term": "Employee value proposition (EVP)",
       "definition": "The balance of rewards and benefits offered in return for performance: culture, salary, development, flexibility."
     },
     {
+      "key": "hrm200.w5.term-11",
       "term": "Passive candidate",
       "definition": "Someone not actively looking for a job but who might move for the right offer."
     },
     {
+      "key": "hrm200.w5.term-12",
       "term": "Inbreeding (of ideas)",
       "definition": "Lack of fresh ideas when only internal candidates are promoted."
     },
     {
+      "key": "hrm200.w5.term-13",
       "term": "Executive search (headhunters)",
       "definition": "Specialists who discreetly target senior and C-suite executives, usually already employed."
     },
     {
+      "key": "hrm200.w5.term-14",
       "term": "Employee referral",
       "definition": "Current staff recommend contacts for vacancies, often for a bonus."
     },
     {
+      "key": "hrm200.w5.term-15",
       "term": "Cost per hire",
       "definition": "Total recruiting costs ÷ number of hires."
     },
     {
+      "key": "hrm200.w5.term-16",
       "term": "Time to fill",
       "definition": "Number of days a position stays open."
     },
     {
+      "key": "hrm200.w5.term-17",
       "term": "Yield ratio",
       "definition": "The percentage of applicants who progress from one stage to the next."
     },
     {
+      "key": "hrm200.w5.term-18",
       "term": "Quality of hire",
       "definition": "How well new employees perform and how long they stay."
     },
     {
+      "key": "hrm200.w5.term-19",
       "term": "Hurdle process",
       "definition": "Selection where candidates must pass each stage to continue."
     },
     {
+      "key": "hrm200.w5.term-20",
       "term": "Reliability",
       "definition": "Consistency of a selection tool: the same person should score similarly each time."
     },
     {
+      "key": "hrm200.w5.term-21",
       "term": "Validity",
       "definition": "Whether a tool measures what it claims to measure (and predicts job performance)."
     },
     {
+      "key": "hrm200.w5.term-22",
       "term": "Predictive validity",
       "definition": "Test scores correlate with future job performance."
     },
     {
+      "key": "hrm200.w5.term-23",
       "term": "Content validity",
       "definition": "The test represents real situations from the job."
     },
     {
+      "key": "hrm200.w5.term-24",
       "term": "ATS",
       "definition": "Application tracking system: software that scans résumés for job-related keywords."
     },
     {
+      "key": "hrm200.w5.term-25",
       "term": "Structured interview",
       "definition": "All candidates are asked the same questions: higher reliability, validity and legal defensibility."
     },
     {
+      "key": "hrm200.w5.term-26",
       "term": "Behavioural interview",
       "definition": "Asks for past examples (“Tell me about a time…”); past behaviour predicts future behaviour."
     },
     {
+      "key": "hrm200.w5.term-27",
       "term": "STAR method",
       "definition": "Situation, Task, Action, Result: how to answer behavioural questions."
     },
     {
+      "key": "hrm200.w5.term-28",
       "term": "Situational interview",
       "definition": "Hypothetical scenario questions (“What would you do if…?”)."
     },
     {
+      "key": "hrm200.w5.term-29",
       "term": "Halo effect",
       "definition": "One positive trait overshadows weaknesses, giving an overly favourable impression."
     },
     {
+      "key": "hrm200.w5.term-30",
       "term": "Contrast error",
       "definition": "Judging a candidate against the previous applicant instead of an objective standard."
     },
     {
+      "key": "hrm200.w5.term-31",
       "term": "Similar-to-me bias",
       "definition": "Preferring candidates who share the interviewer’s background or characteristics."
     },
     {
+      "key": "hrm200.w5.term-32",
       "term": "Stereotyping",
       "definition": "Judging a candidate by assumptions about their group rather than individual merit."
     },
     {
+      "key": "hrm200.w5.term-33",
       "term": "Asynchronous video interview",
       "definition": "Candidates record answers to pre-set questions in their own time; recruiters review later."
     },
     {
+      "key": "hrm200.w5.term-34",
       "term": "Psychometric tests",
       "definition": "Aptitude (cognitive ability) and personality (e.g. Big Five) tests."
     },
     {
+      "key": "hrm200.w5.term-35",
       "term": "Work sample",
       "definition": "A test where the candidate does part of the real job (e.g. coding test)."
     },
     {
+      "key": "hrm200.w5.term-36",
       "term": "Inherent requirements",
       "definition": "The essential, core activities of a job; medical checks must relate only to these."
     },
     {
+      "key": "hrm200.w5.term-37",
       "term": "Compensatory strategy",
       "definition": "Strengths in one area can offset weaknesses in another."
     },
     {
+      "key": "hrm200.w5.term-38",
       "term": "Successive hurdles",
       "definition": "Candidates must pass each stage in order to proceed."
     },
     {
+      "key": "hrm200.w5.term-39",
       "term": "Candidate experience (CX)",
       "definition": "How applicants perceive the organisation during the hiring journey."
     },
     {
+      "key": "hrm200.w5.term-40",
       "term": "Probationary period",
       "definition": "A trial period (usually 3–6 months) to confirm suitability."
     },
     {
+      "key": "hrm200.w5.term-41",
       "term": "Blind recruitment",
       "definition": "Removing names and photos from applications to reduce unconscious bias."
     }
   ],
   "flashcards": [
     {
+      "key": "hrm200.w5.card-1",
       "front": "Recruitment vs selection",
       "back": "Recruitment: identifying and attracting qualified candidates. Selection: the steps used to decide whom to hire."
     },
     {
+      "key": "hrm200.w5.card-2",
       "front": "What is an EVP?",
       "back": "Employee value proposition: the balance of rewards and benefits (culture, salary, development, flexibility) offered in return for performance."
     },
     {
+      "key": "hrm200.w5.card-3",
       "front": "Pros of internal recruitment",
       "back": "Morale boost, lower cost, faster induction, known performance history."
     },
     {
+      "key": "hrm200.w5.card-4",
       "front": "Cons of internal recruitment",
       "back": "Inbreeding of ideas, internal politics, chain-reaction vacancies, limited diversity."
     },
     {
+      "key": "hrm200.w5.card-5",
       "front": "Executive search",
       "back": "“Headhunters” discreetly targeting employed senior/C-suite candidates; high cost."
     },
     {
+      "key": "hrm200.w5.card-6",
       "front": "Four recruitment metrics",
       "back": "Cost per hire, time to fill, yield ratio, quality of hire."
     },
     {
+      "key": "hrm200.w5.card-7",
       "front": "Reliability vs validity",
       "back": "Reliability: consistent results. Validity: measures what it claims (predictive and content validity)."
     },
     {
+      "key": "hrm200.w5.card-8",
       "front": "STAR method",
       "back": "Situation, Task, Action, Result: for behavioural interview answers."
     },
     {
+      "key": "hrm200.w5.card-9",
       "front": "Behavioural vs situational interview",
       "back": "Behavioural: past examples (“Tell me about a time…”). Situational: hypothetical (“What would you do if…?”)."
     },
     {
+      "key": "hrm200.w5.card-10",
       "front": "Four interviewer biases",
       "back": "Halo effect, contrast error, stereotyping, similar-to-me bias."
     },
     {
+      "key": "hrm200.w5.card-11",
       "front": "Compensatory vs successive hurdles",
       "back": "Compensatory: strengths offset weaknesses. Hurdles: must pass every stage in order."
     },
     {
+      "key": "hrm200.w5.card-12",
       "front": "Probationary period",
       "back": "Usually 3–6 months; the final step in selection; limited unfair dismissal protection."
     },
     {
+      "key": "hrm200.w5.card-13",
       "front": "Blind recruitment",
       "back": "Removing names and photos from applications to reduce unconscious bias."
     }

@@ -1209,104 +1209,129 @@
   ],
   "glossary": [
     {
+      "key": "acc100.w4.term-1",
       "term": "Accounting worksheet",
       "definition": "An internal, multi-column summary device (TB, adjustments, adjusted TB, income statement, balance sheet) that helps identify adjustments and prepare the statements. Not given to external users."
     },
     {
+      "key": "acc100.w4.term-2",
       "term": "Closing entries",
       "definition": "Entries at the end of the period that reduce the temporary accounts to zero and transfer profit (or loss) and drawings to the Capital account."
     },
     {
+      "key": "acc100.w4.term-3",
       "term": "Temporary (nominal) accounts",
       "definition": "Revenues, expenses and drawings: closed (zeroed) at the end of each period and start the next period at zero."
     },
     {
+      "key": "acc100.w4.term-4",
       "term": "Permanent (real) accounts",
       "definition": "Assets, liabilities and capital: not closed; their ending balance carries forward as next period’s opening balance."
     },
     {
+      "key": "acc100.w4.term-5",
       "term": "Income summary",
       "definition": "A temporary account used only during closing to collect revenues (credit) and expenses (debit). Its balance equals profit or loss, which is then moved to Capital. Also called the profit or loss summary."
     },
     {
+      "key": "acc100.w4.term-6",
       "term": "Post-closing trial balance",
       "definition": "An optional trial balance after closing. Contains only permanent accounts (assets, liabilities, capital)."
     },
     {
+      "key": "acc100.w4.term-7",
       "term": "Reversing entry",
       "definition": "An optional entry on the first day of the new period that reverses an accrual adjustment, so the later payment can be recorded normally."
     },
     {
+      "key": "acc100.w4.term-8",
       "term": "Liquidity",
       "definition": "How quickly an item can be converted to cash. Cash is the most liquid asset."
     },
     {
+      "key": "acc100.w4.term-9",
       "term": "Current asset",
       "definition": "An asset expected to be converted to cash, sold or consumed within 12 months (or the operating cycle if longer): cash, receivables, inventory, prepaid expenses."
     },
     {
+      "key": "acc100.w4.term-10",
       "term": "Non-current asset",
       "definition": "Any asset that is not current: land, buildings, plant and equipment, furniture, some investments, intangibles."
     },
     {
+      "key": "acc100.w4.term-11",
       "term": "Current liability",
       "definition": "A debt due within one year (or the operating cycle if longer): accounts payable, salaries payable, unearned revenue, interest payable, the current part of loans."
     },
     {
+      "key": "acc100.w4.term-12",
       "term": "Non-current liability",
       "definition": "A liability that is not current: long-term loans, mortgages, debentures."
     },
     {
+      "key": "acc100.w4.term-13",
       "term": "Operating cycle",
       "definition": "The time to (1) use cash to acquire goods and services, (2) sell them to customers and (3) collect the cash."
     },
     {
+      "key": "acc100.w4.term-14",
       "term": "Classified balance sheet",
       "definition": "A balance sheet that groups assets and liabilities into current and non-current. Account format (side by side) or report format (top to bottom)."
     },
     {
+      "key": "acc100.w4.term-15",
       "term": "Current ratio",
       "definition": "Total current assets ÷ total current liabilities. Ability to pay current liabilities. 1.5 is strong; 1.0 is low and somewhat risky."
     },
     {
+      "key": "acc100.w4.term-16",
       "term": "Debt ratio",
       "definition": "Total liabilities ÷ total assets. Ability to pay total debts. Below 60% is considered safe; above 80% borders on high risk."
     },
     {
+      "key": "acc100.w4.term-17",
       "term": "Interim statements",
       "definition": "Financial statements prepared for periods shorter than a year (monthly, quarterly, half-yearly)."
     }
   ],
   "flashcards": [
     {
+      "key": "acc100.w4.card-1",
       "front": "The four closing steps",
       "back": "1 Revenue → Income summary. 2 Expenses → Income summary. 3 Income summary (profit) → Capital. 4 Drawings → Capital."
     },
     {
+      "key": "acc100.w4.card-2",
       "front": "Temporary vs permanent accounts",
       "back": "Temporary (closed): revenues, expenses, drawings. Permanent (carried forward): assets, liabilities, capital."
     },
     {
+      "key": "acc100.w4.card-3",
       "front": "What appears on a post-closing trial balance?",
       "back": "Only permanent accounts: assets, liabilities and capital."
     },
     {
+      "key": "acc100.w4.card-4",
       "front": "Worksheet columns",
       "back": "Trial balance, Adjustments, Adjusted trial balance, Income statement, Balance sheet (each with Dr and Cr)."
     },
     {
+      "key": "acc100.w4.card-5",
       "front": "Current asset definition",
       "back": "Expected to be converted to cash, sold or consumed within 12 months (or the operating cycle if longer)."
     },
     {
+      "key": "acc100.w4.card-6",
       "front": "Current ratio rule of thumb",
       "back": "1.5 is strong; 1.0 is low and somewhat risky."
     },
     {
+      "key": "acc100.w4.card-7",
       "front": "Debt ratio rule of thumb",
       "back": "Below 60% safe; above 80% borders on high risk."
     },
     {
+      "key": "acc100.w4.card-8",
       "front": "Purpose of a reversing entry",
       "back": "Reverses an accrual on day 1 of the new period so the later payment can be recorded as a normal expense."
     }
