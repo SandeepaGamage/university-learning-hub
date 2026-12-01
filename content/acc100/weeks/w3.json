@@ -1482,100 +1482,124 @@
   ],
   "glossary": [
     {
+      "key": "acc100.w3.term-1",
       "term": "Accrual (accrual-basis) accounting",
       "definition": "Records the effect of each transaction as it occurs: revenue when earned and expenses when incurred, regardless of when cash moves."
     },
     {
+      "key": "acc100.w3.term-2",
       "term": "Cash-basis accounting",
       "definition": "Records only cash receipts and cash payments; ignores receivables, payables and other items."
     },
     {
+      "key": "acc100.w3.term-3",
       "term": "Adjusting entry",
       "definition": "An entry made at the end of the period to assign revenues to the period they are earned and expenses to the period they are incurred, and to update asset and liability accounts."
     },
     {
+      "key": "acc100.w3.term-4",
       "term": "Prepayment (deferral)",
       "definition": "Adjustment where the cash moves FIRST: cash paid before the expense is recorded, or cash received before the revenue is earned."
     },
     {
+      "key": "acc100.w3.term-5",
       "term": "Accrual",
       "definition": "Adjustment where the cash moves LATER: the expense or revenue is recorded before the cash is paid or received."
     },
     {
+      "key": "acc100.w3.term-6",
       "term": "Prepaid expense",
       "definition": "An advance payment of an expense (rent, insurance, supplies). It is an ASSET until used up."
     },
     {
+      "key": "acc100.w3.term-7",
       "term": "Depreciation",
       "definition": "Allocating (spreading) the cost of a non-current asset to expense over its useful life. Land is not depreciated."
     },
     {
+      "key": "acc100.w3.term-8",
       "term": "Property, plant and equipment",
       "definition": "Long-lived, non-current, tangible assets used in operations: land, buildings, equipment, furniture, vehicles."
     },
     {
+      "key": "acc100.w3.term-9",
       "term": "Accumulated depreciation",
       "definition": "The total of all depreciation recorded on an asset so far. A contra-asset account with a credit balance."
     },
     {
+      "key": "acc100.w3.term-10",
       "term": "Contra account",
       "definition": "An account paired with a related account that has the opposite normal balance (e.g. Accumulated depreciation against Furniture)."
     },
     {
+      "key": "acc100.w3.term-11",
       "term": "Carrying amount (book value)",
       "definition": "Cost of a non-current asset minus its accumulated depreciation. Also called written-down value."
     },
     {
+      "key": "acc100.w3.term-12",
       "term": "Accrued expense",
       "definition": "An expense incurred before it is paid (e.g. salaries, interest). Always creates a liability."
     },
     {
+      "key": "acc100.w3.term-13",
       "term": "Accrued revenue",
       "definition": "Revenue earned before the cash is received or billed. Creates an asset (accounts receivable)."
     },
     {
+      "key": "acc100.w3.term-14",
       "term": "Unearned (deferred) revenue",
       "definition": "Cash received from customers before the work is done. A LIABILITY, not revenue."
     },
     {
+      "key": "acc100.w3.term-15",
       "term": "Adjusted trial balance",
       "definition": "A list of all accounts with their balances after the adjusting entries have been posted. Used to prepare the financial statements."
     },
     {
+      "key": "acc100.w3.term-16",
       "term": "Subsequent entry",
       "definition": "The entry in the next period when the cash for an accrual is actually paid or received."
     }
   ],
   "flashcards": [
     {
+      "key": "acc100.w3.card-1",
       "front": "Five types of adjusting entry",
       "back": "Prepaid expenses, depreciation, accrued expenses, accrued revenues, unearned revenues."
     },
     {
+      "key": "acc100.w3.card-2",
       "front": "Prepayment vs accrual",
       "back": "Prepayment: cash moves first, then the expense/revenue is recognised. Accrual: expense/revenue recognised first, cash moves later."
     },
     {
+      "key": "acc100.w3.card-3",
       "front": "Adjusting entry for supplies used",
       "back": "Dr Supplies expense, Cr Supplies."
     },
     {
+      "key": "acc100.w3.card-4",
       "front": "Adjusting entry for depreciation",
       "back": "Dr Depreciation expense, Cr Accumulated depreciation."
     },
     {
+      "key": "acc100.w3.card-5",
       "front": "Adjusting entry for accrued salaries",
       "back": "Dr Salary expense, Cr Salary payable."
     },
     {
+      "key": "acc100.w3.card-6",
       "front": "Adjusting entry for accrued revenue",
       "back": "Dr Accounts receivable, Cr Service revenue."
     },
     {
+      "key": "acc100.w3.card-7",
       "front": "Adjusting entry when unearned revenue is earned",
       "back": "Dr Unearned revenue, Cr Service revenue."
     },
     {
+      "key": "acc100.w3.card-8",
       "front": "What happens if depreciation is omitted?",
       "back": "Expenses understated, profit overstated, assets overstated."
     }

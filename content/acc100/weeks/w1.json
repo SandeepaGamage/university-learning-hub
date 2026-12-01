@@ -1870,164 +1870,204 @@
   ],
   "glossary": [
     {
+      "key": "acc100.w1.term-1",
       "term": "Accounting",
       "definition": "The information system that measures business activities, processes the data into reports and communicates the results to decision makers. “The language of business.”"
     },
     {
+      "key": "acc100.w1.term-2",
       "term": "Financial accounting",
       "definition": "Accounting that provides information for EXTERNAL decision makers (investors, lenders, government)."
     },
     {
+      "key": "acc100.w1.term-3",
       "term": "Management (managerial) accounting",
       "definition": "Accounting that provides information for INTERNAL decision makers (the business’s own managers)."
     },
     {
+      "key": "acc100.w1.term-4",
       "term": "Bookkeeping",
       "definition": "The recording part of accounting: keeping the day-to-day record of transactions."
     },
     {
+      "key": "acc100.w1.term-5",
       "term": "Big data",
       "definition": "Large, complex, structured and unstructured data collections. The challenge is to use it without overwhelming decision makers."
     },
     {
+      "key": "acc100.w1.term-6",
       "term": "ALORE",
       "definition": "Memory aid for the five categories of accounts: Assets, Liabilities, Owner’s equity, Revenue (income), Expenses."
     },
     {
+      "key": "acc100.w1.term-7",
       "term": "Asset",
       "definition": "A present economic resource controlled by the entity as a result of past events (something the business owns or controls that will give future benefits), e.g. cash, equipment."
     },
     {
+      "key": "acc100.w1.term-8",
       "term": "Liability",
       "definition": "A present obligation of the entity to transfer an economic resource as a result of past events (something the business owes), e.g. accounts payable, loans."
     },
     {
+      "key": "acc100.w1.term-9",
       "term": "Owner’s equity",
       "definition": "The residual interest in the assets after deducting all liabilities: the owner’s claim. Also called capital or net assets."
     },
     {
+      "key": "acc100.w1.term-10",
       "term": "Revenue",
       "definition": "Amounts received or receivable from ordinary activities, i.e. selling goods or services to customers. Increases owner’s equity."
     },
     {
+      "key": "acc100.w1.term-11",
       "term": "Expense",
       "definition": "The cost of assets consumed or services used in earning revenue. Decreases owner’s equity."
     },
     {
+      "key": "acc100.w1.term-12",
       "term": "Drawings",
       "definition": "Cash or other assets the owner takes out of the business for personal use. Decreases owner’s equity, but is NOT an expense."
     },
     {
+      "key": "acc100.w1.term-13",
       "term": "Profit (net income)",
       "definition": "Revenue minus expenses. If expenses are bigger, it is a loss."
     },
     {
+      "key": "acc100.w1.term-14",
       "term": "Accounting equation",
       "definition": "Assets = Liabilities + Owner’s equity. It must balance after every transaction."
     },
     {
+      "key": "acc100.w1.term-15",
       "term": "Transaction",
       "definition": "An event involving at least two parties exchanging resources, which affects the financial position of the business and can be measured reliably."
     },
     {
+      "key": "acc100.w1.term-16",
       "term": "Double-entry (duality)",
       "definition": "Every transaction affects at least two accounts / two parts of the equation, so the equation stays balanced."
     },
     {
+      "key": "acc100.w1.term-17",
       "term": "Accounts receivable",
       "definition": "Money customers owe the business for goods or services already supplied on credit (an asset)."
     },
     {
+      "key": "acc100.w1.term-18",
       "term": "Accounts payable",
       "definition": "Money the business owes suppliers for goods or services bought on credit (a liability)."
     },
     {
+      "key": "acc100.w1.term-19",
       "term": "Income statement",
       "definition": "Reports revenues and expenses and the resulting profit or loss for a PERIOD of time. Answers “Is the business profitable?”"
     },
     {
+      "key": "acc100.w1.term-20",
       "term": "Statement of changes in equity",
       "definition": "Shows how the owner’s capital changed during the period (owner’s equity statement)."
     },
     {
+      "key": "acc100.w1.term-21",
       "term": "Balance sheet",
       "definition": "Lists assets, liabilities and owner’s equity at a specific DATE. Also called the statement of financial position."
     },
     {
+      "key": "acc100.w1.term-22",
       "term": "Cash flow statement",
       "definition": "Reports cash coming in and going out during a period."
     },
     {
+      "key": "acc100.w1.term-23",
       "term": "Return on assets (ROA)",
       "definition": "Profit ÷ average assets, as a percentage. Lets you compare businesses of different sizes."
     },
     {
+      "key": "acc100.w1.term-24",
       "term": "Accounting standards",
       "definition": "Detailed rules accountants must follow when preparing financial statements. In Australia set by the AASB and given the force of law."
     },
     {
+      "key": "acc100.w1.term-25",
       "term": "Accounting entity concept",
       "definition": "The business is accounted for as a separate unit from its owner and other organisations."
     },
     {
+      "key": "acc100.w1.term-26",
       "term": "Accounting period concept",
       "definition": "Accounting information is collected for a defined unit of time, usually one year."
     },
     {
+      "key": "acc100.w1.term-27",
       "term": "Accrual basis",
       "definition": "Transactions are recognised when they occur, not when cash is received or paid."
     },
     {
+      "key": "acc100.w1.term-28",
       "term": "Going concern assumption",
       "definition": "Assumes the business will continue operating for the foreseeable future."
     },
     {
+      "key": "acc100.w1.term-29",
       "term": "Sole proprietorship (sole trader)",
       "definition": "A business with one owner, who is personally liable for its debts."
     },
     {
+      "key": "acc100.w1.term-30",
       "term": "Partnership",
       "definition": "A business with two or more owners (partners), who are personally liable for its debts."
     },
     {
+      "key": "acc100.w1.term-31",
       "term": "Company",
       "definition": "A business owned by shareholders, with an indefinite life; shareholders are not personally liable for its debts (limited liability)."
     }
   ],
   "flashcards": [
     {
+      "key": "acc100.w1.card-1",
       "front": "What does ALORE stand for?",
       "back": "Assets, Liabilities, Owner’s equity, Revenue (income), Expenses. ALO → balance sheet; RE → income statement."
     },
     {
+      "key": "acc100.w1.card-2",
       "front": "The accounting equation",
       "back": "Assets = Liabilities + Owner’s equity."
     },
     {
+      "key": "acc100.w1.card-3",
       "front": "Four things that change owner’s equity",
       "back": "Up: owner investment, revenue. Down: drawings, expenses."
     },
     {
+      "key": "acc100.w1.card-4",
       "front": "Order of preparing statements",
       "back": "Income statement → statement of changes in equity → balance sheet (each needs a figure from the one before)."
     },
     {
+      "key": "acc100.w1.card-5",
       "front": "Is “paid cash on account” an expense?",
       "back": "No. Cash ↓ and accounts payable ↓. The expense was recorded earlier."
     },
     {
+      "key": "acc100.w1.card-6",
       "front": "Who sets legally enforceable accounting standards in Australia?",
       "back": "The Australian Accounting Standards Board (AASB), overseen by the FRC, based on IASB standards (IFRS)."
     },
     {
+      "key": "acc100.w1.card-7",
       "front": "Five ethical principles (CAANZ/CPA)",
       "back": "Integrity, objectivity, professional competence and due care, confidentiality, professional behaviour."
     },
     {
+      "key": "acc100.w1.card-8",
       "front": "Going concern assumption",
       "back": "The business will continue operating for the foreseeable future."
     },
     {
+      "key": "acc100.w1.card-9",
       "front": "Unlimited vs limited liability",
       "back": "Sole proprietors and partners are personally liable for business debts; company shareholders are not (limited liability)."
     }

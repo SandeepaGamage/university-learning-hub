@@ -132,8 +132,8 @@ for (const site of SITES) {
       lessons,
       keyTakeaways: t.takeaways.map(esc),
       commonMistakes: t.mistakes.map((m) => ({ wrong: esc(m.wrong), right: esc(m.right) })),
-      glossary: t.keyTerms.map((k) => ({ term: esc(k.term), definition: esc(k.def) })),
-      flashcards: t.cards.map((k) => ({ front: esc(k.front), back: esc(k.back) })),
+      glossary: t.keyTerms.map((k, i) => ({ key: `${site.unit}.w${n}.term-${i + 1}`, term: esc(k.term), definition: esc(k.def) })),
+      flashcards: t.cards.map((k, i) => ({ key: `${site.unit}.w${n}.card-${i + 1}`, front: esc(k.front), back: esc(k.back) })),
       formulas: t.formulas.map((f) => ({ name: esc(f.name), formula: esc(f.formula), use: esc(f.use), example: esc(f.example) })),
       comparisons: (legacy.comparisons ?? [])
         .filter((x) => x.topic === t.id)

@@ -2027,136 +2027,169 @@
   ],
   "glossary": [
     {
+      "key": "acc100.w5.term-1",
       "term": "Retailing",
       "definition": "Buying and selling goods (rather than services)."
     },
     {
+      "key": "acc100.w5.term-2",
       "term": "Inventory",
       "definition": "Goods held for resale in the normal course of business; a current asset. Also called stock or stock-in-trade (merchandise)."
     },
     {
+      "key": "acc100.w5.term-3",
       "term": "Sales revenue (sales)",
       "definition": "The amount a business earns from selling inventory, recorded at selling price excluding GST."
     },
     {
+      "key": "acc100.w5.term-4",
       "term": "Cost of sales (COS)",
       "definition": "The cost of the inventory that has been sold; also called cost of goods sold. Usually a retailer’s largest expense."
     },
     {
+      "key": "acc100.w5.term-5",
       "term": "Gross profit (gross margin)",
       "definition": "Net sales revenue − cost of sales."
     },
     {
+      "key": "acc100.w5.term-6",
       "term": "Net sales revenue",
       "definition": "Sales revenue − sales returns and allowances − sales discounts."
     },
     {
+      "key": "acc100.w5.term-7",
       "term": "Operating cycle (retailer)",
       "definition": "Buy inventory from a vendor → sell it to a customer → collect cash from the customer."
     },
     {
+      "key": "acc100.w5.term-8",
       "term": "GST (goods and services tax)",
       "definition": "A flat tax on the supply of goods and services: 10% in Australia (15% in New Zealand). Registered firms collect it on sales and claim it on purchases, paying the difference to the ATO."
     },
     {
+      "key": "acc100.w5.term-9",
       "term": "GST clearing account",
       "definition": "The account that collects GST charged on sales (credit) and GST paid on purchases (debit). Its balance is owed to (or by) the ATO; usually shown under current liabilities."
     },
     {
+      "key": "acc100.w5.term-10",
       "term": "Perpetual inventory system",
       "definition": "A running (usually computerised) record of inventory updated with every purchase and sale: units and dollar amounts."
     },
     {
+      "key": "acc100.w5.term-11",
       "term": "Periodic inventory system",
       "definition": "Inventory is not updated with each sale; goods are counted periodically to work out what is on hand and the cost of sales. Normally used for relatively inexpensive goods."
     },
     {
+      "key": "acc100.w5.term-12",
       "term": "Credit terms",
       "definition": "e.g. 3/15, n/30: deduct 3% if paid within 15 days of the invoice date; otherwise the full (net) amount is due within 30 days."
     },
     {
+      "key": "acc100.w5.term-13",
       "term": "Settlement (purchase / sales) discount",
       "definition": "A discount for paying early. For the buyer it reduces Inventory; for the seller it is Sales discounts (contra revenue)."
     },
     {
+      "key": "acc100.w5.term-14",
       "term": "Purchase returns and allowances",
       "definition": "Goods sent back to the supplier, or a price reduction from the supplier, for faulty or unsuitable goods."
     },
     {
+      "key": "acc100.w5.term-15",
       "term": "Sales returns and allowances",
       "definition": "Goods customers return, or price reductions given to customers. A contra-revenue account (debit balance)."
     },
     {
+      "key": "acc100.w5.term-16",
       "term": "Contra account",
       "definition": "An account with the opposite normal balance to its related account (e.g. Sales discounts and Sales returns against Sales revenue)."
     },
     {
+      "key": "acc100.w5.term-17",
       "term": "FOB (free on board)",
       "definition": "Terms that decide when ownership (title) passes and who pays freight. FOB delivery (shipping) point: buyer owns the goods in transit and pays freight. FOB destination: seller pays."
     },
     {
+      "key": "acc100.w5.term-18",
       "term": "Freight in",
       "definition": "Transport cost to bring purchased goods INTO the buyer’s warehouse. Added to the cost of inventory."
     },
     {
+      "key": "acc100.w5.term-19",
       "term": "Freight out",
       "definition": "Transport cost to deliver sold goods OUT to customers. A selling expense (not part of cost of sales)."
     },
     {
+      "key": "acc100.w5.term-20",
       "term": "Inventory losses (shrinkage)",
       "definition": "Inventory lost through theft or damage, found when the physical count is lower than the records."
     },
     {
+      "key": "acc100.w5.term-21",
       "term": "Gross profit percentage",
       "definition": "Gross profit ÷ net sales revenue."
     },
     {
+      "key": "acc100.w5.term-22",
       "term": "Inventory turnover",
       "definition": "Cost of sales ÷ average inventory: how many times inventory is sold and replaced in a period."
     },
     {
+      "key": "acc100.w5.term-23",
       "term": "Days in inventory",
       "definition": "365 ÷ inventory turnover: the average number of days inventory is held."
     },
     {
+      "key": "acc100.w5.term-24",
       "term": "Cash flow statement",
       "definition": "Reports cash inflows and outflows from operating, investing and financing activities."
     }
   ],
   "flashcards": [
     {
+      "key": "acc100.w5.card-1",
       "front": "Two entries for a perpetual sale",
       "back": "1) Dr Cash/AR, Cr Sales revenue, Cr GST clearing (selling price). 2) Dr Cost of sales, Cr Inventory (cost)."
     },
     {
+      "key": "acc100.w5.card-2",
       "front": "GST in $1,100 (incl)",
       "back": "$1,100 ÷ 11 = $100 GST; net $1,000."
     },
     {
+      "key": "acc100.w5.card-3",
       "front": "Meaning of 2/10, n/30",
       "back": "2% discount if paid within 10 days of the invoice date; otherwise the full amount within 30 days."
     },
     {
+      "key": "acc100.w5.card-4",
       "front": "Freight in vs freight out",
       "back": "Freight in: added to inventory cost. Freight out: selling (operating) expense."
     },
     {
+      "key": "acc100.w5.card-5",
       "front": "FOB delivery (shipping) point vs FOB destination",
       "back": "Delivery point: buyer owns goods in transit and pays freight. Destination: seller pays freight."
     },
     {
+      "key": "acc100.w5.card-6",
       "front": "Contra-revenue accounts",
       "back": "Sales returns and allowances; Sales discounts (both debit balances)."
     },
     {
+      "key": "acc100.w5.card-7",
       "front": "Inventory turnover and days in inventory",
       "back": "Turnover = COS ÷ average inventory. Days = 365 ÷ turnover."
     },
     {
+      "key": "acc100.w5.card-8",
       "front": "Perpetual vs periodic",
       "back": "Perpetual: running record of every purchase/sale. Periodic: count goods periodically; cost of sales worked out at the end."
     },
     {
+      "key": "acc100.w5.card-9",
       "front": "Three cash flow activities",
       "back": "Operating (trading), investing (long-term assets), financing (owners and lenders)."
     }

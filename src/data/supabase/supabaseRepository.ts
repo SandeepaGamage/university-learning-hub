@@ -1,7 +1,7 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
 import type { Lesson, LessonSummary, Quiz, Unit, Week } from '@/content/schema/structure'
 import type { Block } from '@/content/schema/blocks'
-import type { ContentRepository } from '../repository'
+import type { ContentRepository, UnitQuestion, WeekMaterials } from '../repository'
 
 /** A row of the published_content view: one published item with its live version. */
 export interface PublishedRow {
@@ -101,8 +101,22 @@ export function createSupabaseRepository(client: SupabaseClient): ContentReposit
         blocks: (r.body.blocks ?? []) as Block[],
       } satisfies Lesson
     },
+    async listFullLessons(unitId) {
+      const titles = await weekTitles(unitId)
+      return (await rows({ kind: 'lesson', unitId }))
+        .map((r) => ({ ...toLessonSummary(r, titles.get(r.week_number) ?? ''), version: r.version, objectives: [], blocks: (r.body.blocks ?? []) as Block[] }))
+        .sort((a, b) => a.displayOrder - b.displayOrder)
+    },
     async listQuizzes(unitId) {
       return (await rows({ kind: 'quiz', unitId })).map(toQuiz)
+    },
+    async listWeekMaterials(unitId) {
+      return (await rows({ kind: 'week', unitId }))
+        .map((r) => ({ ...(r.body as unknown as WeekMaterials), unitId: r.unit_id, number: r.week_number! }))
+        .sort((a, b) => a.number - b.number)
+    },
+    async listQuestions(unitId) {
+      return (await rows({ kind: 'question', unitId })).map((r) => ({ ...(r.body as unknown as UnitQuestion), key: r.key, week: r.week_number! }))
     },
   }
 }

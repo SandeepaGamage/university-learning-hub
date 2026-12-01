@@ -935,136 +935,169 @@
   ],
   "glossary": [
     {
+      "key": "eco100.w4.term-1",
       "term": "Firm",
       "definition": "An institution that hires factors of production (inputs) and organises them to produce and sell goods and services (outputs)."
     },
     {
+      "key": "eco100.w4.term-2",
       "term": "Accounting profit",
       "definition": "Total revenue minus explicit costs (the money actually paid out)."
     },
     {
+      "key": "eco100.w4.term-3",
       "term": "Economic profit",
       "definition": "Total revenue minus total opportunity cost (explicit + implicit costs)."
     },
     {
+      "key": "eco100.w4.term-4",
       "term": "Explicit cost",
       "definition": "Money actually spent buying resources in the market (rent, wages, materials)."
     },
     {
+      "key": "eco100.w4.term-5",
       "term": "Implicit cost",
       "definition": "The opportunity cost of using resources the firm already owns: its own capital, and the owner’s own time and money (e.g. the salary given up)."
     },
     {
+      "key": "eco100.w4.term-6",
       "term": "Normal profit",
       "definition": "Zero economic profit: TR exactly covers explicit + implicit costs, so the owner earns just enough to stay in business."
     },
     {
+      "key": "eco100.w4.term-7",
       "term": "Production",
       "definition": "The act of manufacturing goods or services."
     },
     {
+      "key": "eco100.w4.term-8",
       "term": "Production function",
       "definition": "The relationship between the quantity of inputs used and the quantity of output produced: Q = f(x1, x2, …, xn)."
     },
     {
+      "key": "eco100.w4.term-9",
       "term": "Total product (TP)",
       "definition": "Total quantity of output produced from the given inputs in a period of time."
     },
     {
+      "key": "eco100.w4.term-10",
       "term": "Average product (AP)",
       "definition": "Output per unit of the variable input: AP = TP ÷ quantity of input."
     },
     {
+      "key": "eco100.w4.term-11",
       "term": "Marginal product (MP)",
       "definition": "The extra output from one more unit of input: MP = ΔTP ÷ Δinput."
     },
     {
+      "key": "eco100.w4.term-12",
       "term": "Law of diminishing returns",
       "definition": "Ceteris paribus, beyond some point, adding more of a variable input to a fixed input makes the marginal product of the variable input fall."
     },
     {
+      "key": "eco100.w4.term-13",
       "term": "Short run",
       "definition": "A period in which at least one factor of production is fixed."
     },
     {
+      "key": "eco100.w4.term-14",
       "term": "Long run",
       "definition": "A planning period long enough for the firm to vary ALL its inputs."
     },
     {
+      "key": "eco100.w4.term-15",
       "term": "Total fixed cost (TFC)",
       "definition": "Costs that don’t change with output and must be paid even at zero output (rent, insurance)."
     },
     {
+      "key": "eco100.w4.term-16",
       "term": "Total variable cost (TVC)",
       "definition": "Costs that change with output and are zero when output is zero (materials, hourly wages)."
     },
     {
+      "key": "eco100.w4.term-17",
       "term": "Total cost (TC)",
       "definition": "TC = TFC + TVC."
     },
     {
+      "key": "eco100.w4.term-18",
       "term": "Average fixed cost (AFC)",
       "definition": "TFC ÷ Q. Always falls as output rises."
     },
     {
+      "key": "eco100.w4.term-19",
       "term": "Average variable cost (AVC)",
       "definition": "TVC ÷ Q."
     },
     {
+      "key": "eco100.w4.term-20",
       "term": "Average total cost (ATC)",
       "definition": "TC ÷ Q = AFC + AVC."
     },
     {
+      "key": "eco100.w4.term-21",
       "term": "Marginal cost (MC)",
       "definition": "The change in total cost from producing one more unit: MC = ΔTC ÷ ΔQ = ΔTVC ÷ ΔQ."
     },
     {
+      "key": "eco100.w4.term-22",
       "term": "Economies of scale",
       "definition": "Long-run average cost FALLS as output increases."
     },
     {
+      "key": "eco100.w4.term-23",
       "term": "Constant returns to scale",
       "definition": "Long-run average cost stays CONSTANT as output increases."
     },
     {
+      "key": "eco100.w4.term-24",
       "term": "Diseconomies of scale",
       "definition": "Long-run average cost RISES as output increases (e.g. extra layers of management)."
     },
     {
+      "key": "eco100.w4.term-25",
       "term": "Long-run average cost (LRAC)",
       "definition": "The lowest average cost of producing each output when all inputs can be varied."
     }
   ],
   "flashcards": [
     {
+      "key": "eco100.w4.card-1",
       "front": "Economic profit formula",
       "back": "TR − (explicit costs + implicit costs)."
     },
     {
+      "key": "eco100.w4.card-2",
       "front": "Example of an implicit cost",
       "back": "The salary an owner gives up to run their own business; interest forgone on the owner’s own money."
     },
     {
+      "key": "eco100.w4.card-3",
       "front": "Normal profit",
       "back": "Zero economic profit: TR exactly equals explicit + implicit costs."
     },
     {
+      "key": "eco100.w4.card-4",
       "front": "Marginal–average rule",
       "back": "MC < AC → AC falls; MC > AC → AC rises; MC = AC → AC at its minimum."
     },
     {
+      "key": "eco100.w4.card-5",
       "front": "Why is short-run ATC U-shaped?",
       "back": "Increasing returns then diminishing returns (plus AFC falling)."
     },
     {
+      "key": "eco100.w4.card-6",
       "front": "Why is LRAC U-shaped?",
       "back": "Economies of scale then diseconomies of scale."
     },
     {
+      "key": "eco100.w4.card-7",
       "front": "Which cost curve always falls?",
       "back": "Average fixed cost (AFC = TFC ÷ Q)."
     },
     {
+      "key": "eco100.w4.card-8",
       "front": "Short run vs long run",
       "back": "Short run: at least one input fixed. Long run: all inputs variable."
     }

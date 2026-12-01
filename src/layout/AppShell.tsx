@@ -1,11 +1,19 @@
+import { useEffect } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { Icon } from '@/components/Icon'
 import { useTheme } from '@/lib/theme'
 import { useUnits } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
+import { useAuth } from '@/features/auth/auth'
+import { useSyncEngine, useSyncStatus } from '@/features/sync/sync'
+import { chime, focus, formatClock, remainingSeconds, useFocusTimer, useNow } from '@/features/focus/timer'
+import { useOnline } from '@/lib/online'
+import { UpdatePrompt } from '@/lib/pwa'
 
 export function AppShell() {
   const [dark, toggle] = useTheme()
+  const auth = useAuth()
+  useSyncEngine(auth.client, !!auth.session)
   const { data: units } = useUnits()
   return (
     <div className="flex min-h-screen flex-col">
@@ -37,13 +45,13 @@ export function AppShell() {
             <button type="button" onClick={toggle} className="btn-ghost !px-2.5" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
               <Icon name={dark ? 'sun' : 'moon'} />
             </button>
-            <span className="btn-ghost cursor-default !px-2.5 opacity-60" title="Accounts arrive in Phase 6">
-              <Icon name="user" />
-              <span className="sr-only">Sign in (coming soon)</span>
-            </span>
+            <AdminLink />
+            <FocusChip />
+            <AccountButton />
           </div>
         </div>
       </header>
+      <StatusBanners />
       <div id="main" className="flex-1">
         <Outlet />
       </div>
@@ -51,5 +59,73 @@ export function AppShell() {
         University Learning Hub · Study notes built from your lecture materials. Lecture content and extra explanations are always labelled.
       </footer>
     </div>
+  )
+}
+
+function FocusChip() {
+  const t = useFocusTimer()
+  const now = useNow(!!t?.runningSince)
+  const left = t ? remainingSeconds(t, now) : 0
+  useEffect(() => {
+    if (t && focus.tick(now)) chime()
+  }, [t, now])
+  useEffect(() => {
+    const base = 'University Learning Hub'
+    document.title = t ? `${formatClock(left)} ${t.runningSince ? '' : '(paused) '}· ${base}` : base
+  }, [t, left])
+  return (
+    <Link
+      to="/focus"
+      className={`btn-ghost !px-2.5 ${t ? 'font-mono font-bold tabular-nums text-accent-700 dark:text-accent-300' : ''}`}
+      aria-label={t ? `Focus timer: ${formatClock(left)} left${t.runningSince ? '' : ', paused'}` : 'Focus timer'}
+    >
+      <Icon name="clock" />
+      {t && <span>{formatClock(left)}</span>}
+    </Link>
+  )
+}
+
+function AccountButton() {
+  const { configured, session, profile } = useAuth()
+  const sync = useSyncStatus()
+  const initial = (profile?.display_name || session?.user.email || '?').trim()[0]?.toUpperCase()
+  return (
+    <Link to="/account" className="btn-ghost relative !px-2.5" aria-label={session ? 'Your account' : 'Sign in'}>
+      {session ? (
+        <span className="grid h-6 w-6 place-items-center rounded-full bg-accent-600 text-xs font-bold text-white">{initial}</span>
+      ) : (
+        <>
+          <Icon name="user" />
+          {configured && <span className="hidden text-sm font-semibold sm:inline">Sign in</span>}
+        </>
+      )}
+      {session && sync.state !== 'idle' && (
+        <span className={`absolute right-1 top-1 h-2 w-2 rounded-full ${sync.state === 'syncing' ? 'bg-sky-500' : sync.state === 'offline' ? 'bg-amber-500' : 'bg-rose-500'}`} aria-hidden="true" />
+      )}
+    </Link>
+  )
+}
+
+function StatusBanners() {
+  const online = useOnline()
+  return (
+    <>
+      {!online && (
+        <div role="status" className="flex items-center justify-center gap-2 bg-amber-100 px-4 py-1.5 text-center text-sm text-amber-900 dark:bg-amber-900/40 dark:text-amber-100">
+          <Icon name="offline" className="h-4 w-4" /> You are offline. Lessons you have opened before still work, and your progress is saved on this device.
+        </div>
+      )}
+      <UpdatePrompt />
+    </>
+  )
+}
+
+function AdminLink() {
+  const { profile } = useAuth()
+  if (profile?.role !== 'admin') return null
+  return (
+    <NavLink to="/admin" className={({ isActive }) => `btn-ghost !px-2.5 text-sm font-semibold ${isActive ? 'text-accent-700 dark:text-accent-300' : ''}`}>
+      Review
+    </NavLink>
   )
 }

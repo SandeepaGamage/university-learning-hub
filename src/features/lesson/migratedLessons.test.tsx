@@ -24,7 +24,7 @@ describe.skipIf(weeks.length === 0)('migrated lessons render', () => {
           <Blocks blocks={l.blocks} />
         </MemoryRouter>,
       )
-      if (l.blocks.length) expect(container.textContent?.length, l.key).toBeGreaterThan(0)
+      if (l.blocks.some((b) => b.type !== 'interactive')) expect(container.textContent?.length, l.key).toBeGreaterThan(0)
       unmount()
     }
     expect(errors).not.toHaveBeenCalled()

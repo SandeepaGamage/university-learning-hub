@@ -1160,140 +1160,174 @@
   ],
   "glossary": [
     {
+      "key": "gbu100.w1.term-1",
       "term": "Communication",
       "definition": "“The process of generating meaning by sending and receiving verbal and nonverbal symbols and signs that are influenced by multiple contexts” (University of Minnesota, 2016)."
     },
     {
+      "key": "gbu100.w1.term-2",
       "term": "Verbal communication",
       "definition": "Communication using words, spoken or written."
     },
     {
+      "key": "gbu100.w1.term-3",
       "term": "Nonverbal communication",
       "definition": "Communication without words: body language, facial expressions, gestures, eye contact, tone of voice."
     },
     {
+      "key": "gbu100.w1.term-4",
       "term": "Intrapersonal communication",
       "definition": "Communication with yourself: your inner thoughts and self-talk."
     },
     {
+      "key": "gbu100.w1.term-5",
       "term": "Interpersonal communication",
       "definition": "Communication between two (or a few) people who influence each other."
     },
     {
+      "key": "gbu100.w1.term-6",
       "term": "Organisational communication",
       "definition": "Communication within and by an organisation, e.g. between departments, managers and staff."
     },
     {
+      "key": "gbu100.w1.term-7",
       "term": "Intercultural communication",
       "definition": "Communication between people from different cultures."
     },
     {
+      "key": "gbu100.w1.term-8",
       "term": "Communications (with an “s”)",
       "definition": "The study of the transfer of DATA: the physics and mechanics of telecommunication systems such as satellites, phone networks and the internet (engineering and sciences)."
     },
     {
+      "key": "gbu100.w1.term-9",
       "term": "Priestley’s paradox",
       "definition": "“The more people elaborate their means of communication, the less they actually communicate.” More communications technology can mean worse communication."
     },
     {
+      "key": "gbu100.w1.term-10",
       "term": "Transmission (linear) model",
       "definition": "A model where a sender sends a message to a receiver through a channel, in one direction only."
     },
     {
+      "key": "gbu100.w1.term-11",
       "term": "Encoding / decoding",
       "definition": "Encoding: turning an idea into a message (words, symbols). Decoding: the receiver turning the message back into meaning."
     },
     {
+      "key": "gbu100.w1.term-12",
       "term": "Noise",
       "definition": "Anything that interferes with a message being sent or received clearly (physical noise, distractions, misunderstanding)."
     },
     {
+      "key": "gbu100.w1.term-13",
       "term": "Feedback",
       "definition": "The receiver’s response to a message, which tells the sender how it was understood."
     },
     {
+      "key": "gbu100.w1.term-14",
       "term": "Channel",
       "definition": "The medium that carries a message, e.g. speech, email, phone, the five senses."
     },
     {
+      "key": "gbu100.w1.term-15",
       "term": "Interaction model",
       "definition": "A model where both people are senders and receivers taking turns, with feedback, context and fields of experience."
     },
     {
+      "key": "gbu100.w1.term-16",
       "term": "Field of experience",
       "definition": "A person’s background, culture, knowledge and experiences that shape how they create and understand messages."
     },
     {
+      "key": "gbu100.w1.term-17",
       "term": "Transaction model",
       "definition": "A model where communicators send and receive at the same time and co-create meaning within social, relational and cultural contexts."
     },
     {
+      "key": "gbu100.w1.term-18",
       "term": "Academic integrity",
       "definition": "The expectation that all members of the academic community act with honesty, trust, fairness, respect and responsibility (TEQSA, 2022)."
     },
     {
+      "key": "gbu100.w1.term-19",
       "term": "Plagiarism",
       "definition": "Presenting someone else’s words or ideas as your own without acknowledging the source."
     },
     {
+      "key": "gbu100.w1.term-20",
       "term": "Collusion",
       "definition": "Two or more people acting together to engage in academic misconduct, e.g. sharing answers on individual work."
     },
     {
+      "key": "gbu100.w1.term-21",
       "term": "Self-plagiarism",
       "definition": "Recycling or resubmitting your own previous work without permission."
     },
     {
+      "key": "gbu100.w1.term-22",
       "term": "Contract cheating",
       "definition": "Getting someone else (often paid) to complete your assessment for you."
     },
     {
+      "key": "gbu100.w1.term-23",
       "term": "Time management",
       "definition": "The ability to use time effectively: working smarter to get more done in less time and/or with fewer resources."
     },
     {
+      "key": "gbu100.w1.term-24",
       "term": "SMART goal",
       "definition": "A goal that is Specific, Measurable, Attainable, Relevant and Time-bound."
     },
     {
+      "key": "gbu100.w1.term-25",
       "term": "Procrastination",
       "definition": "Putting off a task you know you should be doing."
     },
     {
+      "key": "gbu100.w1.term-26",
       "term": "Contingency time",
       "definition": "Extra time built into a schedule for things that go wrong or take longer than expected."
     }
   ],
   "flashcards": [
     {
+      "key": "gbu100.w1.card-1",
       "front": "Four descriptions of communication (Archee et al., 2013)",
       "back": "Transmission of messages; social interaction through messages; reciprocal creation of meaning in a context; sharing of meaning through information, ideas and feelings."
     },
     {
+      "key": "gbu100.w1.card-2",
       "front": "Who wrote the 1949 transmission model with noise?",
       "back": "Shannon and Weaver."
     },
     {
+      "key": "gbu100.w1.card-3",
       "front": "What does SMCR stand for, and whose model is it?",
       "back": "Source, Message, Channel, Receiver. Berlo."
     },
     {
+      "key": "gbu100.w1.card-4",
       "front": "Which model uses overlapping “fields of experience”?",
       "back": "The Osgood-Schramm (interaction) model."
     },
     {
+      "key": "gbu100.w1.card-5",
       "front": "Barnlund: five things communication is",
       "back": "A process (not a thing), circular (not linear), complex, irreversible, and involves the total personality."
     },
     {
+      "key": "gbu100.w1.card-6",
       "front": "Seven behaviours that undermine academic integrity",
       "back": "Plagiarism, cheating, fabricating information, collusion, self-plagiarism, unauthorised generative AI, contract cheating/impersonation."
     },
     {
+      "key": "gbu100.w1.card-7",
       "front": "Five steps of time management",
       "back": "Goal setting, prioritising, managing interruptions, avoiding delays, scheduling."
     },
     {
+      "key": "gbu100.w1.card-8",
       "front": "Five anti-procrastination strategies",
       "back": "Make your own rewards; ask someone to check on you; identify consequences of not doing it; start with the most unpleasant work; get organised."
     }

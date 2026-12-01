@@ -952,108 +952,134 @@
   ],
   "glossary": [
     {
+      "key": "eco100.w1.term-1",
       "term": "Economics",
       "definition": "The study of how society manages its scarce resources; how people, firms and governments make choices to cope with scarcity."
     },
     {
+      "key": "eco100.w1.term-2",
       "term": "Scarcity",
       "definition": "The basic economic problem: our wants are unlimited but the resources to satisfy them are limited."
     },
     {
+      "key": "eco100.w1.term-3",
       "term": "Utility",
       "definition": "The satisfaction a person gets from consuming a good or service."
     },
     {
+      "key": "eco100.w1.term-4",
       "term": "Economic resources (factors of production)",
       "definition": "Everything used to produce goods and services: land, raw materials and capital (property resources) and labour and entrepreneurship (human resources)."
     },
     {
+      "key": "eco100.w1.term-5",
       "term": "Microeconomics",
       "definition": "Studies how households and firms make decisions and how they interact in particular markets."
     },
     {
+      "key": "eco100.w1.term-6",
       "term": "Macroeconomics",
       "definition": "Studies the economy as a whole (national scale): inflation, unemployment, economic growth."
     },
     {
+      "key": "eco100.w1.term-7",
       "term": "Trade-off",
       "definition": "Giving up one thing to get another. Because resources are scarce, every choice involves a trade-off."
     },
     {
+      "key": "eco100.w1.term-8",
       "term": "Efficiency",
       "definition": "Society getting the most it can from its scarce resources (objective)."
     },
     {
+      "key": "eco100.w1.term-9",
       "term": "Equity",
       "definition": "Distributing the benefits of resources fairly among members of society (subjective)."
     },
     {
+      "key": "eco100.w1.term-10",
       "term": "Opportunity cost",
       "definition": "The value of the next-best alternative you give up to get something."
     },
     {
+      "key": "eco100.w1.term-11",
       "term": "Rational choice",
       "definition": "Making the decision that is in your own best interest after comparing costs and benefits."
     },
     {
+      "key": "eco100.w1.term-12",
       "term": "Marginal change",
       "definition": "A small, incremental (one extra unit) adjustment to an existing plan."
     },
     {
+      "key": "eco100.w1.term-13",
       "term": "Marginal benefit (MB)",
       "definition": "The extra benefit from consuming one more unit. It usually falls as you consume more (diminishing utility)."
     },
     {
+      "key": "eco100.w1.term-14",
       "term": "Marginal cost (MC)",
       "definition": "The extra cost of producing or consuming one more unit. It usually rises as you produce more (rising opportunity cost)."
     },
     {
+      "key": "eco100.w1.term-15",
       "term": "Incentive",
       "definition": "A reward or punishment that encourages a person to act (or not act) in a certain way."
     },
     {
+      "key": "eco100.w1.term-16",
       "term": "Allocative efficiency",
       "definition": "Producing the mix of goods society wants most; achieved where MB = MC (at market equilibrium)."
     },
     {
+      "key": "eco100.w1.term-17",
       "term": "Productive efficiency",
       "definition": "Producing at the lowest possible cost, so you cannot make more of one good without making less of another; any point on the PPF."
     },
     {
+      "key": "eco100.w1.term-18",
       "term": "Production Possibility Frontier (PPF)",
       "definition": "A graph showing all the combinations of two goods an economy can produce with its available resources and technology."
     },
     {
+      "key": "eco100.w1.term-19",
       "term": "Economic growth",
       "definition": "An increase in the economy’s ability to produce, shown by the PPF shifting outwards."
     },
     {
+      "key": "eco100.w1.term-20",
       "term": "Law of diminishing returns (on the PPF)",
       "definition": "As you produce more of one good, each extra unit costs more and more of the other good, so opportunity cost rises and the PPF bows outwards."
     }
   ],
   "flashcards": [
     {
+      "key": "eco100.w1.card-1",
       "front": "What are the 4 things a PPF shows?",
       "back": "Scarcity (unattainable points outside), efficiency (on vs inside), opportunity cost (moving along) and economic growth (outward shift)."
     },
     {
+      "key": "eco100.w1.card-2",
       "front": "Why is a PPF usually bowed outwards?",
       "back": "Increasing opportunity cost (law of diminishing returns): resources are not equally suited to producing both goods."
     },
     {
+      "key": "eco100.w1.card-3",
       "front": "What does a straight-line PPF mean?",
       "back": "Constant opportunity cost: resources are equally good at producing both goods."
     },
     {
+      "key": "eco100.w1.card-4",
       "front": "Rule for the optimal quantity",
       "back": "Produce/consume where marginal benefit = marginal cost (MB = MC)."
     },
     {
+      "key": "eco100.w1.card-5",
       "front": "Tax vs subsidy as incentives",
       "back": "A tax raises the cost of a behaviour and discourages it; a subsidy lowers the cost and encourages it."
     },
     {
+      "key": "eco100.w1.card-6",
       "front": "Efficiency vs equity",
       "back": "Efficiency = size of the economic pie (objective). Equity = fairness of how it is shared (subjective)."
     }

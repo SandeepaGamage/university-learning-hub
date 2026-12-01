@@ -875,136 +875,169 @@
   ],
   "glossary": [
     {
+      "key": "gbu100.w2.term-1",
       "term": "Interpersonal communication",
       "definition": "“The process of exchanging messages between people whose lives mutually influence one another in unique ways in relation to social and cultural norms.”"
     },
     {
+      "key": "gbu100.w2.term-2",
       "term": "Interdependent",
       "definition": "Depending on each other: what one person does affects the other."
     },
     {
+      "key": "gbu100.w2.term-3",
       "term": "Instrumental goal",
       "definition": "Communicating to get things done (e.g. asking for help, requesting information)."
     },
     {
+      "key": "gbu100.w2.term-4",
       "term": "Relational goal",
       "definition": "Communicating to maintain a positive relationship (including “defining-the-relationship” talks)."
     },
     {
+      "key": "gbu100.w2.term-5",
       "term": "Self-presentation goal",
       "definition": "Communicating to be perceived in a particular way (e.g. appearing competent in an interview)."
     },
     {
+      "key": "gbu100.w2.term-6",
       "term": "Relationship culture",
       "definition": "The unique shared culture two people build through communicating in their relationship."
     },
     {
+      "key": "gbu100.w2.term-7",
       "term": "Schemata",
       "definition": "Mental frameworks built from previous experience and the wider cultural and social context, which shape our expectations of relationships."
     },
     {
+      "key": "gbu100.w2.term-8",
       "term": "Relational storytelling",
       "definition": "Telling stories together to find ways to relate; creates stability, belonging and closeness."
     },
     {
+      "key": "gbu100.w2.term-9",
       "term": "Personal idioms",
       "definition": "Private words, nicknames or phrases with special meaning inside a relationship; they create solidarity."
     },
     {
+      "key": "gbu100.w2.term-10",
       "term": "Routines and rituals",
       "definition": "Regular shared activities in a relationship (e.g. Friday lunch) that create predictability."
     },
     {
+      "key": "gbu100.w2.term-11",
       "term": "Teamwork",
       "definition": "“A cooperative process that allows ordinary people to achieve extraordinary results” (Scarnati, 2002, p. 5), based on a common goal or purpose."
     },
     {
+      "key": "gbu100.w2.term-12",
       "term": "Forming",
       "definition": "Tuckman stage 1: orientation. Members ask “Who are we? Why am I here?”"
     },
     {
+      "key": "gbu100.w2.term-13",
       "term": "Storming",
       "definition": "Tuckman stage 2: friction, as differences appear."
     },
     {
+      "key": "gbu100.w2.term-14",
       "term": "Norming",
       "definition": "Tuckman stage 3: fitting in; members collaborate, resolve issues and set rules."
     },
     {
+      "key": "gbu100.w2.term-15",
       "term": "Performing",
       "definition": "Tuckman stage 4: getting things done efficiently and effectively."
     },
     {
+      "key": "gbu100.w2.term-16",
       "term": "Adjourning",
       "definition": "Tuckman stage 5: the ending; completing the project, disbanding and reflecting."
     },
     {
+      "key": "gbu100.w2.term-17",
       "term": "Group contract",
       "definition": "A written agreement on ground rules that all group members sign."
     },
     {
+      "key": "gbu100.w2.term-18",
       "term": "Research question",
       "definition": "A specific question your research aims to answer."
     },
     {
+      "key": "gbu100.w2.term-19",
       "term": "Keywords",
       "definition": "The main words or terms you type into a search tool."
     },
     {
+      "key": "gbu100.w2.term-20",
       "term": "Database",
       "definition": "A searchable collection of academic sources (e.g. EBSCOhost’s Business Source Premier), found through the Moodle Virtual Library."
     },
     {
+      "key": "gbu100.w2.term-21",
       "term": "Truncation",
       "definition": "Searching for a word stem so that variations are included (e.g. manag\\* finds manage, manager, management)."
     },
     {
+      "key": "gbu100.w2.term-22",
       "term": "Boolean operators",
       "definition": "AND (narrows: all words), OR (broadens: any of the words). Quotation marks search an exact phrase."
     },
     {
+      "key": "gbu100.w2.term-23",
       "term": "CRAAP test",
       "definition": "Source evaluation checklist: Currency, Relevance, Authority, Accuracy, Purpose."
     },
     {
+      "key": "gbu100.w2.term-24",
       "term": "CARS checklist",
       "definition": "Website evaluation checklist: Credibility, Accuracy, Reasonableness, Support."
     },
     {
+      "key": "gbu100.w2.term-25",
       "term": "Scholarly source",
       "definition": "A source written by experts for an academic audience, usually peer-reviewed and with references."
     }
   ],
   "flashcards": [
     {
+      "key": "gbu100.w2.card-1",
       "front": "Three reasons interpersonal skills are important",
       "back": "Early humans in groups survived better; linked to better psychological and physical health; sought after by employers."
     },
     {
+      "key": "gbu100.w2.card-2",
       "front": "What are schemata?",
       "back": "Mental frameworks from previous experience and the wider cultural/social context that shape our expectations in relationships."
     },
     {
+      "key": "gbu100.w2.card-3",
       "front": "Why might a team fail to leave the forming stage?",
       "back": "High member turnover, infrequent meetings, lack of leadership and direction."
     },
     {
+      "key": "gbu100.w2.card-4",
       "front": "Why might a team get stuck in storming?",
       "back": "A conflict-averse leader, too many unaddressed hot-button issues, members who can’t talk through conflict."
     },
     {
+      "key": "gbu100.w2.card-5",
       "front": "Four signs of good norming",
       "back": "Members take responsibility, commit to goals and processes, accept members as they are, trust each other."
     },
     {
+      "key": "gbu100.w2.card-6",
       "front": "Product vs process in group assessment",
       "back": "Product = what the group produces (e.g. the report). Process = how the group worked together."
     },
     {
+      "key": "gbu100.w2.card-7",
       "front": "Three EBSCOhost databases at PIA",
       "back": "Academic Search Premier, Business Source Premier, Applied Science & Technology Source."
     },
     {
+      "key": "gbu100.w2.card-8",
       "front": "How to narrow a topic that is too broad",
       "back": "Limit by time, location, population, event/aspect, or person/group."
     }

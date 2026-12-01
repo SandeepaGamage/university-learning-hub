@@ -2,6 +2,7 @@ import { render, screen, fireEvent } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import App from './App'
+import { progress } from '@/features/progress/store'
 
 function renderAt(path: string) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } })
@@ -23,7 +24,7 @@ describe('navigation', () => {
   it('unit page shows the unit label, quizzes and weeks', async () => {
     renderAt('/units/hrm200')
     expect(await screen.findByRole('heading', { level: 1, name: 'Human Resource Management' })).toBeInTheDocument()
-    expect(await screen.findByText('Covers Weeks 1-5 (cumulative)')).toBeInTheDocument()
+    expect(await screen.findByText(/Cumulative: Weeks 1–2 again/)).toBeInTheDocument()
     expect(await screen.findByText('Recruitment and Selection')).toBeInTheDocument()
   })
 
@@ -32,12 +33,60 @@ describe('navigation', () => {
     expect(await screen.findByText('ECO100 · Topic 2')).toBeInTheDocument()
   })
 
-  it('lesson page renders blocks and the step-through diagram works', async () => {
-    renderAt('/units/acc100/lessons/acc100.w1.platform-preview')
-    expect(await screen.findByRole('heading', { level: 1, name: 'How lessons work in the Learning Hub' })).toBeInTheDocument()
-    expect(await screen.findByText('Step 1 of 4')).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', { name: 'Next step' }))
-    expect(await screen.findByText('Step 2 of 4')).toBeInTheDocument()
+  it('lesson page tracks completion and bookmarks', async () => {
+    progress.reset()
+    renderAt('/units/acc100/lessons/acc100.w1.what')
+    expect(await screen.findByRole('heading', { level: 1, name: 'What is accounting, and why does it matter?' })).toBeInTheDocument()
+    expect(progress.get().lessons['acc100.w1.what']?.status).toBe('in_progress')
+    fireEvent.click(screen.getByRole('button', { name: /Mark as complete/ }))
+    expect(progress.get().lessons['acc100.w1.what']?.status).toBe('completed')
+    fireEvent.click(screen.getByRole('button', { name: /Bookmark/ }))
+    expect(progress.get().bookmarks['acc100.w1.what']).toBeTruthy()
+    expect(await screen.findByText('Who uses accounting information?')).toBeInTheDocument()
+  })
+
+  it('a practice run records answers, scores and offers a retry', async () => {
+    progress.reset()
+    renderAt('/units/acc100/practice?keys=acc100.t1-m1&mode=retry')
+    await screen.findByText('Which of the following is not a business transaction?')
+    fireEvent.click(screen.getByRole('radio', { name: /Purchasing inventory/ }))
+    fireEvent.click(screen.getByRole('button', { name: 'Check answer' }))
+    expect(progress.get().mistakes['acc100.t1-m1']).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: /See results/ }))
+    expect(await screen.findByText('0 of 1 correct')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Retry the 1 I got wrong/ })).toBeInTheDocument()
+    expect(progress.get().attempts[0]).toMatchObject({ unitId: 'acc100', score: 0, total: 1 })
+  })
+
+  it('every study tool page opens', async () => {
+    for (const [path, heading] of [
+      ['quiz', 'Quiz practice'],
+      ['flashcards', 'Flashcards'],
+      ['glossary', 'Glossary'],
+      ['formulas', 'Formulas'],
+      ['compare', 'Comparisons'],
+      ['revision', 'Revision summary'],
+      ['coverage', 'Lecture coverage'],
+    ]) {
+      const { unmount } = renderAt(`/units/eco100/${path}`)
+      expect(await screen.findByRole('heading', { level: 1, name: heading })).toBeInTheDocument()
+      unmount()
+    }
+  })
+
+  it('account page explains when accounts are not switched on', async () => {
+    renderAt('/account')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Accounts are not switched on here' })).toBeInTheDocument()
+  })
+
+  it('focus timer starts and shows in the header', async () => {
+    renderAt('/focus')
+    fireEvent.click(await screen.findByRole('button', { name: /45/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Start focusing/ }))
+    expect(await screen.findByRole('button', { name: /Pause/ })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /Focus timer: (45:00|44:59) left/ })).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: /End session/ }))
+    expect(await screen.findByRole('button', { name: /Start focusing/ })).toBeInTheDocument()
   })
 
   it('unknown pages and units show not found', async () => {
