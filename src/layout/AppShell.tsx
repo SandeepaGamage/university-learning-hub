@@ -2,10 +2,11 @@ import { useEffect } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { Icon } from '@/components/Icon'
 import { useTheme } from '@/lib/theme'
-import { useUnits } from '@/data/hooks'
+import { contentFromDatabase, contentRepo, useUnits } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
 import { useAuth } from '@/features/auth/auth'
 import { useSyncEngine, useSyncStatus } from '@/features/sync/sync'
+import { useDailyOfflineSave } from '@/features/offline/offline'
 import { chime, focus, formatClock, remainingSeconds, useFocusTimer, useNow } from '@/features/focus/timer'
 import { useOnline } from '@/lib/online'
 import { UpdatePrompt } from '@/lib/pwa'
@@ -14,6 +15,7 @@ export function AppShell() {
   const [dark, toggle] = useTheme()
   const auth = useAuth()
   useSyncEngine(auth.client, !!auth.session)
+  useDailyOfflineSave(contentRepo, contentFromDatabase && !!auth.session)
   const { data } = useUnits()
   // Where accounts are on, unit names are only shown to signed-in students.
   const units = !auth.configured || auth.session ? data : undefined

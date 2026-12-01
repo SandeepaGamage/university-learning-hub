@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom'
 import { useAuth } from '@/features/auth/auth'
 import { progress, useOutbox } from '@/features/progress/store'
 import { syncOnce, syncStatus, useSyncStatus } from '@/features/sync/sync'
+import { saveAllForOffline, useOfflineState } from '@/features/offline/offline'
+import { contentRepo } from '@/data/hooks'
+import { useOnline } from '@/lib/online'
 import { Badge, Callout, LoadingState, PageHeader } from '@/components/ui'
 import { Icon } from '@/components/Icon'
 
@@ -205,6 +208,8 @@ function SignedIn() {
         </button>
       </section>
 
+      <OfflineCard />
+
       <form onSubmit={saveName} className="card mb-4 space-y-3 p-5">
         <Field label="Your name">
           <input className="input" value={name} maxLength={80} onChange={(e) => (setName(e.target.value), setSaved(false))} />
@@ -259,4 +264,31 @@ function friendly(msg: string) {
   if (/already registered/i.test(msg)) return 'An account with this email already exists. Try signing in instead.'
   if (/rate limit/i.test(msg)) return 'Too many attempts. Please wait a minute and try again.'
   return msg
+}
+
+function OfflineCard() {
+  const o = useOfflineState()
+  const online = useOnline()
+  const when = o.savedAt ? new Date(o.savedAt).toLocaleString([], { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }) : null
+  return (
+    <section className="card mb-4 p-5" aria-label="Offline use">
+      <div className="flex items-center gap-2 font-bold">
+        <Icon name="offline" className="h-5 w-5 text-accent-600 dark:text-accent-400" />
+        Offline use
+      </div>
+      <p className="mt-1 text-sm text-slate-600 dark:text-slate-400" aria-live="polite">
+        {o.busy
+          ? `Saving units for offline use… ${o.done} of ${o.total || '…'}`
+          : o.error
+            ? `Could not save everything: ${o.error}. Try again when you are online.`
+            : when
+              ? `All units are saved on this device for offline use (last saved ${when}). This refreshes by itself once a day.`
+              : 'Save every unit on this device so lessons, flashcards and quizzes work without internet.'}
+      </p>
+      <button type="button" className="btn-soft mt-3" onClick={() => void saveAllForOffline(contentRepo)} disabled={o.busy || !online}>
+        <Icon name="redo" className="h-4 w-4" /> {when ? 'Save again now' : 'Make all units available offline'}
+      </button>
+      {!online && <p className="mt-2 text-xs text-slate-500">You are offline. Connect to the internet to save the latest content.</p>}
+    </section>
+  )
 }
