@@ -1,11 +1,12 @@
 import type { LibraryRef, ProgressState } from '@/features/progress/store'
 import type { UnitPlanData } from '@/features/planner/usePlannerData'
+import { ALLOWED_TYPES, formatBytes, type StudyDocument } from './documents'
 
 /**
  * My Resources: everything the student has kept, gathered from where it already lives (notes,
  * bookmarks, saved links, mistakes). Nothing is copied; collections only hold references.
  */
-export type LibKind = 'lesson' | 'question' | 'note' | 'link' | 'mistake'
+export type LibKind = 'lesson' | 'question' | 'note' | 'link' | 'mistake' | 'doc'
 export interface LibItem {
   ref: LibraryRef
   kind: LibKind
@@ -21,7 +22,7 @@ export interface LibItem {
   tags: string[]
 }
 
-export const KIND_LABEL: Record<LibKind, string> = { lesson: 'Lesson', question: 'Question', note: 'Note', link: 'Link', mistake: 'Mistake' }
+export const KIND_LABEL: Record<LibKind, string> = { lesson: 'Lesson', question: 'Question', note: 'Note', link: 'Link', mistake: 'Mistake', doc: 'File' }
 
 /** Anything that is not an ordinary web page address is refused. */
 export function safeUrl(raw: string): string | null {
@@ -50,7 +51,7 @@ export function indexContent(units: UnitPlanData[]): Index {
 const short = (s: string, n = 140) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s)
 
 /** Every item in the library, newest first. Bookmarks of content that no longer exists are left out. */
-export function libraryItems(s: ProgressState, units: UnitPlanData[], idx = indexContent(units)): LibItem[] {
+export function libraryItems(s: ProgressState, units: UnitPlanData[], idx = indexContent(units), docs: StudyDocument[] = []): LibItem[] {
   const out: LibItem[] = []
   const unitOf = (id: string | null) => units.find((u) => u.unit.id === id) ?? null
   for (const [key, at] of Object.entries(s.bookmarks)) {
@@ -86,6 +87,10 @@ export function libraryItems(s: ProgressState, units: UnitPlanData[], idx = inde
   for (const [id, k] of Object.entries(s.links)) {
     const u = unitOf(k.unit)
     out.push({ ref: `link:${id}`, kind: 'link', title: k.title, detail: k.note ? short(k.note) : hostOf(k.url), unit: k.unit, unitCode: u?.unit.code ?? null, week: null, to: k.url, external: true, at: k.editedAt, tags: k.tags })
+  }
+  for (const d of docs) {
+    const u = unitOf(d.unit)
+    out.push({ ref: `doc:${d.id}`, kind: 'doc', title: d.name, detail: d.note ? short(d.note) : `${ALLOWED_TYPES[d.mime] ?? 'File'} · ${formatBytes(d.size)}`, unit: d.unit, unitCode: u?.unit.code ?? null, week: null, to: `/library?tab=files&doc=${d.id}`, external: false, at: d.createdAt, tags: d.tags })
   }
   return out.sort((a, b) => b.at - a.at)
 }

@@ -5,6 +5,8 @@ import { Icon, type IconName } from '@/components/Icon'
 import { cleanTags, newId, progress, useProgress, type LibraryRef } from '@/features/progress/store'
 import { useDates } from '@/features/preferences/preferences'
 import { usePlannerData, type UnitPlanData } from '@/features/planner/usePlannerData'
+import { useDocuments } from '@/features/library/documents'
+import { FilesTab } from '@/features/library/FilesTab'
 import { KIND_LABEL, hostOf, indexContent, libraryItems, matches, resolveRefs, safeUrl, type LibItem, type LibKind } from '@/features/library/library'
 
 const TABS = [
@@ -12,12 +14,13 @@ const TABS = [
   { id: 'notes', label: 'Notes', icon: 'notes' },
   { id: 'saved', label: 'Saved', icon: 'bookmark' },
   { id: 'links', label: 'Links', icon: 'compare' },
+  { id: 'files', label: 'Files', icon: 'download' },
   { id: 'mistakes', label: 'Mistakes', icon: 'redo' },
   { id: 'collections', label: 'Collections', icon: 'layers' },
 ] as const satisfies readonly { id: string; label: string; icon: IconName }[]
 type Tab = (typeof TABS)[number]['id']
 
-const KIND_ICON: Record<LibKind, IconName> = { lesson: 'book', question: 'quiz', note: 'notes', link: 'compare', mistake: 'redo' }
+const KIND_ICON: Record<LibKind, IconName> = { lesson: 'book', question: 'quiz', note: 'notes', link: 'compare', mistake: 'redo', doc: 'download' }
 
 /** My Resources: notes, saved lessons and questions, links, mistakes and collections in one place. */
 export function Library() {
@@ -29,7 +32,9 @@ export function Library() {
   const [query, setQuery] = useState('')
   const [unit, setUnit] = useState('')
   const idx = useMemo(() => indexContent(data.units), [data.units])
-  const all = useMemo(() => libraryItems(state, data.units, idx), [state, data.units, idx])
+  const docs = useDocuments()
+  const docList = docs.list.data?.docs
+  const all = useMemo(() => libraryItems(state, data.units, idx, docList), [state, data.units, idx, docList])
   const shown = all.filter((i) => matches(i, query, unit || null))
   const of = (k: LibKind | LibKind[]) => shown.filter((i) => (Array.isArray(k) ? k.includes(i.kind) : i.kind === k))
   const searching = !!query.trim() || !!unit
@@ -58,7 +63,7 @@ export function Library() {
 
       <div role="tablist" aria-label="Sections" className="-mx-1 mb-5 flex gap-1 overflow-x-auto pb-1">
         {TABS.map((t) => {
-          const count = t.id === 'overview' ? null : t.id === 'collections' ? Object.keys(state.collections).length : t.id === 'saved' ? of(['lesson', 'question']).length : of(t.id === 'notes' ? 'note' : t.id === 'links' ? 'link' : 'mistake').length
+          const count = t.id === 'overview' ? null : t.id === 'collections' ? Object.keys(state.collections).length : t.id === 'saved' ? of(['lesson', 'question']).length : t.id === 'files' ? (docs.available ? of('doc').length : null) : of(t.id === 'notes' ? 'note' : t.id === 'links' ? 'link' : 'mistake').length
           return (
             <button
               key={t.id}
@@ -90,6 +95,7 @@ export function Library() {
             />
           )}
           {tab === 'links' && <Links items={of('link')} units={data.units} searching={searching} />}
+          {tab === 'files' && <FilesTab units={data.units} query={query} unitFilter={unit} openId={params.get('doc')} collect={(d) => <CollectButton refId={`doc:${d.id}`} title={d.name} />} />}
           {tab === 'mistakes' && <Mistakes items={of('mistake')} units={data.units} searching={searching} />}
           {tab === 'collections' && <Collections all={all} />}
         </div>
@@ -108,12 +114,13 @@ function Overview({ items, highlights, collections, onTab, searching }: { items:
     { label: 'Saved lessons', value: count('lesson'), tab: 'saved' },
     { label: 'Saved questions', value: count('question'), tab: 'saved' },
     { label: 'Links', value: count('link'), tab: 'links' },
+    { label: 'Files', value: count('doc'), tab: 'files' },
     { label: 'Questions to retry', value: count('mistake'), tab: 'mistakes' },
     { label: 'Collections', value: collections, tab: 'collections' },
   ]
   return (
     <>
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
         {tiles.map((t) => (
           <li key={t.label}>
             {t.to ? (
