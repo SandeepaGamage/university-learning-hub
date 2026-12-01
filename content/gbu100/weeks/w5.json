@@ -876,136 +876,169 @@
   ],
   "glossary": [
     {
+      "key": "gbu100.w5.term-1",
       "term": "Presentation objective",
       "definition": "What the presentation aims to achieve: to inform, persuade or sell. It drives how the presentation is developed."
     },
     {
+      "key": "gbu100.w5.term-2",
       "term": "Audience analysis",
       "definition": "Finding out who the audience is, their relationship to the topic, how informed they are, what they need to know and what they expect."
     },
     {
+      "key": "gbu100.w5.term-3",
       "term": "Key message",
       "definition": "The single main idea you want the audience to remember."
     },
     {
+      "key": "gbu100.w5.term-4",
       "term": "Buy-in",
       "definition": "The audience’s agreement with and commitment to your idea."
     },
     {
+      "key": "gbu100.w5.term-5",
       "term": "Call to action",
       "definition": "The closing part of a professional presentation: restate the key message, recommend action, and obtain commitment."
     },
     {
+      "key": "gbu100.w5.term-6",
       "term": "Credibility (presenter)",
       "definition": "Why the audience should believe you; established in the introduction."
     },
     {
+      "key": "gbu100.w5.term-7",
       "term": "Rehearsal",
       "definition": "Practising your presentation: learning and delivering lines, reviewing rough spots, and a dress rehearsal in front of peers."
     },
     {
+      "key": "gbu100.w5.term-8",
       "term": "Jargon",
       "definition": "Specialised terms that listeners may not understand."
     },
     {
+      "key": "gbu100.w5.term-9",
       "term": "Demeanour",
       "definition": "How you come across through your behaviour and manner."
     },
     {
+      "key": "gbu100.w5.term-10",
       "term": "Defensive body language",
       "definition": "Postures such as crossed arms that make you look closed or nervous."
     },
     {
+      "key": "gbu100.w5.term-11",
       "term": "Paraphrasing a question",
       "definition": "Repeating an audience question in your own words to check understanding and let everyone hear it."
     },
     {
+      "key": "gbu100.w5.term-12",
       "term": "Debate",
       "definition": "A “structured way of exploring the range of views on an issue”; a “structured contest of argumentation”; a “speaking game in which two sides role play arguing for or against an agreed upon proposition”."
     },
     {
+      "key": "gbu100.w5.term-13",
       "term": "Motion (topic)",
       "definition": "The statement being debated; usually controversial or with two opposing views."
     },
     {
+      "key": "gbu100.w5.term-14",
       "term": "Affirmative / Proposition",
       "definition": "The team arguing FOR the motion."
     },
     {
+      "key": "gbu100.w5.term-15",
       "term": "Negative / Opposition",
       "definition": "The team arguing AGAINST the motion."
     },
     {
+      "key": "gbu100.w5.term-16",
       "term": "Rebuttal",
       "definition": "Responding to and attacking the other team’s arguments."
     },
     {
+      "key": "gbu100.w5.term-17",
       "term": "Bilateral",
       "definition": "Two-sided: both sides get to present their case."
     },
     {
+      "key": "gbu100.w5.term-18",
       "term": "Cogent",
       "definition": "Clear, logical and convincing."
     },
     {
+      "key": "gbu100.w5.term-19",
       "term": "Persuasion",
       "definition": "A “process that enables a person or group to change or reinforce others’ attitudes, opinions, or behaviors.”"
     },
     {
+      "key": "gbu100.w5.term-20",
       "term": "Command-and-control",
       "definition": "A management style based on giving orders; managers are steering away from it."
     },
     {
+      "key": "gbu100.w5.term-21",
       "term": "Credibility (persuasion)",
       "definition": "Credibility = Trust + Expertise."
     },
     {
+      "key": "gbu100.w5.term-22",
       "term": "Endorsement",
       "definition": "Public support from a respected person that adds to your credibility."
     },
     {
+      "key": "gbu100.w5.term-23",
       "term": "Stakeholders",
       "definition": "People who are affected by, or can affect, a decision."
     },
     {
+      "key": "gbu100.w5.term-24",
       "term": "Network of influence",
       "definition": "The people who influence the decision makers."
     }
   ],
   "flashcards": [
     {
+      "key": "gbu100.w5.card-1",
       "front": "Three presentation objectives",
       "back": "Inform, persuade, sell."
     },
     {
+      "key": "gbu100.w5.card-2",
       "front": "Three audience questions (Step 2)",
       "back": "Who are they and what is their relationship to the topic? How well informed are they / what do they need to know? What do they expect?"
     },
     {
+      "key": "gbu100.w5.card-3",
       "front": "Four jobs of a professional introduction",
       "back": "State the purpose, establish credibility, describe the importance of the topic, preview the main points."
     },
     {
+      "key": "gbu100.w5.card-4",
       "front": "Six ways to keep an audience engaged",
       "back": "Change what you’re doing; ask a question; show of hands; put them in the hot seat; add humour; use visuals well."
     },
     {
+      "key": "gbu100.w5.card-5",
       "front": "Five actions for handling questions",
       "back": "Anticipate likely questions; paraphrase the question; clarify the issue; demonstrate empathy; give feedback."
     },
     {
+      "key": "gbu100.w5.card-6",
       "front": "Why tell the audience when you’ll take questions?",
       "back": "It prevents interruptions, and they will have heard the whole presentation before asking."
     },
     {
+      "key": "gbu100.w5.card-7",
       "front": "Five benefits of debate for learners",
       "back": "Consider facts and implications; think critically and strategically; commit to a position; engage in research; develop listening and oratory skills."
     },
     {
+      "key": "gbu100.w5.card-8",
       "front": "Why persuasion matters for managers",
       "back": "Moving away from command-and-control; people question authority more; managers can’t simply issue orders."
     },
     {
+      "key": "gbu100.w5.card-9",
       "front": "Six ways to earn trust",
       "back": "Tell both sides; deliver promises; keep confidences; be consistent in values; encourage exploration of ideas; put others’ interests first."
     }

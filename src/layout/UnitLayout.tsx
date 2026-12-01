@@ -2,8 +2,19 @@ import { NavLink, Outlet, useParams } from 'react-router-dom'
 import { useUnit, useWeeks } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
 import { ErrorState, LoadingState } from '@/components/ui'
-import { Icon } from '@/components/Icon'
+import { Icon, type IconName } from '@/components/Icon'
 import { NotFound } from '@/pages/NotFound'
+
+const TOOLS: [string, IconName, string][] = [
+  ['quiz', 'quiz', 'Quiz practice'],
+  ['flashcards', 'cards', 'Flashcards'],
+  ['glossary', 'abc', 'Glossary'],
+  ['formulas', 'sigma', 'Formulas'],
+  ['compare', 'compare', 'Comparisons'],
+  ['revision', 'notes', 'Revision'],
+  ['search', 'search', 'Search'],
+  ['coverage', 'layers', 'Coverage'],
+]
 
 const link = ({ isActive }: { isActive: boolean }) =>
   `flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition ${isActive ? 'bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'}`
@@ -34,6 +45,13 @@ export function UnitLayout() {
               <NavLink key={w.id} to={`/units/${u.slug}/weeks/${w.number}`} className={link}>
                 <span className="grid h-5 w-5 shrink-0 place-items-center rounded-md bg-slate-100 text-[11px] font-bold dark:bg-slate-800">{w.number}</span>
                 <span className="whitespace-nowrap lg:whitespace-normal">{w.shortTitle}</span>
+              </NavLink>
+            ))}
+            <div className="mx-2 my-1 hidden border-t border-slate-200 dark:border-slate-800 lg:block" />
+            <div className="hidden px-3 pt-1 text-[11px] font-bold uppercase tracking-wider text-slate-400 lg:block">Study tools</div>
+            {TOOLS.map(([path, icon, label]) => (
+              <NavLink key={path} to={`/units/${u.slug}/${path}`} className={link}>
+                <Icon name={icon} className="h-4 w-4 shrink-0" /> <span className="whitespace-nowrap">{path === 'formulas' && u.id !== 'eco100' && u.id !== 'acc100' ? 'Frameworks' : label}</span>
               </NavLink>
             ))}
           </nav>

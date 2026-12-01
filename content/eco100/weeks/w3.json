@@ -1299,104 +1299,129 @@
   ],
   "glossary": [
     {
+      "key": "eco100.w3.term-1",
       "term": "Elasticity",
       "definition": "A measure of how sensitive one variable is to a change in another."
     },
     {
+      "key": "eco100.w3.term-2",
       "term": "Price elasticity of demand (PED, Ep)",
       "definition": "The % change in quantity demanded of a good divided by the % change in its own price, all else constant."
     },
     {
+      "key": "eco100.w3.term-3",
       "term": "Midpoint (arc) formula",
       "definition": "Calculates elasticity using the average of the start and end values, so the answer is the same whichever direction the change goes."
     },
     {
+      "key": "eco100.w3.term-4",
       "term": "Price elastic demand",
       "definition": "|PED| > 1: quantity demanded changes by a larger % than price. Buyers respond strongly."
     },
     {
+      "key": "eco100.w3.term-5",
       "term": "Price inelastic demand",
       "definition": "|PED| < 1: quantity demanded changes by a smaller % than price. Buyers do not respond strongly."
     },
     {
+      "key": "eco100.w3.term-6",
       "term": "Unit elastic demand",
       "definition": "|PED| = 1: quantity demanded changes by the same % as price."
     },
     {
+      "key": "eco100.w3.term-7",
       "term": "Perfectly inelastic demand",
       "definition": "PED = 0: quantity demanded doesn’t change at all when price changes. Vertical demand curve."
     },
     {
+      "key": "eco100.w3.term-8",
       "term": "Perfectly elastic demand",
       "definition": "PED = ∞: buyers will only buy at one price. Horizontal demand curve."
     },
     {
+      "key": "eco100.w3.term-9",
       "term": "Total revenue (TR)",
       "definition": "Price × quantity sold (TR = P × Q)."
     },
     {
+      "key": "eco100.w3.term-10",
       "term": "Average revenue (AR)",
       "definition": "Revenue per unit: AR = TR ÷ Q, which equals the price."
     },
     {
+      "key": "eco100.w3.term-11",
       "term": "Marginal revenue (MR)",
       "definition": "The change in total revenue from selling one more unit: MR = ΔTR ÷ ΔQ."
     },
     {
+      "key": "eco100.w3.term-12",
       "term": "Total revenue test",
       "definition": "If P and TR move in opposite directions demand is elastic; if they move in the same direction demand is inelastic."
     },
     {
+      "key": "eco100.w3.term-13",
       "term": "Income elasticity of demand (IED, Ey)",
       "definition": "% change in quantity demanded ÷ % change in income. Positive = normal good; negative = inferior good."
     },
     {
+      "key": "eco100.w3.term-14",
       "term": "Cross elasticity of demand (CED, Exy)",
       "definition": "% change in quantity demanded of one good ÷ % change in the price of another. Positive = substitutes; negative = complements."
     },
     {
+      "key": "eco100.w3.term-15",
       "term": "Price elasticity of supply (PES, Es)",
       "definition": "% change in quantity supplied ÷ % change in price. Shows how easily producers can respond to price changes."
     }
   ],
   "flashcards": [
     {
+      "key": "eco100.w3.card-1",
       "front": "Midpoint PED formula",
       "back": "\\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(P2 + P1) ÷ (P2 − P1)\\]"
     },
     {
+      "key": "eco100.w3.card-2",
       "front": "Total revenue test: P↓ and TR↑",
       "back": "Opposite directions → demand is ELASTIC (|PED| > 1)."
     },
     {
+      "key": "eco100.w3.card-3",
       "front": "Total revenue test: P↑ and TR↑",
       "back": "Same direction → demand is INELASTIC (|PED| < 1)."
     },
     {
+      "key": "eco100.w3.card-4",
       "front": "Four determinants of PED",
       "back": "1) Necessity vs luxury 2) Closeness of substitutes 3) Proportion of income 4) Time period."
     },
     {
+      "key": "eco100.w3.card-5",
       "front": "IED negative means…",
       "back": "Inferior good (buy less as income rises)."
     },
     {
+      "key": "eco100.w3.card-6",
       "front": "CED positive means…",
       "back": "Substitutes (other good dearer → buy more of this one)."
     },
     {
+      "key": "eco100.w3.card-7",
       "front": "Perfectly inelastic demand looks like…",
       "back": "A vertical line. PED = 0 (e.g. life-saving medicine)."
     },
     {
+      "key": "eco100.w3.card-8",
       "front": "Perfectly elastic demand looks like…",
       "back": "A horizontal line. PED = ∞ (a single firm in perfect competition)."
     },
     {
+      "key": "eco100.w3.card-9",
       "front": "Where is TR maximised on a straight demand curve?",
       "back": "At the midpoint, where |PED| = 1 (unit elastic)."
     },
     {
+      "key": "eco100.w3.card-10",
       "front": "Supply is elastic when…",
       "back": "Producers have spare capacity, high inventories, and can increase inputs (long run)."
     }

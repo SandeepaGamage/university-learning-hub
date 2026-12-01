@@ -967,136 +967,169 @@
   ],
   "glossary": [
     {
+      "key": "eco100.w5.term-1",
       "term": "Market structure",
       "definition": "A classification of markets by number of firms, similarity of products, and ease of entry and exit (barriers to entry)."
     },
     {
+      "key": "eco100.w5.term-2",
       "term": "Barriers to entry",
       "definition": "Anything that makes it hard for new firms to enter a market (licences, patents, huge set-up costs, economies of scale)."
     },
     {
+      "key": "eco100.w5.term-3",
       "term": "Perfect competition",
       "definition": "Many suppliers, identical (homogeneous) goods, no barriers to entry. Firms are price takers."
     },
     {
+      "key": "eco100.w5.term-4",
       "term": "Price taker",
       "definition": "A firm that must accept the market price because it is too small to influence it."
     },
     {
+      "key": "eco100.w5.term-5",
       "term": "Price maker",
       "definition": "A firm with enough market power to set its own price (monopolistic competition, oligopoly, monopoly)."
     },
     {
+      "key": "eco100.w5.term-6",
       "term": "Homogeneous product",
       "definition": "Products that are identical whoever makes them (wheat, gold)."
     },
     {
+      "key": "eco100.w5.term-7",
       "term": "Differentiated product",
       "definition": "Products that are similar but not identical (different brands of shampoo, cafés with different styles)."
     },
     {
+      "key": "eco100.w5.term-8",
       "term": "Monopolistic competition",
       "definition": "Many firms, differentiated products, low barriers to entry. Firms compete on quality, price and marketing."
     },
     {
+      "key": "eco100.w5.term-9",
       "term": "Excess capacity",
       "definition": "When a firm could produce more at a lower average cost but doesn’t (e.g. vacant tables in restaurants)."
     },
     {
+      "key": "eco100.w5.term-10",
       "term": "Oligopoly",
       "definition": "A small number of mutually interdependent firms, homogeneous or differentiated products, imperfect information, natural or legal barriers to entry."
     },
     {
+      "key": "eco100.w5.term-11",
       "term": "Mutual interdependence",
       "definition": "One firm’s actions affect the profits of the others, so each must consider how rivals will react."
     },
     {
+      "key": "eco100.w5.term-12",
       "term": "Collusion",
       "definition": "Firms agreeing (e.g. to keep prices high) instead of competing. Illegal in Australia."
     },
     {
+      "key": "eco100.w5.term-13",
       "term": "Natural barrier to entry",
       "definition": "The market is only big enough for a few firms to produce at minimum ATC (often due to economies of scale)."
     },
     {
+      "key": "eco100.w5.term-14",
       "term": "Legal barrier to entry",
       "definition": "Laws that restrict entry, e.g. taxi and casino licences, patents, copyright."
     },
     {
+      "key": "eco100.w5.term-15",
       "term": "Game theory",
       "definition": "A tool for studying strategic behaviour between ‘players’ whose payoffs depend on what all players do."
     },
     {
+      "key": "eco100.w5.term-16",
       "term": "Payoff matrix",
       "definition": "A table showing each player’s payoff for every combination of strategies."
     },
     {
+      "key": "eco100.w5.term-17",
       "term": "Dominant strategy",
       "definition": "A strategy that gives a player the best payoff whatever the other player does."
     },
     {
+      "key": "eco100.w5.term-18",
       "term": "Nash equilibrium",
       "definition": "An outcome where no player can do better by changing only their own strategy."
     },
     {
+      "key": "eco100.w5.term-19",
       "term": "Prisoner’s dilemma",
       "definition": "A game where each player’s self-interest leads to an outcome worse for both than if they had cooperated."
     },
     {
+      "key": "eco100.w5.term-20",
       "term": "Monopoly",
       "definition": "One supplier of a good with no close substitutes, protected by high (natural, ownership or legal) barriers to entry."
     },
     {
+      "key": "eco100.w5.term-21",
       "term": "Natural monopoly",
       "definition": "A market where economies of scale mean one firm can supply the whole market at a lower cost than two or more firms (e.g. water supply)."
     },
     {
+      "key": "eco100.w5.term-22",
       "term": "Shutdown rule",
       "definition": "In the short run, keep producing if price covers average variable cost (P ≥ AVC); shut down if P < AVC."
     },
     {
+      "key": "eco100.w5.term-23",
       "term": "Break-even (zero economic profit)",
       "definition": "Where total revenue equals total cost, i.e. price (AR) = ATC."
     }
   ],
   "flashcards": [
     {
+      "key": "eco100.w5.card-1",
       "front": "3 characteristics that define a market structure",
       "back": "Number of firms, similarity of products (identical vs differentiated), ease of entry/exit (barriers)."
     },
     {
+      "key": "eco100.w5.card-2",
       "front": "Which structures make zero long-run economic profit?",
       "back": "Perfect competition and monopolistic competition (no/low barriers to entry)."
     },
     {
+      "key": "eco100.w5.card-3",
       "front": "Mutual interdependence",
       "back": "In an oligopoly, one firm’s actions affect rivals’ profits (e.g. Coles cuts prices → Woolworths affected)."
     },
     {
+      "key": "eco100.w5.card-4",
       "front": "How does a monopoly pick price and quantity?",
       "back": "Quantity where MR = MC; price from the demand curve at that quantity."
     },
     {
+      "key": "eco100.w5.card-5",
       "front": "Nash equilibrium",
       "back": "An outcome where no player can do better by changing only their own strategy."
     },
     {
+      "key": "eco100.w5.card-6",
       "front": "Dominant strategy",
       "back": "The best strategy for a player whatever the other player does."
     },
     {
+      "key": "eco100.w5.card-7",
       "front": "Natural monopoly",
       "back": "Economies of scale mean one firm can supply the whole market more cheaply than several (e.g. water)."
     },
     {
+      "key": "eco100.w5.card-8",
       "front": "Advertising: 3 advantages",
       "back": "Provides information, increases competition by expanding variety, signals quality."
     },
     {
+      "key": "eco100.w5.card-9",
       "front": "Advertising: 2 disadvantages",
       "back": "Influences/manipulates decisions; impedes competition by exaggerating differences that may not exist."
     },
     {
+      "key": "eco100.w5.card-10",
       "front": "Shutdown rule",
       "back": "Short run: keep producing if P ≥ AVC. Shut down if P < AVC."
     }

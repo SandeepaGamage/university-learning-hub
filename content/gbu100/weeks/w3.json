@@ -1136,140 +1136,174 @@
   ],
   "glossary": [
     {
+      "key": "gbu100.w3.term-1",
       "term": "Macro-culture",
       "definition": "All the arts, beliefs, social institutions and other activities characteristic of a community, race or nationality."
     },
     {
+      "key": "gbu100.w3.term-2",
       "term": "Micro-culture",
       "definition": "The predominating attitudes and behaviour that characterise the functioning of a group or organisation."
     },
     {
+      "key": "gbu100.w3.term-3",
       "term": "Intercultural communication",
       "definition": "“A symbolic exchange process where people from different cultural communities negotiate shared meaning” (Ting-Toomey & Chung, 2012)."
     },
     {
+      "key": "gbu100.w3.term-4",
       "term": "Norms",
       "definition": "The unwritten rules of acceptable behaviour in a group or culture."
     },
     {
+      "key": "gbu100.w3.term-5",
       "term": "Acculturation",
       "definition": "The process of the meeting of cultures and the changes which result from such meetings."
     },
     {
+      "key": "gbu100.w3.term-6",
       "term": "Bennett’s model (DMIS)",
       "definition": "Developmental model of intercultural sensitivity: Denial → Defense/reversal → Minimisation → Acceptance → Adaptation → Integration."
     },
     {
+      "key": "gbu100.w3.term-7",
       "term": "Culture (Hofstede)",
       "definition": "“The collective programming of the mind which distinguishes the members of one group or category of people from another.”"
     },
     {
+      "key": "gbu100.w3.term-8",
       "term": "Power distance",
       "definition": "How people react to differences in status and social power (Hofstede)."
     },
     {
+      "key": "gbu100.w3.term-9",
       "term": "Uncertainty avoidance",
       "definition": "How comfortable people are with ambiguity (Hofstede)."
     },
     {
+      "key": "gbu100.w3.term-10",
       "term": "Individualism vs collectivism",
       "definition": "Whether people prefer individual or collective (group) teamwork and identity (Hofstede)."
     },
     {
+      "key": "gbu100.w3.term-11",
       "term": "Masculinity vs femininity",
       "definition": "Whether a culture values winning and achievement or nurturance and support (Hofstede)."
     },
     {
+      "key": "gbu100.w3.term-12",
       "term": "Long-term vs short-term orientation",
       "definition": "Whether people prefer long-term goals or short-term goals (Hofstede)."
     },
     {
+      "key": "gbu100.w3.term-13",
       "term": "Restraint vs indulgence",
       "definition": "Whether a culture values the individual’s right to happiness or strict social customs (Hofstede)."
     },
     {
+      "key": "gbu100.w3.term-14",
       "term": "GLOBE model",
       "definition": "House and associates’ larger, more complex study of culture, drawing on management and leadership studies; groups countries into 10 clusters across 9 dimensions."
     },
     {
+      "key": "gbu100.w3.term-15",
       "term": "High-context culture",
       "definition": "A culture where messages need their context to be understood: high use of nonverbal language, spoken agreements, relationships matter."
     },
     {
+      "key": "gbu100.w3.term-16",
       "term": "Low-context culture",
       "definition": "A culture where messages are explicit without needing context: clear language, written agreements, procedures and goals."
     },
     {
+      "key": "gbu100.w3.term-17",
       "term": "Paraphrasing",
       "definition": "Expressing another author’s idea in your own words while keeping the same meaning; usually a short section (1–2 sentences or a short paragraph)."
     },
     {
+      "key": "gbu100.w3.term-18",
       "term": "Summarising",
       "definition": "Identifying only the most important points of a text, in your own words; much shorter than the original."
     },
     {
+      "key": "gbu100.w3.term-19",
       "term": "Direct quotation",
       "definition": "An author’s exact words in quotation marks, with a page or paragraph number."
     },
     {
+      "key": "gbu100.w3.term-20",
       "term": "Reporting verb",
       "definition": "A verb used to introduce a source’s idea, e.g. suggests, argues, contends, states."
     },
     {
+      "key": "gbu100.w3.term-21",
       "term": "Referencing",
       "definition": "Citing the sources of information you used, so readers know where it came from."
     },
     {
+      "key": "gbu100.w3.term-22",
       "term": "In-text citation",
       "definition": "A brief reference in the body of your work (author and year, plus page for quotes)."
     },
     {
+      "key": "gbu100.w3.term-23",
       "term": "Reference list",
       "definition": "The complete list of sources at the end of your work, in alphabetical order, double-spaced with a hanging indent."
     },
     {
+      "key": "gbu100.w3.term-24",
       "term": "APA 7th",
       "definition": "The 7th edition of the American Psychological Association referencing style, the most common style at PIA."
     },
     {
+      "key": "gbu100.w3.term-25",
       "term": "Hanging indent",
       "definition": "Formatting where the first line of a reference starts at the margin and the following lines are indented (about 1.25 cm)."
     },
     {
+      "key": "gbu100.w3.term-26",
       "term": "et al.",
       "definition": "Latin for “and others”; used in APA in-text citations for works with three or more authors."
     }
   ],
   "flashcards": [
     {
+      "key": "gbu100.w3.card-1",
       "front": "Who said culture is “the collective programming of the mind”?",
       "back": "Hofstede."
     },
     {
+      "key": "gbu100.w3.card-2",
       "front": "Three limitations of Hofstede’s model",
       "back": "Old data (1967–1973, 1985); self-report surveys; data from one large organisation (too narrow)."
     },
     {
+      "key": "gbu100.w3.card-3",
       "front": "Hofstede’s preferred slogan",
       "back": "“Think locally, act globally” (not “think globally, act locally”, which he calls naive and arrogant)."
     },
     {
+      "key": "gbu100.w3.card-4",
       "front": "Two GLOBE dimensions not in Hofstede",
       "back": "Performance orientation and humane orientation (also in-group collectivism split from institutional collectivism)."
     },
     {
+      "key": "gbu100.w3.card-5",
       "front": "Six differences: high vs low context",
       "back": "Context needed vs not; people vs procedures; high vs low nonverbal; shared vs private space; spoken vs written agreements; ambiguity explained by context vs explicit language."
     },
     {
+      "key": "gbu100.w3.card-6",
       "front": "Is intercultural communication enough to end conflict?",
       "back": "No: it is necessary but not sufficient for reducing conflict between cultures."
     },
     {
+      "key": "gbu100.w3.card-7",
       "front": "Three forms of capturing information in notes",
       "back": "Summarise, paraphrase, quotations."
     },
     {
+      "key": "gbu100.w3.card-8",
       "front": "Four reasons to reference",
       "back": "Give credit; let readers find sources; strengthen your argument; avoid plagiarism."
     }

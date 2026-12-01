@@ -1377,108 +1377,134 @@
   ],
   "glossary": [
     {
+      "key": "acc100.w2.term-1",
       "term": "Account",
       "definition": "The detailed record of all the changes in a particular asset, liability or owner’s equity item (including revenue and expense) during a period."
     },
     {
+      "key": "acc100.w2.term-2",
       "term": "Journal",
       "definition": "The “book of original entry”: transactions are recorded in it first, in date (chronological) order."
     },
     {
+      "key": "acc100.w2.term-3",
       "term": "Journal entry",
       "definition": "The record of one transaction in the journal: date, account(s) debited and amount, account(s) credited (indented) and amount, and a short explanation."
     },
     {
+      "key": "acc100.w2.term-4",
       "term": "Ledger (general ledger)",
       "definition": "The record containing all the accounts (assets, liabilities, owner’s equity, revenues, expenses), to which journal entries are posted."
     },
     {
+      "key": "acc100.w2.term-5",
       "term": "Posting",
       "definition": "Copying (transferring) the amounts from journal entries into the ledger accounts. Debits go to the debit side, credits to the credit side."
     },
     {
+      "key": "acc100.w2.term-6",
       "term": "Trial balance",
       "definition": "A list of all ledger accounts and their balances, used to check that total debits equal total credits."
     },
     {
+      "key": "acc100.w2.term-7",
       "term": "Chart of accounts",
       "definition": "A list of all the accounts a business uses, with their account numbers (e.g. 1 = assets, 2 = liabilities, 3 = owner’s equity, 4 = revenues, 5 = expenses)."
     },
     {
+      "key": "acc100.w2.term-8",
       "term": "T-account",
       "definition": "A simple T-shaped form of an account: title on top, debit (left) side and credit (right) side."
     },
     {
+      "key": "acc100.w2.term-9",
       "term": "Debit (Dr)",
       "definition": "The LEFT side of an account. Increases assets, expenses and drawings; decreases liabilities, capital and revenue."
     },
     {
+      "key": "acc100.w2.term-10",
       "term": "Credit (Cr)",
       "definition": "The RIGHT side of an account. Increases liabilities, capital and revenue; decreases assets, expenses and drawings."
     },
     {
+      "key": "acc100.w2.term-11",
       "term": "Double-entry system",
       "definition": "Every transaction affects two or more accounts, with total debits equal to total credits, so the accounting equation stays in balance."
     },
     {
+      "key": "acc100.w2.term-12",
       "term": "Normal balance",
       "definition": "The side (debit or credit) on which an account increases, and so where its balance normally sits. Debit: assets, expenses, drawings. Credit: liabilities, capital, revenue."
     },
     {
+      "key": "acc100.w2.term-13",
       "term": "Compound entry",
       "definition": "A journal entry with more than one debit or more than one credit (e.g. buying a truck partly for cash and partly on credit)."
     },
     {
+      "key": "acc100.w2.term-14",
       "term": "Source document",
       "definition": "The evidence of a transaction: invoices, bank deposit slips, cheque stubs, receipts, credit card records."
     },
     {
+      "key": "acc100.w2.term-15",
       "term": "Narration",
       "definition": "The brief explanation written under a journal entry."
     },
     {
+      "key": "acc100.w2.term-16",
       "term": "Four-column account",
       "definition": "A ledger format with debit and credit columns plus a running debit-balance and credit-balance column; used by computerised systems."
     },
     {
+      "key": "acc100.w2.term-17",
       "term": "Slide error",
       "definition": "Moving the decimal point / adding or dropping zeros (e.g. $300 written as $30). Makes the difference divisible by 9."
     },
     {
+      "key": "acc100.w2.term-18",
       "term": "Transposition error",
       "definition": "Swapping digits (e.g. $56 written as $65). Also makes the difference divisible by 9."
     }
   ],
   "flashcards": [
     {
+      "key": "acc100.w2.card-1",
       "front": "Which accounts increase with a DEBIT?",
       "back": "Assets, expenses and drawings (DEAD: Drawings, Expenses, Assets)."
     },
     {
+      "key": "acc100.w2.card-2",
       "front": "Which accounts increase with a CREDIT?",
       "back": "Liabilities, revenue (income) and capital (CLIC)."
     },
     {
+      "key": "acc100.w2.card-3",
       "front": "Four parts of a journal entry",
       "back": "Date; account debited and amount; indented account credited and amount; brief explanation."
     },
     {
+      "key": "acc100.w2.card-4",
       "front": "What is posting?",
       "back": "Copying journal entries into the ledger accounts: debits to debit sides, credits to credit sides."
     },
     {
+      "key": "acc100.w2.card-5",
       "front": "Five errors a trial balance will not reveal",
       "back": "Transaction not journalised; entry not posted; entry posted twice; wrong accounts used; offsetting errors."
     },
     {
+      "key": "acc100.w2.card-6",
       "front": "Difference divisible by 9 suggests…",
       "back": "A slide error (extra or missing zero) or a transposition error (digits swapped)."
     },
     {
+      "key": "acc100.w2.card-7",
       "front": "Chart of accounts numbering",
       "back": "1 assets, 2 liabilities, 3 owner’s equity, 4 revenues, 5 expenses."
     },
     {
+      "key": "acc100.w2.card-8",
       "front": "Journal vs ledger",
       "back": "Journal: chronological book of original entry. Ledger: collection of all accounts, organised by account."
     }

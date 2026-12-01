@@ -1,15 +1,39 @@
 import { Link } from 'react-router-dom'
-import { useUnits } from '@/data/hooks'
+import { useQueries } from '@tanstack/react-query'
+import type { LessonSummary, Unit } from '@/content/schema/structure'
+import { contentRepo, useUnits } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
-import { Badge, ErrorState, LoadingState, PageHeader, ProgressRing } from '@/components/ui'
+import { renderInline } from '@/content/inline'
+import { Badge, EmptyState, ErrorState, LoadingState, PageHeader, ProgressRing } from '@/components/ui'
 import { Icon } from '@/components/Icon'
+import { useProgress } from '@/features/progress/store'
+
+type Found = LessonSummary & { unit: Unit }
 
 export function HubDashboard() {
   const units = useUnits()
+  const list = units.data ?? []
+  const lessonQs = useQueries({ queries: list.map((u) => ({ queryKey: ['lessons', u.id], queryFn: () => contentRepo.listLessons(u.id) })) })
+  const state = useProgress()
+
+  const byKey = new Map<string, Found>()
+  lessonQs.forEach((q, i) => q.data?.forEach((l) => byKey.set(l.key, { ...l, unit: list[i] })))
+  const recent = Object.entries(state.lessons)
+    .sort(([, a], [, b]) => b.lastOpened - a.lastOpened)
+    .map(([k]) => byKey.get(k))
+    .filter((x): x is Found => !!x)
+    .slice(0, 4)
+  const bookmarks = Object.entries(state.bookmarks)
+    .sort(([, a], [, b]) => b - a)
+    .map(([k]) => byKey.get(k))
+    .filter((x): x is Found => !!x)
+  const attempts = state.attempts.slice(0, 6)
+  const unitById = new Map(list.map((u) => [u.id, u]))
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:py-10">
       <PageHeader eyebrow="Dashboard" title="Welcome to your Learning Hub">
-        All your units in one place. Pick a unit to continue learning. Progress tracking, quiz history and bookmarks will appear here once accounts are switched on.
+        All your units in one place. Your progress is saved on this device for now, and will follow you to every device once accounts are switched on.
       </PageHeader>
 
       <section aria-labelledby="units-heading">
@@ -19,51 +43,122 @@ export function HubDashboard() {
         {units.isLoading && <LoadingState label="Loading units" />}
         {units.isError && <ErrorState message="Your units could not be loaded." onRetry={() => units.refetch()} />}
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-          {units.data?.map((u) => (
-            <Link
-              key={u.id}
-              to={`/units/${u.slug}`}
-              style={accentVars(u.accent)}
-              className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-md"
-            >
-              <div className="bg-gradient-to-br from-accent-600 to-accent-800 px-5 py-4 text-white">
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <div className="text-xs font-bold uppercase tracking-wider text-white/80">{u.code}</div>
-                    <div className="mt-0.5 text-lg font-bold leading-snug">{u.name}</div>
+          {list.map((u, i) => {
+            const ls = lessonQs[i]?.data ?? []
+            const done = ls.filter((l) => state.lessons[l.key]?.status === 'completed').length
+            const pct = ls.length ? Math.round((done / ls.length) * 100) : 0
+            return (
+              <Link
+                key={u.id}
+                to={`/units/${u.slug}`}
+                style={accentVars(u.accent)}
+                className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-md"
+              >
+                <div className="bg-gradient-to-br from-accent-600 to-accent-800 px-5 py-4 text-white">
+                  <div className="flex items-start justify-between gap-3">
+                    <div>
+                      <div className="text-xs font-bold uppercase tracking-wider text-white/80">{u.code}</div>
+                      <div className="mt-0.5 text-lg font-bold leading-snug">{u.name}</div>
+                    </div>
+                    <ProgressRing value={pct} size={52} stroke={6} onDark label={`${pct}%`} />
                   </div>
-                  <ProgressRing value={0} size={52} stroke={6} onDark label="0%" />
                 </div>
-              </div>
-              <div className="flex flex-1 flex-col px-5 py-4">
-                <p className="text-sm leading-6 text-slate-600 dark:text-slate-400">{u.description}</p>
-                <div className="mt-4 flex items-center justify-between">
-                  <Badge tone="accent">5 {u.periodLabel.toLowerCase()}s</Badge>
-                  <span className="flex items-center gap-1 text-sm font-semibold text-accent-700 group-hover:gap-2 dark:text-accent-300">
-                    Open <Icon name="chevron" className="h-4 w-4 transition-all" />
-                  </span>
+                <div className="flex flex-1 flex-col px-5 py-4">
+                  <p className="text-sm leading-6 text-slate-600 dark:text-slate-400">{u.description}</p>
+                  <div className="mt-4 flex items-center justify-between">
+                    <Badge tone="accent">
+                      {done}/{ls.length} lessons
+                    </Badge>
+                    <span className="flex items-center gap-1 text-sm font-semibold text-accent-700 group-hover:gap-2 dark:text-accent-300">
+                      Open <Icon name="chevron" className="h-4 w-4 transition-all" />
+                    </span>
+                  </div>
                 </div>
-              </div>
-            </Link>
-          ))}
+              </Link>
+            )
+          })}
         </div>
       </section>
 
-      <section className="mt-10 grid gap-4 md:grid-cols-3" aria-label="Coming soon">
-        {[
-          ['clock', 'Continue learning', 'Your most recent lessons, synced across your devices.'],
-          ['trophy', 'Quiz performance', 'Scores and readiness for every Quiz 1 and Quiz 2.'],
-          ['bookmark', 'Bookmarks & focus time', 'Saved lessons and study minutes from the focus timer.'],
-        ].map(([icon, title, text]) => (
-          <div key={title} className="card p-5">
-            <div className="flex items-center gap-2 font-bold">
-              <Icon name={icon as 'clock'} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
-            </div>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{text}</p>
-            <Badge className="mt-3">Arrives with accounts</Badge>
-          </div>
-        ))}
-      </section>
+      <div className="mt-10 grid gap-4 lg:grid-cols-3">
+        <Panel icon="clock" title="Continue learning">
+          {recent.length ? (
+            <ul className="space-y-2">
+              {recent.map((l) => (
+                <LessonLink key={l.key} l={l} extra={state.lessons[l.key]?.status === 'completed' ? 'Completed' : 'In progress'} />
+              ))}
+            </ul>
+          ) : (
+            <Empty>Lessons you open will appear here.</Empty>
+          )}
+        </Panel>
+        <Panel icon="trophy" title="Recent quiz practice">
+          {attempts.length ? (
+            <ul className="space-y-2">
+              {attempts.map((a) => {
+                const u = unitById.get(a.unitId)
+                const pct = a.total ? Math.round((a.score / a.total) * 100) : 0
+                return (
+                  <li key={a.id} className="flex items-center justify-between gap-3 text-sm">
+                    <span className="min-w-0">
+                      <span className="block truncate font-medium">{a.title}</span>
+                      <span className="text-xs text-slate-500">
+                        {u?.code} · {new Date(a.finishedAt).toLocaleDateString()}
+                      </span>
+                    </span>
+                    <span className={`shrink-0 font-bold ${pct >= 65 ? 'text-emerald-600' : 'text-amber-600'}`}>
+                      {a.score}/{a.total}
+                    </span>
+                  </li>
+                )
+              })}
+            </ul>
+          ) : (
+            <Empty>Finish a practice set and your scores will appear here.</Empty>
+          )}
+        </Panel>
+        <Panel icon="bookmark" title="Bookmarks">
+          {bookmarks.length ? (
+            <ul className="space-y-2">
+              {bookmarks.map((l) => (
+                <LessonLink key={l.key} l={l} />
+              ))}
+            </ul>
+          ) : (
+            <Empty>Use the Bookmark button on any lesson to save it here.</Empty>
+          )}
+        </Panel>
+      </div>
+      {list.length === 0 && !units.isLoading && !units.isError && <EmptyState title="No units yet" />}
     </div>
+  )
+}
+
+function Panel({ icon, title, children }: { icon: 'clock' | 'trophy' | 'bookmark'; title: string; children: React.ReactNode }) {
+  return (
+    <section className="card p-5" aria-label={title}>
+      <h2 className="mb-3 flex items-center gap-2 font-bold">
+        <Icon name={icon} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
+      </h2>
+      {children}
+    </section>
+  )
+}
+
+function Empty({ children }: { children: React.ReactNode }) {
+  return <p className="text-sm text-slate-500">{children}</p>
+}
+
+function LessonLink({ l, extra }: { l: Found; extra?: string }) {
+  return (
+    <li style={accentVars(l.unit.accent)}>
+      <Link to={`/units/${l.unit.slug}/lessons/${l.key}`} className="block rounded-lg px-2 py-1.5 text-sm transition hover:bg-slate-100 dark:hover:bg-slate-800">
+        <span className="block font-medium">{renderInline(l.title)}</span>
+        <span className="text-xs text-slate-500">
+          <span className="font-semibold text-accent-700 dark:text-accent-300">{l.unit.code}</span>
+          {extra && ` · ${extra}`}
+        </span>
+      </Link>
+    </li>
   )
 }

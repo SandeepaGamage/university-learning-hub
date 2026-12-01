@@ -8,6 +8,7 @@ import { QuestionSchema } from './questions'
  * release uploads; the database stores the same shapes row by row.
  */
 
+const cardKey = z.string().regex(/^[a-z0-9]+\.w\d+\.(card|term)-[a-z0-9-]+$/, 'Card keys look like "eco100.w2.card-3"')
 const lessonKey = z.string().regex(/^[a-z0-9]+\.w\d+\.[a-z0-9-]+$/, 'Lesson keys look like "eco100.w2.elasticity"')
 
 export const UnitFileSchema = z
@@ -59,8 +60,9 @@ export const WeekFileSchema = z
     lessons: z.array(LessonFileSchema).min(1),
     keyTakeaways: z.array(Inline),
     commonMistakes: z.array(z.object({ wrong: Inline, right: Inline }).strict()),
-    glossary: z.array(z.object({ term: Inline, definition: Inline }).strict()),
-    flashcards: z.array(z.object({ front: Inline, back: Inline }).strict()),
+    /** Keys are permanent: flashcard progress is stored against them. */
+    glossary: z.array(z.object({ key: cardKey, term: Inline, definition: Inline }).strict()),
+    flashcards: z.array(z.object({ key: cardKey, front: Inline, back: Inline }).strict()),
     formulas: z.array(z.object({ name: Inline, formula: Inline, use: Inline.optional(), example: Inline.optional() }).strict()),
     comparisons: z.array(
       z
@@ -79,6 +81,13 @@ export const WeekFileSchema = z
       if (keys.has(l.key)) ctx.addIssue({ code: 'custom', path: ['lessons', i, 'key'], message: 'duplicate lesson key' })
       keys.add(l.key)
     })
+    const cardKeys = new Set<string>()
+    for (const [list, name] of [[w.glossary, 'glossary'], [w.flashcards, 'flashcards']] as const)
+      list.forEach((c, i) => {
+        if (!c.key.startsWith(`${w.unitId}.w${w.number}.`)) ctx.addIssue({ code: 'custom', path: [name, i, 'key'], message: `must start with ${w.unitId}.w${w.number}.` })
+        if (cardKeys.has(c.key)) ctx.addIssue({ code: 'custom', path: [name, i, 'key'], message: 'duplicate card key' })
+        cardKeys.add(c.key)
+      })
     w.coverage.forEach((c, i) => {
       if (c.lessonKey && !keys.has(c.lessonKey)) ctx.addIssue({ code: 'custom', path: ['coverage', i, 'lessonKey'], message: 'points at a lesson that does not exist' })
     })

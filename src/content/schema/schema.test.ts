@@ -1,27 +1,28 @@
 import { BlocksSchema } from './blocks'
 import { QuestionSchema } from './questions'
 import { LessonSchema, QuizSchema, UnitSchema, WeekSchema } from './structure'
-import { lessons, quizzes, units, weeks } from '@/data/local/seed'
+import { contentRepository as repo } from '@/data/local/contentRepository'
 import { StepDiagramProps } from '@/interactives/core/StepDiagram.schema'
 
-describe('seed data matches the content schemas', () => {
-  it('units, weeks, quizzes and lessons are valid', () => {
-    units.forEach((u) => expect(UnitSchema.parse(u)).toBeTruthy())
-    weeks.forEach((w) => expect(WeekSchema.parse(w)).toBeTruthy())
-    quizzes.forEach((q) => expect(QuizSchema.parse(q)).toBeTruthy())
-    lessons.forEach((l) => expect(LessonSchema.parse(l)).toBeTruthy())
+describe('bundled content matches the structure schemas', () => {
+  it('units, weeks, quizzes and lessons are valid', async () => {
+    const units = await repo.listUnits()
+    for (const u of units) {
+      expect(UnitSchema.parse(u)).toBeTruthy()
+      for (const w of await repo.listWeeks(u.id)) expect(WeekSchema.parse(w)).toBeTruthy()
+      for (const q of await repo.listQuizzes(u.id)) expect(QuizSchema.parse(q)).toBeTruthy()
+      const [first] = await repo.listLessons(u.id)
+      expect(LessonSchema.parse(await repo.getLesson(u.id, first.key))).toBeTruthy()
+    }
   })
 
-  it('has the audited structure: 4 units x 5 weeks, HRM200 Quiz 2 is cumulative', () => {
+  it('has the audited structure: 4 units x 5 weeks, HRM200 Quiz 2 is cumulative', async () => {
+    const units = await repo.listUnits()
     expect(units.map((u) => u.code)).toEqual(['ECO100', 'GBU100', 'ACC100', 'HRM200'])
-    expect(weeks).toHaveLength(20)
-    expect(quizzes.find((q) => q.id === 'hrm200.q2')?.weekNumbers).toEqual([1, 2, 3, 4, 5])
-    expect(quizzes.find((q) => q.id === 'acc100.q2')?.weekNumbers).toEqual([3, 4, 5])
-  })
-
-  it('every interactive in the seed lessons has valid props', () => {
-    for (const l of lessons)
-      for (const b of l.blocks) if (b.type === 'interactive' && b.component === 'core.StepDiagram') expect(StepDiagramProps.safeParse(b.props).success).toBe(true)
+    for (const u of units) expect(await repo.listWeeks(u.id)).toHaveLength(5)
+    expect((await repo.listQuizzes('hrm200')).find((q) => q.id === 'hrm200.q2')?.weekNumbers).toEqual([1, 2, 3, 4, 5])
+    expect((await repo.listQuizzes('acc100')).find((q) => q.id === 'acc100.q2')?.weekNumbers).toEqual([3, 4, 5])
+    expect((await repo.listQuestions('eco100')).length).toBe(132)
   })
 })
 

@@ -6,6 +6,11 @@ import { UnitHome } from '@/pages/UnitHome'
 import { WeekPage } from '@/pages/WeekPage'
 import { LessonPage } from '@/pages/LessonPage'
 import { NotFound } from '@/pages/NotFound'
+import { QuizHub } from '@/pages/unit/QuizHub'
+import { PracticeSession } from '@/pages/unit/PracticeSession'
+import { Flashcards } from '@/pages/unit/Flashcards'
+import { Comparisons, Coverage, Formulas, Glossary, Revision } from '@/pages/unit/Reference'
+import { Search } from '@/pages/unit/Search'
 
 export default function App() {
   return (
@@ -16,6 +21,15 @@ export default function App() {
           <Route index element={<UnitHome />} />
           <Route path="weeks/:number" element={<WeekPage />} />
           <Route path="lessons/:lessonKey" element={<LessonPage />} />
+          <Route path="quiz" element={<QuizHub />} />
+          <Route path="practice" element={<PracticeSession />} />
+          <Route path="flashcards" element={<Flashcards />} />
+          <Route path="glossary" element={<Glossary />} />
+          <Route path="formulas" element={<Formulas />} />
+          <Route path="compare" element={<Comparisons />} />
+          <Route path="revision" element={<Revision />} />
+          <Route path="search" element={<Search />} />
+          <Route path="coverage" element={<Coverage />} />
         </Route>
         <Route path="*" element={<NotFound />} />
       </Route>

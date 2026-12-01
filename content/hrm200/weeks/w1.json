@@ -1493,140 +1493,174 @@
   ],
   "glossary": [
     {
+      "key": "hrm200.w1.term-1",
       "term": "Human resource management (HRM)",
       "definition": "The strategic management of an organisation’s workforce to achieve business objectives by optimising employee performance and satisfaction."
     },
     {
+      "key": "hrm200.w1.term-2",
       "term": "Human resources / human capital",
       "definition": "The people who work for an organisation, and the knowledge, skills and abilities they bring."
     },
     {
+      "key": "hrm200.w1.term-3",
       "term": "High-performance work systems (HPWS)",
       "definition": "Bundles of HR practices aligned with strategy that build employees’ knowledge, skills and abilities, improving productivity, turnover and financial results."
     },
     {
+      "key": "hrm200.w1.term-4",
       "term": "Employee engagement",
       "definition": "How emotionally committed and motivated employees are towards their work and organisation. Built by a supportive, inclusive culture."
     },
     {
+      "key": "hrm200.w1.term-5",
       "term": "Personnel management",
       "definition": "The 1950s forerunner of HRM: administrative tasks, compliance, industrial relations and record-keeping."
     },
     {
+      "key": "hrm200.w1.term-6",
       "term": "Strategic HRM",
       "definition": "HR practices integrated with business strategy to build competitive advantage through people."
     },
     {
+      "key": "hrm200.w1.term-7",
       "term": "Hard HRM",
       "definition": "An approach that treats employees mainly as resources to be managed efficiently: cost control, productivity and strict performance monitoring."
     },
     {
+      "key": "hrm200.w1.term-8",
       "term": "Soft HRM",
       "definition": "An approach that prioritises employee development, wellbeing and positive relationships to build motivation and commitment."
     },
     {
+      "key": "hrm200.w1.term-9",
       "term": "Evidence-based HRM",
       "definition": "Using data analytics and research to inform HR decisions on recruitment, performance and workforce planning."
     },
     {
+      "key": "hrm200.w1.term-10",
       "term": "Strategy",
       "definition": "A comprehensive plan to achieve the organisation’s long-term objectives and sustainable success."
     },
     {
+      "key": "hrm200.w1.term-11",
       "term": "Competitive advantage",
       "definition": "Something that lets an organisation do better than its rivals. In HRM: a skilled, motivated workforce that competitors cannot easily copy."
     },
     {
+      "key": "hrm200.w1.term-12",
       "term": "Strategic partner",
       "definition": "HR role that helps develop and execute organisational strategy and links HR initiatives to business goals."
     },
     {
+      "key": "hrm200.w1.term-13",
       "term": "Employee advocate",
       "definition": "HR role that gives employees a voice and protects their welfare and wellbeing."
     },
     {
+      "key": "hrm200.w1.term-14",
       "term": "Change & cultural catalyst",
       "definition": "HR role that leads organisational transformation and helps employees adapt to change."
     },
     {
+      "key": "hrm200.w1.term-15",
       "term": "Talent manager",
       "definition": "HR role that attracts, develops and retains high performers and builds leadership pipelines."
     },
     {
+      "key": "hrm200.w1.term-16",
       "term": "Legal adviser (HR)",
       "definition": "HR role that ensures compliance with EEO, WHS and Fair Work requirements and monitors legal risk."
     },
     {
+      "key": "hrm200.w1.term-17",
       "term": "EEO (equal employment opportunity)",
       "definition": "Policies that prevent discrimination and give equal access to employment regardless of gender, race, age or disability."
     },
     {
+      "key": "hrm200.w1.term-18",
       "term": "WHS (work health and safety)",
       "definition": "Laws and practices that keep workplaces safe and prevent injury."
     },
     {
+      "key": "hrm200.w1.term-19",
       "term": "Fair Work Act",
       "definition": "The Australian law that sets minimum employment standards, employee rights and employer obligations."
     },
     {
+      "key": "hrm200.w1.term-20",
       "term": "Hybrid work",
       "definition": "A model combining remote (e.g. home) and on-site work."
     },
     {
+      "key": "hrm200.w1.term-21",
       "term": "HR metrics",
       "definition": "Measures such as turnover, absenteeism and productivity that give quantitative evidence of HR effectiveness."
     },
     {
+      "key": "hrm200.w1.term-22",
       "term": "Turnover",
       "definition": "Employees leaving the organisation (and being replaced). High turnover is costly and loses knowledge."
     },
     {
+      "key": "hrm200.w1.term-23",
       "term": "Absenteeism",
       "definition": "Employees being absent from work when they are scheduled to work."
     },
     {
+      "key": "hrm200.w1.term-24",
       "term": "ROI (return on investment)",
       "definition": "The benefit gained from spending money (e.g. on training) compared with what it cost."
     }
   ],
   "flashcards": [
     {
+      "key": "hrm200.w1.card-1",
       "front": "Define HRM (lecture definition)",
       "back": "The strategic management of an organisation’s workforce to achieve business objectives by optimising employee performance and satisfaction."
     },
     {
+      "key": "hrm200.w1.card-2",
       "front": "What is an HPWS?",
       "back": "A high-performance work system: HR practices aligned with strategy that build knowledge, skills and abilities, improving productivity, turnover and financial results."
     },
     {
+      "key": "hrm200.w1.card-3",
       "front": "The five eras of HRM",
       "back": "1950s personnel management → 1980s emergence of HRM → 1990s strategic HRM → 2010s digital & analytics HR → today continuous improvement."
     },
     {
+      "key": "hrm200.w1.card-4",
       "front": "Hard vs soft HRM",
       "back": "Hard: people as resources; cost control, productivity, strict monitoring. Soft: development, wellbeing, relationships, commitment."
     },
     {
+      "key": "hrm200.w1.card-5",
       "front": "Name the eight HR manager roles",
       "back": "Strategic partner, HR functional expert, employee advocate, change & cultural catalyst, talent manager, organisation ambassador, board & senior executive counsellor, legal adviser."
     },
     {
+      "key": "hrm200.w1.card-6",
       "front": "Four drivers of change",
       "back": "Technological advancements, globalisation, diversity and inclusion, evolving employee expectations."
     },
     {
+      "key": "hrm200.w1.card-7",
       "front": "Six core HRM activities",
       "back": "Workforce planning, recruitment & selection, performance management, rewards & recognition, learning & development, capability development."
     },
     {
+      "key": "hrm200.w1.card-8",
       "front": "Five ethical issues in HRM",
       "back": "Privacy protection, fairness & transparency, labour law compliance, avoiding bias, ethical leadership."
     },
     {
+      "key": "hrm200.w1.card-9",
       "front": "Strategic HRM flow",
       "back": "Business strategy guides HR strategy → HR strategy drives HR practices → practices shape behaviour → performance impacts success (feedback loop)."
     },
     {
+      "key": "hrm200.w1.card-10",
       "front": "Five challenges in strategy",
       "back": "Resistance to change, resource limitations, measuring HR impact, rapid tech/market change, balancing short- and long-term goals."
     }

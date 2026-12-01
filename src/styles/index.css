@@ -51,3 +51,9 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+@layer components {
+  .tbl-wrap { @apply my-4 overflow-x-auto; }
+  .tbl-wrap table { @apply my-0; }
+  .prose-lesson td.num, .prose-lesson th.num { @apply text-right font-mono tabular-nums; }
+}
