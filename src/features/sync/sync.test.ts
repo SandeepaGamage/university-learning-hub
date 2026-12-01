@@ -5,12 +5,13 @@ const snapshot = { answers: {}, lessons: { 'eco100.w1.a': { status: 'completed',
 
 const MISSING = { message: 'Could not find the function public.my_flashcards', code: 'PGRST202' }
 
-function fakeRpc(handler: (ops: { id: string; type: string }[], fn: string) => { data?: unknown; error?: { message: string; code?: string } }, flashcards: unknown = { schedules: {}, reviews: [], decks: {}, pcards: {} }) {
+function fakeRpc(handler: (ops: { id: string; type: string }[], fn: string) => { data?: unknown; error?: { message: string; code?: string } }, flashcards: unknown = { schedules: {}, reviews: [], decks: {}, pcards: {} }, notes: unknown = { notes: {}, highlights: {} }) {
   const calls: string[] = []
   const rpc = async (fn: string, args?: Record<string, unknown>) => {
     calls.push(fn)
     if (fn === 'my_progress') return { data: snapshot, error: null }
     if (fn === 'my_flashcards') return flashcards ? { data: flashcards, error: null } : { data: null, error: MISSING }
+    if (fn === 'my_notes') return notes ? { data: notes, error: null } : { data: null, error: MISSING }
     const r = handler(args!.ops as { id: string; type: string }[], fn)
     return { data: r.data ?? null, error: r.error ?? null }
   }
@@ -26,7 +27,7 @@ describe('sync', () => {
     const [a, b] = progressOutbox.get()
     const { rpc, calls } = fakeRpc(() => ({ data: { applied: [a.id], pending: [b.id] } }))
     await syncOnce(rpc, true)
-    expect(calls).toEqual(['apply_progress_ops', 'my_progress', 'my_flashcards'])
+    expect(calls).toEqual(['apply_progress_ops', 'my_progress', 'my_flashcards', 'my_notes'])
     expect(progressOutbox.get().map((o) => o.id)).toEqual([b.id])
     expect(progress.get().lessons['eco100.w1.a'].status).toBe('completed')
     // The unpublished lesson is still remembered locally.
@@ -83,5 +84,25 @@ describe('sync', () => {
     expect(progress.get().schedules['eco100.w1.term-1']).toBeTruthy()
     expect(progress.get().reviews).toHaveLength(1)
     expect(syncStatus.get().state).toBe('idle')
+  })
+
+  it('notes and highlights go to their own database function and wait if it is missing', async () => {
+    progress.saveNote('n1', { unit: 'eco100', lesson: null, title: 'Tip', body: 'b', tags: ['Exam', 'exam', ' #Key '], pinned: false })
+    progress.saveHighlight('h1', { unit: 'eco100', lesson: 'eco100.w1.a', version: 1, block: 0, pos: 0, quote: 'q', prefix: '', suffix: '', color: 'yellow', note: '' })
+    expect(progress.get().notes.n1.tags).toEqual(['exam', 'key'])
+    const sentTo: string[] = []
+    const missing = fakeRpc((ops, fn) => (fn === 'apply_note_ops' ? { error: MISSING } : { data: { applied: ops.map((o) => o.id), pending: [] } }), undefined, null)
+    await syncOnce(missing.rpc, true)
+    expect(progressOutbox.get().map((o) => o.type)).toEqual(['note', 'highlight'])
+    expect(progress.get().notes.n1.title).toBe('Tip')
+
+    const ok = fakeRpc((ops, fn) => (sentTo.push(fn), { data: { applied: ops.map((o) => o.id), pending: [] } }), undefined, {
+      notes: { n1: { ...progress.get().notes.n1, title: 'Tip' } },
+      highlights: { h1: progress.get().highlights.h1 },
+    })
+    await syncOnce(ok.rpc, true)
+    expect(sentTo).toEqual(['apply_note_ops'])
+    expect(progressOutbox.get()).toEqual([])
+    expect(progress.get().highlights.h1.color).toBe('yellow')
   })
 })

@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { Link, useOutletContext, useParams } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
 import { useLesson, useLessons, useWeeks } from '@/data/hooks'
@@ -6,6 +6,7 @@ import { renderInline } from '@/content/inline'
 import { ErrorState, LoadingState } from '@/components/ui'
 import { Icon } from '@/components/Icon'
 import { Blocks } from '@/features/lesson/BlockRenderer'
+import { LessonAnnotations } from '@/features/notes/LessonAnnotations'
 import { progress, useProgress } from '@/features/progress/store'
 import { NotFound } from './NotFound'
 
@@ -19,6 +20,7 @@ export function LessonPage() {
   const weeks = useWeeks(unit.id)
   const state = useProgress()
   const found = !!lesson.data
+  const body = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     if (found && lessonKey) progress.openLesson(lessonKey)
@@ -80,11 +82,12 @@ export function LessonPage() {
           </ul>
         </section>
       )}
-      <div className="prose-lesson">
-        <Blocks blocks={l.blocks} />
+      <div className="prose-lesson" ref={body}>
+        <Blocks blocks={l.blocks} marked />
       </div>
+      <LessonAnnotations lesson={l} unit={unit} rootRef={body} />
 
-      <section className="card mt-10 p-5" aria-label="Finish this lesson">
+      <section className="card mt-4 p-5" aria-label="Finish this lesson">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="font-bold">{completed ? 'Lesson completed' : 'Finished reading?'}</div>

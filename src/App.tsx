@@ -12,6 +12,7 @@ import { Focus } from '@/pages/Focus'
 import { Settings } from '@/pages/Settings'
 import { DueToday } from '@/pages/review/DueToday'
 import { Decks } from '@/pages/review/Decks'
+import { Notes } from '@/pages/Notes'
 import { AdminGate, AdminHome, AdminRelease } from '@/pages/admin/Admin'
 import { AuthProvider } from '@/features/auth/auth'
 import { RequireSignIn } from '@/features/auth/RequireSignIn'
@@ -34,6 +35,7 @@ export default function App() {
             <Route path="settings" element={<Settings />} />
             <Route path="review" element={<DueToday />} />
             <Route path="review/decks" element={<Decks />} />
+            <Route path="notes" element={<Notes />} />
             <Route path="admin" element={<AdminGate />}>
               <Route index element={<AdminHome />} />
               <Route path="releases/:id" element={<AdminRelease />} />

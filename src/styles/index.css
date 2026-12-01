@@ -57,3 +57,16 @@
   .tbl-wrap table { @apply my-0; }
   .prose-lesson td.num, .prose-lesson th.num { @apply text-right font-mono tabular-nums; }
 }
+
+/* Lesson highlights, drawn by the browser without changing the page (CSS Custom Highlight API). */
+::highlight(ulh-yellow) { background-color: rgb(253 224 71 / 0.6); color: inherit; }
+::highlight(ulh-green) { background-color: rgb(110 231 183 / 0.55); color: inherit; }
+::highlight(ulh-blue) { background-color: rgb(125 211 252 / 0.55); color: inherit; }
+::highlight(ulh-pink) { background-color: rgb(249 168 212 / 0.55); color: inherit; }
+::highlight(ulh-note) { text-decoration: underline dotted 2px rgb(100 116 139); text-underline-offset: 3px; }
+::highlight(ulh-flash) { background-color: rgb(251 146 60 / 0.7); }
+.dark ::highlight(ulh-yellow) { background-color: rgb(202 138 4 / 0.5); }
+.dark ::highlight(ulh-green) { background-color: rgb(5 150 105 / 0.5); }
+.dark ::highlight(ulh-blue) { background-color: rgb(2 132 199 / 0.5); }
+.dark ::highlight(ulh-pink) { background-color: rgb(219 39 119 / 0.5); }
+.dark ::highlight(ulh-note) { text-decoration-color: rgb(203 213 225); }

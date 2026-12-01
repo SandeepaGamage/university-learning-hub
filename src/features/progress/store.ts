@@ -47,6 +47,39 @@ export interface PersonalCard {
   createdAt: number
 }
 
+export type HighlightColor = 'yellow' | 'green' | 'blue' | 'pink' | 'none'
+/** A student's own note. Plain text only. */
+export interface Note {
+  unit: string | null
+  /** The lesson it belongs to, if any. */
+  lesson: string | null
+  title: string
+  body: string
+  tags: string[]
+  pinned: boolean
+  createdAt: number
+  editedAt: number
+}
+/**
+ * Highlighted words in a lesson. The place is remembered by quoting the words with a little text
+ * before and after, plus the lesson version, so it can be found again after the lesson changes.
+ */
+export interface Highlight {
+  unit: string | null
+  lesson: string
+  version: number
+  /** Top-level block the highlight starts in, and its position in the lesson text (hints only). */
+  block: number
+  pos: number
+  quote: string
+  prefix: string
+  suffix: string
+  color: HighlightColor
+  note: string
+  createdAt: number
+  editedAt: number
+}
+
 export interface ProgressState {
   v: 1
   /** Last answer to each question, by question key. */
@@ -64,6 +97,8 @@ export interface ProgressState {
   reviews: ReviewRecord[]
   decks: Record<string, PersonalDeck>
   pcards: Record<string, PersonalCard>
+  notes: Record<string, Note>
+  highlights: Record<string, Highlight>
 }
 
 /** One change, as sent to the database's apply_progress_ops function. */
@@ -78,16 +113,20 @@ export type ProgressOp = { id: string; at: string; key?: string } & (
   | { type: 'review'; key: string; unit: string | null; rating: Rating; day: string; before: number | null; s: { state: CardSchedule['state']; due: string; interval: number; ease: number; reps: number; lapses: number; step: number } }
   | { type: 'deck'; key: string; name?: string; unit?: string | null; deleted?: boolean }
   | { type: 'pcard'; key: string; deck?: string; front?: string; back?: string; deleted?: boolean }
+  | ({ type: 'note'; key: string; deleted?: boolean } & Partial<{ unit: string | null; lesson: string | null; title: string; body: string; tags: string[]; pinned: boolean }>)
+  | ({ type: 'highlight'; key: string; deleted?: boolean } & Partial<Omit<Highlight, 'createdAt' | 'editedAt'>>)
 )
 
 /** Actions saved by apply_flashcard_ops rather than apply_progress_ops. */
 export const FLASHCARD_OPS = new Set<ProgressOp['type']>(['review', 'deck', 'pcard'])
+/** Actions saved by apply_note_ops. */
+export const NOTE_OPS = new Set<ProgressOp['type']>(['note', 'highlight'])
 
 type NewOp = ProgressOp extends infer T ? (T extends ProgressOp ? Omit<T, 'id' | 'at'> : never) : never
 
 const KEY = 'ulh-progress-v1'
 const OUTBOX = 'ulh-outbox-v1'
-export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [], schedules: {}, reviews: [], decks: {}, pcards: {} })
+export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [], schedules: {}, reviews: [], decks: {}, pcards: {}, notes: {}, highlights: {} })
 
 function read<T>(key: string, fallback: T, ok: (x: unknown) => boolean): T {
   try {
@@ -132,7 +171,7 @@ function set(update: (s: ProgressState) => ProgressState) {
   listeners.forEach((l) => l())
 }
 /** Later changes to the same lesson, bookmark or card replace earlier unsent ones. */
-const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card', 'deck', 'pcard'])
+const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card', 'deck', 'pcard', 'note', 'highlight'])
 
 function queue(op: NewOp, id = uuid()) {
   const keep = REPLACEABLE.has(op.type) ? outbox.filter((o) => !(o.type === op.type && o.key === op.key)) : outbox
@@ -142,6 +181,16 @@ function queue(op: NewOp, id = uuid()) {
 }
 
 export const newId = uuid
+
+/** Tags are short, lower-case and unique: at most 10 of up to 30 characters. */
+export function cleanTags(tags: string[]): string[] {
+  const out: string[] = []
+  for (const t of tags) {
+    const c = t.trim().toLowerCase().replace(/^#/, '').replace(/\s+/g, ' ').slice(0, 30)
+    if (c && !out.includes(c)) out.push(c)
+  }
+  return out.slice(0, 10)
+}
 
 export const progress = {
   get: () => state,
@@ -264,6 +313,37 @@ export const progress = {
     })
     queue({ type: 'pcard', key: id, deleted: true })
   },
+  saveNote(id: string, note: Omit<Note, 'createdAt' | 'editedAt'>) {
+    const clean = { ...note, title: note.title.trim().slice(0, 120), body: note.body.slice(0, 20000), tags: cleanTags(note.tags) }
+    set((s) => ({ ...s, notes: { ...s.notes, [id]: { ...clean, createdAt: s.notes[id]?.createdAt ?? Date.now(), editedAt: Date.now() } } }))
+    queue({ type: 'note', key: id, ...clean })
+  },
+  deleteNote(id: string) {
+    set((s) => {
+      const notes = { ...s.notes }
+      delete notes[id]
+      return { ...s, notes }
+    })
+    queue({ type: 'note', key: id, deleted: true })
+  },
+  /** Save a new highlight, or change the colour or note of an existing one (its place never moves). */
+  saveHighlight(id: string, h: Omit<Highlight, 'createdAt' | 'editedAt'>) {
+    const prev = state.highlights[id]
+    const next: Highlight = prev
+      ? { ...prev, color: h.color, note: h.note.slice(0, 5000), editedAt: Date.now() }
+      : { ...h, quote: h.quote.slice(0, 2000), prefix: h.prefix.slice(-64), suffix: h.suffix.slice(0, 64), note: h.note.slice(0, 5000), createdAt: Date.now(), editedAt: Date.now() }
+    set((s) => ({ ...s, highlights: { ...s.highlights, [id]: next } }))
+    const { unit, lesson, version, block, pos, quote, prefix, suffix, color, note } = next
+    queue({ type: 'highlight', key: id, unit, lesson, version, block, pos, quote, prefix, suffix, color, note })
+  },
+  deleteHighlight(id: string) {
+    set((s) => {
+      const highlights = { ...s.highlights }
+      delete highlights[id]
+      return { ...s, highlights }
+    })
+    queue({ type: 'highlight', key: id, deleted: true })
+  },
   /**
    * Replace local progress with what the account holds, keeping local changes that have not been
    * saved to the account yet (they are still in the outbox).
@@ -304,8 +384,8 @@ export const progressOutbox = {
  * What the account sends back. The flashcard parts are missing until the database has the
  * spaced-repetition update; local copies are kept as they are until then.
  */
-export type ServerProgress = Omit<ProgressState, 'v' | 'mistakes' | 'schedules' | 'reviews' | 'decks' | 'pcards'> &
-  Partial<Pick<ProgressState, 'schedules' | 'reviews' | 'decks' | 'pcards'>>
+type Optional = 'schedules' | 'reviews' | 'decks' | 'pcards' | 'notes' | 'highlights'
+export type ServerProgress = Omit<ProgressState, 'v' | 'mistakes' | Optional> & Partial<Pick<ProgressState, Optional>>
 
 export function mergeProgress(local: ProgressState, server: ServerProgress, pending: ProgressOp[]): ProgressState {
   const keys = new Set(pending.map((o) => o.key).filter(Boolean) as string[])
@@ -338,6 +418,8 @@ export function mergeProgress(local: ProgressState, server: ServerProgress, pend
       : local.reviews,
     decks: server.decks ? keepLocal(server.decks, local.decks) : local.decks,
     pcards: server.pcards ? keepLocal(server.pcards, local.pcards) : local.pcards,
+    notes: server.notes ? keepLocal(server.notes, local.notes) : local.notes,
+    highlights: server.highlights ? keepLocal(server.highlights, local.highlights) : local.highlights,
   }
 }
 
