@@ -9,7 +9,7 @@ import { renderInline } from '@/content/inline'
 import { QuestionCard } from '@/features/quiz/QuestionCard'
 import { seeded, shuffled } from '@/features/quiz/grading'
 import { filterQuestions, type SourceFilter, type TypeFilter } from '@/features/quiz/select'
-import { progress, useProgress } from '@/features/progress/store'
+import { newId, progress, useProgress } from '@/features/progress/store'
 
 /**
  * One practice run. The question list is fixed when the run starts (from the URL), so re-renders,
@@ -50,6 +50,7 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
   const navigate = useNavigate()
   const state = useProgress()
   const [seed] = useState(() => Date.now() % 100000)
+  const [attemptId] = useState(newId)
   const quiz = quizzes.find((q) => q.id === params.get('quiz'))
   // Fixed for the whole run.
   const [list] = useState(() => pickQuestions(all, params, quiz?.weekNumbers, state.mistakes, seed))
@@ -68,7 +69,7 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
   const correct = Object.values(results).filter(Boolean).length
   const finish = () => {
     setFinished(true)
-    if (done > 0) progress.recordAttempt({ id: crypto.randomUUID(), unitId: unit.id, mode: mode ?? 'ordered', title, score: correct, total: done })
+    if (done > 0) progress.recordAttempt({ id: attemptId, unitId: unit.id, mode: mode ?? 'ordered', title, score: correct, total: done })
   }
 
   if (list.length === 0)
@@ -110,9 +111,9 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
         number={index + 1}
         total={list.length}
         seed={seed + index}
-        onAnswer={(ok) => {
+        onAnswer={(ok, response) => {
           setResults((r) => ({ ...r, [q.key]: ok }))
-          progress.recordAnswer(q.key, ok)
+          progress.recordAnswer(q.key, ok, { attemptId, mode: mode ?? 'ordered', title, response })
         }}
         footer={
           <button type="button" className="btn-primary" onClick={() => (last ? finish() : setIndex(index + 1))}>

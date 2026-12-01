@@ -32,7 +32,7 @@ export interface QuestionCardProps {
   /** Changes the option order; the same seed always gives the same order. */
   seed?: number
   /** Called once when the answer is marked. */
-  onAnswer?: (correct: boolean) => void
+  onAnswer?: (correct: boolean, response: Response | { type: 'self'; value: boolean }) => void
   footer?: React.ReactNode
 }
 
@@ -53,10 +53,10 @@ export function QuestionCard({ q, periodLabel = 'Week', number, total, seed = 1,
   const canSubmit =
     q.type === 'num' ? !Number.isNaN(parseNum(text)) : q.type === 'short' ? true : q.type === 'multi' ? choices.length > 0 : q.type === 'match' ? Object.keys(pairs).length === q.pairs.length : choice !== null
 
-  const finish = (ok: boolean) => {
+  const finish = (ok: boolean, response: Response | { type: 'self'; value: boolean }) => {
     if (submitted) return
     setResult(ok)
-    onAnswer?.(ok)
+    onAnswer?.(ok, response)
   }
 
   const submit = (e?: FormEvent) => {
@@ -73,7 +73,7 @@ export function QuestionCard({ q, periodLabel = 'Week', number, total, seed = 1,
             : q.type === 'match'
               ? { type: 'pairs', rights: q.pairs.map((_, i) => pairs[i]) }
               : { type: 'choice', index: choice! }
-    finish(isCorrect(q, response) === true)
+    finish(isCorrect(q, response) === true, response)
   }
 
   return (
@@ -207,10 +207,10 @@ export function QuestionCard({ q, periodLabel = 'Week', number, total, seed = 1,
                 {!submitted && (
                   <div className="mt-4 flex flex-wrap items-center gap-2">
                     <span className="text-sm font-semibold">How did you go?</span>
-                    <button type="button" className="btn-primary" onClick={() => finish(true)}>
+                    <button type="button" className="btn-primary" onClick={() => finish(true, { type: 'self', value: true })}>
                       <Icon name="check" className="h-4 w-4" /> I covered the key points
                     </button>
-                    <button type="button" className="btn-ghost" onClick={() => finish(false)}>
+                    <button type="button" className="btn-ghost" onClick={() => finish(false, { type: 'self', value: false })}>
                       <Icon name="x" className="h-4 w-4" /> I missed some
                     </button>
                   </div>

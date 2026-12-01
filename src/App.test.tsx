@@ -74,6 +74,21 @@ describe('navigation', () => {
     }
   })
 
+  it('account page explains when accounts are not switched on', async () => {
+    renderAt('/account')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Accounts are not switched on here' })).toBeInTheDocument()
+  })
+
+  it('focus timer starts and shows in the header', async () => {
+    renderAt('/focus')
+    fireEvent.click(await screen.findByRole('button', { name: /45/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Start focusing/ }))
+    expect(await screen.findByRole('button', { name: /Pause/ })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /Focus timer: (45:00|44:59) left/ })).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: /End session/ }))
+    expect(await screen.findByRole('button', { name: /Start focusing/ })).toBeInTheDocument()
+  })
+
   it('unknown pages and units show not found', async () => {
     renderAt('/units/xyz999')
     expect(await screen.findByText('Page not found')).toBeInTheDocument()
