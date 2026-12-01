@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { Outlet } from 'react-router-dom'
+import { Link, Outlet } from 'react-router-dom'
 import { useQueryClient } from '@tanstack/react-query'
 import { Callout, LoadingState } from '@/components/ui'
 import { Account } from '@/pages/Account'
@@ -31,6 +31,11 @@ export function RequireSignIn() {
         <Callout variant="info" title="Sign in to start learning">
           Lessons, quizzes and your progress are available to signed-in students. Sign in, or create a free account, and the page you asked for will open.
         </Callout>
+        <p className="mt-3 text-center text-sm">
+          <Link to="/install" className="font-semibold text-accent-700 underline dark:text-accent-300">
+            Download the Learning Hub to your device
+          </Link>
+        </p>
       </div>
       <Account />
     </div>
