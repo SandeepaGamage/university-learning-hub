@@ -1,0 +1,1281 @@
+{
+  "unitId": "eco100",
+  "number": 5,
+  "title": "Market Structures in the Real World",
+  "shortTitle": "Market Structures",
+  "description": "Perfect competition, monopolistic competition, oligopoly and monopoly: how each sets price, output and profit, plus basic game theory.",
+  "sources": "Week 5 lecture (39 slides) · Week 5 workshop · T5 Market Structure questions · Tutorial 6 case study (game theory)",
+  "topicTitle": "Market Structures in the Real World",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "What kind of market does your local café operate in? What about your bank, or Australia Post? They behave very differently: the café runs specials and loyalty cards, the big banks watch each other’s every move, and Australia Post faces almost no competition for letters. **Market structure** explains why."
+    },
+    {
+      "type": "paragraph",
+      "text": "You’ll learn the four structures, from the most competitive to the least: **perfect competition → monopolistic competition → oligopoly → monopoly**. For each, you need to know its **characteristics** and its **market outcomes**: what happens to **price, output and profit**. This topic pulls together everything from Topics 2–4."
+    }
+  ],
+  "objectives": [
+    "Define the three characteristics used to classify market structures",
+    "Describe perfect competition, monopolistic competition, oligopoly and monopoly",
+    "Explain the market outcomes (price, output, profit) of each structure in the short run and long run",
+    "Explain mutual interdependence and use basic game theory (payoff matrix, dominant strategy, Nash equilibrium)",
+    "Explain how a monopoly chooses its output (MR = MC) and price (from the demand curve)",
+    "Compare the structures and identify which benefits consumers and which benefits producers"
+  ],
+  "lessons": [
+    {
+      "key": "eco100.w5.intro",
+      "legacySectionId": "intro",
+      "title": "What is a market structure?",
+      "summary": "Classify a market by (1) the number of firms, (2) whether products are identical or differentiated, (3) how easy it is to enter and exit (barriers to entry).",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 3",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Market structure classifies a market using three key characteristics: **the number of firms**, **the similarity of the products sold**, and **the ease of entry into and exit from the market (barriers to entry)**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When you meet any business in a quiz scenario, ask these three questions (slide 4):"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "How many firms operate in this market? (many / few / one)",
+            "What type of product do they sell? (identical or differentiated)",
+            "How do firms compete and can new firms get in easily? (barriers to entry)"
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "Structure",
+            "Number of sellers",
+            "Type of product",
+            "Barriers to entry",
+            "Examples (lecture)"
+          ],
+          "rows": [
+            [
+              "Perfect competition",
+              "Many",
+              "Identical (homogeneous)",
+              "None",
+              "Fish market, fruit & veg, wheat, gold, shares, foreign exchange"
+            ],
+            [
+              "Monopolistic competition",
+              "Many",
+              "Differentiated",
+              "Low",
+              "Cafés, restaurants, hairdressers, sports shoes, toothpaste"
+            ],
+            [
+              "Oligopoly",
+              "Few",
+              "Homogeneous or differentiated",
+              "High (natural or legal)",
+              "Big four banks, Qantas vs Virgin, Coles vs Woolworths"
+            ],
+            [
+              "Monopoly",
+              "One",
+              "No close substitutes",
+              "Very high (natural, ownership, legal)",
+              "The only dentist in an isolated town, a water provider"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w5.perfect",
+      "legacySectionId": "perfect",
+      "title": "Perfect competition",
+      "summary": "Many firms, identical products, no barriers. Firms are price takers facing a horizontal demand curve (D = MR = P). Short-run profits are competed away: zero economic profit in the long run.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Perfect competition",
+          "source": "Week 5, slides 6–11",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A market with so many sellers of an identical product, and such easy entry, that no single firm can affect the price. Every firm is a price taker."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Because each firm produces only a tiny share of total output and its product is identical to everyone else’s, charging even slightly more than the market price means selling **nothing**: buyers simply go elsewhere. Charging less is pointless because it can already sell all it wants at the market price."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Many suppliers + identical (homogeneous) goods + no barriers to entry. If any of these is missing, it isn’t perfect competition."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A fruit market where dozens of stalls sell the same bananas at the same price per kilo."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A wheat farmer sells at the world wheat price. Dairy farmers: 5,700 farms with nearly identical milk and affordable start-up costs (Tutorial 6, Q1)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“A market with no barriers to entry will make zero economic profit in the long run because…” (slide 11)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Because there is no barrier preventing outside firms from entering the market, increasing market supply and decreasing the price (option C). Entry continues until economic profit is competed away."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Market demand vs the individual firm’s demand (slide 8)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The **market** has a normal downward-sloping demand curve and upward-sloping supply curve that set the price (Pe). But the **individual firm** faces a **horizontal (perfectly elastic) demand curve** at that price. Because every unit sells for the same price, that line is also the firm’s **marginal revenue** and **average revenue**:"
+        },
+        {
+          "type": "formula",
+          "expression": "P = AR = MR = D (horizontal for the firm)",
+          "explanation": "Perfect competition"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Market outcomes in perfect competition (slide 9)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Price**: the market price (Pe), because producers are price takers.",
+                "**Output**: the efficient market output (Qe, where Qd = Qs) determined by demand and supply.",
+                "**Profit**: firms can make profits in the short run, but **not** economic profit in the long run, because other firms enter and compete it away. In the long run: **zero economic profit**."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Why does entry wipe out profit? (step by step)",
+          "source": "Week 5, slides 7, 9 (diagram explanation supplementary)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "In perfect competition, economic profit is a signal that attracts new firms, and new firms push the price down until the profit is gone."
+            }
+          ],
+          "why": [
+            {
+              "type": "list",
+              "style": "number",
+              "items": [
+                "Firms in a market are earning economic profit (P > ATC).",
+                "Outsiders see this. With no barriers, they enter.",
+                "Market supply increases (shifts right) → the market price falls.",
+                "Entry continues until price = minimum ATC, where economic profit = 0 (normal profit)."
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A new bubble tea flavour becomes a craze. Within months, every shop sells it and the price drops to normal."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "In the long run a perfectly competitive firm produces where P = MR = MC = ATC = minimum ATC (slide 17)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w5.sr-decisions",
+      "legacySectionId": "sr-decisions",
+      "title": "Short-run decisions: profit, break-even and shutdown",
+      "summary": "Profit-maximising output: where profit (TR − TC) is largest, i.e. where MR (= P) = MC. Break even where P = ATC. In the short run keep producing if P ≥ AVC; shut down if P < AVC. In the long run, P must cover ATC.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Where this comes from",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The lecture states the outcomes; the **Week 5 workshop** (Section A) asks you to apply them to a cost table and to the shutdown rule. This section teaches those workshop skills."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.CompetitiveFirmTable",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "TFC = $100; TVC for 1–5 units = $120, 200, 290, 430, 590. The market price is $150. How many units maximise profit? What is the profit or loss? Where does the firm break even?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "TC = TFC + TVC: 220, 300, 390, 530, 690."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "TR = $150 × Q: 150, 300, 450, 600, 750."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Profit = TR − TC: −70, 0, 60, 70, 60."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Largest profit is $70 at 4 units. (Check with MC: the 4th unit costs 430 − 290 = $140 ≤ $150 (worth making); the 5th costs $160 > $150 (not worth it).)"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Profit = 0 (break-even) at 2 units, where TR = TC = $300."
+              }
+            ]
+          ],
+          "title": "Price $150",
+          "source": "Week 5 workshop, Section A Q1",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Produce **4 units** for an economic profit of **$70**. The firm breaks even at **2 units**."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "The shutdown rule: P vs AVC",
+          "source": "Week 5 workshop, Q2; T5 Q8",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A loss-making firm asks: am I better off producing or closing temporarily? In the short run it must pay its fixed costs either way."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "If the price at least covers **average variable cost**, every unit sold pays its own variable cost *and* contributes something toward the fixed costs, so producing loses less than shutting down. If P < AVC, each unit loses money on top of the fixed costs, so shutting down (losing only the fixed cost) is better. In the long run there are no fixed costs (all inputs vary), so the firm must cover **ATC** or it leaves the industry."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Short run: compare P with AVC. Long run: compare P with ATC."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A food truck owner already paid for this month’s parking permit (fixed). They’ll still open on a quiet day if sales at least cover ingredients and fuel (variable)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Ski resorts stay open on quiet weekdays if lift-ticket revenue covers the staff and electricity for that day, even if it doesn’t cover the cost of the chairlifts."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“Regardless of whether the short run or the long run is being considered, a firm should continue to operate as long as price is greater than average variable cost.” Agree or disagree?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "**Disagree** (partly true). In the **short run**, yes: a firm should keep operating while P > AVC, because it covers its variable costs and part of its fixed costs. But in the **long run** all costs are variable, so the firm must cover **average total cost** (P ≥ ATC). If P stays below ATC, it will leave the industry."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Workshop 5, Section A Q3 (fill the blanks)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perfect competition is generally found in the **agricultural** (farming/commodity) industry. There are **many, small** firms. The **industry** has a **downward-sloping** demand curve while each **firm** has a **perfectly elastic (horizontal)** demand curve. The price (AR) curve is also the **MR (and demand)** curve, and the MC curve (above AVC) is the firm’s **supply** curve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w5.monopolistic",
+      "legacySectionId": "monopolistic",
+      "title": "Monopolistic competition",
+      "summary": "Many firms, differentiated products, low barriers. Firms have a little pricing power (price makers) and advertise heavily. Short-run profit possible; zero economic profit in the long run. P > MC; excess capacity.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Monopolistic competition",
+          "source": "Week 5, slides 12–19",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Lots of firms selling products that are similar but not identical. Each firm has a tiny ‘monopoly’ over its own version (its brand, location, style), but faces plenty of competition."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Because products are **differentiated**, customers have favourites, so a firm can raise its price a little without losing every customer. That makes it a **price maker** with *limited* pricing power. Because products are *close but not perfect substitutes*, its demand curve slopes down but is **highly elastic**."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Many firms + differentiated products + low barriers to entry. Firms compete on product quality, price and marketing."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Cafés, restaurants, hairdressers, food courts, boutiques. Each is a bit different, there are lots of them, and opening a new one isn’t too hard."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Sneakers: many manufacturers, differentiated products, reasonably low barriers → monopolistic competition (slide 19, answer B). Shampoo brands and motels (Tutorial 6, Q2) too."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "True or false: the main difference between perfect competition and monopolistic competition is that the product is homogeneous in perfect competition and differentiated in monopolistic competition. (slide 19)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "True. Both have many firms and low/no barriers; the product type is what separates them."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Advertising (slide 14)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Because products are differentiated, firms must market them. Advertising is an important feature of firm behaviour here:"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Advantages",
+            "Disadvantages"
+          ],
+          "rows": [
+            [
+              "Provides information to consumers",
+              "Influences or manipulates decision making"
+            ],
+            [
+              "Increases competition by expanding variety (product range, scope)",
+              "Impedes competition by exaggerating differences that may not exist"
+            ],
+            [
+              "Signals quality to consumers",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Market outcomes in monopolistic competition (slides 15–18)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Price**: higher than the perfectly competitive market price, because goods are differentiated.",
+                "**Output**: firms have **excess capacity**, e.g. vacant tables at restaurants.",
+                "**Profit**: firms can make profit in the short run (thanks to differentiation), but **zero economic profit in the long run**, because there are low (no) barriers, so new firms enter easily and compete it away.",
+                "Long run: MR = MC; P > MC; P = ATC > minimum ATC (compared with perfect competition, where P = MR = MC = ATC = minimum ATC)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: “output sometimes greater than the efficient output” (slides 16 and 18)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slides say a monopolistically competitive firm’s output “is sometimes greater than the efficient market output as firms have excess capacity”. Standard economics describes it the other way round: **excess capacity** means the firm produces **less** than the output at minimum ATC. That is exactly why, in the slide 17 diagram, P = ATC sits *above* minimum ATC, and why restaurants have empty tables."
+            },
+            {
+              "type": "paragraph",
+              "text": "If a quiz copies the slide wording, follow your lecturer’s phrasing. If you have to explain it, describe excess capacity as producing below the lowest-cost output. It’s worth checking with your lecturer."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "T5 tutorial Q3: short-run profit, long-run zero",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Firms in monopolistic competition make short-run profit by **differentiating** their product (a new menu, better service, clever branding), which lets them charge more. They can’t sustain it because barriers are low: rivals copy the idea and new firms enter, drawing customers away until only normal profit remains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w5.oligopoly",
+      "legacySectionId": "oligopoly",
+      "title": "Oligopoly",
+      "summary": "A few large, mutually interdependent firms; homogeneous or differentiated goods; natural or legal barriers. Price makers. Prices usually higher and output lower than the efficient market; profits possible, especially if firms don’t compete (collusion is illegal in Australia).",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Oligopoly",
+          "source": "Week 5, slides 20–25",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A market dominated by a small number of big firms. Each is large enough that its decisions affect its rivals, so every firm must think about how the others will react."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "High **barriers to entry** keep newcomers out, so the market stays in the hands of a few. Each firm has a bigger market share and **more pricing power** than in monopolistic competition, so oligopolists are **price makers**."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "small number of **mutually interdependent** suppliers",
+                "homogeneous *or* differentiated goods and services",
+                "buyers and sellers have imperfect information",
+                "natural or legal barriers to entry"
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Phone plans, supermarkets, airlines. You can name almost every company in the market."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Big four banks (CBA, Westpac, ANZ, NAB); Qantas vs Virgin; Coles vs Woolworths; soft drinks; also media, accounting firms, aircraft (Boeing, Airbus), ride-share (Uber, Ola, DiDi). The lecture calls it the most common structure in developed economies, as firms merge or take over others to gain economies of scale."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Mutual interdependence and barriers (slide 22)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Mutual interdependence**: one firm’s actions influence the profits of another. When Coles lowers all its prices, Woolworths’ profits are affected. When Pepsi considers a price increase, it must consider how Coke may react (slide 38).",
+            "**Natural barriers**: the market is only large enough for a few producers to meet demand and still produce at minimum ATC (economies of scale).",
+            "**Legal barriers**: legal restrictions on entry, e.g. taxi and casino licences."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Market outcomes in oligopoly (slide 24)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Price**: usually **higher** than the market price (goods are usually differentiated and firms can both keep prices high). Sometimes firms compete and lower prices.",
+                "**Output**: usually **less** than the efficient market output, as firms can restrict it.",
+                "**Profit**: producers can make profit if the other producer also keeps prices high. It is best for producers to **collude** (agree to keep prices high), although this is **illegal in Australia**."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "T5 tutorial Q4: the banks and ATM fees",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Sep 2017: Commonwealth Bank announced it will remove ATM fees for non-customers, followed in quick succession by Westpac, ANZ and NAB.” This shows **mutual interdependence**: each bank reacted immediately to a rival’s move. It relates to the **oligopoly** structure. (Australia Post’s letter service, by contrast, is a monopoly.)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Why is oligopoly “hard to analyse”? (slide 25)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Because of **mutual interdependence**: outcomes are less certain than in other market models, since each firm’s best move depends on what the others do (answer C). That is why economists use **game theory**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w5.game-theory",
+      "legacySectionId": "game-theory",
+      "title": "Game theory: dominant strategies and Nash equilibrium",
+      "summary": "Game theory studies strategic interaction. In a payoff matrix, a dominant strategy is best whatever the rival does; a Nash equilibrium is where nobody gains by changing alone. A prisoner’s dilemma ends in an outcome worse for both than cooperation.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 23",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Game theory** is a tool for studying strategic behaviour and interactions between multiple ‘players’ that aims to predict how they will act in a given situation (e.g. collaborate or compete). The outcome (**payoff**) for each player depends on how all players behave, hence mutual interdependence. It is often used to describe the behaviour of firms in an oligopoly."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Where the rest comes from",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The lecture slides define game theory only briefly (and the slide 25 notes mention a Nash equilibrium without showing the matrix). The payoff-matrix skills below come from the **Tutorial 6 accelerated questions**. The method explanations are supplementary."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How to read a payoff matrix"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "One player’s choices are the rows, the other’s are the columns.",
+            "Each cell shows two payoffs: usually (row player, column player).",
+            "To find a player’s **best response**, fix what the other player does and compare *only that player’s* numbers.",
+            "If the same choice is best whatever the rival does, it’s a **dominant strategy**.",
+            "A cell where both players are playing their best response to each other is a **Nash equilibrium**: nobody can do better by changing on their own."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.PayoffGame",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "concept",
+          "title": "The prisoner’s dilemma",
+          "source": "Tutorial 6, Q1 and Q3 (explanation supplementary)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A situation where both players would be better off cooperating, but each one’s self-interest pushes them to defect, so they end up worse off."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Each player reasons: “Whatever the other does, I do better by cheating/disagreeing.” Both follow that logic, and they land on the outcome that is worse for both. This is why cartels (collusion) tend to break down even where they are legal."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Check whether the Nash equilibrium gives a lower total payoff than another cell. If both players would prefer a different cell but neither will move there alone, it’s a prisoner’s dilemma (a sub-optimal outcome)."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Two students in a group project both slack off, hoping the other will do the work. The result: a worse mark for both."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Two petrol stations on the same corner would both earn more by keeping prices high, but each is tempted to undercut, so both end up with low prices and thin profits."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Country A and Country C: if both agree on higher import taxes, each makes 600; if both disagree, each makes 500; if one disagrees while the other agrees, the disagreer makes 1000 and the other 400. Is there a Nash equilibrium? Is it optimal? (Tutorial 6, Q3)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "For each country, “Disagree” is better whatever the other does (500 > 400 and 1000 > 600), so it is a dominant strategy. Nash equilibrium: **(Disagree, Disagree), each makes 500**. It is **sub-optimal**: both would make 600 by agreeing (total 1200 vs 1000). This is a **prisoner’s dilemma**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial 6, Q1: the cartel",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If Firm A cheats while Firm B complies, Firm A’s profit is **$3** and Firm B’s is **−$1**. If the game is played once, both firms will **cheat** (cheating is each firm’s dominant strategy), giving (0, 0). That equilibrium is called a **Nash equilibrium**. Both would have earned $2 by conforming, which is another prisoner’s dilemma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w5.monopoly",
+      "legacySectionId": "monopoly",
+      "title": "Monopoly",
+      "summary": "One supplier, no close substitutes, high barriers (natural, ownership, legal). Produces where MR = MC, charges the price on the demand curve. Higher price, lower output than competition; economic profit even in the long run.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Monopoly",
+          "source": "Week 5, slides 26–31",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A market with only ONE seller of a product that has no close substitutes. The firm IS the industry."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "**High barriers to entry** protect the monopolist: **patents, copyright, government licences, or control of a rare physical factor of production** prevent other firms from entering. Also **economies of scale** can mean one firm supplies the market more cheaply than two or more (a **natural monopoly**)."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "one supplier",
+                "goods and services with no close substitutes",
+                "buyers and sellers have imperfect information",
+                "natural, ownership or legal barriers to entry"
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "The only dentist in a small isolated country town (slide 36: answer C, monopoly)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A city’s water provider is a natural monopoly: building a second set of pipes would be wasteful (T5 MCQ 11: barrier = economies of scale). Australia Post’s standard letter service."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“Under monopoly, consumers: (A) can influence the price, (B) have a choice of many producers, (C) have a choice to buy the product or do without it, (D) can get a variety of products from several suppliers.” (slide 37)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "C. With only one seller and no close substitutes, the consumer’s only choice is to buy from the monopolist or go without."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How a monopoly chooses its quantity and price (slides 28–30)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike a price taker, a monopolist faces the whole **downward-sloping market demand curve**. To sell one more unit it has to lower the price on *all* units, so its **marginal revenue is below the demand curve** (MR < P)."
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.MonopolyDiagram",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "formula",
+          "expression": "Monopoly profit = TR − TC = (P − ATC) × Q~MAX~ = area BCDE",
+          "explanation": "Slide 29"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Market outcomes in monopoly (slide 31)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Price**: higher than the competitive market price (where Qd = Qs), because the monopolist is a price maker.",
+                "**Output**: less than the efficient market output.",
+                "**Profit**: the one producer can make economic profit **in the long run**, because it can’t be competed away by firms entering the market."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Reading the monopoly price off the MC or MR curve. The quantity comes from **MR = MC**, but the price comes from going **up to the demand curve** at that quantity (point B)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w5.compare",
+      "legacySectionId": "compare",
+      "title": "Comparing the four market structures",
+      "summary": "More firms → more competition → lower prices. Perfect competition is best for consumers (lowest price); monopoly is best for producers (long-run economic profit).",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Slide 32**: the number of firms determines how competitive a market is, and the more competitive the market, the lower the market price."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most competitiveLeast competitive"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfect competitionMonopolistic competitionOligopolyMonopoly"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Structure",
+            "Level of competition",
+            "Price",
+            "Producer profits"
+          ],
+          "rows": [
+            [
+              "Perfect competition",
+              "Many firms, no barriers → very high",
+              "Lower prices",
+              "None (in the long run)"
+            ],
+            [
+              "Monopolistic competition",
+              "Many firms, low barriers → high",
+              "Slightly higher (differentiation)",
+              "None in the long run"
+            ],
+            [
+              "Oligopoly",
+              "Few firms, high barriers → low",
+              "Higher, especially if firms choose not to compete",
+              "Potentially high if firms don’t compete"
+            ],
+            [
+              "Monopoly",
+              "One firm, entry restricted → none",
+              "High (no other producers or substitutes)",
+              "High in the long run"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Who benefits? (slide 33)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Perfect competition** is most beneficial for **consumers**: many firms compete to offer a lower price. **Monopoly** is most beneficial for **producers**: high barriers restrict entry and competition, so the monopolist can raise the price, restrict quantity and make an economic profit."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "What market structure do these operate in, and which would advertise? Coca-Cola; Australia Post; Head & Shoulders shampoo; a fruit and vegetable stall. (Tutorial version: Samsung phones; a coffee shop; a fruit shop; accessories for Apple computers.)"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Coca-Cola / Samsung phones → oligopoly (a few big brands, high barriers). They advertise heavily to defend market share against rivals."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Australia Post (letters) → monopoly (one supplier, legal protection). Little need to advertise its core service."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Head & Shoulders / a coffee shop / Apple accessories (many sellers, differentiated) → monopolistic competition. Advertising is essential to stand out from similar products."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Fruit and vegetable stall / fruit shop → (close to) perfect competition: identical products, many sellers, no advertising needed because it can sell all it wants at the market price."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Lowest prices for consumers: perfect competition. Highest producer profits: monopoly."
+              }
+            ]
+          ],
+          "title": "Classify these firms",
+          "source": "Week 5 lecture slide 35 & T5 tutorial Q7",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Advertising matters most in **monopolistic competition and oligopoly**, where products are differentiated and rivals compete for attention."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Which structures make zero economic profit in the long run? (Tutorial 6, Q6)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Perfect competition** and **monopolistic competition**, because both have no/low barriers to entry, so new firms enter until economic profit disappears."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Classify markets by number of firms, product type and barriers to entry.",
+    "Perfect competition: price takers, P = MR, zero long-run economic profit; best for consumers.",
+    "Monopolistic competition: differentiation and advertising, some pricing power, zero long-run economic profit, excess capacity.",
+    "Oligopoly: few interdependent firms, high barriers, game theory; prices usually higher, output lower.",
+    "Monopoly: MR = MC for quantity, demand curve for price; higher price, lower output, long-run economic profit; best for producers.",
+    "Short run: produce if P ≥ AVC. Profit is maximised where MR = MC."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Firms in perfect competition can raise their price to earn more.",
+      "right": "They are price takers. Charging above the market price means selling nothing."
+    },
+    {
+      "wrong": "Monopolistically competitive firms make long-run economic profit because they differentiate.",
+      "right": "Low barriers mean new firms enter and copy, so long-run economic profit is zero."
+    },
+    {
+      "wrong": "Oligopoly means firms always collude.",
+      "right": "Firms are mutually interdependent; collusion would raise profits but is illegal in Australia, and firms sometimes compete on price."
+    },
+    {
+      "wrong": "A monopoly can charge any price it likes.",
+      "right": "It is limited by the demand curve: a higher price means selling less. It picks Q where MR = MC, then the highest price buyers will pay for that Q."
+    },
+    {
+      "wrong": "Oligopoly products are always identical.",
+      "right": "They can be homogeneous (petrol) OR differentiated (cars, soft drinks)."
+    },
+    {
+      "wrong": "A firm should keep operating in the long run as long as P > AVC.",
+      "right": "That is a short-run rule. In the long run, price must cover ATC."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Market structure",
+      "definition": "A classification of markets by number of firms, similarity of products, and ease of entry and exit (barriers to entry)."
+    },
+    {
+      "term": "Barriers to entry",
+      "definition": "Anything that makes it hard for new firms to enter a market (licences, patents, huge set-up costs, economies of scale)."
+    },
+    {
+      "term": "Perfect competition",
+      "definition": "Many suppliers, identical (homogeneous) goods, no barriers to entry. Firms are price takers."
+    },
+    {
+      "term": "Price taker",
+      "definition": "A firm that must accept the market price because it is too small to influence it."
+    },
+    {
+      "term": "Price maker",
+      "definition": "A firm with enough market power to set its own price (monopolistic competition, oligopoly, monopoly)."
+    },
+    {
+      "term": "Homogeneous product",
+      "definition": "Products that are identical whoever makes them (wheat, gold)."
+    },
+    {
+      "term": "Differentiated product",
+      "definition": "Products that are similar but not identical (different brands of shampoo, cafés with different styles)."
+    },
+    {
+      "term": "Monopolistic competition",
+      "definition": "Many firms, differentiated products, low barriers to entry. Firms compete on quality, price and marketing."
+    },
+    {
+      "term": "Excess capacity",
+      "definition": "When a firm could produce more at a lower average cost but doesn’t (e.g. vacant tables in restaurants)."
+    },
+    {
+      "term": "Oligopoly",
+      "definition": "A small number of mutually interdependent firms, homogeneous or differentiated products, imperfect information, natural or legal barriers to entry."
+    },
+    {
+      "term": "Mutual interdependence",
+      "definition": "One firm’s actions affect the profits of the others, so each must consider how rivals will react."
+    },
+    {
+      "term": "Collusion",
+      "definition": "Firms agreeing (e.g. to keep prices high) instead of competing. Illegal in Australia."
+    },
+    {
+      "term": "Natural barrier to entry",
+      "definition": "The market is only big enough for a few firms to produce at minimum ATC (often due to economies of scale)."
+    },
+    {
+      "term": "Legal barrier to entry",
+      "definition": "Laws that restrict entry, e.g. taxi and casino licences, patents, copyright."
+    },
+    {
+      "term": "Game theory",
+      "definition": "A tool for studying strategic behaviour between ‘players’ whose payoffs depend on what all players do."
+    },
+    {
+      "term": "Payoff matrix",
+      "definition": "A table showing each player’s payoff for every combination of strategies."
+    },
+    {
+      "term": "Dominant strategy",
+      "definition": "A strategy that gives a player the best payoff whatever the other player does."
+    },
+    {
+      "term": "Nash equilibrium",
+      "definition": "An outcome where no player can do better by changing only their own strategy."
+    },
+    {
+      "term": "Prisoner’s dilemma",
+      "definition": "A game where each player’s self-interest leads to an outcome worse for both than if they had cooperated."
+    },
+    {
+      "term": "Monopoly",
+      "definition": "One supplier of a good with no close substitutes, protected by high (natural, ownership or legal) barriers to entry."
+    },
+    {
+      "term": "Natural monopoly",
+      "definition": "A market where economies of scale mean one firm can supply the whole market at a lower cost than two or more firms (e.g. water supply)."
+    },
+    {
+      "term": "Shutdown rule",
+      "definition": "In the short run, keep producing if price covers average variable cost (P ≥ AVC); shut down if P < AVC."
+    },
+    {
+      "term": "Break-even (zero economic profit)",
+      "definition": "Where total revenue equals total cost, i.e. price (AR) = ATC."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "3 characteristics that define a market structure",
+      "back": "Number of firms, similarity of products (identical vs differentiated), ease of entry/exit (barriers)."
+    },
+    {
+      "front": "Which structures make zero long-run economic profit?",
+      "back": "Perfect competition and monopolistic competition (no/low barriers to entry)."
+    },
+    {
+      "front": "Mutual interdependence",
+      "back": "In an oligopoly, one firm’s actions affect rivals’ profits (e.g. Coles cuts prices → Woolworths affected)."
+    },
+    {
+      "front": "How does a monopoly pick price and quantity?",
+      "back": "Quantity where MR = MC; price from the demand curve at that quantity."
+    },
+    {
+      "front": "Nash equilibrium",
+      "back": "An outcome where no player can do better by changing only their own strategy."
+    },
+    {
+      "front": "Dominant strategy",
+      "back": "The best strategy for a player whatever the other player does."
+    },
+    {
+      "front": "Natural monopoly",
+      "back": "Economies of scale mean one firm can supply the whole market more cheaply than several (e.g. water)."
+    },
+    {
+      "front": "Advertising: 3 advantages",
+      "back": "Provides information, increases competition by expanding variety, signals quality."
+    },
+    {
+      "front": "Advertising: 2 disadvantages",
+      "back": "Influences/manipulates decisions; impedes competition by exaggerating differences that may not exist."
+    },
+    {
+      "front": "Shutdown rule",
+      "back": "Short run: keep producing if P ≥ AVC. Shut down if P < AVC."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Profit-maximising rule (all structures)",
+      "formula": "Produce where MR = MC",
+      "use": "Choosing the best output.",
+      "example": "Workshop 4 Q7: MR = MC = $2 at 150–200 units."
+    },
+    {
+      "name": "Perfect competition firm",
+      "formula": "P = AR = MR = D",
+      "use": "Price taker’s horizontal demand curve.",
+      "example": "Market price $150 = MR for every unit."
+    },
+    {
+      "name": "Long-run perfect competition",
+      "formula": "P = MR = MC = ATC = min ATC",
+      "use": "Zero economic profit, productively efficient.",
+      "example": "Slide 17."
+    },
+    {
+      "name": "Long-run monopolistic competition",
+      "formula": "MR = MC; P > MC; P = ATC > min ATC",
+      "use": "Zero economic profit with excess capacity.",
+      "example": "Slide 17."
+    },
+    {
+      "name": "Monopoly profit",
+      "formula": "(P − ATC) × Q",
+      "use": "Area of the profit box BCDE.",
+      "example": "(68.33 − 52.42) × 31.67 ≈ $504 in the interactive diagram."
+    },
+    {
+      "name": "Profit",
+      "formula": "Profit = TR − TC",
+      "use": "Finding the best output from a table.",
+      "example": "Workshop 5 Q1: 600 − 530 = $70."
+    },
+    {
+      "name": "Break-even",
+      "formula": "TR = TC  ⇔  P (AR) = ATC",
+      "use": "Zero economic profit.",
+      "example": "Workshop 5 Q1: 2 units, TR = TC = $300."
+    },
+    {
+      "name": "Shutdown rule",
+      "formula": "Short run: produce if P ≥ AVC; long run: need P ≥ ATC",
+      "use": "Loss-making firms.",
+      "example": "P below min AVC → shut down."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "eco100.structures",
+      "title": "The four market structures",
+      "a": "Perfect competition · Monopolistic competition",
+      "b": "Oligopoly · Monopoly",
+      "rows": [
+        [
+          "Number of sellers",
+          "Very many · Many",
+          "Few · One"
+        ],
+        [
+          "Product",
+          "Identical · Differentiated",
+          "Identical or differentiated · Unique (no close substitutes)"
+        ],
+        [
+          "Barriers to entry",
+          "None · Low",
+          "High · Very high"
+        ],
+        [
+          "Price power",
+          "Price taker · Some",
+          "Significant (interdependent) · Price maker"
+        ],
+        [
+          "Long-run profit",
+          "Zero (normal) · Zero (normal)",
+          "Can be positive · Can be positive"
+        ],
+        [
+          "Examples",
+          "Farm produce, dairy · Cafés, hairdressers, motels",
+          "Banks, supermarkets, airlines · Water supply, Australia Post (letters)"
+        ]
+      ],
+      "tip": "As you move from perfect competition to monopoly: fewer firms, higher barriers, more price power, higher prices for consumers."
+    },
+    {
+      "key": "eco100.pc-monopoly",
+      "title": "Perfect competition vs Monopoly outcomes",
+      "a": "Perfect competition",
+      "b": "Monopoly",
+      "rows": [
+        [
+          "Demand curve for the firm",
+          "Horizontal (P = MR)",
+          "Downward sloping (MR below demand)"
+        ],
+        [
+          "Output rule",
+          "P = MC",
+          "MR = MC, then price from the demand curve"
+        ],
+        [
+          "Price",
+          "Lower",
+          "Higher"
+        ],
+        [
+          "Quantity",
+          "Higher",
+          "Lower"
+        ],
+        [
+          "Efficiency",
+          "Allocatively and productively efficient",
+          "Not allocatively efficient (P > MC); may be dynamically efficient"
+        ]
+      ],
+      "tip": "In the Topic 5 interactive monopoly diagram: competition gives Q = 47.5 at P = $52.50; monopoly gives Q ≈ 31.7 at P ≈ $68.33."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 5 lecture, slides 1–5",
+      "covers": "Introduction to market structures",
+      "lessonKey": "eco100.w5.intro"
+    },
+    {
+      "material": "Week 5 lecture, slides 6–10",
+      "covers": "Perfect competition: features, firm demand, outcomes",
+      "lessonKey": "eco100.w5.perfect"
+    },
+    {
+      "material": "Week 5 lecture, slide 11; Week 5 workshop Section A",
+      "covers": "Profit maximisation and the shutdown rule",
+      "lessonKey": "eco100.w5.sr-decisions"
+    },
+    {
+      "material": "Week 5 lecture, slides 12–19",
+      "covers": "Monopolistic competition: features, short and long run, outcomes",
+      "lessonKey": "eco100.w5.monopolistic"
+    },
+    {
+      "material": "Week 5 lecture, slides 20–22, 24–25",
+      "covers": "Oligopoly: features, real-world examples, outcomes",
+      "lessonKey": "eco100.w5.oligopoly"
+    },
+    {
+      "material": "Week 5 lecture, slide 23; Tutorial 6",
+      "covers": "Game theory, dominant strategies, Nash equilibrium, payoff matrices",
+      "lessonKey": "eco100.w5.game-theory"
+    },
+    {
+      "material": "Week 5 lecture, slides 26–31",
+      "covers": "Monopoly: barriers, natural monopoly, outcomes",
+      "lessonKey": "eco100.w5.monopoly"
+    },
+    {
+      "material": "Week 5 lecture, slides 32–38",
+      "covers": "Comparing structures; exercises",
+      "lessonKey": "eco100.w5.compare"
+    },
+    {
+      "material": "T5 Market Structure tutorial (Q1–Q8, MCQ 1–12)",
+      "covers": "Comparison tables, case questions, self-revision MCQs",
+      "lessonKey": "eco100.w5.compare"
+    },
+    {
+      "material": "Week 5 workshop, Section B MCQ 1–10",
+      "covers": "Perfect competition and monopoly MCQs",
+      "lessonKey": "eco100.w5.monopoly"
+    }
+  ]
+}

@@ -1,0 +1,1536 @@
+{
+  "unitId": "gbu100",
+  "number": 1,
+  "title": "Introduction to Communication, Academic Integrity & Time Management",
+  "shortTitle": "Intro to communication",
+  "description": "What communication is, purposeful communication, types of communication, Priestley’s paradox, the transmission, interaction and transaction models, academic integrity and time management.",
+  "sources": "Week 1 slides: Video 1 (Introduction to Communication), Video 2 (Models of Communication), Video 3 (Academic Integrity), Video 4 (Time Management & Planning)",
+  "topicTitle": "Introduction to Communication, Academic Integrity & Time Management",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "You communicate all day: you text friends, nod at a lecturer, write emails, read body language without even thinking about it. Because it feels natural, most people never stop to ask **what communication actually is** or **why it so often goes wrong**. That is what this unit is about, with a focus on communication in business and at university."
+    },
+    {
+      "type": "paragraph",
+      "text": "Topic 1 has four parts. First you learn the **definitions** and **types** of communication. Then you meet three **models** that try to explain how communication works. Finally, two study-skills lessons: **academic integrity** (being honest in your university work) and **time management**. These study skills are part of the unit, so they can appear in Quiz 1 too."
+    }
+  ],
+  "objectives": [
+    "Define communication and explain the four ways Archee et al. describe it",
+    "List the principles of purposeful communication",
+    "Name the six types of communication (Eunson) and give an example of each",
+    "Explain the difference between “communication” and “communications”, and Priestley’s paradox",
+    "Describe the transmission, interaction and transaction models, the theorists linked to each, and their limitations",
+    "Define academic integrity and identify behaviours that support or undermine it, and the penalties",
+    "Use SMART goals, the Urgent/Important matrix, anti-procrastination strategies and a 6-step schedule to manage time"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w1.define",
+      "legacySectionId": "define",
+      "title": "What is communication?",
+      "summary": "Communication is the process of creating and sharing meaning by sending and receiving verbal and nonverbal symbols, always influenced by context.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most people think communication is just “sending a message”. Your lecture shows it is much more than that. Start with the main definition, because it could easily be tested:"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "From the lecture (Week 1 Video 1)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Communication is “the process of **generating meaning** by **sending and receiving** **verbal and nonverbal** symbols and signs that are **influenced by multiple contexts**” (University of Minnesota, 2016)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Let’s unpack each bold phrase:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Process**: it is something that happens over time, not a single object.",
+            "**Generating meaning**: the goal is shared *understanding*, not just words arriving. If you send a perfectly written email that nobody understands, you have not really communicated.",
+            "**Sending and receiving**: communication goes both ways.",
+            "**Verbal and nonverbal**: words (spoken or written) *and* everything else: tone of voice, facial expressions, posture, emojis, even silence.",
+            "**Multiple contexts**: where you are, who you are talking to, your relationship, your culture and your mood all change what a message means. “Nice work” from your manager in a meeting means something different from “nice work” said sarcastically by a friend."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Four ways to describe communication (Archee, Gurney & Mohan, 2013)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Your slides list four descriptions. Notice how each one adds something to the one before:"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Description",
+            "What it focuses on"
+          ],
+          "rows": [
+            [
+              "1. The transmission of messages",
+              "Getting a message from A to B (like posting a letter)"
+            ],
+            [
+              "2. Social interaction through messages",
+              "People responding to each other"
+            ],
+            [
+              "3. Reciprocal creation of meaning in a context",
+              "Both people build the meaning together, and context matters (“reciprocal” = going both ways)"
+            ],
+            [
+              "4. Sharing of meaning through information, ideas and feelings",
+              "Communication carries emotions as well as facts"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Link this to the models (Section 5)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "These four descriptions match the three models you will learn later: **transmission** (description 1), **interaction** (description 2) and **transaction** (descriptions 3 and 4). Remembering this link makes both lists easier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w1.purposeful",
+      "legacySectionId": "purposeful",
+      "title": "Purposeful communication",
+      "summary": "Good communicators are clear about their purpose and meaning, organise and frame the message for the receiver and context, choose media wisely, and make it easy for receivers to respond.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In business, you usually communicate for a **reason**: to inform, persuade, request, apologise, sell. “Purposeful communication” means planning your message around that reason. Your slide gives these principles:"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Be clear about your reason for communicating.** Ask yourself, “What do I want to happen after they read/hear this?”",
+            "**Take responsibility for your message.** If people misunderstand, don’t blame them; improve the message.",
+            "**Be clear about your meaning.** Avoid vague words that could be read in different ways.",
+            "**Organise the message to achieve your purpose.** Put the main point where it will have the most effect (often first in business).",
+            "**Frame the message to suit the receivers and the context.** A message to your CEO is framed differently from one to a teammate.",
+            "**Use media of communication to the best advantage.** Choose the right channel: a quick question suits a chat message; bad news to a client suits a call or meeting.",
+            "**Enable receivers to respond.** Make it easy to reply: give contact details, ask a clear question, set a deadline."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Six boxes, seven ideas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide shows **six** boxes, but the first box holds two ideas (“Be clear about your reason for communicating” and “Take responsibility for your message”). That is why the list above has seven points. Learn all of them."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Original email to a manager: *“Hi, about the thing next week, can we maybe change it? Let me know.”*"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Reason:** I want the manager to approve moving Tuesday’s client meeting."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Meaning:** “the thing” is unclear → name it: “the ABC Ltd client meeting on Tuesday 10 am”."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Organise:** put the request first, then the reason."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Frame for the receiver:** a manager is busy, so be brief and polite."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Enable a response:** give two options and ask for a reply by a deadline."
+              }
+            ]
+          ],
+          "title": "Rewrite a vague email using the principles",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "“Hi Priya, could we move the ABC Ltd client meeting from Tuesday 10 am to Wednesday 2 pm or Thursday 9 am? The client’s report won’t be ready until Tuesday afternoon. Could you let me know which time suits you by Friday? Thanks, Sam.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w1.types",
+      "legacySectionId": "types",
+      "title": "What communication includes, and the six types",
+      "summary": "Communication includes body language, speaking, writing, graphics, managing, persuading and negotiating. Eunson (2017) names six types: intrapersonal, interpersonal, group, organisational, public/mass and intercultural.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Communication skills include…"
+        },
+        {
+          "type": "paragraph",
+          "text": "Your slide lists the skills that fall under “communication”. Notice that almost every part of business uses them:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Body language or nonverbal communication",
+            "Public speaking and presentation skills (Topic 5)",
+            "Writing (Topic 4)",
+            "Graphic communication (charts, diagrams, visuals)",
+            "Managing skills",
+            "Persuading / influencing skills (Topic 5)",
+            "Negotiation and conflict resolution"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The six types of communication (Eunson, 2017)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The slide only lists the names. Here is what each one means. Think of them as going from the smallest scale (inside your own head) to the largest (a whole society or different cultures):"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Type",
+            "Meaning (extra explanation)",
+            "Business example"
+          ],
+          "rows": [
+            [
+              "**Intrapersonal**",
+              "Communicating with yourself (“intra” = within)",
+              "Talking yourself through how to answer a tough interview question"
+            ],
+            [
+              "**Interpersonal**",
+              "Between two (or a few) people (“inter” = between)",
+              "A one-on-one meeting with your supervisor"
+            ],
+            [
+              "**Group**",
+              "Within a small group or team",
+              "Your group assignment meeting"
+            ],
+            [
+              "**Organisational**",
+              "Within and by an organisation",
+              "A company-wide email about a new policy"
+            ],
+            [
+              "**Public / mass**",
+              "One source to a large audience",
+              "A TV advert, a CEO’s speech at a conference"
+            ],
+            [
+              "**Intercultural**",
+              "Between people of different cultures (Topic 3)",
+              "Negotiating with a supplier in Japan"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Don’t mix up intra- and inter-",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Intra**personal = **in**side yourself. **Inter**personal = between people (like an **inter**national flight goes between countries)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: which type of communication is it?",
+            "items": [
+              {
+                "text": "You silently plan what to say before asking for a pay rise.",
+                "cat": "intra"
+              },
+              {
+                "text": "You and a colleague discuss a problem over coffee.",
+                "cat": "inter"
+              },
+              {
+                "text": "Five students meet to divide up an assignment.",
+                "cat": "group"
+              },
+              {
+                "text": "HR sends a newsletter to all 2,000 staff.",
+                "cat": "org"
+              },
+              {
+                "text": "A brand posts an ad seen by millions on social media.",
+                "cat": "public"
+              },
+              {
+                "text": "An Australian manager trains new staff from Vietnam and Brazil.",
+                "cat": "intercultural"
+              }
+            ],
+            "cats": [
+              {
+                "id": "intra",
+                "label": "Intrapersonal"
+              },
+              {
+                "id": "inter",
+                "label": "Interpersonal"
+              },
+              {
+                "id": "group",
+                "label": "Group"
+              },
+              {
+                "id": "org",
+                "label": "Organisational"
+              },
+              {
+                "id": "public",
+                "label": "Public / mass"
+              },
+              {
+                "id": "intercultural",
+                "label": "Intercultural"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w1.priestley",
+      "legacySectionId": "priestley",
+      "title": "Communication vs communications, and Priestley’s paradox",
+      "summary": "Communication (no “s”) is the study of transferring meaning; communications (with “s”) is the study of transferring data through technology. Priestley’s paradox: the more we elaborate our means of communication, the less we actually communicate.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Communication vs Communications",
+          "source": "Week 1 Video 1 (Eunson, 2017)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "**Communication** (no “s”) = the study of the transfer of **meaning** between people. That is this unit."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Communications** (with an “s”) = the study of the transfer of **data**: the physics and mechanics of telecommunication systems such as satellites, telephone networks and the internet. That belongs to engineering and the sciences."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Having faster networks does not guarantee that people understand each other. One is about the pipes; the other is about what people mean."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "If the question is about technology, signals, bandwidth or networks → communications. If it is about understanding, meaning, people → communication."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Your Wi-Fi (communications) can be perfect, but your friend can still misread your text message as rude (communication)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“The study of the transfer of data through systems such as satellites and the internet is called ____.”"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "**Communications** (with an “s”). It sits in engineering and the sciences, not in this unit."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Priestley’s paradox"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "From the lecture",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“The more people elaborate their means of communication, the less they actually communicate.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **paradox** is a statement that seems to contradict itself but contains a truth. In **theory**, better communications technology should mean better communication. In **practice**, Priestley argued the opposite happens: as technology increases, the quality of communication can fall."
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.PriestleyChart",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "paragraph",
+          "text": "**Why might this happen? (extra explanation)** With more channels we send more messages, faster, with less thought. Email chains replace a two-minute conversation; people text instead of talking; important information gets buried in hundreds of notifications; and text loses tone of voice and body language, so misunderstandings grow."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Business example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A team has Slack, email, Teams and WhatsApp. A deadline change is posted in one channel, and half the team misses it. More technology; worse communication. That is Priestley’s paradox in action."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w1.models",
+      "legacySectionId": "models",
+      "title": "Models of communication: transmission, interaction, transaction",
+      "summary": "Transmission models (Shannon-Weaver, Berlo’s SMCR) see communication as one-way; interaction models (Osgood-Schramm) add turn-taking feedback, context and fields of experience; transaction models (Barnlund) see people sending and receiving at the same time and co-creating meaning.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **model** is a simplified picture of how something works. Communication is complicated, so researchers drew models to explain it. Your lecture covers three families of models, from the simplest to the most realistic. The lecture objectives ask you to know the **theories in each model**, where each **applies in real life**, and its **limitations**."
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.ModelExplorer",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "1. The transmission model (also called the linear model)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The sender gives a message to a receiver; a channel carries the message; it goes in **one direction**. Think of a radio broadcast: the station talks, you listen, and you can’t reply."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Shannon-Weaver model (1949)**: elements are sender, message, channel, receiver (and feedback). Messages are **encoded** and **decoded**. **Noise** interrupts the message from being sent clearly. Feedback was only introduced to the model later. It was originally designed for telephone signals.",
+            "**Berlo’s S-M-C-R model**: **S**ource, **M**essage, **C**hannel, **R**eceiver. Its diagram lists factors that affect each part: the source and receiver both have communication skills, attitudes, knowledge, a social system and culture; the message has content, elements, treatment, structure and code; and the channel is the five senses (hearing, seeing, touching, smelling, tasting)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Where it applies:** one-way messages like announcements, adverts, notices, a recorded lecture. **Limitation (extra explanation):** it treats the receiver as passive and ignores the fact that most real communication is a two-way conversation."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "2. The interaction model (Osgood-Schramm)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Participants are **both senders and receivers** of messages.",
+            "It incorporates **feedback**.",
+            "It considers the **physical and psychological contexts** (where you are; how you feel).",
+            "It includes each person’s **field of experience**. Understanding happens where these overlap (shown on the Osgood-Schramm diagram as two overlapping circles).",
+            "It focuses on the **interaction** rather than the message."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Where it applies:** email exchanges, text conversations, a Q&A where people take turns. **Limitation (extra explanation):** it still treats communication as turn-taking (I speak, then you speak), whereas in a face-to-face chat you react *while* the other person is speaking."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "3. The transaction model (Barnlund)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Communication is “a process in which communicators **generate social realities** within social, relational, and cultural contexts” (University of Minnesota, 2016). Messages are sent and received **concurrently** (at the same time), and it acknowledges the **social context**. Both people are called **communicators** and they **co-create meaning**."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to Barnlund (Johnson & Hackman, 2018), communication:"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Principle",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Is a process, not a thing",
+              "It is dynamic and always changing"
+            ],
+            [
+              "Is circular, not linear",
+              "We are simultaneously both senders and receivers"
+            ],
+            [
+              "Is complex",
+              "Many factors act at once"
+            ],
+            [
+              "Is irreversible",
+              "You can’t “take back” what has been said"
+            ],
+            [
+              "Involves the total personality",
+              "You can’t separate the person from the message; it shapes how we view ourselves and others"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Where it applies:** face-to-face conversations, negotiations, interviews. **Limitation (extra explanation):** it is the most realistic, but also the hardest to use for analysing or planning a specific message, because so many things happen at once."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "Quick comparison of the three models",
+            "source": "Lecture content, summarised",
+            "items": [
+              {
+                "label": "Transmission",
+                "sub": "One-way",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Sender → message → channel → receiver. Noise interferes. Theorists: Shannon-Weaver (1949), Berlo (SMCR). Example: a billboard."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Interaction",
+                "sub": "Two-way, taking turns",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Both are senders and receivers; feedback; physical and psychological context; fields of experience. Theorists: Osgood-Schramm. Example: an email exchange."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Transaction",
+                "sub": "Simultaneous",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Communicators send and receive at the same time and co-create meaning in social, relational and cultural contexts. Theorist: Barnlund. Example: a live job interview."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mix-up",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Interaction ≠ transaction. In the **interaction** model people **take turns** (feedback comes after the message). In the **transaction** model people send and receive **at the same time** and create meaning **together**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: which model fits best?",
+            "items": [
+              {
+                "text": "A shop plays a recorded announcement over its speakers.",
+                "cat": "tr",
+                "why": "Listeners cannot respond; the message goes one way."
+              },
+              {
+                "text": "You email a lecturer, and they reply the next day.",
+                "cat": "in",
+                "why": "Turn-taking with feedback, but not simultaneous."
+              },
+              {
+                "text": "In an interview you notice the panel frown while you are still talking, and you change your answer on the spot.",
+                "cat": "ta",
+                "why": "Sending and receiving happen at the same time."
+              },
+              {
+                "text": "A model that says noise can interrupt a signal between transmitter and receiver.",
+                "cat": "tr"
+              },
+              {
+                "text": "A model that shows two overlapping fields of experience.",
+                "cat": "in",
+                "why": "This is the Osgood-Schramm interaction model."
+              },
+              {
+                "text": "A model that says communication is irreversible and involves the total personality.",
+                "cat": "ta",
+                "why": "These are Barnlund’s principles."
+              }
+            ],
+            "cats": [
+              {
+                "id": "tr",
+                "label": "Transmission"
+              },
+              {
+                "id": "in",
+                "label": "Interaction"
+              },
+              {
+                "id": "ta",
+                "label": "Transaction"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w1.integrity",
+      "legacySectionId": "integrity",
+      "title": "Academic integrity",
+      "summary": "Academic integrity means acting with honesty, trust, fairness, respect and responsibility; plagiarism, cheating, fabrication, collusion, self-plagiarism, unauthorised AI and contract cheating undermine it and can lead to penalties up to expulsion.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definition (TEQSA, 2022)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Academic integrity is “the expectation that teachers, students, researchers and all members of the academic community act with: **honesty, trust, fairness, respect and responsibility**.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**TEQSA** is the Tertiary Education Quality and Standards Agency, the Australian government body that regulates universities and colleges. Memory trick for the five values: **“Honest Teams Find Real Respect”** (Honesty, Trust, Fairness, Respect, Responsibility)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why does academic integrity matter? (Monash University)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Good academic work is built on honesty, trust and respect.",
+            "You want to acknowledge who created or developed new ideas or research.",
+            "Knowledge is created by many people, and each person’s contribution should be acknowledged.",
+            "When you copy someone else’s work, you don’t actually learn anything."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Behaviours that support academic integrity"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Acknowledging sources by citing and referencing them properly (you will learn how in Topic 3)",
+            "Sitting your own exams and submitting your own work",
+            "Accurately reporting research findings and following the institute’s policies",
+            "Using information appropriately, according to copyright and privacy laws",
+            "Doing the “right thing”, even when you are facing difficulties"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Behaviours that undermine academic integrity"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Behaviour",
+            "What it looks like (extra examples)"
+          ],
+          "rows": [
+            [
+              "Plagiarism",
+              "Copying sentences from a website without quotation marks and a citation"
+            ],
+            [
+              "Cheating",
+              "Using notes in a closed-book quiz"
+            ],
+            [
+              "Fabricating information",
+              "Making up survey results or a reference that doesn’t exist"
+            ],
+            [
+              "Collusion",
+              "Two or more people act together in misconduct, e.g. sharing answers on an individual assessment"
+            ],
+            [
+              "Self-plagiarism",
+              "Recycling or resubmitting your own essay from another unit"
+            ],
+            [
+              "Using Generative AI when it is not allowed",
+              "Having an AI tool write your assignment when the task does not permit it"
+            ],
+            [
+              "Contract cheating and impersonation",
+              "Paying someone to write your assignment, or someone sitting an exam for you"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Surprising for many students",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Self-plagiarism** counts as misconduct even though it is your own work, and **collusion** is different from allowed group work: collusion is working together on something that should be done *individually*."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Penalties for breaching academic integrity"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Repeating the assessment task or unit of study",
+            "Receiving 0 marks for the assessment task or unit/course",
+            "Being suspended or expelled from PIA (which may affect your student visa status)",
+            "Facing criminal charges"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Get help:** speak with your lecturer or unit coordinator, or the Academic Learning Support Officer (make an appointment, or walk in when they are on campus). More resources are on Moodle."
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: supports or undermines integrity?",
+            "items": [
+              {
+                "text": "Citing a journal article you paraphrased",
+                "cat": "ok"
+              },
+              {
+                "text": "Submitting your Semester 1 essay again in another unit without permission",
+                "cat": "bad",
+                "why": "This is self-plagiarism."
+              },
+              {
+                "text": "Asking the Academic Learning Support Officer to check your referencing",
+                "cat": "ok"
+              },
+              {
+                "text": "Two friends writing identical answers for an individual assignment",
+                "cat": "bad",
+                "why": "This is collusion."
+              },
+              {
+                "text": "Reporting your survey results honestly, even though they don’t support your argument",
+                "cat": "ok"
+              },
+              {
+                "text": "Adding a made-up statistic to make your argument stronger",
+                "cat": "bad",
+                "why": "This is fabrication."
+              }
+            ],
+            "cats": [
+              {
+                "id": "ok",
+                "label": "Supports academic integrity"
+              },
+              {
+                "id": "bad",
+                "label": "Undermines academic integrity"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w1.time",
+      "legacySectionId": "time",
+      "title": "Time management and planning",
+      "summary": "Time management means working smarter: set SMART goals, prioritise with the Urgent/Important matrix, manage interruptions, beat procrastination and schedule in six steps.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Time management",
+          "source": "Week 1 Video 4",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Time management is the ability to use time effectively. It means working smarter (not just harder) to be more productive: getting more done in less time and/or with fewer resources."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "**Good** time management helps you reduce stress, be more productive and efficient, build a good professional reputation, gain opportunities for advancement, and achieve your life and career goals."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Poor** time management can lead to more stress, missed deadlines and inefficient work, a poor professional reputation, poor work quality and a stalled career."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Starting an assignment two weeks early instead of the night before."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A manager who plans her week on Monday morning and protects time for important projects."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture gives five ways to manage time effectively:"
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the five steps of managing time (in the lecture’s order)",
+            "steps": [
+              "Goal setting",
+              "Prioritising",
+              "Managing interruptions",
+              "Avoiding delays (procrastination)",
+              "Scheduling"
+            ],
+            "source": "Lecture list",
+            "extra": false
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "1. Goal setting: be SMART"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Letter",
+            "Means",
+            "Ask yourself"
+          ],
+          "rows": [
+            [
+              "S",
+              "Specific",
+              "Exactly what will I do?"
+            ],
+            [
+              "M",
+              "Measurable",
+              "How will I know I have done it?"
+            ],
+            [
+              "A",
+              "Attainable",
+              "Is it realistic for me?"
+            ],
+            [
+              "R",
+              "Relevant",
+              "Does it matter for my bigger goals?"
+            ],
+            [
+              "T",
+              "Time-bound",
+              "By when?"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture also says: set goals in writing, set an action plan, and stick with it."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Vague goal: “I want to do better in GBU100.”"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Specific: “Revise Topics 1 and 2 using the study site.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Measurable: “Score at least 80% on the Quiz 1 practice set.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Attainable: “Study 45 minutes a day (I have the time after work).”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Relevant: “Quiz 1 counts towards my grade.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Time-bound: “By the Sunday before Quiz 1.”"
+              }
+            ]
+          ],
+          "title": "Turn a vague goal into a SMART goal",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "“I will revise Topics 1–2 for 45 minutes a day and score at least 80% on the Quiz 1 practice set by the Sunday before the quiz.”"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "2. Prioritising"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prioritise tasks to make the best use of your resources, based on importance, effort, time and cost. The lecture uses the Urgent/Important matrix:"
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.MatrixGrid",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: place each task in the matrix",
+            "intro": "Imagine you are a student who works part-time. Where does each task belong?",
+            "items": [
+              {
+                "text": "Your assignment is due at midnight tonight and isn’t finished.",
+                "cat": "q1"
+              },
+              {
+                "text": "Starting to revise for a quiz that is three weeks away.",
+                "cat": "q2"
+              },
+              {
+                "text": "A classmate messages asking you to look over their slides right now.",
+                "cat": "q3",
+                "why": "Urgent for them, not important for your goals."
+              },
+              {
+                "text": "Scrolling social media for an hour.",
+                "cat": "q4"
+              },
+              {
+                "text": "Your manager calls: the café is short-staffed and needs you in 30 minutes.",
+                "cat": "q1"
+              },
+              {
+                "text": "Planning your study timetable for the semester.",
+                "cat": "q2"
+              }
+            ],
+            "cats": [
+              {
+                "id": "q1",
+                "label": "Q1: Do first",
+                "hint": "Urgent + important"
+              },
+              {
+                "id": "q2",
+                "label": "Q2: Make time for",
+                "hint": "Not urgent + important"
+              },
+              {
+                "id": "q3",
+                "label": "Q3: Manage or delegate",
+                "hint": "Urgent + not important"
+              },
+              {
+                "id": "q4",
+                "label": "Q4: Avoid",
+                "hint": "Not urgent + not important"
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "3. Managing interruptions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Control your **environment** (a quiet space, phone on silent), your **nutrition** (eat and drink well so you can focus) and your **mindset** (decide to focus for a set time)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "4. Avoiding delays (procrastination)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Recognise that you’re procrastinating.",
+            "Work out why you’re procrastinating.",
+            "Use anti-procrastination strategies: make your own rewards; ask someone to check up on you (peer pressure); identify the unpleasant consequences of NOT doing the task; start with the most unpleasant work; get organised."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "5. Scheduling: six steps"
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: put the six scheduling steps in order",
+            "source": "Lecture: Week 1 Video 4",
+            "extra": false,
+            "steps": [
+              "Identify the time available",
+              "Lock in the essential tasks",
+              "Schedule high-priority urgent tasks",
+              "Lock in appropriate contingency time",
+              "Schedule other activities based on your priorities and personal goals",
+              "Identify tasks that can be delegated, outsourced or cut"
+            ],
+            "explain": "Start with what time you HAVE, then fill it with what MUST happen, then leave a buffer, then everything else, and finally look for things to remove."
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Pre-class activity from the slides",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before class, go to your Moodle account and find out what assessments are due this semester. (Good practice for steps 1 and 2 of scheduling!)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Communication is the process of generating meaning through verbal and nonverbal symbols, influenced by multiple contexts.",
+    "Purposeful communication: know your reason, take responsibility, be clear, organise and frame for the receiver, use the right media, enable a response.",
+    "Six types (Eunson): intrapersonal, interpersonal, group, organisational, public/mass, intercultural.",
+    "Communication = meaning; communications = data. Priestley’s paradox: more technology can mean less real communication.",
+    "Models: transmission (Shannon-Weaver, Berlo SMCR) → interaction (Osgood-Schramm) → transaction (Barnlund).",
+    "Academic integrity = honesty, trust, fairness, respect, responsibility (TEQSA). Breaches can lead to a 0 mark, suspension or expulsion.",
+    "Time management: SMART goals, prioritise (Urgent/Important matrix), manage interruptions, beat procrastination, schedule in six steps."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Communication just means sending a message.",
+      "right": "It is the process of generating meaning: sending AND receiving, verbal AND nonverbal, influenced by context."
+    },
+    {
+      "wrong": "“Communication” and “communications” mean the same thing.",
+      "right": "Communication = transfer of meaning. Communications = transfer of data through technology."
+    },
+    {
+      "wrong": "More technology always improves communication.",
+      "right": "Priestley’s paradox: the more we elaborate our means of communication, the less we actually communicate."
+    },
+    {
+      "wrong": "The interaction and transaction models are the same.",
+      "right": "Interaction = taking turns with feedback. Transaction = sending and receiving simultaneously, co-creating meaning."
+    },
+    {
+      "wrong": "Self-plagiarism is fine because it is my own work.",
+      "right": "Resubmitting your own previous work is a breach of academic integrity."
+    },
+    {
+      "wrong": "Urgent tasks are always the most important.",
+      "right": "Urgent and important are different. Q3 tasks are urgent but not important; Q2 tasks are important but not urgent."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Communication",
+      "definition": "“The process of generating meaning by sending and receiving verbal and nonverbal symbols and signs that are influenced by multiple contexts” (University of Minnesota, 2016)."
+    },
+    {
+      "term": "Verbal communication",
+      "definition": "Communication using words, spoken or written."
+    },
+    {
+      "term": "Nonverbal communication",
+      "definition": "Communication without words: body language, facial expressions, gestures, eye contact, tone of voice."
+    },
+    {
+      "term": "Intrapersonal communication",
+      "definition": "Communication with yourself: your inner thoughts and self-talk."
+    },
+    {
+      "term": "Interpersonal communication",
+      "definition": "Communication between two (or a few) people who influence each other."
+    },
+    {
+      "term": "Organisational communication",
+      "definition": "Communication within and by an organisation, e.g. between departments, managers and staff."
+    },
+    {
+      "term": "Intercultural communication",
+      "definition": "Communication between people from different cultures."
+    },
+    {
+      "term": "Communications (with an “s”)",
+      "definition": "The study of the transfer of DATA: the physics and mechanics of telecommunication systems such as satellites, phone networks and the internet (engineering and sciences)."
+    },
+    {
+      "term": "Priestley’s paradox",
+      "definition": "“The more people elaborate their means of communication, the less they actually communicate.” More communications technology can mean worse communication."
+    },
+    {
+      "term": "Transmission (linear) model",
+      "definition": "A model where a sender sends a message to a receiver through a channel, in one direction only."
+    },
+    {
+      "term": "Encoding / decoding",
+      "definition": "Encoding: turning an idea into a message (words, symbols). Decoding: the receiver turning the message back into meaning."
+    },
+    {
+      "term": "Noise",
+      "definition": "Anything that interferes with a message being sent or received clearly (physical noise, distractions, misunderstanding)."
+    },
+    {
+      "term": "Feedback",
+      "definition": "The receiver’s response to a message, which tells the sender how it was understood."
+    },
+    {
+      "term": "Channel",
+      "definition": "The medium that carries a message, e.g. speech, email, phone, the five senses."
+    },
+    {
+      "term": "Interaction model",
+      "definition": "A model where both people are senders and receivers taking turns, with feedback, context and fields of experience."
+    },
+    {
+      "term": "Field of experience",
+      "definition": "A person’s background, culture, knowledge and experiences that shape how they create and understand messages."
+    },
+    {
+      "term": "Transaction model",
+      "definition": "A model where communicators send and receive at the same time and co-create meaning within social, relational and cultural contexts."
+    },
+    {
+      "term": "Academic integrity",
+      "definition": "The expectation that all members of the academic community act with honesty, trust, fairness, respect and responsibility (TEQSA, 2022)."
+    },
+    {
+      "term": "Plagiarism",
+      "definition": "Presenting someone else’s words or ideas as your own without acknowledging the source."
+    },
+    {
+      "term": "Collusion",
+      "definition": "Two or more people acting together to engage in academic misconduct, e.g. sharing answers on individual work."
+    },
+    {
+      "term": "Self-plagiarism",
+      "definition": "Recycling or resubmitting your own previous work without permission."
+    },
+    {
+      "term": "Contract cheating",
+      "definition": "Getting someone else (often paid) to complete your assessment for you."
+    },
+    {
+      "term": "Time management",
+      "definition": "The ability to use time effectively: working smarter to get more done in less time and/or with fewer resources."
+    },
+    {
+      "term": "SMART goal",
+      "definition": "A goal that is Specific, Measurable, Attainable, Relevant and Time-bound."
+    },
+    {
+      "term": "Procrastination",
+      "definition": "Putting off a task you know you should be doing."
+    },
+    {
+      "term": "Contingency time",
+      "definition": "Extra time built into a schedule for things that go wrong or take longer than expected."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Four descriptions of communication (Archee et al., 2013)",
+      "back": "Transmission of messages; social interaction through messages; reciprocal creation of meaning in a context; sharing of meaning through information, ideas and feelings."
+    },
+    {
+      "front": "Who wrote the 1949 transmission model with noise?",
+      "back": "Shannon and Weaver."
+    },
+    {
+      "front": "What does SMCR stand for, and whose model is it?",
+      "back": "Source, Message, Channel, Receiver. Berlo."
+    },
+    {
+      "front": "Which model uses overlapping “fields of experience”?",
+      "back": "The Osgood-Schramm (interaction) model."
+    },
+    {
+      "front": "Barnlund: five things communication is",
+      "back": "A process (not a thing), circular (not linear), complex, irreversible, and involves the total personality."
+    },
+    {
+      "front": "Seven behaviours that undermine academic integrity",
+      "back": "Plagiarism, cheating, fabricating information, collusion, self-plagiarism, unauthorised generative AI, contract cheating/impersonation."
+    },
+    {
+      "front": "Five steps of time management",
+      "back": "Goal setting, prioritising, managing interruptions, avoiding delays, scheduling."
+    },
+    {
+      "front": "Five anti-procrastination strategies",
+      "back": "Make your own rewards; ask someone to check on you; identify consequences of not doing it; start with the most unpleasant work; get organised."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Definition of communication",
+      "formula": "Generating meaning by sending + receiving verbal and nonverbal symbols, influenced by multiple contexts",
+      "use": "Any “define communication” question.",
+      "example": "University of Minnesota (2016)."
+    },
+    {
+      "name": "Six types (Eunson)",
+      "formula": "Intrapersonal · Interpersonal · Group · Organisational · Public/mass · Intercultural",
+      "use": "Classify a scenario by scale.",
+      "example": "A CEO speech at a conference = public."
+    },
+    {
+      "name": "Three models",
+      "formula": "Transmission (one-way) → Interaction (turn-taking) → Transaction (simultaneous, co-created)",
+      "use": "Model questions.",
+      "example": "Shannon-Weaver & Berlo; Osgood-Schramm; Barnlund."
+    },
+    {
+      "name": "Berlo",
+      "formula": "S-M-C-R = Source, Message, Channel, Receiver",
+      "use": "Naming Berlo’s elements.",
+      "example": "Channel = the five senses."
+    },
+    {
+      "name": "Barnlund’s five principles",
+      "formula": "Process · Circular · Complex · Irreversible · Total personality",
+      "use": "Transaction model questions.",
+      "example": "You can’t take back an angry email."
+    },
+    {
+      "name": "Academic integrity values",
+      "formula": "Honesty · Trust · Fairness · Respect · Responsibility",
+      "use": "Defining academic integrity (TEQSA).",
+      "example": "“Honest Teams Find Real Respect”."
+    },
+    {
+      "name": "SMART goals",
+      "formula": "Specific · Measurable · Attainable · Relevant · Time-bound",
+      "use": "Goal-setting questions.",
+      "example": "“80% on practice quiz by Sunday.”"
+    },
+    {
+      "name": "Urgent/Important matrix",
+      "formula": "Q1 Do first · Q2 Make time for · Q3 Manage or delegate · Q4 Avoid",
+      "use": "Prioritising tasks.",
+      "example": "Planning ahead = Q2."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.comm-comms",
+      "title": "Communication vs Communications",
+      "a": "Communication",
+      "b": "Communications",
+      "rows": [
+        [
+          "Studies the transfer of",
+          "Meaning (between people)",
+          "Data (through technology)"
+        ],
+        [
+          "Examples",
+          "Conversations, presentations, emails, body language",
+          "Satellites, telephone networks, the internet"
+        ],
+        [
+          "Field",
+          "This unit: business communication",
+          "Engineering and the sciences"
+        ]
+      ],
+      "tip": "The extra “s” = systems: communications is about technology systems."
+    },
+    {
+      "key": "gbu100.interaction-transaction",
+      "title": "Interaction model vs Transaction model",
+      "a": "Interaction (Osgood-Schramm)",
+      "b": "Transaction (Barnlund)",
+      "rows": [
+        [
+          "Who sends?",
+          "Both people, taking turns",
+          "Both people, at the same time"
+        ],
+        [
+          "Feedback",
+          "Comes after the message",
+          "Happens continuously and simultaneously"
+        ],
+        [
+          "Meaning",
+          "Sent and interpreted",
+          "Co-created by both communicators"
+        ],
+        [
+          "Context",
+          "Physical and psychological context; fields of experience",
+          "Social, relational and cultural contexts"
+        ],
+        [
+          "Example",
+          "An email exchange",
+          "A face-to-face job interview"
+        ]
+      ],
+      "tip": "Interaction = tennis (one hits, then the other). Transaction = dancing together (both move at once)."
+    },
+    {
+      "key": "gbu100.collusion-group",
+      "title": "Allowed group work vs Collusion",
+      "a": "Group assignment (allowed)",
+      "b": "Collusion (misconduct)",
+      "rows": [
+        [
+          "Task type",
+          "The task is set as a group task",
+          "The task is meant to be done individually"
+        ],
+        [
+          "Working together",
+          "Expected and assessed",
+          "Two or more people act together in misconduct"
+        ],
+        [
+          "Example",
+          "Five students write one group report",
+          "Two students submit near-identical “individual” essays"
+        ]
+      ],
+      "tip": "The question is not “did we work together?” but “was this task meant to be individual?”"
+    },
+    {
+      "key": "gbu100.urgent-important",
+      "title": "Urgent vs Important",
+      "a": "Urgent",
+      "b": "Important",
+      "rows": [
+        [
+          "Meaning",
+          "Needs attention NOW (time pressure)",
+          "Matters for your goals"
+        ],
+        [
+          "Q2 example",
+          "Not urgent",
+          "Important: planning, study, exercise"
+        ],
+        [
+          "Q3 example",
+          "Urgent: a colleague’s request right now",
+          "Not important for your goals"
+        ]
+      ],
+      "tip": "Spend more time in Q2 (important, not urgent) so fewer tasks become Q1 emergencies."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 1 Video 1, slides 1–3",
+      "covers": "Title, copyright, definition of communication (University of Minnesota)",
+      "lessonKey": "gbu100.w1.define"
+    },
+    {
+      "material": "Week 1 Video 1, slide 4",
+      "covers": "Four descriptions of communication (Archee et al., 2013)",
+      "lessonKey": "gbu100.w1.define"
+    },
+    {
+      "material": "Week 1 Video 1, slide 5",
+      "covers": "Purposeful communication",
+      "lessonKey": "gbu100.w1.purposeful"
+    },
+    {
+      "material": "Week 1 Video 1, slides 6–7",
+      "covers": "What communication includes; six types (Eunson)",
+      "lessonKey": "gbu100.w1.types"
+    },
+    {
+      "material": "Week 1 Video 1, slides 8–10",
+      "covers": "Communication vs communications; Priestley’s paradox and graph",
+      "lessonKey": "gbu100.w1.priestley"
+    },
+    {
+      "material": "Week 1 Video 2, slides 3–4",
+      "covers": "Topic objectives; the three models",
+      "lessonKey": "gbu100.w1.models"
+    },
+    {
+      "material": "Week 1 Video 2, slides 5–7",
+      "covers": "Transmission model; Shannon-Weaver; Berlo’s SMCR",
+      "lessonKey": "gbu100.w1.models"
+    },
+    {
+      "material": "Week 1 Video 2, slides 8–9",
+      "covers": "Interaction model; Osgood-Schramm",
+      "lessonKey": "gbu100.w1.models"
+    },
+    {
+      "material": "Week 1 Video 2, slides 10–11",
+      "covers": "Transaction model; Barnlund’s principles",
+      "lessonKey": "gbu100.w1.models"
+    },
+    {
+      "material": "Week 1 Video 3, slides 3–4",
+      "covers": "What academic integrity is and why it matters",
+      "lessonKey": "gbu100.w1.integrity"
+    },
+    {
+      "material": "Week 1 Video 3, slides 5–7",
+      "covers": "Supporting and undermining behaviours; penalties",
+      "lessonKey": "gbu100.w1.integrity"
+    },
+    {
+      "material": "Week 1 Video 3, slide 8",
+      "covers": "Where to get help",
+      "lessonKey": "gbu100.w1.integrity"
+    },
+    {
+      "material": "Week 1 Video 4, slides 3–5",
+      "covers": "Time management: definition, benefits, five steps",
+      "lessonKey": "gbu100.w1.time"
+    },
+    {
+      "material": "Week 1 Video 4, slides 6–12",
+      "covers": "SMART goals, prioritising matrix, interruptions, procrastination, scheduling",
+      "lessonKey": "gbu100.w1.time"
+    },
+    {
+      "material": "Week 1 Video 4, slide 13",
+      "covers": "Pre-class activity (check Moodle assessments)",
+      "lessonKey": "gbu100.w1.time"
+    }
+  ]
+}

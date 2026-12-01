@@ -1,0 +1,962 @@
+{
+  "unitId": "acc100",
+  "week": 2,
+  "questions": [
+    {
+      "key": "acc100.t2-m1",
+      "legacyId": "t2-m1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which of the following is not a business transaction?",
+      "explanation": "Signing a contract changes nothing yet: no work has been done and no money has moved. It is recorded only when the employee works (wages expense).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Selling goods on credit.",
+        "Signing a contract to hire a new employee.",
+        "Purchasing office equipment for cash.",
+        "Owner withdrawing cash from the business bank account for personal use."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A sale on credit creates accounts receivable and revenue.",
+        null,
+        "Cash is exchanged for equipment.",
+        "Business cash leaves the business: recorded as drawings."
+      ]
+    },
+    {
+      "key": "acc100.t2-m2",
+      "legacyId": "t2-m2",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The business completes a purchase order for more inventory at a cost of $1,500. The immediate effect on the accounting equation is to:",
+      "explanation": "A purchase order is just a request. Until the goods arrive (or are paid for), nothing has been exchanged, so nothing is recorded.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 2",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "increase inventory by $1,500 and decrease cash by $1,500.",
+        "decrease cash by $1,500 and increase expenses by $1,500.",
+        "increase liabilities by $1,500 and increase inventory by $1,500.",
+        "no effect, as this is not recognised as a business transaction until the inventory is received."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Nothing has been paid yet.",
+        "Nothing has been paid, and inventory is an asset, not an expense.",
+        "This is what happens when the goods arrive on credit, not when the order is placed.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t2-m3",
+      "legacyId": "t2-m3",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "An owner pays her private motor vehicle insurance from the business bank account. This is:",
+      "explanation": "Business cash has left the business bank account, so the business must record it. It is recorded as DRAWINGS (not insurance expense), because the cost is personal.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 3",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "note": "No official answer key was provided. This answer follows the textbook’s logic that using business funds for a personal cost is recorded by the business (as drawings).",
+      "options": [
+        "a business transaction.",
+        "a business event.",
+        "a personal transaction.",
+        "none of the above."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "“Business event” is not the term used for something recorded in the books.",
+        "The insurance itself is personal, but because business money paid it the business must record it (as drawings).",
+        "One of the options is correct."
+      ]
+    },
+    {
+      "key": "acc100.t2-m4",
+      "legacyId": "t2-m4",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "An example of a personal transaction would be:",
+      "explanation": "Only the owner’s own money is involved, so the business records nothing. This is purely personal.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "lunch paid for by the business.",
+        "buying school supplies for the owner’s children on a company credit card.",
+        "paying wages to the owner’s personal assistant.",
+        "an owner buying lunch with their own money."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Business money is used, so the business records it.",
+        "The company credit card is used, so the business records it (as drawings).",
+        "Business wages paid by the business are a business transaction.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t2-m5",
+      "legacyId": "t2-m5",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which of these is a business transaction?",
+      "explanation": "Buying a printer exchanges business cash (or a promise to pay) for an asset.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Negotiating trading terms with a new supplier.",
+        "Buying a new printer.",
+        "Meeting with the bank manager to extend the bank overdraft.",
+        "Hiring a new contractor to perform work for your business next week."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Negotiating is not an exchange.",
+        null,
+        "A meeting is not an exchange.",
+        "No work has been done yet."
+      ]
+    },
+    {
+      "key": "acc100.t2-m6",
+      "legacyId": "t2-m6",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The duality concept requires that each transaction must be recorded:",
+      "explanation": "Every transaction has two effects, so it touches at least two accounts (one debit and one credit).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "on both sides of the accounting equation.",
+        "in both the income statement and balance sheet.",
+        "in at least two different accounts.",
+        "first as an expense then as equity."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Not always: buying equipment for cash affects only the asset side (cash ↓, equipment ↑).",
+        "Many transactions do not touch the income statement.",
+        null,
+        "This has no meaning in accounting."
+      ]
+    },
+    {
+      "key": "acc100.t2-m7",
+      "legacyId": "t2-m7",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The accounts equipment, accounts payable, sales revenue and inventory are classified as:",
+      "explanation": "Equipment = asset; accounts payable = liability; sales revenue = income; inventory = asset (goods held for sale).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "asset; liability; income; asset.",
+        "expense; asset; asset; liability.",
+        "asset; asset; income; expense.",
+        "asset; liability; income; expense."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Equipment is not an expense and accounts payable is not an asset.",
+        "Accounts payable is a liability; inventory is an asset.",
+        "Inventory is an asset until it is sold."
+      ]
+    },
+    {
+      "key": "acc100.t2-m8",
+      "legacyId": "t2-m8",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Assets should always be:",
+      "explanation": "That is the accounting equation: A = L + E.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "equal to liabilities.",
+        "greater than equity.",
+        "less than liabilities + equity.",
+        "equal to liabilities + equity."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Equity is missing.",
+        "Not necessarily; if there are no liabilities, assets equal equity.",
+        "They are always equal, never less.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t2-m9",
+      "legacyId": "t2-m9",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The double-entry method of accounting refers to:",
+      "explanation": "Double entry: every transaction has equal debits and credits.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "dual recording of every transaction whereby the total debited equals the total credited for the same transaction.",
+        "placing a double underline beneath each journal entry.",
+        "double-counting certain types of transactions.",
+        "double-checking every journal entry."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Double underlines mark final totals, not double entry.",
+        "Double-counting would be an error.",
+        "Checking is good practice but not what “double entry” means."
+      ]
+    },
+    {
+      "key": "acc100.t2-m10",
+      "legacyId": "t2-m10",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A business purchasing inventory on credit creates a liability known as:",
+      "explanation": "Buying on credit means the business owes the supplier: accounts payable.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "accounts receivable.",
+        "inventory.",
+        "supplies.",
+        "accounts payable."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Accounts receivable is money owed TO the business: an asset.",
+        "Inventory is the asset received, not the liability.",
+        "Supplies are an asset.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t2-m11",
+      "legacyId": "t2-m11",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "On 27 January, Rose Pty Ltd provides a service to Lily Pty Ltd with payment due within 30 days. On Rose’s balance sheet the amount owed by Lily will be:",
+      "explanation": "Lily owes Rose money, so for Rose it is an asset: accounts receivable.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 11",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "a prepayment.",
+        "an account receivable.",
+        "an account payable.",
+        "services income."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A prepayment is something Rose paid in advance.",
+        null,
+        "That is how LILY records it, not Rose.",
+        "Services income goes in the income statement, not the balance sheet."
+      ]
+    },
+    {
+      "key": "acc100.t2-m12",
+      "legacyId": "t2-m12",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A business pays $500 cash for its electricity bill. What is the effect on the accounting equation?",
+      "explanation": "Cash goes down, and an expense reduces profit (and therefore equity).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 12",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Cash ↓ $500 and accounts payable ↓ $500.",
+        "Cash ↑ $500 and profit ↓ $500.",
+        "Cash ↓ $500 and profit ↓ $500 (electricity expense).",
+        "Cash ↓ $500 and profit ↑ $500."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That would be paying an earlier bill recorded on credit; here it is paid straight away.",
+        "Paying reduces cash.",
+        null,
+        "Expenses reduce profit."
+      ]
+    },
+    {
+      "key": "acc100.t2-m13",
+      "legacyId": "t2-m13",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A business buys a motor vehicle worth $40,000, paying $15,000 cash and borrowing $25,000. The effect on the accounting equation is:",
+      "explanation": "Assets: +40,000 vehicle − 15,000 cash = +25,000. Liabilities: +25,000 loan. Both sides rise by 25,000.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 13",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Motor vehicles ↑, cash ↓, loan payable ↓.",
+        "Motor vehicles ↑, cash ↓, loan payable ↑.",
+        "Motor vehicles ↓, cash ↑, loan payable ↓.",
+        "Motor vehicles ↑, cash ↑, loan payable ↓."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Borrowing increases the loan.",
+        null,
+        "The vehicle is bought, so it increases.",
+        "Cash is paid out, so it decreases."
+      ]
+    },
+    {
+      "key": "acc100.t2-m14",
+      "legacyId": "t2-m14",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Minion Ltd: cash $8,000; accounts payable $15,000; wages payable $2,000; inventory $8,500; accounts receivable $4,200; equipment $14,500; loan payable $15,000; motor vehicles $22,000. What is equity?",
+      "explanation": "Assets = 8,000 + 8,500 + 4,200 + 14,500 + 22,000 = 57,200. Liabilities = 15,000 + 2,000 + 15,000 = 32,000. Equity = 57,200 − 32,000 = 25,200.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 14",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "$32,000",
+        "$25,200",
+        "$57,200",
+        "$27,000"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is total liabilities.",
+        null,
+        "That is total assets.",
+        "Check your addition: equity = 57,200 − 32,000."
+      ]
+    },
+    {
+      "key": "acc100.t2-m15",
+      "legacyId": "t2-m15",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which of the following rules is correct?",
+      "explanation": "Equity (like liabilities and revenue) has a normal credit balance, so it increases with a credit.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 15",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Increases in assets are credits.",
+        "Increases in expenses are credits.",
+        "Increases in equity are credits.",
+        "Increases in liabilities are debits."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Assets increase with a DEBIT.",
+        "Expenses increase with a DEBIT.",
+        null,
+        "Liabilities increase with a CREDIT."
+      ]
+    },
+    {
+      "key": "acc100.t2-m16",
+      "legacyId": "t2-m16",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A business paid $6,000 cash for office furniture. The entry is:",
+      "explanation": "Office furniture (asset) increases → debit. Cash (asset) decreases → credit.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 16",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Cash 6,000; Cr Office furniture 6,000.",
+        "Dr Office furniture 6,000; Cr Cash 6,000.",
+        "Dr Office furniture 6,000; Cr Accounts payable 6,000.",
+        "Dr Office expenses 6,000; Cr Cash 6,000."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is backwards: cash went down.",
+        null,
+        "It was paid in cash, not bought on credit.",
+        "Furniture lasts for years, so it is an asset, not an expense."
+      ]
+    },
+    {
+      "key": "acc100.t2-m17",
+      "legacyId": "t2-m17",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A business buys inventory for $15,000, paying $8,000 cash with $7,000 due next month. The entry is:",
+      "explanation": "This is a compound entry. Inventory rises by the full 15,000 (debit). Cash falls 8,000 (credit) and the amount owed rises 7,000 (credit). Debits 15,000 = credits 15,000.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 17",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Cash 8,000, Dr Accounts payable 7,000; Cr Inventory 15,000.",
+        "Dr Inventory 8,000; Cr Cash 8,000.",
+        "Dr Inventory 15,000; Cr Cash 8,000, Cr Accounts payable 7,000.",
+        "Dr Inventory 8,000; Cr Cash 15,000, Cr Accounts payable 7,000."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Completely reversed.",
+        "Ignores the $7,000 owed; inventory received is $15,000.",
+        null,
+        "Debits and credits do not balance (8,000 vs 22,000)."
+      ]
+    },
+    {
+      "key": "acc100.t2-m18",
+      "legacyId": "t2-m18",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which statement about a trial balance is NOT true?",
+      "explanation": "A trial balance only proves debits = credits. It cannot find errors that keep both sides equal (e.g. a whole transaction left out, wrong account, or an entry reversed in full).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It has a debit and a credit column.",
+        "It is used to check the accuracy of the ledger or journal entries.",
+        "It is prepared at the end of the accounting period.",
+        "It will detect all errors in the ledger accounts."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "True.",
+        "True: it is a check of arithmetic accuracy.",
+        "True.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t2-m19",
+      "legacyId": "t2-m19",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Blitz Pty Ltd: capital $15,000; cash $2,000; accounts payable $7,000; inventory $5,500; accounts receivable $9,500; property, plant and equipment $15,000; loan payable $24,000; motor vehicles $14,000. Total debits and credits in the trial balance equal:",
+      "explanation": "Debits (assets): 2,000 + 5,500 + 9,500 + 15,000 + 14,000 = 46,000. Credits: 15,000 + 7,000 + 24,000 = 46,000.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 19",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "$31,000",
+        "$61,000",
+        "$43,500",
+        "$46,000"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "That is the liabilities only.",
+        "That double-counts some balances.",
+        "Recheck the addition of the asset balances.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t2-m20",
+      "legacyId": "t2-m20",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "If a transaction worth $50 is not recorded at all, the trial balance will:",
+      "explanation": "Both the debit and the credit are missing, so the totals are still equal. This is an error a trial balance cannot detect.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), MCQ 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "not be affected.",
+        "be out of balance by $50.",
+        "be out of balance by $100.",
+        "be out of balance by $200."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Only if one side were recorded and the other missed.",
+        "Only if one side were recorded on the wrong side.",
+        "No."
+      ]
+    },
+    {
+      "key": "acc100.t2-s4-5",
+      "legacyId": "t2-s4-5",
+      "week": 2,
+      "type": "short",
+      "prompt": "Distinguish between personal transactions and business transactions. Give examples of each.",
+      "explanation": "Key idea: the entity concept. Give clear examples on each side.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), Ch 4 Q4.5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "A business transaction is an exchange between the business and another party that changes the business’s financial position and can be measured reliably in dollars. A personal transaction involves the owner’s own money and affairs, so the business does not record it (entity concept).\nBusiness: buying inventory, paying wages, selling services on credit, borrowing from the bank, paying rent for the shop.\nPersonal: owner buying groceries with their own card, paying their home mortgage, buying a family car privately, paying their own phone bill, going on holiday with their own money.\nNote: if business money is used for a personal item, the business records it as drawings."
+    },
+    {
+      "key": "acc100.t2-s4-9",
+      "legacyId": "t2-s4-9",
+      "week": 2,
+      "type": "short",
+      "prompt": "What is meant by the “concept of duality”? Illustrate with a business buying office furniture on credit.",
+      "explanation": "Show both effects and the journal entry.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 2 (Ch 4), Ch 4 Q4.9",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "Duality means every transaction has at least two effects, which are recorded in at least two accounts so that debits equal credits and the accounting equation stays balanced.\nOffice furniture bought on credit for, say, $3,000: Office furniture (asset) increases by $3,000 → Dr Office furniture 3,000. Accounts payable (liability) increases by $3,000 → Cr Accounts payable 3,000. Assets +3,000 = Liabilities +3,000."
+    },
+    {
+      "key": "acc100.t2-w1a",
+      "legacyId": "t2-w1a",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Video store: earned video rental revenue on credit, $2,800. Effect on the accounting equation?",
+      "explanation": "Revenue is earned when the service is provided. The customer owes the money, so accounts receivable increases.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q1 (b)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Assets ↑ (accounts receivable), Equity ↑ (revenue)",
+        "Assets ↑ (cash), Equity ↑ (revenue)",
+        "Assets ↑ (accounts receivable), Liabilities ↑",
+        "No effect until the cash arrives"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "No cash yet: it was on credit.",
+        "Nothing is owed BY the business.",
+        "Accrual accounting records revenue when earned, not when cash arrives."
+      ]
+    },
+    {
+      "key": "acc100.t2-w1b",
+      "legacyId": "t2-w1b",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Video store: received cash on account, $400. Effect on the accounting equation?",
+      "explanation": "A customer paid what they owed. One asset (cash) goes up and another (accounts receivable) goes down.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q1 (d)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Assets ↑, Equity ↑",
+        "Assets ↑, Liabilities ↑",
+        "Assets ↓, Liabilities ↓",
+        "Cash ↑, Accounts receivable ↓ (total assets unchanged)"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "No revenue: it was recorded when the rental was earned.",
+        "Nothing new is owed by the business.",
+        "Cash increases, not decreases.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t2-w1c",
+      "legacyId": "t2-w1c",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Video store: paid cash on account, $100. Effect on the accounting equation?",
+      "explanation": "Paying a supplier reduces cash and reduces accounts payable.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q1 (e)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Assets ↑, Equity ↑",
+        "Assets ↑, Liabilities ↑",
+        "Assets ↓, Liabilities ↓",
+        "One asset ↑, another asset ↓ (no change in total)"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Equity is not affected.",
+        "This is the effect of buying on credit, not paying.",
+        null,
+        "A liability decreases, so total assets do change."
+      ]
+    },
+    {
+      "key": "acc100.t2-w2a",
+      "legacyId": "t2-w2a",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Sam’s Snack Foods: employees worked for the week but will be paid next Tuesday. Effect on the accounting equation?",
+      "explanation": "The work has been done, so the expense is incurred now. The business owes the wages: a liability.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q2 (f)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Liabilities ↑ (wages payable), Equity ↓ (wages expense)",
+        "Assets ↓ (cash), Equity ↓",
+        "No effect until they are paid",
+        "Assets ↑, Liabilities ↑"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Cash has not been paid yet.",
+        "Accrual accounting records the expense when incurred.",
+        "No asset increases."
+      ]
+    },
+    {
+      "key": "acc100.t2-w2b",
+      "legacyId": "t2-w2b",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Sam’s Snack Foods: purchased equipment, with a loan. Effect on the accounting equation?",
+      "explanation": "Equipment (asset) increases and the loan (liability) increases.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q2 (d)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Assets ↑, Equity ↑",
+        "Assets ↑, Liabilities ↑",
+        "Assets ↓, Liabilities ↓",
+        "One asset ↑, another asset ↓ (no change in total)"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A loan is a liability, not equity.",
+        null,
+        "Both increase.",
+        "Cash is not used; the loan pays for it."
+      ]
+    },
+    {
+      "key": "acc100.t2-w3-cash",
+      "legacyId": "t2-w3-cash",
+      "week": 2,
+      "type": "num",
+      "prompt": "Vincent Yarwood, GP (July 2022): capital contributed $68,000 cash; equipment rent paid $550; land bought for $17,000 cash; supplies on credit $1,800; bank loan $24,000; paid $1,700 on account; advertising bill $290 (unpaid); revenue $6,000 cash + $5,500 credit; paid salaries $2,000, rent $1,000, electricity $550; received $1,260 in advance; drawings $7,400. What is the Cash balance at 31 July?",
+      "explanation": "Supplies and advertising on credit and the $5,500 credit revenue do not touch cash.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q3 (Yarwood)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 69060,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Cash in: 68,000 + 24,000 + 6,000 + 1,260 = 99,260.",
+        "Cash out: 550 + 17,000 + 1,700 + 2,000 + 1,000 + 550 + 7,400 = 30,200.",
+        "99,260 − 30,200 = $69,060."
+      ]
+    },
+    {
+      "key": "acc100.t2-w3-tb",
+      "legacyId": "t2-w3-tb",
+      "week": 2,
+      "type": "num",
+      "prompt": "Yarwood’s trial balance at 31 July has credit balances: accounts payable $100, advertising payable $290, unearned revenue $1,260, loans payable $24,000, capital $68,000 and service revenue $11,500. What is the total of the trial balance?",
+      "explanation": "The debit column (cash 69,060, AR 5,500, supplies 1,800, land 17,000, drawings 7,400, salaries 2,000, rent 1,550, electricity 550, advertising 290) must also total 105,150.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q3 (Yarwood)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 105150,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "100 + 290 + 1,260 + 24,000 + 68,000 + 11,500 = $105,150."
+      ]
+    },
+    {
+      "key": "acc100.t2-w3-unearned",
+      "legacyId": "t2-w3-unearned",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Yarwood receives $1,260 for medical screening services to be performed next month. The journal entry is:",
+      "explanation": "Cash is received but the work has not been done. The business owes the service: unearned revenue is a liability.",
+      "source": "workshop",
+      "sourceRef": "Week 2 workshop, Q3 (31 Jul)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Cash 1,260; Cr Service revenue 1,260",
+        "Dr Cash 1,260; Cr Unearned revenue 1,260",
+        "Dr Accounts receivable 1,260; Cr Service revenue 1,260",
+        "No entry until the service is performed"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Revenue is not earned until the screening is done.",
+        null,
+        "Cash was received, so there is no receivable.",
+        "Cash has been received, so it must be recorded."
+      ]
+    },
+    {
+      "key": "acc100.t2-l1",
+      "legacyId": "t2-l1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which group of accounts normally has DEBIT balances?",
+      "explanation": "Remember “ALORE”: Assets, (drawings,) and Expenses sit on the left (debit). Liabilities, Owner’s capital and Revenue are credits.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, rules of debit and credit",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Assets, drawings, expenses",
+        "Assets, liabilities, revenue",
+        "Liabilities, capital, revenue",
+        "Expenses, revenue, capital"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Liabilities and revenue are credits.",
+        "All three are credit-balance accounts.",
+        "Revenue and capital are credits."
+      ]
+    },
+    {
+      "key": "acc100.t2-l2",
+      "legacyId": "t2-l2",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Smart Touch receives $5,500 cash from a customer for services performed today. The journal entry is:",
+      "explanation": "Cash (asset) ↑ = debit. Revenue ↑ = credit.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, Smart Touch",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Service revenue; Cr Cash",
+        "Dr Cash; Cr Service revenue",
+        "Dr Cash; Cr Accounts receivable",
+        "Dr Accounts receivable; Cr Service revenue"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Reversed.",
+        null,
+        "The customer did not owe anything before; this is new revenue.",
+        "Cash was received today, not on credit."
+      ]
+    },
+    {
+      "key": "acc100.t2-l3",
+      "legacyId": "t2-l3",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "What is the correct order of the recording process?",
+      "explanation": "Analyse the source document, record it in the journal (book of original entry), post to the ledger accounts, then list balances in a trial balance.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, the recording process",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Ledger → journal → trial balance",
+        "Journal → ledger → trial balance",
+        "Trial balance → journal → ledger",
+        "Source document → trial balance → journal"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The journal comes first.",
+        null,
+        "The trial balance is the last step.",
+        "The trial balance is prepared from ledger balances."
+      ]
+    },
+    {
+      "key": "acc100.t2-l4",
+      "legacyId": "t2-l4",
+      "week": 2,
+      "type": "num",
+      "prompt": "A trial balance is out by $2,200. The bookkeeper suspects one amount was posted to the wrong side. What amount should they look for?",
+      "explanation": "Divide the difference by 2 and look for that amount posted on the wrong side.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, error checks",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 1100,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "A wrong-side posting creates a difference of TWICE the amount.",
+        "2,200 ÷ 2 = $1,100."
+      ]
+    },
+    {
+      "key": "acc100.t2-l5",
+      "legacyId": "t2-l5",
+      "week": 2,
+      "type": "tf",
+      "prompt": "If the difference in a trial balance is evenly divisible by 9, the error may be a transposition (e.g. $45 written as $54) or a slide (e.g. $400 written as $40).",
+      "explanation": "Transpositions and slides always create differences divisible by 9: 54 − 45 = 9; 400 − 40 = 360 = 9 × 40.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, error checks",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "acc100.t2-l6",
+      "legacyId": "t2-l6",
+      "week": 2,
+      "type": "tf",
+      "prompt": "The ledger is called the “book of original entry”.",
+      "explanation": "The JOURNAL is the book of original entry. The ledger is the book that holds all the accounts and their balances.",
+      "source": "lecture",
+      "sourceRef": "Week 2 lecture, ledger",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "acc100.t2-x1",
+      "legacyId": "t2-x1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The owner withdraws $800 cash for personal use. The journal entry is:",
+      "explanation": "Drawings (debit balance) increase → debit. Cash decreases → credit.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Drawings 800; Cr Cash 800",
+        "Dr Cash 800; Cr Drawings 800",
+        "Dr Wages expense 800; Cr Cash 800",
+        "Dr Capital 800; Cr Cash 800"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Reversed.",
+        "Drawings are not an expense.",
+        "Drawings are recorded in their own account and closed to capital at year-end."
+      ]
+    },
+    {
+      "key": "acc100.t2-x2",
+      "legacyId": "t2-x2",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A business pays $1,500 owed to a supplier. The journal entry is:",
+      "explanation": "The liability decreases (debit) and cash decreases (credit).",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Supplies expense 1,500; Cr Cash 1,500",
+        "Dr Accounts payable 1,500; Cr Cash 1,500",
+        "Dr Cash 1,500; Cr Accounts payable 1,500",
+        "Dr Accounts receivable 1,500; Cr Cash 1,500"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The expense or asset was recorded when the goods were bought.",
+        null,
+        "Reversed.",
+        "Accounts receivable is money owed to the business."
+      ]
+    },
+    {
+      "key": "acc100.t2-x3",
+      "legacyId": "t2-x3",
+      "week": 2,
+      "type": "num",
+      "prompt": "The Cash T-account shows debits of $12,000, $3,500 and $900 and credits of $4,200 and $1,600. What is the cash balance?",
+      "explanation": "Cash is an asset, so a debit balance is normal.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 10600,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Debits = 12,000 + 3,500 + 900 = 16,400.",
+        "Credits = 4,200 + 1,600 = 5,800.",
+        "Balance = 16,400 − 5,800 = $10,600 debit."
+      ]
+    },
+    {
+      "key": "acc100.t2-x4",
+      "legacyId": "t2-x4",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Recording a $300 rent payment as Dr Advertising expense, Cr Cash will cause the trial balance not to balance.",
+      "explanation": "The debit equals the credit, so the trial balance still balances. The error is in the wrong account, which a trial balance cannot catch.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "acc100.t2-x5",
+      "legacyId": "t2-x5",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which account would normally have a CREDIT balance?",
+      "explanation": "Unearned revenue is a liability, so its normal balance is a credit.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Accounts receivable",
+        "Rent expense",
+        "Unearned revenue",
+        "Drawings"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "An asset: debit balance.",
+        "An expense: debit balance.",
+        null,
+        "Drawings: debit balance."
+      ]
+    },
+    {
+      "key": "acc100.t2-x6",
+      "legacyId": "t2-x6",
+      "week": 2,
+      "type": "num",
+      "prompt": "A trial balance shows debits of $48,720 and credits of $48,270. The difference is divisible by 9. What is the difference?",
+      "explanation": "Find the difference first, then test ÷2 and ÷9.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 450,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "48,720 − 48,270 = 450.",
+        "450 ÷ 9 = 50, so a transposition (e.g. 48,720 copied as 48,270) is a likely cause."
+      ]
+    }
+  ]
+}

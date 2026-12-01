@@ -1,0 +1,1170 @@
+{
+  "unitId": "acc100",
+  "week": 1,
+  "questions": [
+    {
+      "key": "acc100.t1-m1",
+      "legacyId": "t1-m1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is not a business transaction?",
+      "explanation": "The entity concept says the business is separate from its owner. The owner buying a home with their own money is a personal transaction, so it is not recorded in the business’s books.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Incurring interest on a business loan.",
+        "A business owner purchasing a new home.",
+        "Purchasing inventory.",
+        "Receiving cash payment for services provided."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Interest on a business loan is a business expense, so it is a business transaction.",
+        null,
+        "Buying inventory exchanges business cash (or a promise to pay) for goods: a business transaction.",
+        "Receiving cash for services is revenue: a business transaction."
+      ]
+    },
+    {
+      "key": "acc100.t1-m2",
+      "legacyId": "t1-m2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is not an accounting report?",
+      "explanation": "Accounting reports measure financial (dollar) information. Job satisfaction is not a financial measure, so it is not an accounting report.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Statement of employee job satisfaction.",
+        "Balance sheet.",
+        "Income statement.",
+        "Statement of cash flows."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The balance sheet is one of the core financial statements.",
+        "The income statement is one of the core financial statements.",
+        "The statement of cash flows is one of the core financial statements."
+      ]
+    },
+    {
+      "key": "acc100.t1-m3",
+      "legacyId": "t1-m3",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The steps in the process of accounting take place in the following order:",
+      "explanation": "First you identify which events are business transactions, then measure them in dollars, then communicate them in reports, and finally users make decisions from those reports.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "measuring, identifying, decision making, communicating.",
+        "identifying, measuring, communicating, decision making.",
+        "identifying, communicating, measuring, decision making.",
+        "identifying, decision making, measuring, communicating."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "You cannot measure an event before you have identified it.",
+        null,
+        "You must measure (put a dollar value on) an event before you can report it.",
+        "Decisions are made by users after the information has been communicated."
+      ]
+    },
+    {
+      "key": "acc100.t1-m4",
+      "legacyId": "t1-m4",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A supplier, when considering offering credit to a new customer, is most interested in the customer’s:",
+      "explanation": "Offering credit means waiting to be paid. The supplier’s main worry is whether the customer will be able to pay on time (liquidity).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 4",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "ability to pay off debts as they fall due.",
+        "annual dividends.",
+        "taxable income.",
+        "compliance with accounting standards."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Dividends matter to shareholders, not suppliers.",
+        "Taxable income matters to the ATO.",
+        "Useful, but it does not directly tell the supplier whether they will be paid."
+      ]
+    },
+    {
+      "key": "acc100.t1-m5",
+      "legacyId": "t1-m5",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "An external user of accounting information is the:",
+      "explanation": "External users are outside the business (suppliers, lenders, investors, the ATO, customers). A supplier is outside the business.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "payroll officer.",
+        "supplier.",
+        "production manager.",
+        "inventory clerk."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The payroll officer works inside the business: internal user.",
+        null,
+        "A manager inside the business: internal user.",
+        "An employee inside the business: internal user."
+      ]
+    },
+    {
+      "key": "acc100.t1-m6",
+      "legacyId": "t1-m6",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The internal user of accounting information is the:",
+      "explanation": "Internal users manage the business from the inside. The office manager is an employee who uses accounting information to run the business.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "customer.",
+        "local council.",
+        "auditor from the Australian Tax Office.",
+        "office manager."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Customers are outside the business.",
+        "A council is a government body outside the business.",
+        "The ATO is a government body outside the business, even when its auditor visits.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t1-m7",
+      "legacyId": "t1-m7",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following are differences between management and financial accounting? I. Types of reports produced. II. The users of reports. III. The format of reports. IV. Frequency of reports.",
+      "explanation": "Financial accounting produces general-purpose reports for external users, in a format set by standards, usually yearly. Management accounting produces any reports managers want, in any format, as often as needed. All four differ.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "I and III only.",
+        "II, III and IV only.",
+        "I and II only.",
+        "all of the above."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Users and frequency also differ.",
+        "The types of report also differ.",
+        "Format and frequency also differ.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t1-m8",
+      "legacyId": "t1-m8",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The content of management accounting reports is governed by:",
+      "explanation": "Management reports are for internal use only, so managers decide what goes in them. No law or standard controls their content.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the Australian Securities and Investment Commission.",
+        "the Corporations Act 2001.",
+        "CPA Australia and the Institute of Chartered Accountants of Australia.",
+        "there are no specific rules governing the content of management accounting reports."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "ASIC regulates companies’ external reporting, not internal reports.",
+        "The Corporations Act covers external financial reports of companies.",
+        "Professional bodies set ethics and training rules, not the content of internal reports.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t1-m9",
+      "legacyId": "t1-m9",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Companies operating in Australia and overseas must follow which accounting standards?",
+      "explanation": "Australia adopted International Financial Reporting Standards (IFRS) in 2005. Australian standards (AASB) are IFRS-equivalent, so one set of IFRS-based statements works in Australia and overseas.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Both IFRS and local GAAP.",
+        "Local generally accepted accounting principles only.",
+        "IFRS only.",
+        "FASB."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "There is no separate set of local rules to follow on top of IFRS.",
+        "Australia replaced its old local GAAP with IFRS-based standards.",
+        null,
+        "FASB sets US standards, not Australian ones."
+      ]
+    },
+    {
+      "key": "acc100.t1-m10",
+      "legacyId": "t1-m10",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Legally enforceable accounting standards that apply to Australian companies are issued by the:",
+      "explanation": "The AASB writes and issues Australian accounting standards. Under the Corporations Act they have the force of law.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Financial Reporting Council.",
+        "Australian Accounting Standards Board.",
+        "Australian Professional Accounting bodies.",
+        "Australian Securities and Investments Commission."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The FRC oversees the AASB but does not issue the standards.",
+        null,
+        "CPA Australia and CA ANZ do not issue legally binding standards.",
+        "ASIC enforces the law, but does not write the standards."
+      ]
+    },
+    {
+      "key": "acc100.t1-m11",
+      "legacyId": "t1-m11",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The four types of business structures of ‘for-profit’ entities are:",
+      "explanation": "The four structures in your lecture are sole trader, partnership, company and trust.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Sole trader, partnership, multi-national, joint venture.",
+        "Trust, company, sole trader, partnership.",
+        "Company, partnership, trust, joint venture.",
+        "Consolidated, trust, partnership, company."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Multi-national and joint venture are not among the four structures.",
+        null,
+        "Joint venture is not one of the four; sole trader is missing.",
+        "“Consolidated” is not a business structure."
+      ]
+    },
+    {
+      "key": "acc100.t1-m12",
+      "legacyId": "t1-m12",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A sole trader form of business organisation:",
+      "explanation": "A sole trader is a business owned and run by one person.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "consists of one individual who controls and manages the business.",
+        "must have at least two owners.",
+        "combines the records of the business with the personal records of the owner.",
+        "is classified as a separate legal entity."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Two or more owners would make it a partnership.",
+        "The entity concept still applies: the business keeps its own records, separate from the owner’s.",
+        "A sole trader is NOT a separate legal entity; the owner and business are the same in law."
+      ]
+    },
+    {
+      "key": "acc100.t1-m13",
+      "legacyId": "t1-m13",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "An advantage of operating as a sole trader is:",
+      "explanation": "The sole trader keeps all profits, including any gain when the business is sold. That is an advantage.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the owner claims all the profits if the business is sold.",
+        "the business is limited by the skill, time and investment of the owner.",
+        "the business is not a separate legal entity.",
+        "the owner has unlimited liability."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Being limited to one person’s skills and money is a disadvantage.",
+        "Not being a separate legal entity is why the owner is personally liable: a disadvantage.",
+        "Unlimited liability is the biggest disadvantage: personal assets can be taken to pay business debts."
+      ]
+    },
+    {
+      "key": "acc100.t1-m14",
+      "legacyId": "t1-m14",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A partnership has the following characteristics:",
+      "explanation": "Partners share control and pool their skills and money.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "easy transfer of ownership and no personal liability.",
+        "harder to raise funds and gives the owner full control.",
+        "shared control, increased skills and resources.",
+        "separate taxation requirements and substantial government regulation."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Those describe a company. Partners usually have unlimited liability.",
+        "Full control by one owner describes a sole trader.",
+        null,
+        "Those describe a company. Partnership profits are taxed in each partner’s hands."
+      ]
+    },
+    {
+      "key": "acc100.t1-m15",
+      "legacyId": "t1-m15",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A disadvantage of a partnership is that of ‘mutual agency’ which means:",
+      "explanation": "Mutual agency means every partner acts as an agent of the partnership and can sign contracts that bind all the partners, which is risky if one partner makes a bad deal.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 15",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "each partner has limited liability for the debts incurred on a contract entered into by any other partner.",
+        "each partner must contribute the same capital and skills to the partnership.",
+        "each partner has the right to enter into contracts on behalf of the partnership.",
+        "only the partner with the highest cash contribution has the right to enter into contracts on behalf of the partnership."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Partners usually have unlimited, not limited, liability.",
+        "Partners can contribute different amounts.",
+        null,
+        "Every partner can bind the partnership, not just the biggest investor."
+      ]
+    },
+    {
+      "key": "acc100.t1-m16",
+      "legacyId": "t1-m16",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following characteristics of a company business structure is true?",
+      "explanation": "Shareholders can lose only what they invested. Their personal assets are protected.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Owners have limited liability.",
+        "Easy to set up.",
+        "Not a separate legal entity.",
+        "Owners pay individual tax on company profits."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Companies are costly and complex to set up (registration with ASIC, reporting rules).",
+        "A company IS a separate legal entity.",
+        "The company pays company tax on its profits."
+      ]
+    },
+    {
+      "key": "acc100.t1-m17",
+      "legacyId": "t1-m17",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A company must be registered with which regulatory authority?",
+      "explanation": "ASIC registers and regulates companies in Australia.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 17",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Corporations Act.",
+        "CPA Australia.",
+        "Australian Securities and Investments Commission.",
+        "Australian Securities Exchange."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The Corporations Act is a law, not an authority.",
+        "CPA Australia is a professional body for accountants.",
+        null,
+        "The ASX is a stock exchange. Only listed companies deal with it, and it does not register companies."
+      ]
+    },
+    {
+      "key": "acc100.t1-m18",
+      "legacyId": "t1-m18",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "An advantage of the company form of business is that:",
+      "explanation": "A company can sell shares to many investors, so it can raise much more money than a sole trader or partnership.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "it has a limited life.",
+        "its owners have a say in the day-to-day operations of the company.",
+        "it has the ability to raise large amounts of capital.",
+        "it is cheap and easy to establish."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "A company has an unlimited life; it continues when shareholders change.",
+        "Shareholders usually do not run the business; directors and managers do.",
+        null,
+        "Companies are expensive and complex to establish."
+      ]
+    },
+    {
+      "key": "acc100.t1-m19",
+      "legacyId": "t1-m19",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "The form of business structure most likely to be used where assets are held for the benefit of other parties is a:",
+      "explanation": "In a trust, a trustee holds assets on behalf of beneficiaries. That is exactly “holding assets for the benefit of others”.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 19",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "company.",
+        "trust.",
+        "sole trader.",
+        "partnership."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A company holds assets for its own use.",
+        null,
+        "A sole trader holds assets for themselves.",
+        "Partners hold assets for the partnership."
+      ]
+    },
+    {
+      "key": "acc100.t1-m20",
+      "legacyId": "t1-m20",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A disadvantage of a trust is:",
+      "explanation": "Trusts are legally complex (trust deed, trustee duties, distribution rules). This is the disadvantage usually listed in the textbook.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), MCQ 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "note": "Both (b) and (c) can be argued. No official answer key was provided; (c) matches the textbook’s list of trust disadvantages.",
+      "options": [
+        "minimal government regulation.",
+        "difficult and expensive to set up.",
+        "a complex legal structure.",
+        "tax minimisation."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Low regulation would be an advantage, not a disadvantage.",
+        "Also arguably true: trusts can be costly to set up. If your tutor accepts (b), that is fine. (c) is the textbook’s main disadvantage.",
+        null,
+        "Tax minimisation is a reason people USE trusts: an advantage."
+      ]
+    },
+    {
+      "key": "acc100.t1-m3-16",
+      "legacyId": "t1-m3-16",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A business organised as a separate legal entity that is owned by shareholders is a:",
+      "explanation": "Shareholders own companies, and a company is a separate legal entity.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "partnership.",
+        "company.",
+        "sole trader.",
+        "legal partnership."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Partners own partnerships, and a partnership is not a separate legal entity.",
+        null,
+        "One owner, not shareholders, and not a separate legal entity.",
+        "Still a partnership: no shareholders."
+      ]
+    },
+    {
+      "key": "acc100.t1-m3-18",
+      "legacyId": "t1-m3-18",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Retained earnings represent a part of owner’s equity resulting from profit that:",
+      "explanation": "Retained earnings are profits the company has kept (retained) instead of paying out to shareholders as dividends.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "was paid in by the original shareholders.",
+        "has not been distributed as a dividend.",
+        "must be paid to the government in the form of GST.",
+        "must be used when a company makes a call on capital."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Money paid in by shareholders is share capital, not retained earnings.",
+        null,
+        "GST is collected for the government and is a liability, not equity.",
+        "A call on capital asks shareholders for more share capital; it is unrelated."
+      ]
+    },
+    {
+      "key": "acc100.t1-m3-20",
+      "legacyId": "t1-m3-20",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Partnerships are most common among:",
+      "explanation": "Professional practices (medical, accounting, legal) commonly operate as partnerships.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "doctors.",
+        "accountants.",
+        "lawyers.",
+        "all of the above."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "True, but so are the others.",
+        "True, but so are the others.",
+        "True, but so are the others.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t1-m3-25",
+      "legacyId": "t1-m3-25",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A sole trader in Australia is taxed at:",
+      "explanation": "A sole trader is not a separate legal entity, so business profit is added to the owner’s personal income and taxed at their marginal (personal) rate.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.25",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the company tax rate of 30 per cent.",
+        "the same as the rate of capital gains tax for the owner.",
+        "the owner’s marginal tax rate.",
+        "both the rates in (b) and (c) above."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The company rate applies to companies only.",
+        "Capital gains are a separate issue and not the normal tax rate on business profit.",
+        null,
+        "(b) is not right, so (d) cannot be right."
+      ]
+    },
+    {
+      "key": "acc100.t1-s1-2",
+      "legacyId": "t1-s1-2",
+      "week": 1,
+      "type": "short",
+      "prompt": "Differentiate between financial accounting and management accounting. Give an example of how a management accounting report could feed into financial accounting reports.",
+      "explanation": "Key words markers look for: external vs internal users, general vs special purpose, regulated vs not regulated, past vs future, and a sensible link example (product costing → inventory value).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "• Financial accounting: general-purpose reports (income statement, balance sheet, cash flow statement) for EXTERNAL users such as investors, lenders and the ATO. Must follow accounting standards. Usually prepared yearly (or half-yearly) and about the past.\n• Management accounting: special-purpose reports for INTERNAL users (managers). No required format, prepared as often as needed, often about the future (budgets, forecasts, product costs).\n• Example: a management report that works out the cost of making each product (cost of production) is used to value inventory and cost of goods sold, which then appear in the balance sheet and income statement."
+    },
+    {
+      "key": "acc100.t1-s1-6",
+      "legacyId": "t1-s1-6",
+      "week": 1,
+      "type": "short",
+      "prompt": "List five stakeholders of accounting information and describe what information each one needs.",
+      "explanation": "Any five sensible users are fine as long as each is matched to a specific need.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "1. Owners/investors: profitability and growth, return on their investment.\n2. Lenders (banks): ability to repay the loan and pay interest (cash flow, debt levels).\n3. Suppliers: ability to pay accounts on time (liquidity).\n4. Employees and unions: job security, profitability (can wages rise?).\n5. Government / ATO: taxable income, GST, compliance.\nOthers: customers (will the business survive to honour warranties?), managers (costs, budgets, performance)."
+    },
+    {
+      "key": "acc100.t1-s1-13",
+      "legacyId": "t1-s1-13",
+      "week": 1,
+      "type": "short",
+      "prompt": "What is the difference between the Conceptual Framework’s fundamental qualitative characteristics of relevance and faithful representation? Can you think of any trade-offs between them?",
+      "explanation": "Show you know both definitions and give one concrete trade-off (current value vs historical cost, or speed vs accuracy).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "• Relevance: the information can make a difference to users’ decisions (it helps predict the future or confirm past expectations, and it is material).\n• Faithful representation: the information shows what really happened. It is complete, neutral (not biased) and free from error.\n• Trade-off: the most relevant information is often an up-to-date estimate (e.g. current market value of a building), but estimates are less reliable. Historical cost is easy to verify (faithful) but may be out of date (less relevant). Waiting for complete, checked figures also delays the report, which makes it less timely."
+    },
+    {
+      "key": "acc100.t1-s1-18",
+      "legacyId": "t1-s1-18",
+      "week": 1,
+      "type": "short",
+      "prompt": "Explain the relationship between the Australian Accounting Standards Board (AASB) and the International Accounting Standards Board (IASB).",
+      "explanation": "Key points: IASB = global standard setter; AASB = Australian standard setter that adopts IFRS; AASB standards are legally enforceable here.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "The IASB writes International Financial Reporting Standards (IFRS) used around the world. Since 2005 Australia has adopted IFRS: the AASB issues Australian standards that are equivalent to IFRS (sometimes with extra paragraphs for Australian conditions, such as not-for-profit entities). The AASB also contributes to the IASB’s work by commenting on proposed standards. AASB standards have legal force under the Corporations Act."
+    },
+    {
+      "key": "acc100.t1-s3-5",
+      "legacyId": "t1-s3-5",
+      "week": 1,
+      "type": "short",
+      "prompt": "Lucy Lu wants to start a business selling handmade quilts. Advise her on the four factors to consider before choosing a business structure.",
+      "explanation": "The four factors: liability, taxation, set-up cost/complexity (regulation), and control/capital raising/continuity.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.5",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "1. Liability: how much personal risk is she willing to take? Sole trader and partnership owners have unlimited liability; company shareholders have limited liability.\n2. Tax: a sole trader pays tax at her personal marginal rate; a company pays company tax.\n3. Cost and complexity of setting up and running: a sole trader is cheap and simple; a company must register with ASIC and meet reporting rules.\n4. Control and ability to raise money / continuity: as a sole trader she keeps full control but can only use her own money; a company can raise capital by issuing shares and continues if owners change.\nFor a small quilt business, a sole trader is probably the simplest starting point."
+    },
+    {
+      "key": "acc100.t1-s3-7",
+      "legacyId": "t1-s3-7",
+      "week": 1,
+      "type": "short",
+      "prompt": "What are two major advantages and two major disadvantages of a company structure? Illustrate with an ASX-listed company such as JB Hi-Fi Ltd.",
+      "explanation": "Any two clear advantages and two disadvantages, linked to the example company.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Advantages: (1) limited liability: JB Hi-Fi’s shareholders can lose only what they paid for their shares; (2) ability to raise large amounts of capital by issuing shares on the ASX, and the company continues even as shares are traded every day.\nDisadvantages: (1) expensive and complex to set up and run: registration with ASIC, audited annual reports under the Corporations Act and ASX listing rules; (2) owners (shareholders) have little control over day-to-day decisions, which are made by directors and managers, and profits may be taxed at company level."
+    },
+    {
+      "key": "acc100.t1-s3-9",
+      "legacyId": "t1-s3-9",
+      "week": 1,
+      "type": "short",
+      "prompt": "What are the two main forms of trusts in Australia? What tax issues are associated with family trusts?",
+      "explanation": "Name both trust types and explain income-splitting as the main tax issue.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "The two main forms are (1) discretionary (family) trusts, where the trustee decides each year how much income each beneficiary receives, and (2) unit trusts, where beneficiaries hold units and receive income in proportion to their units.\nTax: a trust itself usually pays no tax if all income is distributed. Beneficiaries pay tax at their own rates, so a family trust can distribute income to family members on lower tax rates (tax minimisation). There are rules to limit abuse, e.g. high tax rates on distributions to minors, and undistributed income is taxed at the top rate."
+    },
+    {
+      "key": "acc100.t1-w-cash",
+      "legacyId": "t1-w-cash",
+      "week": 1,
+      "type": "num",
+      "prompt": "SL Consulting (August 2022): Sudhir invests $70,000 cash; pays rent $9,000; buys supplies on account $6,000; pays advertising $1,250; receives $40,000 cash for services; withdraws $10,000; performs $54,000 services on account; pays salaries $25,000; pays for the supplies bought on 3 Aug; collects $40,000 from customers on account; borrows $50,000 on a note payable; buys equipment $42,000 on account; pays utilities $2,750. What is the cash balance at 31 August?",
+      "explanation": "Only transactions that move cash count. Services on account (15 Aug) and equipment on account (29 Aug) do not touch cash.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q1 (SL Consulting)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 146000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Cash in: 70,000 + 40,000 + 40,000 + 50,000 = 200,000.",
+        "Cash out: 9,000 + 1,250 + 10,000 + 25,000 + 6,000 + 2,750 = 54,000.",
+        "200,000 − 54,000 = $146,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-w-profit",
+      "legacyId": "t1-w-profit",
+      "week": 1,
+      "type": "num",
+      "prompt": "Using the SL Consulting August transactions (revenue: $40,000 cash services and $54,000 services on account; expenses: rent $9,000, advertising $1,250, salaries $25,000, utilities $2,750; drawings $10,000), what is the profit for August?",
+      "explanation": "Drawings are NOT an expense, so the $10,000 is left out. Collecting the $40,000 on 23 Aug is not new revenue; it was already counted on 15 Aug.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q1 (SL Consulting)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 56000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Revenue = 40,000 + 54,000 = 94,000.",
+        "Expenses = 9,000 + 1,250 + 25,000 + 2,750 = 38,000.",
+        "Profit = 94,000 − 38,000 = $56,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-w-assets",
+      "legacyId": "t1-w-assets",
+      "week": 1,
+      "type": "num",
+      "prompt": "SL Consulting at 31 August: cash $146,000; accounts receivable $14,000; supplies $6,000; equipment $42,000. What are total assets?",
+      "explanation": "Accounts receivable = 54,000 billed − 40,000 collected = 14,000.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q1 (SL Consulting)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 208000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "146,000 + 14,000 + 6,000 + 42,000 = $208,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-w-equity",
+      "legacyId": "t1-w-equity",
+      "week": 1,
+      "type": "num",
+      "prompt": "SL Consulting has total assets of $208,000, notes payable of $50,000 and accounts payable of $42,000 at 31 August. What is owner’s equity?",
+      "explanation": "Check: capital 70,000 − drawings 10,000 + profit 56,000 = 116,000. Both routes agree, so the equation balances.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q1 (SL Consulting)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 116000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Liabilities = 50,000 + 42,000 = 92,000.",
+        "Equity = Assets − Liabilities = 208,000 − 92,000 = $116,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-w-a",
+      "legacyId": "t1-w-a",
+      "week": 1,
+      "type": "num",
+      "prompt": "Sydney Store, beginning of year: total assets $110,000, total liabilities $85,000. What is total owner’s equity at the beginning of the year (a)?",
+      "explanation": "The accounting equation rearranged: E = A − L.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q2 (a)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 25000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Equity = Assets − Liabilities = 110,000 − 85,000 = $25,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-w-b",
+      "legacyId": "t1-w-b",
+      "week": 1,
+      "type": "num",
+      "prompt": "Sydney Store: opening equity $25,000, closing equity $40,000, drawings $37,000, revenues $220,000, expenses $175,000. What was the additional investment (b)?",
+      "explanation": "Use the ending-capital formula and solve for the missing figure.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q2 (b)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 7000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Profit = 220,000 − 175,000 = 45,000.",
+        "Closing = Opening + Investment + Profit − Drawings → 40,000 = 25,000 + b + 45,000 − 37,000.",
+        "40,000 = 33,000 + b → b = $7,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-w-c",
+      "legacyId": "t1-w-c",
+      "week": 1,
+      "type": "num",
+      "prompt": "Melbourne Store, beginning of year: total assets $129,000, total owner’s equity $80,000. What are total liabilities at the beginning of the year (c)?",
+      "explanation": "L = A − E.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q2 (c)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 49000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Liabilities = Assets − Equity = 129,000 − 80,000 = $49,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-w-d",
+      "legacyId": "t1-w-d",
+      "week": 1,
+      "type": "num",
+      "prompt": "Melbourne Store: opening equity $80,000, closing equity $130,000, additional investment $25,000, revenues $100,000, expenses $60,000. What were drawings (d)?",
+      "explanation": "Drawings are the balancing figure in the ending-capital formula.",
+      "source": "workshop",
+      "sourceRef": "Week 1 workshop, Q2 (d)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 15000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Profit = 100,000 − 60,000 = 40,000.",
+        "130,000 = 80,000 + 25,000 + 40,000 − d.",
+        "130,000 = 145,000 − d → d = $15,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-l1",
+      "legacyId": "t1-l1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "SmartAus pays $1,200 cash to a supplier for supplies it bought on account last week. What is the effect on the accounting equation?",
+      "explanation": "Paying an account payable reduces cash (asset) and reduces accounts payable (liability). It is not an expense: the supplies were recorded as an asset when bought.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, SmartAus example",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Assets ↓ $1,200, Liabilities ↓ $1,200",
+        "Assets ↓ $1,200, Expenses ↑ $1,200",
+        "Assets ↑ $1,200, Liabilities ↑ $1,200",
+        "No effect"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Paying a bill is not an expense. The supplies are still an asset.",
+        "That is the effect of buying on account, not paying.",
+        "Cash leaves the business, so there is an effect."
+      ]
+    },
+    {
+      "key": "acc100.t1-l2",
+      "legacyId": "t1-l2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "A business performs services for a customer on account for $2,000. Which accounts are affected?",
+      "explanation": "“On account” means the customer will pay later, so the business gains a right to receive money (accounts receivable, an asset). The work is done, so revenue is earned now.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, transaction analysis",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Cash ↑, Revenue ↑",
+        "Accounts receivable ↑, Revenue ↑",
+        "Accounts receivable ↑, Accounts payable ↑",
+        "Revenue ↑ only"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "No cash has been received yet.",
+        null,
+        "Accounts payable is money the business owes; here the customer owes the business.",
+        "Every transaction affects at least two items, and the equation must stay balanced."
+      ]
+    },
+    {
+      "key": "acc100.t1-l3",
+      "legacyId": "t1-l3",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which financial statement shows a business’s assets, liabilities and owner’s equity at a specific date?",
+      "explanation": "The balance sheet is a snapshot “as at” one date and is the accounting equation in report form.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, financial statements",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Income statement",
+        "Statement of changes in equity",
+        "Balance sheet",
+        "Statement of cash flows"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The income statement shows revenue and expenses over a period.",
+        "This shows how capital changed over a period.",
+        null,
+        "This shows cash receipts and payments over a period."
+      ]
+    },
+    {
+      "key": "acc100.t1-l4",
+      "legacyId": "t1-l4",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "In what order are the financial statements usually prepared?",
+      "explanation": "Profit from the income statement is needed for the statement of changes in equity, and ending capital from that statement is needed for the balance sheet.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, order of statements",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Balance sheet → income statement → statement of changes in equity",
+        "Income statement → statement of changes in equity → balance sheet",
+        "Statement of changes in equity → income statement → balance sheet",
+        "Statement of cash flows → balance sheet → income statement"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The balance sheet needs ending capital, which needs profit first.",
+        null,
+        "You need profit before you can work out ending capital.",
+        "The cash flow statement is usually prepared last."
+      ]
+    },
+    {
+      "key": "acc100.t1-l5",
+      "legacyId": "t1-l5",
+      "week": 1,
+      "type": "num",
+      "prompt": "SmartAus (September): owner invested $15,000, revenue $4,700, expenses $1,950, drawings $1,300. Opening capital was $0. What is ending capital?",
+      "explanation": "Ending capital = opening + investments + profit − drawings.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, SmartAus",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 16450,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Profit = 4,700 − 1,950 = 2,750.",
+        "Ending capital = 0 + 15,000 + 2,750 − 1,300 = $16,450."
+      ]
+    },
+    {
+      "key": "acc100.t1-l6",
+      "legacyId": "t1-l6",
+      "week": 1,
+      "type": "num",
+      "prompt": "Corner Café earned profit of $40,000 with average total assets of $200,000. What is its return on assets (%)?",
+      "explanation": "Every dollar of assets earned 20 cents of profit.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, return on assets",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 20,
+      "tolerance": 0.1,
+      "unit": "%",
+      "steps": [
+        "ROA = profit ÷ average total assets = 40,000 ÷ 200,000 = 0.20.",
+        "0.20 × 100 = 20%."
+      ]
+    },
+    {
+      "key": "acc100.t1-l7",
+      "legacyId": "t1-l7",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Under the entity concept, if the owner uses business cash to pay for a family holiday, the business records it as drawings, not as an expense.",
+      "explanation": "It is a personal cost, so it is not a business expense. Because business cash was used, it is recorded as drawings (a reduction of owner’s equity).",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, entity concept",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "acc100.t1-l8",
+      "legacyId": "t1-l8",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Under the cost principle, land bought for $300,000 is shown at its current market value of $360,000 a year later.",
+      "explanation": "The cost principle records assets at the price actually paid ($300,000), because that figure can be verified.",
+      "source": "lecture",
+      "sourceRef": "Week 1 lecture, cost principle",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "acc100.t1-x1",
+      "legacyId": "t1-x1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Mia signs a contract to deliver a website to a client next month for $5,000. No work has been done and no money has changed hands. What should Mia record today?",
+      "explanation": "Signing a contract is not a transaction: nothing has been exchanged and no work has been done. Revenue is recorded once the work is performed.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Revenue of $5,000",
+        "Accounts receivable of $5,000",
+        "Nothing",
+        "Unearned revenue of $5,000"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Revenue is earned when the work is done, not when the contract is signed.",
+        "The client owes nothing until the work is done.",
+        null,
+        "Unearned revenue only arises if cash is received in advance."
+      ]
+    },
+    {
+      "key": "acc100.t1-x2",
+      "legacyId": "t1-x2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which transaction increases both assets and owner’s equity?",
+      "explanation": "An owner’s investment increases cash (asset) and capital (equity).",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Buying equipment for cash",
+        "Borrowing from the bank",
+        "The owner investing cash in the business",
+        "Paying a supplier"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "One asset up, another down: total assets unchanged.",
+        "Assets and liabilities increase, not equity.",
+        null,
+        "Assets and liabilities both decrease."
+      ]
+    },
+    {
+      "key": "acc100.t1-x3",
+      "legacyId": "t1-x3",
+      "week": 1,
+      "type": "num",
+      "prompt": "A business has assets of $85,000 and liabilities of $32,500. What is owner’s equity?",
+      "explanation": "Equity is the residual: what is left for the owner after paying all debts.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 52500,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Equity = 85,000 − 32,500 = $52,500."
+      ]
+    },
+    {
+      "key": "acc100.t1-x4",
+      "legacyId": "t1-x4",
+      "week": 1,
+      "type": "num",
+      "prompt": "During the year, a business’s assets increased by $20,000 and its liabilities decreased by $5,000. The owner made no investments or drawings. What was the profit?",
+      "explanation": "Equity changes only through investments, drawings, revenue and expenses.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 25000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Change in equity = change in assets − change in liabilities = 20,000 − (−5,000) = 25,000.",
+        "With no investments or drawings, the whole change in equity is profit: $25,000."
+      ]
+    },
+    {
+      "key": "acc100.t1-x5",
+      "legacyId": "t1-x5",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Collecting $3,000 from a customer who owes money for work done last month increases revenue.",
+      "explanation": "The revenue was recorded last month when the work was done. Collecting the money just swaps accounts receivable for cash. Total assets are unchanged.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "acc100.t1-x6",
+      "legacyId": "t1-x6",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A company’s shareholders are personally liable for all of the company’s debts.",
+      "explanation": "Shareholders have limited liability: they can lose only the money they invested in shares.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "acc100.t1-x7",
+      "legacyId": "t1-x7",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of these is a liability?",
+      "explanation": "Accounts payable is money the business owes to suppliers: an obligation to pay in the future.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Accounts receivable",
+        "Prepaid rent",
+        "Accounts payable",
+        "Drawings"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Money owed TO the business: an asset.",
+        "Rent paid in advance is a future benefit: an asset.",
+        null,
+        "Drawings reduce owner’s equity; they are not a liability."
+      ]
+    },
+    {
+      "key": "acc100.t1-x8",
+      "legacyId": "t1-x8",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "An accountant is asked by a manager to record next year’s sales in this year’s books to hit a bonus target. Which response best reflects ethical behaviour?",
+      "explanation": "Recording revenue in the wrong period misleads users and breaks the accounting standards. The accountant should refuse and, if needed, escalate.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Do it, because the manager is senior",
+        "Do it but disclose it in a footnote",
+        "Refuse and explain it breaks accounting principles and misleads users",
+        "Record half the sales as a compromise"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Seniority does not make an unethical act acceptable.",
+        "A footnote does not fix a misstatement in the figures.",
+        null,
+        "Any deliberate misstatement is still unethical."
+      ]
+    }
+  ]
+}

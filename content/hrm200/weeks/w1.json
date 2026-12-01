@@ -1,0 +1,1804 @@
+{
+  "unitId": "hrm200",
+  "number": 1,
+  "title": "Introduction to Human Resource Management",
+  "shortTitle": "Introduction to HRM",
+  "description": "What HRM is and why it matters, how it evolved, HRM vs general management, the four HRM approaches, the eight roles of an HR manager, drivers of change, HRM activities, ethics, strategy and contemporary issues.",
+  "sources": "Topic 1 lecture (46 slides) · Reading: Stone et al. (2024), opening chapter · Topic 1 in-class activity (Identify HR roles)",
+  "topicTitle": "Introduction to Human Resource Management",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Think about the last time you went into a big supermarket. Someone decided how many staff to roster on a Saturday, someone hired and trained the checkout operator, someone made sure they are paid the right wage, someone wrote the safety rules for the forklift in the back, and someone is trying to stop good staff from leaving for a competitor. All of those jobs belong to **human resource management (HRM)**."
+    },
+    {
+      "type": "paragraph",
+      "text": "This first topic gives you the big picture. You will learn what HRM is, how it grew from a filing-and-payroll job into a **strategic** business function, the different **approaches** organisations take to their people, the **eight roles** an HR manager plays, and the issues (technology, law, ethics, wellbeing, diversity) shaping HR today. Every later topic (planning, law, job design, recruitment) fits inside this picture."
+    },
+    {
+      "type": "callout",
+      "variant": "quiz",
+      "title": "Assessed twice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Week 1 is in **Quiz 1** (Weeks 1–2) and again in **Quiz 2** (Weeks 1–5), so it is worth learning properly the first time."
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Define HRM and explain its strategic importance to organisational success (LO1)",
+    "Trace the evolution of HRM from personnel management to today (LO2)",
+    "Describe the multiple roles of HR managers (LO3)",
+    "Compare HRM approaches (hard, soft, strategic, evidence-based) and the drivers of change (LO4)",
+    "Explain HRM activities, ethical issues and how HR strategy links to business strategy",
+    "Discuss contemporary HRM issues: wellbeing, hybrid work, AI, diversity and inclusion"
+  ],
+  "lessons": [
+    {
+      "key": "hrm200.w1.what",
+      "legacySectionId": "what",
+      "title": "What is HRM, and why does it matter?",
+      "summary": "HRM is the strategic management of an organisation’s workforce to achieve business objectives by optimising employee performance and satisfaction.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definition from the lecture (slide 8)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**HRM is the strategic management of an organisation’s workforce to achieve business objectives by optimising employee performance and satisfaction.**"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That sentence packs in four ideas. Let’s unpack each one, because quiz questions often test whether you understand the parts:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "“Strategic management”",
+              "HR is not just admin. It is planned on purpose to support where the business is heading (its strategy)."
+            ],
+            [
+              "“of an organisation’s workforce”",
+              "The people: employees, managers, sometimes contractors. People are treated as a resource the business invests in."
+            ],
+            [
+              "“to achieve business objectives”",
+              "The point of HR is to help the business succeed (profit, growth, good service, safety)."
+            ],
+            [
+              "“by optimising performance AND satisfaction”",
+              "Both matter: people who do their job well AND are reasonably happy. Satisfied people stay longer and work harder."
+            ]
+          ],
+          "header": [
+            "Part of the definition",
+            "What it means in plain English"
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "High-performance work systems (HPWS)",
+          "source": "Topic 1, slide 8",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "An HPWS is a bundle of HR practices (careful hiring, training, fair rewards, involving employees in decisions) that are designed together and lined up with the business strategy, so that employees have the knowledge, skills and abilities to perform at a high level."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Single practices on their own have a small effect. When they reinforce each other (you hire good people, train them, reward them fairly and give them a say), the effect on productivity, turnover and financial results is larger."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for several HR practices working together and linked to strategy, with outcomes like higher productivity, lower turnover and better financial results."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A sports club that recruits talented juniors, gives them good coaching, rewards effort and lets senior players help plan training. Each practice supports the others."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A bank hires for customer-service attitude, trains staff on products, pays bonuses for customer satisfaction and runs staff suggestion programs. Together these lift productivity and cut turnover."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What does “a correlation of about 0.29 (roughly 8% of variance)” mean?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The slide quotes a large research study (Saridakis, Lai and Cooper, 2017) that combined many long-term studies. They found a **correlation of about 0.29** between HR practices and firm performance. Here is what that means for a beginner:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "A **correlation** measures how strongly two things move together, from 0 (no link) to 1 (perfect link). 0.29 is a real but moderate positive link: firms with better HR practices *tend* to perform better.",
+            "“**About 8% of variance**” comes from squaring the correlation: 0.29 × 0.29 ≈ 0.084 ≈ 8%. It means HR practices explain about 8% of the differences in performance between firms. The other 92% comes from things like the economy, products, competitors and luck.",
+            "**Longitudinal** means the studies followed firms over time, which makes the evidence stronger than a one-off snapshot (good HR came *before* the better results)."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Why 8% is still a big deal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "8% may sound small, but in business few single factors explain that much. For a company with $500 million revenue, even a small performance edge is worth millions. That is why HR is treated as strategic."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The other two ideas on slide 8"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Employee engagement:** a supportive, inclusive culture builds motivation, loyalty and productivity, which keeps a business successful in competitive markets.",
+            "**Real-world practice:** leading Australian employers see people as their *most valuable resource* and act deliberately to support their contribution."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.evolution",
+      "legacySectionId": "evolution",
+      "title": "How HRM evolved: from personnel to strategic partner",
+      "summary": "HR moved from 1950s personnel administration, to 1980s HRM, to 1990s strategic HRM, to 2010s digital and analytics HR, to today’s continuous improvement focus.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "HR did not always look like it does today. Its history explains why the lecture keeps using the word “strategic”: HR has been climbing from the back office into the boardroom. Click through each era:"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "Evolution of HRM (slide 9)",
+            "steps": [
+              {
+                "label": "1950s",
+                "title": "Personnel management",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Administrative tasks, compliance and industrial relations (dealing with unions), with a focus on record-keeping and basic workforce management. Think: filing cabinets, payroll and hiring paperwork. HR *reacts* to problems."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "1980s",
+                "title": "Emergence of HRM",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "A shift towards employee development and engagement, shaped by globalisation and technology, moving **beyond transactional functions**. People are seen as something to develop, not just administer."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "1990s",
+                "title": "Strategic HRM",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "HR practices are **integrated with business strategy** to build competitive advantage. HR starts asking: “What people do we need to win in our market?”"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "2010s",
+                "title": "Digital & analytics HR",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "HR analytics and digital tools support workforce planning and leadership development. Decisions are based on data, not just gut feeling (you will study this in Week 2)."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Today",
+                "title": "Continuous improvement",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Global continuous-improvement ideas promote ongoing people development, adaptability and innovation. HR is never “finished”: it keeps adapting."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory trick: Paper → People → Plan → Data → Adapt",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "1950s paper (personnel admin) → 1980s people (development) → 1990s plan (strategy) → 2010s data (analytics) → today adapt (continuous improvement)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Transactional vs strategic HR",
+          "source": "Slide 9 (extra explanation)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Transactional HR is the routine processing work: paying people, recording leave, filing contracts. Strategic HR is about long-term decisions that help the business win: what skills will we need in five years, how do we keep our best people, what culture do we want?"
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Transactional work must be done correctly, but it does not create an advantage on its own. Strategic work is what makes HR valuable to senior management."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask: is this a routine, repeated process (transactional) or a decision about the future direction of the workforce (strategic)?"
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Paying your phone bill each month is transactional. Deciding to switch to a cheaper plan for the next two years is strategic."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Processing a new starter’s tax form = transactional. Designing a graduate program to build future leaders = strategic."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Which era of HRM is best described as ‘HR practices integrated with business strategy to build competitive advantage’?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Strategic HRM (1990s). Personnel management (1950s) was administrative; the 1980s added development and engagement; the 2010s added analytics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.hrm-vs-mgmt",
+      "legacySectionId": "hrm-vs-mgmt",
+      "title": "HRM vs general management",
+      "summary": "HRM focuses on people strategy, engagement, talent and culture; general management focuses on operational efficiency, resources, budgets and processes, and supports HR with structure.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every manager manages people, so how is HRM different from ordinary management? The lecture (slide 10) compares them. They are **partners**, not rivals: each needs the other."
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Human resource management focus",
+            "b": "Management focus",
+            "rows": [
+              [
+                "Main aim",
+                "Develops people strategies aligned with organisational goals",
+                "Ensures operational efficiency and effective resource allocation"
+              ],
+              [
+                "Priorities",
+                "Engagement, talent acquisition, retention and development",
+                "Coordinates tasks, processes and workflows to achieve objectives"
+              ],
+              [
+                "Builds…",
+                "Capability through a motivated, skilled workforce",
+                "Results by managing budgets, timelines and productivity metrics"
+              ],
+              [
+                "Emphasis",
+                "Culture-building, leadership development and change management",
+                "Stability through planning, organising and controlling"
+              ],
+              [
+                "Contribution",
+                "Uses strategic HR practices to create competitive advantage through people",
+                "Supports HR by providing structure and resources for talent to perform"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A café chain is opening 10 new stores. Sort the work between HRM and general management."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Management:** chooses locations, sets each store’s budget and opening dates, organises equipment and supply chains (resources, budgets, timelines, workflows)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**HRM:** forecasts how many baristas and store managers are needed, designs recruitment, builds a training program and a culture of great service (people strategy, talent, culture)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Working together:** management gives HR the structure and budget; HR gives management a capable workforce. Without both, the stores fail."
+              }
+            ]
+          ],
+          "title": "Who does what at a café chain?",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "HRM is about building the people capability; management is about running operations efficiently. They depend on each other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.approaches",
+      "legacySectionId": "approaches",
+      "title": "Four approaches to HRM: hard, soft, strategic and evidence-based",
+      "summary": "Hard HRM treats people as costs to control; soft HRM invests in wellbeing and commitment; strategic HRM aligns HR with business goals; evidence-based HRM uses data and research.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Organisations have different philosophies about their people. Slide 11 names four approaches. They are not always either/or: many organisations mix them."
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture (slide 11)",
+            "items": [
+              {
+                "title": "Hard HRM",
+                "tag": "People = resources",
+                "body": "Treats employees primarily as resources to be managed efficiently, emphasising cost control, productivity and strict performance monitoring.",
+                "more": "Example: a call centre that tracks call times to the second, uses scripts, and cuts staff when demand falls. Strength: efficiency and cost control. Risk: low morale and high turnover."
+              },
+              {
+                "title": "Soft HRM",
+                "tag": "People = humans to develop",
+                "body": "Prioritises employee development, wellbeing and positive relationships, building motivation and commitment through supportive management.",
+                "more": "Example: a tech company with mentoring, wellbeing days and lots of staff consultation. Strength: commitment and retention. Risk: can be costly if not linked to results."
+              },
+              {
+                "title": "Strategic HRM",
+                "tag": "People = competitive advantage",
+                "body": "Integrates HR practices with broader business goals, aligning talent management, culture and leadership development to drive long-term success.",
+                "more": "Example: an airline that wants to be known for safety and service hires, trains and rewards exactly for those things. Every HR practice points the same direction as the business strategy."
+              },
+              {
+                "title": "Evidence-based HRM",
+                "tag": "Decisions = data",
+                "body": "Uses data analytics and research to inform HR decisions, applying measurable insights to recruitment, performance and workforce planning.",
+                "more": "Example: HR finds from data that new hires referred by employees stay twice as long, so it expands the referral program. Decisions are tested, not guessed."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Hard vs soft: the key contrast",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Hard** = the word “resource” in human resource (cost, control, efficiency). **Soft** = the word “human” (development, wellbeing, commitment). Exam questions often describe a workplace and ask which approach it shows: look for monitoring and cost-cutting (hard) vs mentoring and wellbeing (soft)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Which HRM approach is this?",
+            "intro": "Read each workplace description and pick the approach it best shows.",
+            "categories": [
+              {
+                "id": "hard",
+                "label": "Hard"
+              },
+              {
+                "id": "soft",
+                "label": "Soft"
+              },
+              {
+                "id": "strat",
+                "label": "Strategic"
+              },
+              {
+                "id": "evid",
+                "label": "Evidence-based"
+              }
+            ],
+            "items": [
+              {
+                "text": "A warehouse sets strict pick-rate targets, monitors every worker by scanner data and cuts shifts whenever orders drop.",
+                "answer": "hard",
+                "why": "Cost control, productivity targets and strict monitoring treat people mainly as a resource."
+              },
+              {
+                "text": "A hospital introduces free counselling, flexible rosters and a mentoring scheme to build nurses’ commitment.",
+                "answer": "soft",
+                "why": "Development, wellbeing and supportive relationships are the soft approach."
+              },
+              {
+                "text": "A bank that plans to become “digital first” redesigns its hiring, training and leadership programs around digital skills.",
+                "answer": "strat",
+                "why": "HR practices are deliberately aligned with the business strategy."
+              },
+              {
+                "text": "HR runs a statistical analysis showing that staff who complete onboarding within 2 weeks are 30% less likely to quit, and changes the onboarding process.",
+                "answer": "evid",
+                "why": "The decision is driven by data analysis and measurable insight."
+              },
+              {
+                "text": "A retailer pays the legal minimum, uses casual staff only and measures managers purely on wage cost as a % of sales.",
+                "answer": "hard",
+                "why": "The focus is on cost efficiency, not development or commitment."
+              },
+              {
+                "text": "A consulting firm reviews published research on flexible work before writing its hybrid-work policy.",
+                "answer": "evid",
+                "why": "Using research evidence to inform an HR decision is evidence-based HRM."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.roles",
+      "legacySectionId": "roles",
+      "title": "The multiple roles of the HR manager",
+      "summary": "An HR manager plays eight roles: strategic partner, HR functional expert, employee advocate, change & cultural catalyst, talent manager, organisation ambassador, board & senior executive counsellor and legal adviser.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A modern HR manager wears many hats. Slide 12 lists **eight roles**. You need to be able to name them and, more importantly, recognise them from a description. Tap each card:"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "cols": 2,
+            "source": "Lecture (slides 12–17)",
+            "items": [
+              {
+                "title": "1. Strategic partner",
+                "tag": "Business strategy alignment",
+                "body": "Helps develop and execute organisational strategy; links all human capital initiatives to financial and operational goals.",
+                "more": "Five parts (slide 13): strategic integration, data exploitation (big data, cloud, social media), business alignment, value maximisation (measurable competitive advantage) and executive counsel (confidant to the Board). Example: HR sits in the meeting where the CEO plans expansion into Asia and plans the workforce for it."
+              },
+              {
+                "title": "2. HR functional expert",
+                "tag": "Process & analytics mastery",
+                "body": "Expert in the HR processes themselves: redesigns workflows with technology and measures HR outcomes.",
+                "more": "Slide 14: process re-engineering (streamlining recruitment, onboarding, performance management), value measurement with KPIs (cost vs quality), data-driven insights, linking employee attitudes to business outcomes, and technology adoption (cloud platforms, e-HRM). Example: moving all leave requests to a self-service app."
+              },
+              {
+                "title": "3. Employee advocate",
+                "tag": "Employee voice & welfare",
+                "body": "Makes sure employees are heard and looked after.",
+                "more": "Slide 15: valuing employee feedback (open channels so voices shape decisions), promoting wellbeing initiatives (mental health, work-life balance) and fostering trust and productivity (transparent, inclusive culture). Example: running an anonymous staff survey and acting on the results."
+              },
+              {
+                "title": "4. Change & cultural catalyst",
+                "tag": "Driving organisational change",
+                "body": "Leads cultural change and helps people adapt.",
+                "more": "Slide 16: leading organisational transformation, fostering adaptability (a resilient, flexible workforce), effective communication strategies to build buy-in, and navigating technological disruptions (preparing employees for new tools, minimising resistance). Example: managing a merger of two companies’ cultures."
+              },
+              {
+                "title": "5. Talent manager",
+                "tag": "Attraction & retention",
+                "body": "Finds, develops and keeps the best people.",
+                "more": "Slide 17: predictive analytics (spotting future leaders), core staffing (attract, develop, retain high performers), proactive scouting (tech-savvy talent spotting beyond traditional channels), global mobility (placing local and international talent across borders) and pipeline development (internal bench for leadership continuity)."
+              },
+              {
+                "title": "6. Organisation ambassador",
+                "tag": "Professional representation",
+                "body": "Represents HR and the organisation professionally to outsiders, and markets HR’s value inside.",
+                "more": "Slide 18: represents the organisation to external stakeholders, markets HR’s strategic value internally to win cross-functional buy-in, builds a professional brand that earns trust, and bridges HR and other departments. Example: speaking at a university careers fair about the company."
+              },
+              {
+                "title": "7. Board & senior executive counsellor",
+                "tag": "Confidant & advisor",
+                "body": "A trusted, confidential adviser to the Board and senior managers on people decisions.",
+                "more": "Example: the CEO privately asks the HR director how to handle a struggling senior executive, or which leaders are ready to succeed her. Linked to the “executive counsel” part of the strategic partner role."
+              },
+              {
+                "title": "8. Legal adviser",
+                "tag": "Compliance & risk monitor",
+                "body": "Ensures the organisation follows EEO, WHS and Fair Work Commission requirements.",
+                "more": "Slide 18: ensures adherence to EEO, WHS and Fair Work requirements; monitors legal hazards to protect HR practitioners and the firm from prosecution and embarrassment; keeps up to date with regulatory changes; guides compliance that supports ethical, fair practice. (Week 3 is all about this.)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory aid: “Some Funny Employees Can’t Take Our Boss Lightly”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**S**trategic partner · **F**unctional expert · **E**mployee advocate · **C**hange catalyst · **T**alent manager · **O**rganisation ambassador · **B**oard counsellor · **L**egal adviser."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Name the HR role",
+            "intro": "Each scenario shows an HR manager in one of the eight roles. Which one?",
+            "categories": [
+              {
+                "id": "sp",
+                "label": "Strategic partner"
+              },
+              {
+                "id": "fe",
+                "label": "Functional expert"
+              },
+              {
+                "id": "ea",
+                "label": "Employee advocate"
+              },
+              {
+                "id": "cc",
+                "label": "Change catalyst"
+              },
+              {
+                "id": "tm",
+                "label": "Talent manager"
+              },
+              {
+                "id": "la",
+                "label": "Legal adviser"
+              },
+              {
+                "id": "oa",
+                "label": "Ambassador"
+              }
+            ],
+            "items": [
+              {
+                "text": "Joins the executive team’s 5-year planning and works out the skills needed for a new product line.",
+                "answer": "sp",
+                "why": "Contributing to the development and execution of business strategy is the strategic partner role."
+              },
+              {
+                "text": "Replaces paper onboarding with a cloud system and tracks time-to-productivity as a KPI.",
+                "answer": "fe",
+                "why": "Re-engineering HR processes with technology and measuring them with KPIs is the functional expert role."
+              },
+              {
+                "text": "Sets up an anonymous feedback channel and a mental-health program after staff report burnout.",
+                "answer": "ea",
+                "why": "Giving employees a voice and protecting wellbeing is the employee advocate role."
+              },
+              {
+                "text": "Plans the communication and training to help staff accept a new AI scheduling system.",
+                "answer": "cc",
+                "why": "Managing technological disruption and building buy-in during change is the change & cultural catalyst role."
+              },
+              {
+                "text": "Uses data to identify high-potential juniors and builds a leadership development pipeline.",
+                "answer": "tm",
+                "why": "Predictive analytics and pipeline development are parts of the talent manager role."
+              },
+              {
+                "text": "Checks that a new job advertisement complies with EEO law and updates policies after a WHS law change.",
+                "answer": "la",
+                "why": "Compliance with EEO, WHS and Fair Work rules is the legal adviser role."
+              },
+              {
+                "text": "Presents the company’s graduate program at a university careers expo.",
+                "answer": "oa",
+                "why": "Representing the organisation professionally to external stakeholders is the organisation ambassador role."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Operational, managerial or strategic? (In-class activity)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Topic 1 activity asks you to map HR roles you can observe in a local organisation to three levels:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Operational",
+              "Admin and compliance: routine work that keeps things running correctly",
+              "Payroll officer, processing leave, WHS paperwork"
+            ],
+            [
+              "Managerial",
+              "Coordinating people and programs",
+              "Recruiter organising interviews, trainer running courses, WHS coordinator"
+            ],
+            [
+              "Strategic",
+              "Business-linked decisions about the future workforce",
+              "HR director in strategic planning, L&D manager building leadership pipelines"
+            ]
+          ],
+          "header": [
+            "Level",
+            "What it means",
+            "Examples"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Model answer idea for the activity",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At a hospital, HR roles visible to patients are few (maybe uniforms and staffing levels). Hidden roles include credential checks, WHS (infection control, manual handling), rostering and payroll. Operational and compliance work usually dominates in hospitals because regulation is heavy. A tech startup tends to be more strategic and talent-focused (hiring scarce engineers, culture), while a retailer focuses on high-volume recruitment, rostering and casual staff. HR becomes more strategic when it uses data, joins business planning and links its programs to business goals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.drivers",
+      "legacySectionId": "drivers",
+      "title": "Drivers of change and strategic business alignment",
+      "summary": "Technology, globalisation, diversity and inclusion, and evolving employee expectations are forcing HR to change; HR responds by aligning with organisational goals, joining business planning and managing legal risk.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Why is HR changing so fast? Slide 19 names four **drivers of change**:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Technological advancements",
+              "AI recruitment tools, HR analytics and automation are transforming talent acquisition and workforce management.",
+              "Use data-driven decisions; build digital skills."
+            ],
+            [
+              "Globalisation impact",
+              "Greater talent mobility and virtual teams create diverse international collaboration.",
+              "Support cross-cultural communication."
+            ],
+            [
+              "Diversity and inclusion",
+              "Multicultural and multigenerational workforces boost creativity and innovation.",
+              "Build inclusive cultures that attract talent."
+            ],
+            [
+              "Evolving employee expectations",
+              "Employees prioritise flexibility, wellbeing and meaningful work.",
+              "Policies that balance productivity with health."
+            ]
+          ],
+          "header": [
+            "Driver",
+            "What is happening",
+            "What HR must do"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Strategic business alignment (slide 20)"
+        },
+        {
+          "type": "paragraph",
+          "text": "To respond to these drivers, HR managers do four things:"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Align HR with organisational goals:** integrate HR practices with strategic objectives so workforce capability supports growth.",
+            "**Contribute to business planning:** join strategic planning to forecast talent needs, influence organisational design and support leadership development.",
+            "**Legal compliance and risk management:** follow employment laws and reduce legal risk through policies, training and ethical standards.",
+            "**Safeguard organisational integrity:** through ethics and compliance oversight, protect the organisation’s reputation, culture and values."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Example: one driver, four responses",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Driver: employees now expect flexibility. HR aligns (flexible work supports the goal of attracting scarce talent), plans (forecasts office space and team needs), manages legal risk (follows Fair Work rules on requests for flexible work) and safeguards integrity (applies the policy fairly to all staff)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.activities",
+      "legacySectionId": "activities",
+      "title": "HRM activities and how they drive productivity",
+      "summary": "Core HRM activities (workforce planning, recruitment and selection, performance management, rewards, learning and development, capability development) build capability and productivity that support business goals.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Slide 21 explains *why* HRM activities matter strategically: they drive capability, support talent and performance, link people to business goals, focus on productivity and advantage, and build leadership and culture. Slide 22 lists the six core activities:"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "cols": 3,
+            "source": "Lecture (slide 22)",
+            "items": [
+              {
+                "title": "Workforce planning",
+                "body": "Forecasting future talent needs so the right people are in place for evolving demands. (Week 2)"
+              },
+              {
+                "title": "Recruitment and selection",
+                "body": "Structured processes identify and attract qualified candidates who fit the culture. (Week 5)"
+              },
+              {
+                "title": "Performance management",
+                "body": "Clear expectations, feedback and appraisal systems drive accountability and improvement."
+              },
+              {
+                "title": "Rewards and recognition",
+                "body": "Competitive rewards and recognition programs motivate and retain top talent."
+              },
+              {
+                "title": "Learning and development",
+                "body": "Training, leadership development and succession planning support continuous skill growth."
+              },
+              {
+                "title": "Capability development",
+                "body": "Targeted capability programs build workforce skills and organisational effectiveness."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "These activities are linked in a chain",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Plan how many people you need → recruit and select them → manage and reward their performance → develop them → plan again. Job analysis (Week 4) sits underneath all of them."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "HRM and productivity (slide 23)"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Productivity** means how much output you get from the inputs you use (e.g. customers served per staff hour). HR lifts productivity in five ways:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Impact on employee output:** motivation, clear goals and supportive management.",
+            "**Efficient workforce planning:** the right people in the right roles (no idle staff, no gaps).",
+            "**Training enhances performance:** skills to meet evolving job demands.",
+            "**Boosting engagement:** recognition and communication lift morale and commitment.",
+            "**Evidence-based HR decisions:** analytics optimise service metrics and engagement."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.ethics",
+      "legacySectionId": "ethics",
+      "title": "Ethical issues in HRM",
+      "summary": "HRM must protect employee privacy, be fair and transparent, comply with labour law, avoid bias, and promote ethical leadership.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Ethics** means doing what is morally right, not just what is legal or profitable. HR handles people’s jobs, pay and personal information, so ethics is central. Slide 24 lists five issues:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Employee privacy protection",
+              "Safeguard personal data and respect confidentiality to keep trust and meet privacy laws.",
+              "A manager shares an employee’s medical certificate with the team."
+            ],
+            [
+              "Fairness and transparency",
+              "Fair, transparent decisions with equal treatment in recruitment, promotion and rewards.",
+              "Promotions go to the manager’s friends with no clear criteria."
+            ],
+            [
+              "Labour law compliance",
+              "Follow employment laws on safety, wages and non-discrimination.",
+              "Underpaying casual staff below the award rate."
+            ],
+            [
+              "Avoiding bias",
+              "Unbiased recruitment and promotion reduce discrimination and support diversity.",
+              "Rejecting CVs with “foreign-sounding” names."
+            ],
+            [
+              "Promoting ethical leadership",
+              "Leaders model ethical behaviour, building accountability and integrity.",
+              "A CEO who ignores bullying by a high-performing salesperson."
+            ]
+          ],
+          "header": [
+            "Ethical issue",
+            "What it requires",
+            "Breach example"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Legal vs ethical",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some things are legal but still unethical (e.g. quietly monitoring staff in ways that are allowed but undermine trust). Good HR asks both “Is it legal?” and “Is it right?”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.strategy",
+      "legacySectionId": "strategy",
+      "title": "Strategy, the strategic approach to HRM and its challenges",
+      "summary": "Strategy is a long-term plan; strategic HRM flows from business strategy → HR strategy → HR practices → employee behaviour → performance, with feedback, and faces resistance, resources, measurement, rapid change and short- vs long-term tensions.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What is strategy? (slide 25)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Long-term planning",
+              "A comprehensive plan to achieve long-term objectives and sustainable success."
+            ],
+            [
+              "Resource alignment",
+              "Optimal use and coordination of people, finances and technology to support key priorities."
+            ],
+            [
+              "Decision-making under uncertainty",
+              "Weighing uncertain markets, risks and changing environments while keeping flexibility."
+            ],
+            [
+              "Adaptability",
+              "Adjusting plans in response to internal and external change."
+            ],
+            [
+              "HR strategy support",
+              "HR strategy aligns workforce capabilities with business goals, reinforcing direction and competitive advantage."
+            ]
+          ],
+          "header": [
+            "Element of strategy",
+            "Meaning"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Strategic approach to HRM (slide 26)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Align HR policies with vision:** all people management heads in one direction.",
+            "**Develop talent pipelines:** proactive workforce planning, succession and continuous learning.",
+            "**Foster a supportive culture:** innovation and collaboration lift engagement and retention.",
+            "**Use data-driven decisions:** analytics inform recruitment, development and resources.",
+            "**Continuous monitoring and adaptation:** evaluate HR strategies and adapt them."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "Strategic HRM flow diagram (slide 27): click each stage",
+            "steps": [
+              {
+                "title": "Business strategy guides HR",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Organisational goals and long-term plans guide HR strategy, keeping it aligned with business objectives."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "HR strategic plan",
+                  "Alignment matrix",
+                  "Stakeholder input documentation"
+                ]
+              },
+              {
+                "title": "HR strategy drives HR practices",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "HR policies, programs and initiatives support workforce capability and culture."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "Recruitment plans",
+                  "Training programs",
+                  "Performance management systems"
+                ]
+              },
+              {
+                "title": "HR practices shape behaviour",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Effective HR practices guide employees towards behaviours that support organisational goals."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "Employee engagement surveys",
+                  "Behavioural feedback",
+                  "Recognition programs"
+                ]
+              },
+              {
+                "title": "Performance impacts success",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Performance drives business targets; continuous feedback adjusts HR and business strategy (the loop starts again)."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "Performance reports",
+                  "Business outcome analysis",
+                  "Continuous improvement plans"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "An airline’s business strategy is “be the most on-time airline in Australia”. Trace it through the four stages."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Business strategy → HR strategy:** HR decides it needs well-trained, quick-acting ground crews and a culture of punctuality."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**HR strategy → HR practices:** recruit for teamwork and reliability; train crews in fast turnaround; reward on-time performance."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Practices → behaviour:** crews cooperate and turn planes around faster; recognition reinforces it."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Behaviour → performance → feedback:** on-time rates rise; reports show which airports lag, so HR adjusts training there."
+              }
+            ]
+          ],
+          "title": "Following the flow at an airline",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Every HR practice is chosen because it supports the business strategy, and results feed back to improve both."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Challenges in strategy (slide 28)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Resistance to change",
+              "Culture often resists new HR strategies, slowing adoption; strong change management is needed."
+            ],
+            [
+              "Resource limitations",
+              "Limited budgets and staffing constrain the scope and speed of HR initiatives."
+            ],
+            [
+              "Measuring HR impact",
+              "Quantifying HR’s contribution to business outcomes is difficult, which makes it hard to justify investment."
+            ],
+            [
+              "Rapid technological and market changes",
+              "Fast external change demands agile HR strategies."
+            ],
+            [
+              "Balancing short- and long-term goals",
+              "HR must handle immediate operational needs while building future success."
+            ]
+          ],
+          "header": [
+            "Challenge",
+            "Why it is hard"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.contemporary",
+      "legacySectionId": "contemporary",
+      "title": "Contemporary issues: law, wellbeing, hybrid work, AI and diversity",
+      "summary": "Today’s HR must handle rapid technological change, AI, wellbeing, hybrid work, diversity and inclusion, legal compliance, talent shortages, global teams and future trends such as sustainability.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Slides 29–39 survey the issues HR faces today. Read them as a list of “hot topics” that can appear in scenario questions."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Introduction to contemporary issues (slide 29)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Rapid technological and social change:** continuous digital transformation requires agile adaptation.",
+            "**AI in recruitment and performance:** streamlines screening but raises fairness and bias concerns.",
+            "**Focus on employee wellbeing:** mental health programs, flexible work and resilience training.",
+            "**Hybrid work models:** flexible schedules and virtual collaboration lift productivity and satisfaction.",
+            "**Diversity and inclusion driving innovation:** equity policies and bias reduction foster creativity and better decisions."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Legal compliance overview (slide 30)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Fair Work Act",
+              "Minimum employment standards, employee rights and employer obligations in Australian workplaces."
+            ],
+            [
+              "Work Health and Safety",
+              "Safe workplaces, preventing injury and promoting wellbeing through risk management."
+            ],
+            [
+              "Equal Employment Opportunity",
+              "Prevents discrimination; equal access regardless of gender, race, age or disability."
+            ],
+            [
+              "Anti-discrimination laws",
+              "Protect from harassment and unfair treatment based on race, gender, religion or sexual orientation."
+            ],
+            [
+              "Consequences of non-compliance",
+              "Legal penalties, fines, reputational damage and loss of employee trust and morale."
+            ]
+          ],
+          "header": [
+            "Law / area",
+            "What it does"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Preview",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Week 3 covers these laws in depth. For now, just know the names and what each protects."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Employee wellbeing (slide 33)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mental health support (counselling, resources), flexible work arrangements, stress management initiatives (workshops, mindfulness, resilience training), a healthy workplace culture (open communication, inclusivity, recognition, safety) and monitoring wellbeing (surveys, check-ins)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Hybrid work models (slide 34)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Benefits",
+            "b": "Challenges",
+            "rows": [
+              [
+                "Choice",
+                "Employees choose home or office, balancing preferences with operational needs",
+                "Must still meet operational needs"
+              ],
+              [
+                "Technology",
+                "Video conferencing, project software and messaging enable seamless communication",
+                "Relies on good tools and digital skills"
+              ],
+              [
+                "People",
+                "Flexible scheduling supports work-life balance",
+                "Team cohesion: relationships and culture are harder to sustain when dispersed"
+              ],
+              [
+                "Productivity",
+                "Can rise: less commute stress, more autonomy",
+                "Needs clear expectations and tracking"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "AI and digital HR (slide 35)"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI recruitment tools (source and screen candidates), chatbots (24/7 HR answers), predictive analytics (forecast trends and skill gaps), automation of HR tasks (payroll, attendance, compliance reporting) and **ethical concerns** (bias, privacy, transparency and accountability, needing governance)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Diversity and inclusion (slide 36)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Building inclusive workplaces, gender equity policies (equal pay, advancement, representation), bias reduction training (unconscious bias), inclusive leadership, and measuring diversity impact (linking diversity to innovation and performance)."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Diversity vs inclusion",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Diversity** is who is in the room (a mix of genders, cultures, ages, abilities). **Inclusion** is whether they are heard and valued once they are there. You can have diversity without inclusion; HR aims for both."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Strategic challenges (slide 37) and future trends (slide 38)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Strategic challenges now",
+            "b": "Future trends",
+            "rows": [
+              [
+                "1",
+                "Cost vs wellbeing balance",
+                "Increased AI use (automation, predictive analytics, personalised support)"
+              ],
+              [
+                "2",
+                "Talent shortages: skilled staff hard to find",
+                "Employee experience design: tailored work experiences"
+              ],
+              [
+                "3",
+                "Managing global teams across cultures and time zones",
+                "Remote and hybrid work expansion becoming standard"
+              ],
+              [
+                "4",
+                "Technological disruptions: continuous upskilling",
+                "Data-driven HR decisions"
+              ],
+              [
+                "5",
+                "Adapting to market, regulatory and social change",
+                "Sustainability focus: eco-friendly practices aligned with corporate values"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Summary of issues (slide 39)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Strategic role of HRM: a core strategic function, no longer just administration.",
+            "People-centred approach: people drive performance.",
+            "Evidence-based practices: data improves planning and performance management.",
+            "Ethical and legal challenges: fairness, bias, privacy, labour law, ethical leadership.",
+            "Technology and wellbeing: AI transforms HR; wellbeing is a strategic priority.",
+            "Diversity and future agility: inclusive cultures drive innovation; HR must adapt."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w1.outcomes",
+      "legacySectionId": "outcomes",
+      "title": "HRM outcomes and measuring HR performance",
+      "summary": "Good HRM reduces turnover, improves productivity, enhances reputation, raises engagement and builds adaptability, and HR proves this with metrics, turnover analysis, training ROI, engagement surveys and links to business outcomes.",
+      "displayOrder": 11,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "HRM outcomes (slide 31)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Reduced turnover",
+              "Effective recruitment, onboarding and retention strategies cut turnover, saving costs and preserving knowledge."
+            ],
+            [
+              "Improved productivity",
+              "Strategic HRM optimises capability, streamlines processes and fosters high performance."
+            ],
+            [
+              "Enhanced reputation",
+              "A positive employer brand attracts top talent."
+            ],
+            [
+              "Higher employee engagement",
+              "Recognition and development boost morale and commitment."
+            ],
+            [
+              "Better adaptability",
+              "Continuous learning and agility help respond to market change."
+            ]
+          ],
+          "header": [
+            "Outcome",
+            "How HR achieves it"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Measuring HR performance (slide 32)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Remember the challenge “measuring HR impact is difficult”? These tools are how HR proves its value:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**HR metrics and analytics:** turnover, absenteeism and productivity give quantitative evidence.",
+            "**Turnover and retention analysis:** patterns and root causes of departures guide retention.",
+            "**Training effectiveness and ROI:** performance gains and return on investment show whether training paid off.",
+            "**Employee engagement surveys:** reveal satisfaction and engagement.",
+            "**Linking HR metrics to business outcomes:** e.g. showing that teams with higher engagement have higher customer satisfaction and profit."
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A company spends $20,000 on customer-service training. Afterwards, fewer complaints and repeat sales are worth $50,000 extra profit. What is the ROI?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Net benefit = 50,000 − 20,000 = $30,000."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "ROI = net benefit ÷ cost × 100 = 30,000 ÷ 20,000 × 100 = 150%."
+              }
+            ]
+          ],
+          "title": "Training ROI",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "ROI = 150%: every $1 spent on training returned $1.50 on top of its cost. (Formula not on the slides; included to show what ‘ROI’ means.)"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Case study: post-pandemic workforce rebuild (slide 40)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture case is a three-step story: **Rebuild** (a post-pandemic workforce rebuild) → **Focus** (engagement, training and retention) → **Results** (morale and performance improved). The lesson: when HR concentrates on engagement, development and keeping people, morale and performance recover."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Reflect (slide 42)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Which HR function has the greatest impact? There is no single right answer: a strong answer picks one (e.g. recruitment and selection, because every other activity depends on hiring the right people) and justifies it with outcomes such as turnover, productivity and reputation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "HRM = strategic management of the workforce to achieve business objectives by optimising performance and satisfaction.",
+    "Evolution: personnel (1950s) → HRM (1980s) → strategic HRM (1990s) → digital & analytics (2010s) → continuous improvement (today).",
+    "Four approaches: hard (cost/control), soft (development/wellbeing), strategic (aligned with goals), evidence-based (data and research).",
+    "Eight HR roles: strategic partner, functional expert, employee advocate, change & cultural catalyst, talent manager, organisation ambassador, board counsellor, legal adviser.",
+    "Drivers of change: technology, globalisation, diversity and inclusion, evolving employee expectations.",
+    "Strategic HRM flow: business strategy → HR strategy → HR practices → behaviour → performance → feedback.",
+    "Contemporary issues: wellbeing, hybrid work, AI (with ethical risks), D&I, legal compliance, talent shortages, sustainability.",
+    "HR proves its value with metrics: turnover, absenteeism, productivity, training ROI and engagement surveys linked to business results."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "HRM is just payroll and paperwork.",
+      "right": "That was 1950s personnel management. Modern HRM is strategic: it aligns people with business goals."
+    },
+    {
+      "wrong": "Hard HRM means being harsh or illegal.",
+      "right": "Hard HRM treats people as resources to manage efficiently (cost, productivity, monitoring). It is a philosophy, not law-breaking."
+    },
+    {
+      "wrong": "Strategic HRM and evidence-based HRM are the same.",
+      "right": "Strategic = aligning HR with business goals. Evidence-based = using data and research to make HR decisions. They often go together but are different ideas."
+    },
+    {
+      "wrong": "A correlation of 0.29 means HR explains 29% of performance.",
+      "right": "Square it: 0.29² ≈ 8% of variance."
+    },
+    {
+      "wrong": "Employee advocate and legal adviser are the same role.",
+      "right": "Advocate = employee voice and welfare. Legal adviser = compliance with EEO, WHS and Fair Work requirements and legal risk."
+    },
+    {
+      "wrong": "HRM replaces general management.",
+      "right": "They are partners: management provides structure and resources; HRM builds people capability."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Human resource management (HRM)",
+      "definition": "The strategic management of an organisation’s workforce to achieve business objectives by optimising employee performance and satisfaction."
+    },
+    {
+      "term": "Human resources / human capital",
+      "definition": "The people who work for an organisation, and the knowledge, skills and abilities they bring."
+    },
+    {
+      "term": "High-performance work systems (HPWS)",
+      "definition": "Bundles of HR practices aligned with strategy that build employees’ knowledge, skills and abilities, improving productivity, turnover and financial results."
+    },
+    {
+      "term": "Employee engagement",
+      "definition": "How emotionally committed and motivated employees are towards their work and organisation. Built by a supportive, inclusive culture."
+    },
+    {
+      "term": "Personnel management",
+      "definition": "The 1950s forerunner of HRM: administrative tasks, compliance, industrial relations and record-keeping."
+    },
+    {
+      "term": "Strategic HRM",
+      "definition": "HR practices integrated with business strategy to build competitive advantage through people."
+    },
+    {
+      "term": "Hard HRM",
+      "definition": "An approach that treats employees mainly as resources to be managed efficiently: cost control, productivity and strict performance monitoring."
+    },
+    {
+      "term": "Soft HRM",
+      "definition": "An approach that prioritises employee development, wellbeing and positive relationships to build motivation and commitment."
+    },
+    {
+      "term": "Evidence-based HRM",
+      "definition": "Using data analytics and research to inform HR decisions on recruitment, performance and workforce planning."
+    },
+    {
+      "term": "Strategy",
+      "definition": "A comprehensive plan to achieve the organisation’s long-term objectives and sustainable success."
+    },
+    {
+      "term": "Competitive advantage",
+      "definition": "Something that lets an organisation do better than its rivals. In HRM: a skilled, motivated workforce that competitors cannot easily copy."
+    },
+    {
+      "term": "Strategic partner",
+      "definition": "HR role that helps develop and execute organisational strategy and links HR initiatives to business goals."
+    },
+    {
+      "term": "Employee advocate",
+      "definition": "HR role that gives employees a voice and protects their welfare and wellbeing."
+    },
+    {
+      "term": "Change & cultural catalyst",
+      "definition": "HR role that leads organisational transformation and helps employees adapt to change."
+    },
+    {
+      "term": "Talent manager",
+      "definition": "HR role that attracts, develops and retains high performers and builds leadership pipelines."
+    },
+    {
+      "term": "Legal adviser (HR)",
+      "definition": "HR role that ensures compliance with EEO, WHS and Fair Work requirements and monitors legal risk."
+    },
+    {
+      "term": "EEO (equal employment opportunity)",
+      "definition": "Policies that prevent discrimination and give equal access to employment regardless of gender, race, age or disability."
+    },
+    {
+      "term": "WHS (work health and safety)",
+      "definition": "Laws and practices that keep workplaces safe and prevent injury."
+    },
+    {
+      "term": "Fair Work Act",
+      "definition": "The Australian law that sets minimum employment standards, employee rights and employer obligations."
+    },
+    {
+      "term": "Hybrid work",
+      "definition": "A model combining remote (e.g. home) and on-site work."
+    },
+    {
+      "term": "HR metrics",
+      "definition": "Measures such as turnover, absenteeism and productivity that give quantitative evidence of HR effectiveness."
+    },
+    {
+      "term": "Turnover",
+      "definition": "Employees leaving the organisation (and being replaced). High turnover is costly and loses knowledge."
+    },
+    {
+      "term": "Absenteeism",
+      "definition": "Employees being absent from work when they are scheduled to work."
+    },
+    {
+      "term": "ROI (return on investment)",
+      "definition": "The benefit gained from spending money (e.g. on training) compared with what it cost."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Define HRM (lecture definition)",
+      "back": "The strategic management of an organisation’s workforce to achieve business objectives by optimising employee performance and satisfaction."
+    },
+    {
+      "front": "What is an HPWS?",
+      "back": "A high-performance work system: HR practices aligned with strategy that build knowledge, skills and abilities, improving productivity, turnover and financial results."
+    },
+    {
+      "front": "The five eras of HRM",
+      "back": "1950s personnel management → 1980s emergence of HRM → 1990s strategic HRM → 2010s digital & analytics HR → today continuous improvement."
+    },
+    {
+      "front": "Hard vs soft HRM",
+      "back": "Hard: people as resources; cost control, productivity, strict monitoring. Soft: development, wellbeing, relationships, commitment."
+    },
+    {
+      "front": "Name the eight HR manager roles",
+      "back": "Strategic partner, HR functional expert, employee advocate, change & cultural catalyst, talent manager, organisation ambassador, board & senior executive counsellor, legal adviser."
+    },
+    {
+      "front": "Four drivers of change",
+      "back": "Technological advancements, globalisation, diversity and inclusion, evolving employee expectations."
+    },
+    {
+      "front": "Six core HRM activities",
+      "back": "Workforce planning, recruitment & selection, performance management, rewards & recognition, learning & development, capability development."
+    },
+    {
+      "front": "Five ethical issues in HRM",
+      "back": "Privacy protection, fairness & transparency, labour law compliance, avoiding bias, ethical leadership."
+    },
+    {
+      "front": "Strategic HRM flow",
+      "back": "Business strategy guides HR strategy → HR strategy drives HR practices → practices shape behaviour → performance impacts success (feedback loop)."
+    },
+    {
+      "front": "Five challenges in strategy",
+      "back": "Resistance to change, resource limitations, measuring HR impact, rapid tech/market change, balancing short- and long-term goals."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Correlation → variance explained",
+      "formula": "Variance explained ≈ r²",
+      "use": "Interpreting the HRM–performance research on slide 8.",
+      "example": "0.29² ≈ 0.084 ≈ 8% of the variation in firm performance."
+    },
+    {
+      "name": "Training ROI (extra)",
+      "formula": "ROI = (Benefit − Cost) ÷ Cost × 100%",
+      "use": "Measuring training effectiveness and ROI (slide 32).",
+      "example": "(50,000 − 20,000) ÷ 20,000 = 150%."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "hrm200.hard-soft",
+      "title": "Hard HRM vs Soft HRM",
+      "a": "Hard HRM",
+      "b": "Soft HRM",
+      "rows": [
+        [
+          "View of employees",
+          "Resources to be managed efficiently",
+          "People to develop and support"
+        ],
+        [
+          "Emphasis",
+          "Cost control, productivity, strict performance monitoring",
+          "Development, wellbeing, positive relationships"
+        ],
+        [
+          "Aim",
+          "Efficiency",
+          "Motivation and commitment"
+        ],
+        [
+          "Risk",
+          "Low morale, high turnover",
+          "Cost if not linked to results"
+        ]
+      ],
+      "tip": "Hard = the “resource” in human resource. Soft = the “human”."
+    },
+    {
+      "key": "hrm200.strat-evid",
+      "title": "Strategic HRM vs Evidence-based HRM",
+      "a": "Strategic HRM",
+      "b": "Evidence-based HRM",
+      "rows": [
+        [
+          "Core idea",
+          "Integrate HR practices with business goals",
+          "Use data analytics and research to make HR decisions"
+        ],
+        [
+          "Question it asks",
+          "Does this support where the business is going?",
+          "What does the evidence say works?"
+        ],
+        [
+          "Example",
+          "Airline trains and rewards for punctuality because its strategy is on-time service",
+          "HR changes onboarding after data shows it cuts early turnover"
+        ]
+      ],
+      "tip": "They often work together: strategy sets the goal, evidence shows the best way to reach it."
+    },
+    {
+      "key": "hrm200.hrm-mgmt",
+      "title": "HRM focus vs Management focus",
+      "a": "HRM",
+      "b": "Management",
+      "rows": [
+        [
+          "Main aim",
+          "People strategies aligned with goals",
+          "Operational efficiency and resource allocation"
+        ],
+        [
+          "Priorities",
+          "Engagement, talent acquisition, retention, development",
+          "Tasks, processes, workflows"
+        ],
+        [
+          "Tools",
+          "Culture-building, leadership development, change management",
+          "Budgets, timelines, productivity metrics; planning, organising, controlling"
+        ]
+      ],
+      "tip": "Management provides the structure and resources; HRM builds the people capability."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Topic 1 lecture, slides 1–7",
+      "covers": "Title, learning resources, academic integrity, assessments, how each topic works",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 1 lecture, slide 3",
+      "covers": "Topic overview (four learning outcomes)",
+      "lessonKey": "hrm200.w1.what"
+    },
+    {
+      "material": "Topic 1 lecture, slide 8",
+      "covers": "What is HRM? HPWS, employee engagement, real-world practice (Saridakis et al., 2017)",
+      "lessonKey": "hrm200.w1.what"
+    },
+    {
+      "material": "Topic 1 lecture, slide 9",
+      "covers": "Evolution of HRM: 1950s to today",
+      "lessonKey": "hrm200.w1.evolution"
+    },
+    {
+      "material": "Topic 1 lecture, slide 10",
+      "covers": "HRM vs management",
+      "lessonKey": "hrm200.w1.hrm-vs-mgmt"
+    },
+    {
+      "material": "Topic 1 lecture, slide 11",
+      "covers": "Approaches: hard, soft, strategic, evidence-based",
+      "lessonKey": "hrm200.w1.approaches"
+    },
+    {
+      "material": "Topic 1 lecture, slides 12–18",
+      "covers": "Eight roles of the HR manager (strategic partner, functional expert, employee advocate, change catalyst, talent manager, legal adviser, ambassador)",
+      "lessonKey": "hrm200.w1.roles"
+    },
+    {
+      "material": "Topic 1 lecture, slides 19–20",
+      "covers": "Drivers of change; strategic business alignment",
+      "lessonKey": "hrm200.w1.drivers"
+    },
+    {
+      "material": "Topic 1 lecture, slides 21–23",
+      "covers": "HRM activities & strategy; HRM activities; HRM and productivity",
+      "lessonKey": "hrm200.w1.activities"
+    },
+    {
+      "material": "Topic 1 lecture, slide 24",
+      "covers": "Ethical issues in HRM",
+      "lessonKey": "hrm200.w1.ethics"
+    },
+    {
+      "material": "Topic 1 lecture, slides 25–28",
+      "covers": "Meaning of strategy; strategic approach; strategic HRM flow diagram; challenges in strategy",
+      "lessonKey": "hrm200.w1.strategy"
+    },
+    {
+      "material": "Topic 1 lecture, slides 29–30, 33–39",
+      "covers": "Contemporary issues, legal compliance, wellbeing, hybrid work, AI, D&I, strategic challenges, future trends, summary",
+      "lessonKey": "hrm200.w1.contemporary"
+    },
+    {
+      "material": "Topic 1 lecture, slides 31–32, 40",
+      "covers": "HRM outcomes; measuring HR performance; post-pandemic case study",
+      "lessonKey": "hrm200.w1.outcomes"
+    },
+    {
+      "material": "Topic 1 lecture, slides 41–46",
+      "covers": "Activity slide, wrap-up, after-class activities, next topic",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 1 in-class activity",
+      "covers": "Identify HR roles in local organisations (operational / managerial / strategic)",
+      "lessonKey": "hrm200.w1.roles"
+    }
+  ]
+}

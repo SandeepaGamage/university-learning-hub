@@ -1,0 +1,34 @@
+{
+  "id": "hrm200",
+  "code": "HRM200",
+  "slug": "hrm200",
+  "name": "Human Resource Management",
+  "provider": "Polytechnic Institute Australia",
+  "description": "What HRM is, HR planning and analytics, employment law, job analysis and design, and recruitment and selection.",
+  "accent": "purple",
+  "periodLabel": "Week",
+  "displayOrder": 4,
+  "quizzes": [
+    {
+      "id": "hrm200.q1",
+      "title": "Quiz 1",
+      "description": "Week 1 (Introduction to HRM) and Week 2 (HR planning and analytics).",
+      "weekNumbers": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hrm200.q2",
+      "title": "Quiz 2",
+      "description": "Cumulative: Weeks 1–2 again, plus Week 3 (HRM and the law), Week 4 (Job analysis, job design and quality of work life) and Week 5 (Recruitment and selection).",
+      "weekNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

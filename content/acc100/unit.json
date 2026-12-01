@@ -1,0 +1,32 @@
+{
+  "id": "acc100",
+  "code": "ACC100",
+  "slug": "acc100",
+  "name": "Principles of Accounting",
+  "provider": "Polytechnic Institute Australia",
+  "description": "The accounting equation, debits and credits, adjusting entries, completing the accounting cycle and accounting for retailers.",
+  "accent": "blue",
+  "periodLabel": "Week",
+  "displayOrder": 3,
+  "quizzes": [
+    {
+      "id": "acc100.q1",
+      "title": "Quiz 1",
+      "description": "Week 1 (Accounting & the accounting equation) and Week 2 (Debits, credits, journals & the trial balance).",
+      "weekNumbers": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "acc100.q2",
+      "title": "Quiz 2",
+      "description": "Week 3 (Adjusting entries), Week 4 (Completing the cycle: worksheet & closing) and Week 5 (Retailing, GST & cash flows).",
+      "weekNumbers": [
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

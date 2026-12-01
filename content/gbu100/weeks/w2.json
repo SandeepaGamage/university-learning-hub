@@ -1,0 +1,1223 @@
+{
+  "unitId": "gbu100",
+  "number": 2,
+  "title": "Interpersonal Communication, Teamwork, Group Assignments & Research",
+  "shortTitle": "Interpersonal & teams",
+  "description": "Interpersonal communication and its goals, relationship culture, effective teamwork, Tuckman’s five team stages, managing group assignments, and how to develop a topic, locate information and evaluate sources (CRAAP, CARS).",
+  "sources": "Week 2 slides: Video 1 (Interpersonal Communication), Video 2 (Teamwork), Video 3 (Managing Group Assignments), Video 4 (How to do research)",
+  "topicTitle": "Interpersonal Communication, Teamwork, Group Assignments & Research",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "In Topic 1 you learned what communication is. Topic 2 zooms in on communication **between people who know each other** (interpersonal communication) and in **teams**. This matters at university, where group assignments are common, and at work, where almost everything is done in teams."
+    },
+    {
+      "type": "paragraph",
+      "text": "The second half of the topic is a practical study skill: **how to do research** for an assignment, from choosing a topic, to finding sources in library databases, to checking whether a source is good enough to use (the **CRAAP test**)."
+    }
+  ],
+  "objectives": [
+    "Define interpersonal communication and explain why interpersonal skills are important",
+    "Explain the three functional goals: instrumental, relational and self-presentation",
+    "Explain relationship culture, schemata and the three communicative acts",
+    "Define teamwork and list Tarricone and Luca’s six attributes of effective teamwork",
+    "Describe Tuckman’s five stages and why teams get stuck",
+    "Explain the three steps for managing group assignments",
+    "Develop and refine a research topic, search databases and Google effectively, and evaluate sources with CRAAP and CARS"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w2.interpersonal",
+      "legacySectionId": "interpersonal",
+      "title": "What is interpersonal communication, and why does it matter?",
+      "summary": "Interpersonal communication is the exchange of messages between people whose lives mutually influence each other; the relationship is interdependent and unique within a larger social and cultural context.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definition (University of Minnesota, 2016)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Interpersonal communication is “the process of exchanging messages between people whose lives **mutually influence** one another in **unique** ways in relation to **social and cultural norms**.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Two key ideas from the slide:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Interdependent:** the people depend on and affect each other. Asking a stranger for directions is communication between people, but it is not really *interpersonal*, because your lives don’t influence each other. Talking with your flatmate about the bills is.",
+            "**A unique bond within a larger context:** each relationship is one of a kind (you talk to your best friend differently from your manager), but it still sits inside wider social and cultural norms."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why are interpersonal skills important?"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Survival:** early humans who lived in groups were more likely to survive.",
+            "**Health:** good interpersonal communication is linked to better psychological and physical health.",
+            "**Employment:** interpersonal skills are sought after by potential employers."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.goals",
+      "legacySectionId": "goals",
+      "title": "Functional aspects: the three goals of interpersonal communication",
+      "summary": "We communicate to get things done (instrumental), to maintain relationships (relational) and to be seen in a certain way (self-presentation).",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "“Functional” means what communication *does* for us. The lecture describes three goals. Often one conversation has all three at once."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Goal",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Instrumental**",
+              "Communicate to “get things done”",
+              "Asking a colleague to send you the sales figures"
+            ],
+            [
+              "**Relational**",
+              "Communicate to maintain a positive relationship, including “defining-the-relationship” talks",
+              "Thanking a teammate for their help; talking about whether you are “just colleagues” or friends"
+            ],
+            [
+              "**Self-presentation**",
+              "Communicate to be perceived in a particular way",
+              "Speaking confidently in a job interview to appear competent"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "One message, three goals",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Hi Mei, great job on yesterday’s presentation! Could you send me your slides? I want to make sure my section is just as polished.” → Instrumental (get the slides), relational (praise keeps the relationship positive), self-presentation (shows you as careful and professional)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: what is the MAIN goal?",
+            "items": [
+              {
+                "text": "Emailing IT to reset your password",
+                "cat": "inst"
+              },
+              {
+                "text": "Sending a “happy birthday” message to a colleague",
+                "cat": "rel"
+              },
+              {
+                "text": "Choosing formal language in an email to a lecturer so you seem professional",
+                "cat": "self"
+              },
+              {
+                "text": "Asking your manager for Friday off",
+                "cat": "inst"
+              },
+              {
+                "text": "A “where do we stand?” conversation with a business partner",
+                "cat": "rel",
+                "why": "This is a “defining-the-relationship” talk."
+              },
+              {
+                "text": "Updating your LinkedIn profile to look like an expert",
+                "cat": "self"
+              }
+            ],
+            "cats": [
+              {
+                "id": "inst",
+                "label": "Instrumental"
+              },
+              {
+                "id": "rel",
+                "label": "Relational"
+              },
+              {
+                "id": "self",
+                "label": "Self-presentation"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.relculture",
+      "legacySectionId": "relculture",
+      "title": "Cultural aspects: relationship culture and communicative acts",
+      "summary": "Through communication, people build a unique relationship culture; expectations come from schemata (past experience plus the wider culture); relational storytelling, personal idioms and routines/rituals create closeness, solidarity and predictability.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every relationship slowly develops its own “mini-culture”. The lecture calls this **relationship culture**:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Communication in relationships establishes relationship culture.",
+            "It is unique to those people.",
+            "Our expectations in a relationship are based on our previous experience and a larger cultural and social context. These mental frameworks are called **schemata** (singular: schema). For example, your schema of “a good manager” comes from managers you have had and from your culture."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Three communicative acts that build relationship culture"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Act",
+            "What it does",
+            "Example (extra)"
+          ],
+          "rows": [
+            [
+              "Relational storytelling",
+              "Helps people find ways to relate; creates stability and a sense of belonging/closeness",
+              "“Remember our first group project when the laptop died the night before?”"
+            ],
+            [
+              "Personal idioms",
+              "Help create solidarity (togetherness)",
+              "A team nickname for a difficult client, or an inside joke"
+            ],
+            [
+              "Routines and rituals",
+              "Help create predictability",
+              "Monday-morning coffee catch-ups; a weekly study session"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory trick",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**S**tories → **S**tability & belonging. **I**dioms → **I**n-group solidarity. **R**ituals → **R**eliable (predictable)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.teamwork",
+      "legacySectionId": "teamwork",
+      "title": "Teamwork and the attributes of effective teams",
+      "summary": "Teamwork is a cooperative process that lets ordinary people achieve extraordinary results around a common goal; Tarricone and Luca (2002) list six attributes of effective teamwork.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definition",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Teamwork is “a cooperative process that allows ordinary people to achieve extraordinary results” (Scarnati, 2002, p. 5). It requires a **common goal and/or purpose**."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Six attributes of effective teamwork (Tarricone & Luca, 2002)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Commitment to team success and shared goals**: everyone wants the team (not just themselves) to succeed.",
+            "**Interdependence**: members rely on each other’s work.",
+            "**Interpersonal skills**: listening, respect, tact.",
+            "**Open communication and positive feedback**: people share ideas and concerns honestly and constructively.",
+            "**Appropriate team composition**: the right mix of skills and people.",
+            "**Commitment to team processes, leadership and accountability**: people follow agreed ways of working and take responsibility."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory trick: “Can I Imagine One Awesome Crew?”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**C**ommitment to goals · **I**nterdependence · **I**nterpersonal skills · **O**pen communication · **A**ppropriate composition · **C**ommitment to processes"
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Spotting a missing attribute",
+          "source": "Extra example",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Quiz questions often describe a struggling team and ask which attribute is missing."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "“Everyone did their own part and didn’t care about the overall grade” → commitment to shared goals",
+                "“All five members were marketing students; nobody could do the finance part” → appropriate team composition",
+                "“Nobody told the others they disagreed until the night before” → open communication",
+                "“No one followed the agreed deadlines and no one was held responsible” → commitment to processes, leadership and accountability"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.tuckman",
+      "legacySectionId": "tuckman",
+      "title": "Tuckman’s lifecycle of teams",
+      "summary": "Teams move through forming (orientation), storming (friction), norming (fitting in), performing (getting things done) and adjourning (the ending).",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bruce Tuckman (1965) noticed that teams go through predictable stages. Knowing the stages helps you understand that conflict (storming) is **normal**, and what to do to move forward."
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.TuckmanRing",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Stage details from the slides"
+        },
+        {
+          "type": "paragraph",
+          "text": "**1. Forming (orientation).** Members ask: *Who are we? Why am I here?* If, over time, a team cannot move on to norming, it may be because it has a high turnover of members, holds infrequent meetings (face to face or online), and/or lacks team leadership and direction."
+        },
+        {
+          "type": "paragraph",
+          "text": "**2. Storming (friction).** The team encounters differences. All members should agree on: expectations of behaviour and work standards; the team’s commitment to an environment that fosters teamwork and open communication; the processes to address and resolve differences; the support provided to any member to help them work effectively; and the team leader. A team can get stuck here if it has a conflict-averse leader, too many harmful “hot-button” issues left unaddressed, or members who lack the ability to talk through conflict."
+        },
+        {
+          "type": "paragraph",
+          "text": "**3. Norming (fitting in).** Members collaborate to resolve issues and establish rules. Good-performing teams take responsibility, agree on and commit to team goals and processes, accept members as they are, and trust each other. *Bad norming* looks like: members avoid raising issues, members don’t talk directly to each other about an issue, the leader refuses to deal with a problem, and there is no cooperation."
+        },
+        {
+          "type": "paragraph",
+          "text": "**4. Performing.** Getting things done efficiently and effectively: members work together toward their goals, using what they learned in the earlier stages."
+        },
+        {
+          "type": "paragraph",
+          "text": "**5. Adjourning (the ending).** The team completes the project, goes through the process of disbanding, and reflects."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Extra fact",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Tuckman’s original 1965 model had four stages. “Adjourning” was added later (Tuckman & Jensen, 1977). Your lecture teaches all five, so learn five."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: which stage is this team in?",
+            "items": [
+              {
+                "text": "At the first meeting, everyone is polite and unsure what the assignment requires.",
+                "cat": "f"
+              },
+              {
+                "text": "Two members argue about whose idea to use, and one stops replying to messages.",
+                "cat": "s"
+              },
+              {
+                "text": "The group agrees on a contract, deadlines and how to raise problems.",
+                "cat": "n"
+              },
+              {
+                "text": "Everyone completes their sections on time and the report comes together smoothly.",
+                "cat": "p"
+              },
+              {
+                "text": "After submitting, the group meets to discuss what they would do differently next time.",
+                "cat": "a"
+              },
+              {
+                "text": "Members quietly complain about one person to others instead of talking to them.",
+                "cat": "n",
+                "why": "This is “bad norming”: members not talking directly about an issue."
+              }
+            ],
+            "cats": [
+              {
+                "id": "f",
+                "label": "Forming"
+              },
+              {
+                "id": "s",
+                "label": "Storming"
+              },
+              {
+                "id": "n",
+                "label": "Norming"
+              },
+              {
+                "id": "p",
+                "label": "Performing"
+              },
+              {
+                "id": "a",
+                "label": "Adjourning"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.group",
+      "legacySectionId": "group",
+      "title": "Managing group assignments",
+      "summary": "Step 1: understand the requirements. Step 2: manage the group work (ground rules, allocate and monitor tasks, meet and keep in contact). Step 3: overcome challenges (make sure everyone contributes and knows what to do when problems arise).",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 1: Understand the requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Read the assessment task outline to find:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "the purpose of the task, what the group must produce, the main components, and the deadlines."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Also understand the requirements for group work:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "how students are allocated to groups; what the group must produce; how it will be assessed",
+            "what proportion of the mark is based on the group’s performance versus individual components",
+            "what proportion is based on the **product** of group work versus the **process** of group work",
+            "how it links to Course and Unit Learning Outcomes, and why group assessments are relevant in the unit"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 2: Manage your group work"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Establish ground rules:** discuss and decide your group’s rules, sign a group contract, and use a team expectation survey.",
+            "**Allocate tasks and monitor progress:** analyse the requirements; decide your plan; agree how to produce the report/presentation/debate; assign tasks and responsibilities; set clear, agreed targets and timelines; complete your tasks on time; discuss issues as soon as they arise.",
+            "**Attend meetings and maintain regular contact.** Strategies to minimise issues: ensure clear expectations, review the meeting schedule, use technology, and use class time."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 3: Overcome challenges"
+        },
+        {
+          "type": "paragraph",
+          "text": "The slide shows two goals: **ensure group members contribute**, and make sure everyone **knows what to do when a problem arises**."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Link to Tuckman",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ground rules and a group contract are exactly what the **storming** stage asks teams to agree on. Doing them early helps you reach **norming** and **performing** faster."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Your group presentation is in 10 days. One member hasn’t replied for a week. What should you do, using the lecture’s steps?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Check the group contract (ground rules) for what was agreed about communication and missed deadlines."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Contact the member directly and politely, as soon as possible (discuss issues when they arise)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Review the task allocation and timeline; agree a new target date if needed."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "If there is still no response, follow the agreed process for problems, e.g. let your lecturer know early."
+              }
+            ]
+          ],
+          "title": "A group member goes silent",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Act early, use the agreed rules, talk directly, and escalate through the proper process. Don’t wait until the night before."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.topic",
+      "legacySectionId": "topic",
+      "title": "How to do research, Step 1: develop a topic",
+      "summary": "Understand the assignment, list what you know and don’t know, write research questions, identify keywords, get background information, then refine the topic if it is too broad or too narrow.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before choosing a topic, make sure you understand the assignment. Ask:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Are topics assigned, or can you choose your own?",
+            "How much do you need to write?",
+            "What kind of sources do you need?",
+            "When is it due?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Then think about what you know or don’t know about the topic, and write down any research questions you can think of."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide example: the Endangered Species Act (ESA)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**I know:** it’s a law that protects animals and habitats in danger of extinction; bald eagles and grizzly bears were once on the list; adding polar bears was controversial."
+            },
+            {
+              "type": "paragraph",
+              "text": "**I don’t know:** what it takes for an animal to be removed from the list; the penalties for violating the act; whether it protects only habitats in the U.S."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Research questions** come from the “don’t know” list, e.g. “How does an animal get added to or removed from the list?”, “What penalties are imposed on those who violate the act?”, “What other countries have legislation to protect animals/habitats?”"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Identify keywords and find background information"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pull **keywords** from your research questions, from background research (the slide says you can use Google or ChatGPT for this early stage), and from reference lists in articles or books. For **background information**, use textbooks, dictionaries, a quick Google or ChatGPT search, and article databases."
+        },
+        {
+          "type": "callout",
+          "variant": "warn",
+          "title": "Background only",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide allows Google or ChatGPT for *background* research and finding keywords. That is not the same as using them as sources in your assignment, and generative AI must only be used where your assessment allows it (Topic 1, academic integrity)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Refine your topic"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Too much information = too broad. Narrow it by…",
+            "Too little information = too narrow. Broaden it by…"
+          ],
+          "rows": [
+            [
+              "Time · Location · Population · Event or aspect · Person or group",
+              "Generalising your topic · noticing the topic may be too current · changing databases · using synonyms · exploring related issues · expanding or removing a location, time period, aspect, event, population or person/group"
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: should you narrow or broaden?",
+            "items": [
+              {
+                "text": "“Communication” (2 million results)",
+                "cat": "narrow"
+              },
+              {
+                "text": "“Emoji use by left-handed accountants in Hobart in March 2025” (0 results)",
+                "cat": "broad"
+              },
+              {
+                "text": "“Teamwork in business”",
+                "cat": "narrow",
+                "why": "Add a population, location or aspect, e.g. “teamwork in Australian hospitality start-ups”."
+              },
+              {
+                "text": "A news event from yesterday with no journal articles yet",
+                "cat": "broad",
+                "why": "The topic may be too current; look at a related, older issue."
+              }
+            ],
+            "cats": [
+              {
+                "id": "narrow",
+                "label": "Too broad: narrow it"
+              },
+              {
+                "id": "broad",
+                "label": "Too narrow: broaden it"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.locate",
+      "legacySectionId": "locate",
+      "title": "Step 2: locate information (databases and Google)",
+      "summary": "Academic databases (EBSCOhost via the Moodle Virtual Library) are pickier than Google: use keywords, AND, OR, quotation marks and search fields. Google tips include few descriptive terms, quotes for phrases, site: and OR.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Databases are different from Google"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "They are pickier with spelling.",
+            "They don’t automatically truncate (search for variations of a word).",
+            "Use keywords, subject headings or prompts.",
+            "Find them in Moodle → Virtual Library."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**EBSCOhost databases offered at PIA:** Academic Search Premier, Business Source Premier, Applied Science & Technology Source."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Tips for searching in EBSCOhost"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Use **AND** to search **different** keywords (narrows).",
+            "Use **OR** to search **similar** keywords (broadens).",
+            "Use **\"quotation marks\"** to search phrases.",
+            "Use **search fields** (e.g. author, title, subject) to add precision."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.SearchOperators",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Google tips (from the slide)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Queries are not case sensitive.",
+            "Results typically include each word or punctuation mark in the query.",
+            "Keep queries descriptive but use as few terms as possible; avoid natural language (full sentences).",
+            "Use double quotation marks to search an exact phrase.",
+            "Use `site:` to limit results to a website or class of websites, e.g. `site:gov.au`.",
+            "Use OR (in capitals) to allow any of several words, e.g. `Hotel OR lodging OR inn`.",
+            "The slide also says Google automatically truncates search terms and that you can prevent this with a + sign."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: the + sign",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Google stopped supporting the + operator in 2011. Today, to force an exact word in Google you put it in quotation marks (e.g. `\"manager\"`). For the quiz, remember what the slide says, but in real searches use quotation marks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w2.evaluate",
+      "legacySectionId": "evaluate",
+      "title": "Step 3: evaluate sources (CRAAP and CARS)",
+      "summary": "The CRAAP test checks Currency, Relevance, Authority, Accuracy and Purpose; the CARS checklist for websites checks Credibility, Accuracy, Reasonableness and Support.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Not everything you find is good enough for a university assignment. The CRAAP test gives you five questions to ask about any source."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Criterion",
+            "Questions to ask (from the slides)"
+          ],
+          "rows": [
+            [
+              "**C**urrency",
+              "When was it written and published? Has it been updated recently? Does currency matter for your topic?"
+            ],
+            [
+              "**R**elevance",
+              "Does it cover your topic comprehensively or only one aspect? How well does it answer your research question? Is it popular or scholarly? Is the language easy to understand? Does it meet your assignment requirements?"
+            ],
+            [
+              "**A**uthority",
+              "Who is the author (person, company or organisation)? Are they credible/an expert? What is their background? Do they provide reputable citations?"
+            ],
+            [
+              "**A**ccuracy",
+              "Can facts or statistics be verified in another source? Does it seem accurate and match other sources? Are there spelling or grammar errors?"
+            ],
+            [
+              "**P**urpose",
+              "What is its purpose (educational, commercial, entertainment, promotional)? Who is the audience? Is the author pretending to be objective but really trying to persuade or sell? Is it biased?"
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.CraapEvaluator",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The CARS checklist (for websites)"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Criterion",
+            "Questions"
+          ],
+          "rows": [
+            [
+              "Credibility",
+              "Is the author named? Does it say if they are experts? Does the URL end in .edu, .org or .gov?"
+            ],
+            [
+              "Accuracy",
+              "Does it seem accurate? Is it free from spelling/grammar errors, dead links or other issues?"
+            ],
+            [
+              "Reasonableness",
+              "Does it avoid inappropriate advertisements? Does it present both sides of the issue? Do you trust the author?"
+            ],
+            [
+              "Support",
+              "Is there a reference list?"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Don’t mix up the two checklists",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**CRAAP** has five letters and works for any source. **CARS** has four and is for websites. Both have “Accuracy”. Only CRAAP has Currency, Relevance, Authority and Purpose; only CARS has Credibility, Reasonableness and Support."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the three research steps in this topic",
+            "steps": [
+              "Develop a topic",
+              "Locate information",
+              "Evaluate sources"
+            ],
+            "source": "Lecture: Week 2 Video 4",
+            "extra": false,
+            "explain": "Step 4 (Write – taking notes) continues in Topic 3."
+          }
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Interpersonal communication happens between interdependent people with a unique bond inside a wider social and cultural context.",
+    "Three goals: instrumental, relational, self-presentation. Relationship culture is built through storytelling, personal idioms and rituals.",
+    "Teamwork = a cooperative process with a common goal; Tarricone & Luca give six attributes of effective teams.",
+    "Tuckman: forming, storming, norming, performing, adjourning. Know why teams get stuck at each stage.",
+    "Group assignments: understand requirements, manage the work (ground rules, tasks, contact), overcome challenges.",
+    "Research: develop a topic (know/don’t know, questions, keywords, refine), locate (databases, operators), evaluate (CRAAP, CARS)."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Any conversation between two people is interpersonal communication.",
+      "right": "Interpersonal communication involves people whose lives mutually influence each other (interdependent)."
+    },
+    {
+      "wrong": "Storming means the team has failed.",
+      "right": "Storming is a normal stage. Teams move past it by agreeing on expectations, processes and a leader."
+    },
+    {
+      "wrong": "Bad norming means the team is fighting.",
+      "right": "Bad norming is avoiding issues: not raising problems, not talking directly, a leader ignoring problems, no cooperation."
+    },
+    {
+      "wrong": "AND finds more results than OR.",
+      "right": "AND narrows (all words must appear); OR broadens (any word can appear)."
+    },
+    {
+      "wrong": "Databases work just like Google.",
+      "right": "Databases are pickier with spelling and don’t automatically truncate."
+    },
+    {
+      "wrong": "CRAAP and CARS are the same checklist.",
+      "right": "CRAAP: Currency, Relevance, Authority, Accuracy, Purpose. CARS (websites): Credibility, Accuracy, Reasonableness, Support."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Interpersonal communication",
+      "definition": "“The process of exchanging messages between people whose lives mutually influence one another in unique ways in relation to social and cultural norms.”"
+    },
+    {
+      "term": "Interdependent",
+      "definition": "Depending on each other: what one person does affects the other."
+    },
+    {
+      "term": "Instrumental goal",
+      "definition": "Communicating to get things done (e.g. asking for help, requesting information)."
+    },
+    {
+      "term": "Relational goal",
+      "definition": "Communicating to maintain a positive relationship (including “defining-the-relationship” talks)."
+    },
+    {
+      "term": "Self-presentation goal",
+      "definition": "Communicating to be perceived in a particular way (e.g. appearing competent in an interview)."
+    },
+    {
+      "term": "Relationship culture",
+      "definition": "The unique shared culture two people build through communicating in their relationship."
+    },
+    {
+      "term": "Schemata",
+      "definition": "Mental frameworks built from previous experience and the wider cultural and social context, which shape our expectations of relationships."
+    },
+    {
+      "term": "Relational storytelling",
+      "definition": "Telling stories together to find ways to relate; creates stability, belonging and closeness."
+    },
+    {
+      "term": "Personal idioms",
+      "definition": "Private words, nicknames or phrases with special meaning inside a relationship; they create solidarity."
+    },
+    {
+      "term": "Routines and rituals",
+      "definition": "Regular shared activities in a relationship (e.g. Friday lunch) that create predictability."
+    },
+    {
+      "term": "Teamwork",
+      "definition": "“A cooperative process that allows ordinary people to achieve extraordinary results” (Scarnati, 2002, p. 5), based on a common goal or purpose."
+    },
+    {
+      "term": "Forming",
+      "definition": "Tuckman stage 1: orientation. Members ask “Who are we? Why am I here?”"
+    },
+    {
+      "term": "Storming",
+      "definition": "Tuckman stage 2: friction, as differences appear."
+    },
+    {
+      "term": "Norming",
+      "definition": "Tuckman stage 3: fitting in; members collaborate, resolve issues and set rules."
+    },
+    {
+      "term": "Performing",
+      "definition": "Tuckman stage 4: getting things done efficiently and effectively."
+    },
+    {
+      "term": "Adjourning",
+      "definition": "Tuckman stage 5: the ending; completing the project, disbanding and reflecting."
+    },
+    {
+      "term": "Group contract",
+      "definition": "A written agreement on ground rules that all group members sign."
+    },
+    {
+      "term": "Research question",
+      "definition": "A specific question your research aims to answer."
+    },
+    {
+      "term": "Keywords",
+      "definition": "The main words or terms you type into a search tool."
+    },
+    {
+      "term": "Database",
+      "definition": "A searchable collection of academic sources (e.g. EBSCOhost’s Business Source Premier), found through the Moodle Virtual Library."
+    },
+    {
+      "term": "Truncation",
+      "definition": "Searching for a word stem so that variations are included (e.g. manag\\* finds manage, manager, management)."
+    },
+    {
+      "term": "Boolean operators",
+      "definition": "AND (narrows: all words), OR (broadens: any of the words). Quotation marks search an exact phrase."
+    },
+    {
+      "term": "CRAAP test",
+      "definition": "Source evaluation checklist: Currency, Relevance, Authority, Accuracy, Purpose."
+    },
+    {
+      "term": "CARS checklist",
+      "definition": "Website evaluation checklist: Credibility, Accuracy, Reasonableness, Support."
+    },
+    {
+      "term": "Scholarly source",
+      "definition": "A source written by experts for an academic audience, usually peer-reviewed and with references."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Three reasons interpersonal skills are important",
+      "back": "Early humans in groups survived better; linked to better psychological and physical health; sought after by employers."
+    },
+    {
+      "front": "What are schemata?",
+      "back": "Mental frameworks from previous experience and the wider cultural/social context that shape our expectations in relationships."
+    },
+    {
+      "front": "Why might a team fail to leave the forming stage?",
+      "back": "High member turnover, infrequent meetings, lack of leadership and direction."
+    },
+    {
+      "front": "Why might a team get stuck in storming?",
+      "back": "A conflict-averse leader, too many unaddressed hot-button issues, members who can’t talk through conflict."
+    },
+    {
+      "front": "Four signs of good norming",
+      "back": "Members take responsibility, commit to goals and processes, accept members as they are, trust each other."
+    },
+    {
+      "front": "Product vs process in group assessment",
+      "back": "Product = what the group produces (e.g. the report). Process = how the group worked together."
+    },
+    {
+      "front": "Three EBSCOhost databases at PIA",
+      "back": "Academic Search Premier, Business Source Premier, Applied Science & Technology Source."
+    },
+    {
+      "front": "How to narrow a topic that is too broad",
+      "back": "Limit by time, location, population, event/aspect, or person/group."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Three interpersonal goals",
+      "formula": "Instrumental (get things done) · Relational (maintain relationship) · Self-presentation (be seen a certain way)",
+      "use": "Identify why someone is communicating.",
+      "example": "Asking for leave = instrumental."
+    },
+    {
+      "name": "Three communicative acts",
+      "formula": "Relational storytelling · Personal idioms · Routines & rituals",
+      "use": "How relationship culture is built.",
+      "example": "Rituals → predictability."
+    },
+    {
+      "name": "Effective teamwork (Tarricone & Luca, 2002)",
+      "formula": "Shared goals · Interdependence · Interpersonal skills · Open communication & feedback · Team composition · Processes, leadership & accountability",
+      "use": "Diagnose a struggling team.",
+      "example": "“Can I Imagine One Awesome Crew?”"
+    },
+    {
+      "name": "Tuckman’s stages",
+      "formula": "Forming → Storming → Norming → Performing → Adjourning",
+      "use": "Identify a team’s stage.",
+      "example": "Arguments about roles = storming."
+    },
+    {
+      "name": "Group assignment steps",
+      "formula": "1 Understand requirements → 2 Manage group work → 3 Overcome challenges",
+      "use": "Planning group work.",
+      "example": "Sign a group contract in step 2."
+    },
+    {
+      "name": "Research steps",
+      "formula": "1 Develop a topic → 2 Locate information → 3 Evaluate → 4 Write (take notes)",
+      "use": "Any research task.",
+      "example": "Step 4 is in Topic 3."
+    },
+    {
+      "name": "Search operators",
+      "formula": "AND narrows · OR broadens · \"quotes\" = exact phrase · site: limits to a website",
+      "use": "Databases and Google.",
+      "example": "teamwork AND communication"
+    },
+    {
+      "name": "CRAAP test",
+      "formula": "Currency · Relevance · Authority · Accuracy · Purpose",
+      "use": "Evaluating any source.",
+      "example": "An anonymous blog fails Authority."
+    },
+    {
+      "name": "CARS checklist",
+      "formula": "Credibility · Accuracy · Reasonableness · Support",
+      "use": "Evaluating websites.",
+      "example": "No reference list fails Support."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.goals",
+      "title": "Instrumental vs Relational vs Self-presentation goals",
+      "a": "Instrumental",
+      "b": "Relational / Self-presentation",
+      "rows": [
+        [
+          "Purpose",
+          "Get things done",
+          "Relational: maintain a positive relationship. Self-presentation: be seen a certain way"
+        ],
+        [
+          "Example",
+          "“Can you send me the file?”",
+          "Relational: “Thanks so much for your help!” Self-presentation: polished LinkedIn profile"
+        ]
+      ],
+      "tip": "Ask: is the main aim a TASK (instrumental), the RELATIONSHIP (relational), or my IMAGE (self-presentation)?"
+    },
+    {
+      "key": "gbu100.good-bad-norming",
+      "title": "Good norming vs Bad norming",
+      "a": "Good norming",
+      "b": "Bad norming",
+      "rows": [
+        [
+          "Responsibility",
+          "Members take responsibility",
+          "Members avoid raising issues"
+        ],
+        [
+          "Communication",
+          "Members talk directly and agree on goals and processes",
+          "Members don’t talk directly to each other about an issue"
+        ],
+        [
+          "Leadership",
+          "Commitment to agreed processes",
+          "Team leader refuses to deal with a problem"
+        ],
+        [
+          "Relationships",
+          "Accept members as they are; trust each other",
+          "No cooperation"
+        ]
+      ],
+      "tip": "Bad norming can look calm on the surface. The problem is avoidance, not open conflict."
+    },
+    {
+      "key": "gbu100.and-or",
+      "title": "AND vs OR (search operators)",
+      "a": "AND",
+      "b": "OR",
+      "rows": [
+        [
+          "Use for",
+          "DIFFERENT keywords",
+          "SIMILAR keywords (synonyms)"
+        ],
+        [
+          "Effect",
+          "Narrows: fewer results",
+          "Broadens: more results"
+        ],
+        [
+          "Example",
+          "teamwork AND conflict",
+          "hotel OR lodging OR inn"
+        ]
+      ],
+      "tip": "AND = “must have both”; OR = “either is fine”."
+    },
+    {
+      "key": "gbu100.craap-cars",
+      "title": "CRAAP test vs CARS checklist",
+      "a": "CRAAP",
+      "b": "CARS",
+      "rows": [
+        [
+          "Letters",
+          "Currency, Relevance, Authority, Accuracy, Purpose",
+          "Credibility, Accuracy, Reasonableness, Support"
+        ],
+        [
+          "Used for",
+          "Any source",
+          "Websites"
+        ],
+        [
+          "Unique checks",
+          "Date, fit to your question, author expertise, motive/bias",
+          ".edu/.org/.gov, both sides presented, inappropriate ads, reference list"
+        ]
+      ],
+      "tip": "Both include Accuracy. CRAAP has 5 letters; CARS has 4."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 2 Video 1, slides 3–5",
+      "covers": "Objectives; definition of interpersonal communication; why skills matter",
+      "lessonKey": "gbu100.w2.interpersonal"
+    },
+    {
+      "material": "Week 2 Video 1, slides 6–8",
+      "covers": "Functional aspects: instrumental, relational, self-presentation goals",
+      "lessonKey": "gbu100.w2.goals"
+    },
+    {
+      "material": "Week 2 Video 1, slides 9–11",
+      "covers": "Cultural aspects: relationship culture, schemata, communicative acts; summary",
+      "lessonKey": "gbu100.w2.relculture"
+    },
+    {
+      "material": "Week 2 Video 2, slides 3–7",
+      "covers": "Definition of teamwork; Tarricone & Luca attributes",
+      "lessonKey": "gbu100.w2.teamwork"
+    },
+    {
+      "material": "Week 2 Video 2, slides 8–14",
+      "covers": "Tuckman’s lifecycle: forming to adjourning",
+      "lessonKey": "gbu100.w2.tuckman"
+    },
+    {
+      "material": "Week 2 Video 3, slides 3–4",
+      "covers": "Step 1: understand the requirements",
+      "lessonKey": "gbu100.w2.group"
+    },
+    {
+      "material": "Week 2 Video 3, slides 5–8",
+      "covers": "Step 2: ground rules, tasks, meetings",
+      "lessonKey": "gbu100.w2.group"
+    },
+    {
+      "material": "Week 2 Video 3, slide 9",
+      "covers": "Step 3: overcome challenges",
+      "lessonKey": "gbu100.w2.group"
+    },
+    {
+      "material": "Week 2 Video 4, slides 3–8",
+      "covers": "Step 1: develop a topic (ESA example, keywords, background, refine)",
+      "lessonKey": "gbu100.w2.topic"
+    },
+    {
+      "material": "Week 2 Video 4, slides 9–12",
+      "covers": "Step 2: locate information (databases, EBSCOhost, Google tips)",
+      "lessonKey": "gbu100.w2.locate"
+    },
+    {
+      "material": "Week 2 Video 4, slides 13–17",
+      "covers": "Step 3: evaluate (CRAAP test, CARS checklist)",
+      "lessonKey": "gbu100.w2.evaluate"
+    }
+  ]
+}

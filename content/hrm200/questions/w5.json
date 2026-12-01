@@ -1,0 +1,1156 @@
+{
+  "unitId": "hrm200",
+  "week": 5,
+  "questions": [
+    {
+      "key": "hrm200.t5-a1",
+      "legacyId": "t5-a1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "“Can you tell me about a time you helped a customer or another person who needed assistance?” is which type of interview question?",
+      "explanation": "“Tell me about a time…” asks for a past example: a behavioural question, answered with STAR.",
+      "source": "workshop",
+      "sourceRef": "Topic 5 activity (mock interview), Q1",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Situational",
+        "Behavioural",
+        "Unstructured small talk",
+        "Psychometric"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Situational questions are hypothetical (“What would you do if…?”).",
+        null,
+        "It is a planned question asked of every candidate.",
+        "Psychometric tests are written/online tests of aptitude or personality."
+      ]
+    },
+    {
+      "key": "hrm200.t5-a2",
+      "legacyId": "t5-a2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "“Retail stores can get busy. How would you cope during a stressful shift?” is which type of question?",
+      "explanation": "It asks what the candidate WOULD do in a hypothetical situation.",
+      "source": "workshop",
+      "sourceRef": "Topic 5 activity (mock interview), Q3",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Behavioural",
+        "Situational",
+        "Reference check",
+        "Work sample"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Behavioural questions ask about past behaviour.",
+        null,
+        "Reference checks speak to previous supervisors.",
+        "A work sample has the candidate do real work."
+      ]
+    },
+    {
+      "key": "hrm200.t5-a3",
+      "legacyId": "t5-a3",
+      "week": 5,
+      "type": "short",
+      "prompt": "Using the STAR method, write a strong answer to: “Describe a time you worked as part of a team. What was your role?”",
+      "explanation": "A good answer is a specific real example (work, study or volunteering), shows reliability and teamwork, and ends with a clear result.",
+      "source": "workshop",
+      "sourceRef": "Topic 5 activity (mock interview), Reflection",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "Example:\n• Situation: In my second-year group assignment, four of us had to present a marketing plan, and one member stopped responding a week before the deadline.\n• Task: As the person who set up our schedule, I needed to keep us on track.\n• Action: I called a meeting, re-divided the missing work, set mini-deadlines in a shared document and checked in every two days.\n• Result: We submitted on time and received a distinction; our tutor praised our coordination."
+    },
+    {
+      "key": "hrm200.t5-a4",
+      "legacyId": "t5-a4",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Asking every candidate the same five questions in the same order makes the mock interview a structured interview, which supports fair, consistent and effective hiring decisions.",
+      "explanation": "That is the activity’s key learning.",
+      "source": "workshop",
+      "sourceRef": "Topic 5 activity (mock interview), Key learning",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t5-m1",
+      "legacyId": "t5-m1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Why is recruitment described as a “two-way process”?",
+      "explanation": "Recruitment ensures mutual fit: the organisation chooses the candidate and the candidate chooses the organisation.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Because two managers must approve every hire",
+        "Because it meets the organisation’s needs while helping candidates decide if they want to join",
+        "Because there are always two interviews",
+        "Because both internal and external methods must be used"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not what “two-way” means.",
+        null,
+        "Not what “two-way” means.",
+        "Not what “two-way” means."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m2",
+      "legacyId": "t5-m2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Claiming to be more environmentally responsible than you really are, which younger workers dislike, is called:",
+      "explanation": "Values-driven hiring requires ethical authenticity and avoiding greenwashing.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "employer branding",
+        "greenwashing",
+        "gamification",
+        "affirmative action"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Employer branding is building a genuine attractive image.",
+        null,
+        "Gamification uses game elements in recruitment.",
+        "Affirmative action supports disadvantaged groups."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m3",
+      "legacyId": "t5-m3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The employee value proposition (EVP) is:",
+      "explanation": "EVP includes culture, salary, career development and flexibility; a strong EVP attracts passive candidates.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the balance of rewards and benefits offered in return for performance.",
+        "the cost per hire.",
+        "the probation period.",
+        "a type of aptitude test."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "A recruitment metric.",
+        "A trial period after hiring.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m4",
+      "legacyId": "t5-m4",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A candidate with a vision impairment applies for an analyst job. The employer provides the online test in a screen-reader-compatible format. This is an example of:",
+      "explanation": "Employers must make reasonable adjustments during recruitment and selection for candidates with disability.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 8",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "affirmative action quotas",
+        "reasonable adjustments for disability",
+        "a compensatory strategy",
+        "blind recruitment"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not a quota.",
+        null,
+        "A decision rule, not this.",
+        "Blind recruitment removes names and photos."
+      ]
+    },
+    {
+      "key": "hrm200.t5-t1",
+      "legacyId": "t5-t1",
+      "week": 5,
+      "type": "tf",
+      "prompt": "EEO aims to ensure all applicants have a fair chance based on merit, regardless of background.",
+      "explanation": "Slide 9.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t5-m5",
+      "legacyId": "t5-m5",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "According to the lecture, recruitment cannot proceed without:",
+      "explanation": "Job analysis is the foundation: it identifies essential and desirable criteria and prevents the “square peg in a round hole” error.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a social media campaign",
+        "an up-to-date job description and specification",
+        "an executive search firm",
+        "a police check"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Optional method.",
+        null,
+        "Only for senior roles.",
+        "Only for certain industries and later in selection."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m6",
+      "legacyId": "t5-m6",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is a DISADVANTAGE of internal recruitment?",
+      "explanation": "Internal cons: inbreeding of ideas, internal politics, a chain-reaction vacancy and limited diversity.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Higher cost",
+        "Brings new ideas",
+        "“Inbreeding” of ideas and creating a new vacancy that must be filled",
+        "Longer adjustment time"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Internal recruitment is usually CHEAPER.",
+        "New ideas are an advantage of EXTERNAL recruitment.",
+        null,
+        "A disadvantage of external recruitment."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m7",
+      "legacyId": "t5-m7",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A traditional bank needs digital product skills that none of its staff have, to drive a major change. Which recruitment source is most appropriate?",
+      "explanation": "External recruitment brings fresh skills and drives change, and is essential when the organisation lacks specific skills.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 13",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Internal promotion only",
+        "External recruitment",
+        "Job rotation",
+        "Employee referrals only, to keep the same culture"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The skills do not exist internally.",
+        null,
+        "Rotation does not create skills the bank lacks.",
+        "Referrals may bring similar people and less fresh thinking."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m8",
+      "legacyId": "t5-m8",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Executive search firms (headhunters) mainly:",
+      "explanation": "Executive search targets senior and C-suite roles through deep research and discreet networking; it is costly.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "supply short-term staff for seasonal peaks.",
+        "identify and discreetly approach employed senior executives who may not be looking for a new role.",
+        "run graduate career fairs.",
+        "post ads on job boards for entry-level roles."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is a temporary employment agency.",
+        null,
+        "That is recruiting through educational institutions.",
+        "That is digital recruitment."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m9",
+      "legacyId": "t5-m9",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "What is a key risk of relying heavily on employee referrals?",
+      "explanation": "Referrals tend to give good fit, retention, speed and lower cost, but can reduce diversity.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Very high cost per hire",
+        "Reduced workplace diversity because employees may refer people similar to themselves",
+        "Poor cultural fit",
+        "Slow hiring"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Referrals are usually cheaper.",
+        null,
+        "Referrals usually improve fit.",
+        "Referrals usually speed up hiring."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m10",
+      "legacyId": "t5-m10",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "How are private employment agencies usually paid?",
+      "explanation": "Slide 15: the fee is based on a percentage of the candidate’s salary.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 15",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "A fee based on a percentage of the candidate’s salary",
+        "By the candidate",
+        "Government grants only",
+        "They are free"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The employer pays.",
+        "Not what the lecture says.",
+        "They charge fees."
+      ]
+    },
+    {
+      "key": "hrm200.t5-t2",
+      "legacyId": "t5-t2",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Social recruiting enables proactive sourcing of passive candidates who are not actively looking for jobs.",
+      "explanation": "Slide 14.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t5-n1",
+      "legacyId": "t5-n1",
+      "week": 5,
+      "type": "num",
+      "prompt": "A company spent $75,000 on advertising, agency fees and interview time and hired 15 people. What is the cost per hire (in dollars)?",
+      "explanation": "Cost per hire helps control and optimise the recruitment budget.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 20",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 5000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Cost per hire = total recruiting costs ÷ number of hires.",
+        "75,000 ÷ 15 = $5,000."
+      ]
+    },
+    {
+      "key": "hrm200.t5-n2",
+      "legacyId": "t5-n2",
+      "week": 5,
+      "type": "num",
+      "prompt": "600 people applied for graduate roles and 90 were invited to the assessment centre. What is the yield ratio for this stage (%)?",
+      "explanation": "Yield ratio tracks the percentage of applicants moving to the next stage.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 20",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 15,
+      "tolerance": 0,
+      "unit": "%",
+      "steps": [
+        "Yield ratio = progressing ÷ applicants at the stage × 100.",
+        "90 ÷ 600 × 100 = 15%."
+      ]
+    },
+    {
+      "key": "hrm200.t5-n3",
+      "legacyId": "t5-n3",
+      "week": 5,
+      "type": "num",
+      "prompt": "A position was opened on 3 June and the chosen candidate accepted the offer on 15 July. What is the time to fill in days?",
+      "explanation": "Time to fill measures the number of days a position remains open.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 20",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 42,
+      "tolerance": 0,
+      "steps": [
+        "June has 30 days: 3 June → 30 June = 27 days.",
+        "30 June → 15 July = 15 days.",
+        "27 + 15 = 42 days."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m11",
+      "legacyId": "t5-m11",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which metric assesses new employees’ performance and retention?",
+      "explanation": "Quality of hire is crucial for long-term success.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Cost per hire",
+        "Time to fill",
+        "Quality of hire",
+        "Yield ratio"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Measures cost efficiency.",
+        "Measures speed.",
+        null,
+        "Measures stage progression."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m12",
+      "legacyId": "t5-m12",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Reliability of a selection tool means:",
+      "explanation": "Reliability is consistency. Validity is measuring what it claims.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 22",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "it measures what it claims to measure.",
+        "a candidate taking it twice would score similarly each time (consistency).",
+        "it is cheap.",
+        "it is legally required."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is validity.",
+        null,
+        "Cost is unrelated.",
+        "Not the definition."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m13",
+      "legacyId": "t5-m13",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A test where scores correlate with future job performance has:",
+      "explanation": "Predictive validity: test scores predict future performance.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "content validity",
+        "predictive validity",
+        "high reliability only",
+        "no validity"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Content validity: the test represents real job situations.",
+        null,
+        "Reliability is consistency, not prediction.",
+        "It does have validity."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m14",
+      "legacyId": "t5-m14",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which selection tool does the lecture say HR should avoid because it lacks scientific validity?",
+      "explanation": "Handwriting analysis lacks scientific validity.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Work samples",
+        "Structured interviews",
+        "Handwriting analysis",
+        "Reference checks"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Work samples have high predictive validity.",
+        "Structured interviews have higher validity and reliability.",
+        null,
+        "Reference checks are a legitimate step."
+      ]
+    },
+    {
+      "key": "hrm200.t5-t3",
+      "legacyId": "t5-t3",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Interviews often lack reliability when interviewers ask different candidates different questions.",
+      "explanation": "Slide 22; structured interviews improve reliability.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 22",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t5-t4",
+      "legacyId": "t5-t4",
+      "week": 5,
+      "type": "tf",
+      "prompt": "If a selection test is reliable, it must also be valid.",
+      "explanation": "A test can be consistent but still measure the wrong thing. It needs both.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slides 22–23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t5-m15",
+      "legacyId": "t5-m15",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Software that scans résumés for job-related keywords to speed up screening is called a(n):",
+      "explanation": "ATS software scans résumés for keywords relevant to the job.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 24",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "HRIS forecasting report",
+        "Application Tracking System (ATS)",
+        "PAQ",
+        "EVP"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A report type (Week 2).",
+        null,
+        "A job analysis questionnaire (Week 4).",
+        "Employee value proposition."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m16",
+      "legacyId": "t5-m16",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Why do experts such as Stone recommend structured interviews?",
+      "explanation": "Asking all candidates the same questions ensures fairness, validity, reliability and legal defensibility.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 26",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "They feel more natural.",
+        "They have higher validity and reliability and are more legally defensible.",
+        "They take no preparation.",
+        "They let interviewers ask personal questions."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Structured interviews can feel rigid; unstructured ones feel natural.",
+        null,
+        "They need preparation.",
+        "Personal questions risk discrimination."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m17",
+      "legacyId": "t5-m17",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Behavioural interviewing is based on the premise that:",
+      "explanation": "Hence “Tell me about a time…” questions and STAR answers.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 27",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "past behaviour is the best predictor of future behaviour.",
+        "personality never changes.",
+        "hypothetical answers are hardest to fake.",
+        "candidates should not give examples."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not the premise.",
+        "Behavioural answers are harder to fake than hypothetical ones.",
+        "They must give specific examples."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m18",
+      "legacyId": "t5-m18",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "In the STAR method, what does the “A” stand for?",
+      "explanation": "Situation, Task, Action, Result.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 27",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Attitude",
+        "Action",
+        "Ability",
+        "Assessment"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "No.",
+        null,
+        "No.",
+        "No."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m19",
+      "legacyId": "t5-m19",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which type of interview question is most useful for a recent graduate with little work experience?",
+      "explanation": "Situational interviews suit candidates with limited experience and test problem-solving and ethical judgement.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 28",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Behavioural questions only about previous full-time jobs",
+        "Situational questions (“What would you do if…?”)",
+        "No questions; hire on grades only",
+        "Questions about family plans"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Graduates may have few relevant past jobs (though study and volunteer examples help).",
+        null,
+        "Not a sound selection method.",
+        "Unlawful (Week 3)."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m20",
+      "legacyId": "t5-m20",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "An interviewer is so impressed that a candidate played state-level cricket that she overlooks the candidate’s weak answers to technical questions. This is the:",
+      "explanation": "One positive trait overshadowing weaknesses is the halo effect.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 29",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "contrast error",
+        "halo effect",
+        "similar-to-me bias",
+        "Hawthorne effect"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Contrast error compares with the previous applicant.",
+        null,
+        "Similar-to-me is preferring people like yourself.",
+        "The Hawthorne effect is about being observed (Week 4)."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m21",
+      "legacyId": "t5-m21",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "After interviewing a very weak candidate, the interviewer rates the next, average candidate as excellent. This is:",
+      "explanation": "Contrast error: comparing with the previous applicant instead of an objective standard.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 29",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "contrast error",
+        "stereotyping",
+        "halo effect",
+        "reliability"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Stereotyping uses group assumptions.",
+        "Halo is one trait overshadowing others.",
+        "Not a bias."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m22",
+      "legacyId": "t5-m22",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which bias risks homogeneity and reduced diversity because the interviewer prefers people like themselves?",
+      "explanation": "Similar-to-me bias.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 29",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Halo effect",
+        "Contrast error",
+        "Similar-to-me bias",
+        "Stereotyping"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Halo: one trait dominates.",
+        "Contrast: comparison with previous applicant.",
+        null,
+        "Stereotyping: group assumptions."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m23",
+      "legacyId": "t5-m23",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of asynchronous (recorded) video interviews mentioned in the lecture?",
+      "explanation": "They improve efficiency and reduce scheduling conflicts but may disadvantage some candidates.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 31",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "They increase scheduling conflicts.",
+        "They may disadvantage candidates uncomfortable with or lacking access to technology.",
+        "They cannot be used for remote hiring.",
+        "They slow down screening."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They REDUCE scheduling conflicts.",
+        null,
+        "They facilitate remote hiring.",
+        "They speed up screening."
+      ]
+    },
+    {
+      "key": "hrm200.t5-t5",
+      "legacyId": "t5-t5",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Group interviews are useful for assessing teamwork, leadership and communication and are efficient for high-volume roles like customer service.",
+      "explanation": "Slide 30.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 30",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t5-m24",
+      "legacyId": "t5-m24",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Applicants for a PR role are asked to draft a press release during the selection process. This is a:",
+      "explanation": "Work samples have candidates perform actual job tasks and have high predictive validity.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 33",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "personality test",
+        "work sample",
+        "police check",
+        "reference check"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Personality tests measure traits.",
+        null,
+        "Police checks show criminal history.",
+        "Reference checks contact past supervisors."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m25",
+      "legacyId": "t5-m25",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which statement about personality tests is consistent with the lecture?",
+      "explanation": "Slide 32.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 32",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "They measure cognitive ability.",
+        "They assess traits such as extroversion and emotional stability (Big Five) and must be administered by qualified professionals and only used if job-relevant.",
+        "They are always banned in Australia.",
+        "They replace interviews."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is an aptitude test.",
+        null,
+        "Not banned; they must be relevant and properly administered.",
+        "They supplement, not replace, interviews."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m26",
+      "legacyId": "t5-m26",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "What warning does the lecture give about cultural fit assessments?",
+      "explanation": "Cultural fit matters for cohesion and retention, but must not hide discrimination or cloning.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 34",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "They should never be used.",
+        "They must not be used as a cover for discrimination or to create “clones” of existing employees.",
+        "They are more important than job skills in every case.",
+        "They are a type of medical check."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They can be used appropriately.",
+        null,
+        "Not what the lecture says.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m27",
+      "legacyId": "t5-m27",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Medical and physical examinations in selection must be:",
+      "explanation": "They are common in mining, construction and aviation, but must relate to inherent requirements.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 35",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "done for every job regardless of duties.",
+        "strictly relevant to the job’s inherent requirements to avoid discrimination.",
+        "kept secret from the candidate.",
+        "used to rank candidates by fitness level for office jobs."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not for every job.",
+        null,
+        "Candidates must know and consent.",
+        "Not relevant for office jobs."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m28",
+      "legacyId": "t5-m28",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A recruiter wants to phone a candidate’s former supervisor. Under Australian privacy law, what must happen first?",
+      "explanation": "Candidate consent is required before contacting referees.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 36",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Nothing",
+        "Obtain the candidate’s consent",
+        "Get approval from the Fair Work Commission",
+        "Pay the referee"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Consent is required.",
+        null,
+        "Not required.",
+        "Not required."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m29",
+      "legacyId": "t5-m29",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "What does the lecture describe as best practice for social media checks?",
+      "explanation": "Personal profiles bring privacy, legal and bias risks; best practice is to limit checks to professional networks.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 37",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Check every personal account in detail",
+        "Limit checks to professional networks to reduce risk and maintain fairness",
+        "Ask candidates for their passwords",
+        "Ban social media checks entirely"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Raises privacy and bias risks.",
+        null,
+        "Never appropriate.",
+        "Not the lecture’s recommendation."
+      ]
+    },
+    {
+      "key": "hrm200.t5-t6",
+      "legacyId": "t5-t6",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A Working with Children Check is mandatory for roles involving minors.",
+      "explanation": "Slide 38.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 38",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t5-m30",
+      "legacyId": "t5-m30",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "An airline requires pilot candidates to pass a medical, then a simulator test, then an interview. Failing any stage ends the application, regardless of other scores. This is:",
+      "explanation": "Candidates must pass each stage in sequence.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 39",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "a compensatory strategy",
+        "successive hurdles",
+        "a halo effect",
+        "blind recruitment"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Compensatory lets strengths offset weaknesses.",
+        null,
+        "An interview bias.",
+        "Removes names and photos."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m31",
+      "legacyId": "t5-m31",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "In a compensatory selection strategy:",
+      "explanation": "A balanced overall evaluation.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 39",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "candidates must pass every stage.",
+        "strengths in one area can offset weaknesses in another.",
+        "only the interview counts.",
+        "the first applicant is hired."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is successive hurdles.",
+        null,
+        "All data is used.",
+        "Not a strategy."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m32",
+      "legacyId": "t5-m32",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The written job offer and contract must comply with:",
+      "explanation": "Offers detail salary, start date, probation and conditions, and must comply with the NES (Week 3).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 40",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the National Employment Standards (NES)",
+        "the PAQ",
+        "the Four S framework",
+        "the STAR method"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "A job analysis tool.",
+        "An analytics framework.",
+        "An interview answer method."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m33",
+      "legacyId": "t5-m33",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Why does candidate experience (CX) matter even for rejected applicants?",
+      "explanation": "Poor communication and delays damage the employer brand; timely feedback to all applicants protects it.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 42",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Rejected candidates often remain customers, so negative experiences can affect sales and the employer brand.",
+        "It does not matter.",
+        "The law requires a job for every applicant.",
+        "Rejected candidates must be paid."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "It matters.",
+        "Not true.",
+        "Not true."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m34",
+      "legacyId": "t5-m34",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A probationary period usually lasts:",
+      "explanation": "Usually 3–6 months; it is the final step in the selection process, and unfair dismissal protection is limited.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 44",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "1–2 weeks",
+        "3–6 months",
+        "2–3 years",
+        "There is no typical length"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Too short.",
+        null,
+        "Too long.",
+        "The lecture gives 3–6 months."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m35",
+      "legacyId": "t5-m35",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "What is the main risk of using AI to rank candidates, according to the lecture?",
+      "explanation": "AI can reduce human bias but can also repeat bias in historical data.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 45",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It is always slower than humans.",
+        "It can bake in historical data bias, so HR must audit it regularly.",
+        "It cannot process many applications.",
+        "It is illegal in Australia."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "AI gives large efficiency gains.",
+        null,
+        "It handles high volumes well.",
+        "Not illegal."
+      ]
+    },
+    {
+      "key": "hrm200.t5-m36",
+      "legacyId": "t5-m36",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Removing names and photos from applications to reduce unconscious bias is called:",
+      "explanation": "Blind recruitment is a diversity hiring practice.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 46",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "blind recruitment",
+        "executive search",
+        "employer branding",
+        "job rotation"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "A recruitment method for senior roles.",
+        "Building an attractive image.",
+        "A job design technique."
+      ]
+    },
+    {
+      "key": "hrm200.t5-t7",
+      "legacyId": "t5-t7",
+      "week": 5,
+      "type": "tf",
+      "prompt": "The lecture says organisations increasingly hire for potential and soft skills such as emotional intelligence, because technical skills are easier to train than attitude.",
+      "explanation": "Slide 41, “the soft-skills shift”.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slide 41",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t5-s1",
+      "legacyId": "t5-s1",
+      "week": 5,
+      "type": "short",
+      "prompt": "A growing café chain must fill five store manager roles. Discuss the advantages and disadvantages of recruiting internally versus externally and make a recommendation.",
+      "explanation": "Give both sides, then a justified recommendation linked to the situation (growth).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slides 12–13",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• Internal pros: morale boost and career path for baristas/supervisors; lower cost; faster induction (they know systems and culture); known performance history.\n• Internal cons: inbreeding of ideas; internal politics; creates new vacancies (chain reaction); less diversity.\n• External pros: new ideas and experience from other businesses; wider talent pool; useful when growing rapidly.\n• External cons: higher cost; longer adjustment; risk of cultural mismatch.\n• Recommendation: a mix, e.g. promote three ready internal supervisors (supported by a replacement chart/succession plan) and recruit two experienced external managers to bring fresh ideas, backfilling the supervisor roles."
+    },
+    {
+      "key": "hrm200.t5-s2",
+      "legacyId": "t5-s2",
+      "week": 5,
+      "type": "short",
+      "prompt": "Explain reliability and validity in selection and describe how a structured interview improves them.",
+      "explanation": "Define both, then link structure to each.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 5 lecture, slides 22–23, 26",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "• Reliability: consistency; a candidate would get a similar score if assessed again or by another interviewer.\n• Validity: the tool measures what it claims and predicts job performance (predictive validity) or reflects real job situations (content validity).\n• Structured interviews ask every candidate the same job-related questions (from job analysis) and use standard scoring, so results are consistent (reliability) and focused on job criteria (validity). They also reduce interviewer bias and are more legally defensible."
+    }
+  ]
+}

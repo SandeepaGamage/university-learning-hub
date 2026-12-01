@@ -1,0 +1,988 @@
+{
+  "unitId": "hrm200",
+  "week": 2,
+  "questions": [
+    {
+      "key": "hrm200.t2-w1",
+      "legacyId": "t2-w1",
+      "week": 2,
+      "type": "short",
+      "prompt": "Why is Human Resource Planning important for BrightMart in this situation?",
+      "explanation": "Link HRP’s definition to the case facts: growth, current shortage, forecasting demand and supply, and the combined internal + external strategy.",
+      "source": "workshop",
+      "sourceRef": "Topic 2 tutorial, Case 1 Q1 (BrightMart)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• BrightMart is in a growth phase: three new distribution centres within two years, and it already lacks trained logistics and warehouse management staff.\n• HRP ensures the right people, with the right skills, in the right place at the right time.\n• It lets BrightMart forecast demand (from historical employee data and sales trends), forecast internal supply (skills inventory: who can be promoted or transferred) and check external supply (a national shortage of skilled logistics staff).\n• It can then close the gap early by combining training of existing staff with external recruitment.\n• Without HRP: shortages, delayed openings, overtime and burnout, higher costs and lost sales. With HRP: supports business growth and continuity."
+    },
+    {
+      "key": "hrm200.t2-w2",
+      "legacyId": "t2-w2",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "What internal supply analysis method can BrightMart use to identify existing employees’ skills?",
+      "explanation": "A skills inventory is a detailed database of employees’ qualifications and competencies, used to find people who can be promoted, transferred or trained.",
+      "source": "workshop",
+      "sourceRef": "Topic 2 tutorial, Case 1 Q2 (BrightMart)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Regression modelling of sales",
+        "A skills inventory",
+        "The Delphi technique",
+        "Executive search"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Regression forecasts demand from business drivers; it does not identify current employees’ skills.",
+        null,
+        "Delphi is a qualitative forecasting technique using experts.",
+        "Executive search is an external recruitment method (Week 5)."
+      ]
+    },
+    {
+      "key": "hrm200.t2-w3",
+      "legacyId": "t2-w3",
+      "week": 2,
+      "type": "short",
+      "prompt": "Why should BrightMart consider external labour market conditions during HR planning?",
+      "explanation": "Key idea: the external market limits supply. A shortage means you must combine internal development with external recruitment and plan ahead.",
+      "source": "workshop",
+      "sourceRef": "Topic 2 tutorial, Case 1 Q3 (BrightMart)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• External conditions decide whether the people BrightMart needs actually exist, how long they take to hire and what they cost.\n• There is a shortage of skilled logistics professionals in Australia, so relying only on external hiring would leave gaps and push up wages.\n• Knowing this, BrightMart starts early, trains and promotes internal staff, and supplements with external recruitment (possibly skilled migration, agencies or graduates).\n• Factors like an ageing population, competition for talent and remote work also change supply."
+    },
+    {
+      "key": "hrm200.t2-w4",
+      "legacyId": "t2-w4",
+      "week": 2,
+      "type": "short",
+      "prompt": "What role does HR Analytics play in solving TechNova’s employee turnover problem?",
+      "explanation": "Walk through the maturity levels used in the case and connect them to the actions taken.",
+      "source": "workshop",
+      "sourceRef": "Topic 2 tutorial, Case 2 Q1 (TechNova)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• It replaces guesswork with evidence.\n• Descriptive analytics showed what happened: most leavers worked regular overtime and reported low work-life balance.\n• Diagnostic analytics showed why: limited career development and high project pressure.\n• Predictive analytics identified current employees at risk of leaving.\n• These insights let HR target solutions at real causes (flexible work, training, career development plans), improving satisfaction and reducing turnover, project delays and recruitment costs."
+    },
+    {
+      "key": "hrm200.t2-w5",
+      "legacyId": "t2-w5",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "What is the difference between descriptive and predictive HR analytics?",
+      "explanation": "Descriptive (Level 1) answers “What happened?” by summarising historical data. Predictive (Level 3) answers “What will happen?”, e.g. flight risk.",
+      "source": "workshop",
+      "sourceRef": "Topic 2 tutorial, Case 2 Q2 (TechNova)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Descriptive recommends actions; predictive summarises the past.",
+        "Descriptive summarises what happened; predictive forecasts what is likely to happen.",
+        "Descriptive uses machine learning; predictive uses only spreadsheets.",
+        "There is no difference; they are two names for the same thing."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Recommending actions is PRESCRIPTIVE analytics.",
+        null,
+        "Predictive analytics uses statistical models and machine learning; descriptive is a summary of the past.",
+        "They are different maturity levels."
+      ]
+    },
+    {
+      "key": "hrm200.t2-w6",
+      "legacyId": "t2-w6",
+      "week": 2,
+      "type": "short",
+      "prompt": "How can HR analytics support better workforce management decisions?",
+      "explanation": "Use the lecture’s “using analytics for people decisions” and “role and value” points.",
+      "source": "workshop",
+      "sourceRef": "Topic 2 tutorial, Case 2 Q3 (TechNova)",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "• Links people metrics (turnover, engagement) to business outcomes (project delays, recruitment costs).\n• Predicts risks such as turnover and skill shortages so HR acts proactively.\n• Identifies training needs and improves recruitment screening.\n• Makes decisions objective and transparent, reducing bias.\n• Lets HR measure whether interventions (e.g. flexible work) worked and adjust."
+    },
+    {
+      "key": "hrm200.t2-a1",
+      "legacyId": "t2-a1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "TalentAU’s team uses GenAI to draft a workforce demand forecast for growing from 50 to 200 staff. What is the most responsible way to use the output?",
+      "explanation": "The activity asks what the AI got right, what it missed and what assumptions it made. Human judgement and real data must stay central.",
+      "source": "workshop",
+      "sourceRef": "Topic 2 activity (TalentAU), Step 3",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Adopt it unchanged because AI is objective.",
+        "Critically check its assumptions, compare with real data and local labour-market information, and apply human judgement.",
+        "Ignore it completely because AI cannot be used in HR.",
+        "Paste all employees’ personal records into the tool to make it more accurate."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "AI outputs can contain wrong assumptions and invented figures.",
+        null,
+        "AI can help draft and structure a plan; it just needs checking.",
+        "That would risk breaching privacy and confidentiality obligations."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m1",
+      "legacyId": "t2-m1",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Strategic HR planning is defined in the lecture as:",
+      "explanation": "That is the lecture definition.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "hiring as many people as possible during growth.",
+        "having the right people in the right place at the right time to meet organisational needs.",
+        "cutting labour costs by reducing staff.",
+        "managing payroll accurately."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "HRP aims to avoid both shortages AND surpluses.",
+        null,
+        "That is only one possible strategy (retrenchment).",
+        "Payroll is an HR function, not HRP."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m2",
+      "legacyId": "t2-m2",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which is a feature of OPERATIONAL (short-term) HRP?",
+      "explanation": "Operational HRP handles immediate needs: scheduling, urgent hiring and temporary changes.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Focuses on long-term capability needs",
+        "Aligns staffing with long-term strategic objectives",
+        "Manages day-to-day workforce demands and scheduling",
+        "Builds a five-year leadership pipeline"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That is strategic HRP.",
+        "That is strategic HRP.",
+        null,
+        "Long-term pipelines are strategic."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m3",
+      "legacyId": "t2-m3",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A bank closes 40 branches and moves some staff into its call centre while making other roles redundant. Which organisational strategy phase is this?",
+      "explanation": "Retrenchment involves workforce reduction, realignment or redeployment.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 7",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Growth",
+        "Stability",
+        "Retrenchment",
+        "Diversification"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Growth expands workforce capacity.",
+        "Stability maintains current levels.",
+        null,
+        "Not one of the three phases in the lecture."
+      ]
+    },
+    {
+      "key": "hrm200.t2-t1",
+      "legacyId": "t2-t1",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A stability strategy focuses on skill retention and optimising existing talent while maintaining current workforce levels.",
+      "explanation": "That is the lecture’s description of the stability phase.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t2-m4",
+      "legacyId": "t2-m4",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "According to the lecture, an ageing population mainly creates which HR planning challenge?",
+      "explanation": "Slide 11: an ageing population leads to retirements and potential skill loss, so organisations need succession planning and knowledge transfer.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Too many young applicants",
+        "Retirements and potential skill loss, requiring succession planning and knowledge transfer",
+        "Lower demand for flexible work",
+        "Fewer licensing requirements"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not what the slide says.",
+        null,
+        "Flexibility demand is linked to women in the workforce and expectations, not reduced by ageing.",
+        "Licensing is a separate labour-mix issue."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m5",
+      "legacyId": "t2-m5",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which statement about the labour mix is consistent with the lecture?",
+      "explanation": "Slide 12: gig work offers flexibility but challenges stability and benefits; HR must balance flexibility with job security.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Gig work offers flexibility but challenges stability and traditional employment benefits.",
+        "Casualisation is decreasing in Australia.",
+        "Licensing requirements have no effect on workforce planning.",
+        "Job security no longer matters to HR planning."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The slide notes the GROWTH of casualisation.",
+        "Licensing ensures competency and limits who can be hired, so it matters.",
+        "Balancing flexibility with job security is described as crucial."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m6",
+      "legacyId": "t2-m6",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "An anonymous consensus method in which experts independently forecast, receive feedback and revise over several rounds is the:",
+      "explanation": "Anonymity + independent forecasts + feedback + multiple rounds = Delphi.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "nominal group technique.",
+        "Delphi technique.",
+        "trend projection.",
+        "Markov analysis."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Nominal group participants meet, discuss, then privately rank.",
+        null,
+        "Trend projection is quantitative, using historical staffing data.",
+        "Markov analysis tracks internal employee movements."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m7",
+      "legacyId": "t2-m7",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Eight managers meet. Each silently writes ideas about future staffing needs, they share and discuss them, then each privately ranks the most important forecasts. This is:",
+      "explanation": "Individual generation, sharing, discussion, then private ranking = nominal group technique.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 14",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "expert opinion.",
+        "the Delphi technique.",
+        "the nominal group technique.",
+        "regression modelling."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Expert opinion relies on one person or a small group’s judgement without this structure.",
+        "Delphi is anonymous with no face-to-face discussion.",
+        null,
+        "Regression is a statistical method."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m8",
+      "legacyId": "t2-m8",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which forecasting technique links staffing levels to a key business driver such as sales volume?",
+      "explanation": "Regression modelling uses the statistical relationship between staffing and business drivers.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 15",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Trend projection",
+        "Regression modelling",
+        "Delphi technique",
+        "Replacement chart"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Trend projection extends past staffing patterns, without a business driver.",
+        null,
+        "Delphi is qualitative.",
+        "A replacement chart maps successors for key roles."
+      ]
+    },
+    {
+      "key": "hrm200.t2-t2",
+      "legacyId": "t2-t2",
+      "week": 2,
+      "type": "tf",
+      "prompt": "The lecture states that combining qualitative and quantitative forecasting methods can improve accuracy.",
+      "explanation": "Slide 13: the choice depends on data availability, and combining methods improves accuracy.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t2-t3",
+      "legacyId": "t2-t3",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Qualitative forecasting methods rely mainly on historical data and statistical models.",
+      "explanation": "That describes QUANTITATIVE methods. Qualitative methods rely on expert judgement and consensus.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t2-n1",
+      "legacyId": "t2-n1",
+      "week": 2,
+      "type": "num",
+      "prompt": "A call centre finds that each agent can handle 1,500 calls per month. Next year it expects 90,000 calls per month. Using this business-driver relationship, how many agents are needed?",
+      "explanation": "Linking staffing to a business driver (call volume) is the idea behind regression-based demand forecasting.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 15 (regression idea)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 60,
+      "tolerance": 0,
+      "steps": [
+        "Agents = expected workload ÷ workload per agent.",
+        "90,000 ÷ 1,500 = 60 agents."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m9",
+      "legacyId": "t2-m9",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Forecasting HR demand considers which key factors, according to the lecture?",
+      "explanation": "Slide 17: demand forecasting considers turnover, business growth and the need for new or emerging skills, predicting the number AND types of employees.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 17",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Employee turnover, business growth and new or emerging skills",
+        "Only the current headcount",
+        "Only competitors’ share prices",
+        "Only the cost of office space"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Current headcount is a supply-side starting point, not the demand factors.",
+        "Not a factor listed.",
+        "Not a factor listed."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m10",
+      "legacyId": "t2-m10",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "A tool that visually maps potential successors for key leadership roles and shows how ready each candidate is, is called a:",
+      "explanation": "Replacement charts identify potential successors and their readiness, highlighting roles with no ready successor.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 19",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "skills inventory.",
+        "replacement chart.",
+        "exception report.",
+        "trend projection."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A skills inventory lists everyone’s qualifications and competencies.",
+        null,
+        "An exception report is an HRIS report highlighting anomalies.",
+        "Trend projection forecasts from past patterns."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m11",
+      "legacyId": "t2-m11",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Markov analysis is used to:",
+      "explanation": "Markov analysis is a flow-analysis technique for forecasting internal supply.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 21",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "measure customer satisfaction.",
+        "track employee movements between job categories to understand internal career flows.",
+        "calculate cost per hire.",
+        "screen résumés for keywords."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not an HR planning tool.",
+        null,
+        "Cost per hire is a recruitment metric (Week 5).",
+        "That is an ATS (Week 5)."
+      ]
+    },
+    {
+      "key": "hrm200.t2-n2",
+      "legacyId": "t2-n2",
+      "week": 2,
+      "type": "num",
+      "prompt": "A firm has 100 junior analysts and 40 senior analysts. Each year, 15% of juniors are promoted to senior, 70% of seniors stay as seniors, and no one else moves into senior roles. How many senior analysts are forecast for next year?",
+      "explanation": "Markov analysis multiplies today’s headcounts by historical transition probabilities.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 21 (Markov idea)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 43,
+      "tolerance": 0,
+      "steps": [
+        "Seniors who stay = 40 × 70% = 28.",
+        "Juniors promoted = 100 × 15% = 15.",
+        "Forecast seniors = 28 + 15 = 43."
+      ]
+    },
+    {
+      "key": "hrm200.t2-n3",
+      "legacyId": "t2-n3",
+      "week": 2,
+      "type": "num",
+      "prompt": "A hospital needs 120 nurses next year. It has 110 now and expects 20% turnover, with no internal transfers. What is the shortage (in nurses) it must fill?",
+      "explanation": "Demand − supply = gap. A positive gap is a shortage: recruit or train.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slides 21 and 25",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 32,
+      "tolerance": 0,
+      "steps": [
+        "Expected leavers = 110 × 20% = 22.",
+        "Internal supply = 110 − 22 = 88.",
+        "Gap = 120 − 88 = 32 nurses short."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m12",
+      "legacyId": "t2-m12",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "FIFO workforce strategies are especially associated with:",
+      "explanation": "FIFO = fly-in fly-out workers for remote sites such as mines.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "remote or project-based operations, especially in resource industries.",
+        "first-in first-out inventory accounting.",
+        "flexible start times around core hours.",
+        "graduate programs at universities."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "In HR, FIFO means fly-in fly-out, not an accounting method.",
+        "That is flextime (Week 4).",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m13",
+      "legacyId": "t2-m13",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Forecasts show a manufacturer will have 30 more machine operators than it needs next year. Which response matches the lecture’s strategy for a SURPLUS?",
+      "explanation": "For a surplus, reduce numbers or hours; transition strategies (redeployment, retraining, phased retirement) manage the change.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 25",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Launch a large external recruitment campaign",
+        "Reduce staff numbers or decrease working hours, using transition strategies such as redeployment or phased retirement",
+        "Hire temporary agency workers",
+        "Increase overtime"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Recruiting is the response to a shortage.",
+        null,
+        "Adding temps worsens a surplus.",
+        "Overtime worsens a surplus."
+      ]
+    },
+    {
+      "key": "hrm200.t2-t4",
+      "legacyId": "t2-t4",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Succession planning can enhance employee engagement and retention through career development.",
+      "explanation": "Slide 20 lists this as a benefit of succession planning.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t2-m14",
+      "legacyId": "t2-m14",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "An HR system recommends giving the five employees with the highest flight risk a mentor and a flexible schedule. This is which level of HR analytics?",
+      "explanation": "Recommending specific interventions to achieve an outcome is prescriptive analytics (Level 4).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slides 29–30",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Descriptive",
+        "Diagnostic",
+        "Predictive",
+        "Prescriptive"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Descriptive summarises what happened.",
+        "Diagnostic explains why.",
+        "Predictive forecasts flight risk but does not recommend actions.",
+        null
+      ]
+    },
+    {
+      "key": "hrm200.t2-m15",
+      "legacyId": "t2-m15",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which question does diagnostic analytics answer?",
+      "explanation": "Diagnostic analytics (Level 2) investigates root causes and correlations.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 29",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "What happened?",
+        "Why did it happen?",
+        "What will happen?",
+        "What should we do?"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Descriptive.",
+        null,
+        "Predictive.",
+        "Prescriptive."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m16",
+      "legacyId": "t2-m16",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which is the lecture’s example of DESCRIPTIVE analytics?",
+      "explanation": "Turnover rate measures how many employees left over a period: a summary of what happened.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 29",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Turnover rate",
+        "Flight-risk prediction",
+        "Specific retention interventions",
+        "Correlation analysis of turnover drivers"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Predictive.",
+        "Prescriptive.",
+        "Diagnostic."
+      ]
+    },
+    {
+      "key": "hrm200.t2-n4",
+      "legacyId": "t2-n4",
+      "week": 2,
+      "type": "num",
+      "prompt": "A company started the year with 180 employees and ended with 220. During the year 30 employees left. What was the turnover rate (%)? Use average headcount.",
+      "explanation": "Turnover rate is a descriptive metric. (The formula is supplementary; the slide names turnover rate as the example.)",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 29 (turnover rate)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 15,
+      "tolerance": 0,
+      "unit": "%",
+      "steps": [
+        "Average headcount = (180 + 220) ÷ 2 = 200.",
+        "Turnover = 30 ÷ 200 × 100 = 15%."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m17",
+      "legacyId": "t2-m17",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The Four S framework of people analytics consists of:",
+      "explanation": "Strategy (aligned with goals), Science (rigorous methods), Systems (integrated HRIS), Statistics (advanced techniques).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 31",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Strategy, Science, Systems, Statistics",
+        "Speed, Scale, Security, Savings",
+        "Staffing, Selection, Salary, Succession",
+        "Surveys, Software, Spreadsheets, Slides"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not the framework.",
+        "These are HR activities, not the framework.",
+        "Not the framework."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m18",
+      "legacyId": "t2-m18",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Breaking the workforce into meaningful groups by demographics, role or performance level is called:",
+      "explanation": "Segmentation divides the workforce into groups for analysis.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 33",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "regression analysis.",
+        "segmentation.",
+        "correlation analysis.",
+        "outsourcing."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Regression predicts outcomes from drivers.",
+        null,
+        "Correlation finds relationships between variables.",
+        "Outsourcing uses external providers."
+      ]
+    },
+    {
+      "key": "hrm200.t2-t5",
+      "legacyId": "t2-t5",
+      "week": 2,
+      "type": "tf",
+      "prompt": "The lecture says HR analytics can support objective decision-making, reducing bias and enhancing fairness in HR processes.",
+      "explanation": "Slide 32 lists this as a use of analytics for people decisions.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 32",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t2-t6",
+      "legacyId": "t2-t6",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Strong senior leadership support is NOT needed for HR analytics because it is purely a technical activity.",
+      "explanation": "Slide 36 says strong senior leadership support drives adoption and resource allocation.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 36",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t2-m19",
+      "legacyId": "t2-m19",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "An HRIS is best described as:",
+      "explanation": "The HRIS is the digital backbone of modern HR, centralising and automating HR functions.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 39",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a digital system that manages HR data such as payroll, recruitment and learning.",
+        "a government agency that regulates workplaces.",
+        "a type of employment contract.",
+        "a qualitative forecasting technique."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That would be the Fair Work Ombudsman (Week 3).",
+        "Not related.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m20",
+      "legacyId": "t2-m20",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Every Monday the HRIS automatically sends managers a headcount and leave summary. This is a(n):",
+      "explanation": "Routine reports track standard, regularly scheduled metrics.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 42",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "exception report.",
+        "on-demand report.",
+        "routine report.",
+        "forecasting report."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Exception reports flag anomalies only.",
+        "On-demand reports are created when someone asks for a custom view.",
+        null,
+        "Forecasting reports predict the future."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m21",
+      "legacyId": "t2-m21",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "The HRIS flags all employees with more than 30 days of untaken annual leave so managers can act. This is a(n):",
+      "explanation": "Exception reports highlight anomalies or deviations requiring attention.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 42",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "routine report.",
+        "exception report.",
+        "forecasting report.",
+        "skills inventory."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Routine reports cover standard metrics for everyone.",
+        null,
+        "Forecasting reports predict trends.",
+        "A skills inventory is a database of competencies."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m22",
+      "legacyId": "t2-m22",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which is a core use of an HRIS listed in the lecture?",
+      "explanation": "Core uses: automating processes, reducing errors and compliance risk, and supporting self-service.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 41",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Supporting employee and manager self-service",
+        "Setting minimum wages",
+        "Conducting union negotiations",
+        "Writing modern awards"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Minimum wages are set by the Fair Work Commission.",
+        "Not an HRIS function.",
+        "Awards are made by the Fair Work Commission."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m23",
+      "legacyId": "t2-m23",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "What is the correct order of the steps for implementing an HRIS?",
+      "explanation": "Slide 45: identify needs, system selection, integration, user training, change management.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 45",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "System selection → identify needs → user training → integration → change management",
+        "Identify needs → system selection → integration → user training → change management",
+        "User training → integration → identify needs → system selection → change management",
+        "Change management → user training → system selection → integration → identify needs"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "You must identify needs before selecting a system.",
+        null,
+        "Training cannot come before choosing the system.",
+        "This is backwards."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m24",
+      "legacyId": "t2-m24",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which is a benefit of a cloud-based (SaaS) HRIS according to the lecture?",
+      "explanation": "SaaS offers flexibility, regular updates, easy scaling and less internal IT infrastructure.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 46",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It requires more internal IT infrastructure",
+        "Regular updates ensuring the latest features",
+        "It cannot scale with growth",
+        "It removes the need to protect data"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "SaaS REDUCES the need for internal infrastructure.",
+        null,
+        "SaaS scales easily.",
+        "Data must always be protected."
+      ]
+    },
+    {
+      "key": "hrm200.t2-t7",
+      "legacyId": "t2-t7",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Because an HRIS stores sensitive personal data, it needs strong security controls and compliance with privacy laws.",
+      "explanation": "Slide 44: confidentiality and ethics are essential in HR systems.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 44",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t2-m25",
+      "legacyId": "t2-m25",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Data stuck in separate systems that do not connect, making comprehensive analysis difficult, is called:",
+      "explanation": "Disparate systems cause data silos (slide 49).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 49",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "big data.",
+        "data silos.",
+        "self-service.",
+        "triangulation."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Big data means large, diverse datasets.",
+        null,
+        "Self-service is an HRIS feature.",
+        "Triangulation means combining methods (Week 4)."
+      ]
+    },
+    {
+      "key": "hrm200.t2-m26",
+      "legacyId": "t2-m26",
+      "week": 2,
+      "type": "mcq",
+      "prompt": "Which action would best close the “skills and insights gap” in HR analytics?",
+      "explanation": "Slides 50–51: targeted training in data literacy and continuous learning close the skills gap.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 51",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Data literacy programs for HR teams",
+        "Deleting old data",
+        "Banning HR from using spreadsheets",
+        "Reducing collaboration with IT"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Data cleaning helps quality, but not skills.",
+        "Unhelpful.",
+        "The lecture recommends MORE cross-functional collaboration."
+      ]
+    },
+    {
+      "key": "hrm200.t2-t8",
+      "legacyId": "t2-t8",
+      "week": 2,
+      "type": "tf",
+      "prompt": "The lecture summary says: HRP ensures the right workforce, HRA provides the evidence, and HRIS is the foundation.",
+      "explanation": "That is the summary slide.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slide 52",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t2-s1",
+      "legacyId": "t2-s1",
+      "week": 2,
+      "type": "short",
+      "prompt": "Describe the four maturity levels of HR analytics, giving an example of each.",
+      "explanation": "Name each level, its question and a matching example.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slides 29–30",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "1. Descriptive: What happened? e.g. turnover rate last year.\n2. Diagnostic: Why did it happen? e.g. correlation shows turnover is linked to overtime and lack of career development.\n3. Predictive: What will happen? e.g. a model predicts which employees are a flight risk.\n4. Prescriptive: What should we do? e.g. recommends specific interventions (mentoring, flexible work) for high-risk employees."
+    },
+    {
+      "key": "hrm200.t2-s2",
+      "legacyId": "t2-s2",
+      "week": 2,
+      "type": "short",
+      "prompt": "Explain three methods an organisation can use to forecast its internal supply of employees.",
+      "explanation": "Explain what each tool does and how it helps forecast internal supply.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 2 lecture, slides 18–21",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Any three:\n• Skills inventory: database of employee qualifications and competencies, used for redeployment and capability mapping.\n• Replacement charts: show successors for key roles and their readiness, revealing gaps.\n• Succession planning: identifies and develops high-potential employees for leadership roles.\n• Turnover analysis: uses past turnover patterns and causes to predict resignations.\n• Markov analysis: tracks movements between job categories to forecast where people will be."
+    }
+  ]
+}

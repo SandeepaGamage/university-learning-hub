@@ -1,0 +1,1664 @@
+{
+  "unitId": "acc100",
+  "number": 2,
+  "title": "Recording Business Transactions",
+  "shortTitle": "Debits, credits & the ledger",
+  "description": "Accounts, the chart of accounts, debits and credits, normal balances, journal entries, posting to the ledger, the trial balance and how to find errors.",
+  "sources": "Week 2 lecture (57 slides) · Reading: Miller-Noble et al., Ch. 2 · Week 2 workshop (Video store, Sam’s Snack Foods, Vincent Yarwood GP) · Week 2 tutorial MCQs",
+  "topicTitle": "Recording Business Transactions",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "In Week 1 you analysed transactions by writing *+* and *−* in columns of the accounting equation. That works for ten transactions, but a real business has thousands. Accountants need a faster, more organised and self-checking system. That system is **double-entry bookkeeping with debits and credits**, invented in its modern form by Luca Pacioli over 500 years ago and still used by every business today."
+    },
+    {
+      "type": "paragraph",
+      "text": "This week you learn the words **debit** and **credit**, the rules for when to use each, and the three tools accountants use: the **journal** (the diary of transactions), the **ledger** (the collection of accounts) and the **trial balance** (the check that debits equal credits). These are accounting cycle steps 2, 3 and 4."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Forget what your bank says about “credit”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In everyday life “credit” sounds good (money coming in) and “debit” sounds bad. **In accounting, debit simply means LEFT and credit simply means RIGHT.** Neither is good or bad. Whether a debit increases or decreases an account depends on the type of account. Once you accept this, everything else falls into place."
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Explain accounts as they relate to the accounting equation, and describe common accounts",
+    "Define debits, credits and normal account balances using double-entry accounting and T-accounts",
+    "Record transactions using journal entries",
+    "Post transactions to the ledger",
+    "Prepare the trial balance from the T-accounts, and find errors when it does not balance"
+  ],
+  "lessons": [
+    {
+      "key": "acc100.w2.accounts",
+      "legacySectionId": "accounts",
+      "title": "Accounts, the ledger and the chart of accounts",
+      "summary": "An account records every change in one item. All accounts together form the ledger. The chart of accounts lists them with numbers that show their category.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 5",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "An **account** is the detailed record of all the changes that have occurred in a particular asset, liability or owners’ equity during a period.",
+                "A **journal entry** is a means of specifying the effects of a transaction on the accounts.",
+                "The **ledger** is the record to which journal entries are posted.",
+                "A list of all the ledger accounts with their balances is called a **trial balance**. It allows the user to check that debits equal credits."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Analogy: a filing cabinet",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of the **ledger** as a filing cabinet. Each **account** is one folder in the cabinet: a folder for Cash, a folder for Accounts payable, a folder for Rent expense, and so on. The **journal** is the in-tray diary where you first write down each event the moment it happens. Later you “post” each entry by filing it into the right folders."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Accounts are grouped into the same five ALORE categories you learned in Week 1. Common accounts in each (slides 8–10):"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "{{sky:Assets}}",
+              "Cash, accounts receivable, bills receivable, inventories, prepaid expenses (e.g. rent, insurance), land, buildings, plant and equipment"
+            ],
+            [
+              "{{amber:Liabilities}}",
+              "Accounts payable, bills payable, accrued liabilities (e.g. taxes payable, interest payable, salary payable)"
+            ],
+            [
+              "{{violet:Owner’s equity}}",
+              "Capital (the owner’s claim on the net assets), drawings (withdrawals by the owner)"
+            ],
+            [
+              "{{emerald:Revenue / income}}",
+              "Service revenue, sales revenue, interest revenue (increase equity)"
+            ],
+            [
+              "{{rose:Expenses}}",
+              "Rent, salaries, electricity and gas (use up assets or create liabilities, decreasing equity)"
+            ]
+          ],
+          "header": [
+            "Category",
+            "Common accounts"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "“Receivable” vs “payable”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Receivable** = you will *receive* money → asset. **Payable** = you will *pay* money → liability. A bill (promissory note) receivable/payable is the same idea, but backed by a formal written promise."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The chart of accounts (slides 12–13)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A **chart of accounts** lists every account the business uses, with a number. The first digit tells you the category:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "1",
+              "Assets",
+              "101 Cash, 111 Accounts receivable, 141 Office supplies, 151 Office furniture, 191 Land"
+            ],
+            [
+              "2",
+              "Liabilities",
+              "201 Accounts payable, 231 Bills payable"
+            ],
+            [
+              "3",
+              "Owner’s equity",
+              "301 Sheena Bright, capital; 311 Sheena Bright, drawings"
+            ],
+            [
+              "4",
+              "Revenues",
+              "401 Service revenue"
+            ],
+            [
+              "5",
+              "Expenses",
+              "501 Rent expense, 502 Salary expense, 503 Gas and electricity expense"
+            ]
+          ],
+          "header": [
+            "First digit",
+            "Category",
+            "Smart Touch Learning example"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The second and later digits show the account’s position within its category. Gaps are left on purpose: there is a gap between 111 and 141 so that another receivable (e.g. 121 Bills receivable) can be added later without renumbering everything."
+        }
+      ]
+    },
+    {
+      "key": "acc100.w2.debit-credit",
+      "legacySectionId": "debit-credit",
+      "title": "Debits, credits and the T-account",
+      "summary": "Debit = left, credit = right. Every transaction is recorded with at least one debit and one credit, and total debits must equal total credits.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The simplest way to picture an account is a **T-account** (slides 15–19), because it looks like a capital letter T. The account title goes on top; the left side is the **debit** side (abbreviated **Dr**) and the right side is the **credit** side (abbreviated **Cr**)."
+        },
+        {
+          "type": "interactive",
+          "component": "core.TAccount",
+          "frame": "plain",
+          "props": {
+            "title": "Account title",
+            "dr": [
+              [
+                "Left side",
+                "Debit"
+              ]
+            ],
+            "cr": [
+              [
+                "Right side",
+                "Credit"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "The double-entry system (slide 20)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Each transaction must affect two or more accounts to keep the basic accounting equation in balance.",
+                "Recording is done by debiting at least one account and crediting at least one other account.",
+                "**DEBITS must equal CREDITS.**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Working out an account’s balance (slides 21–22)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Add up each side. Subtract the smaller total from the bigger one. If debits are bigger, the account has a **debit balance**; if credits are bigger, a **credit balance**."
+        },
+        {
+          "type": "interactive",
+          "component": "core.TAccount",
+          "frame": "plain",
+          "props": {
+            "title": "Debit balance example",
+            "dr": [
+              [
+                "Tx 1",
+                10000
+              ],
+              [
+                "Tx 3",
+                8000
+              ]
+            ],
+            "cr": [
+              [
+                "Tx 2",
+                3000
+              ]
+            ],
+            "bal": {
+              "side": "dr",
+              "amount": 15000
+            }
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.TAccount",
+          "frame": "plain",
+          "props": {
+            "title": "Credit balance example",
+            "dr": [
+              [
+                "Tx 2",
+                3000
+              ]
+            ],
+            "cr": [
+              [
+                "Tx 1",
+                10000
+              ],
+              [
+                "Tx 3",
+                8000
+              ]
+            ],
+            "bal": {
+              "side": "cr",
+              "amount": 15000
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Debits $18,000 vs credits $3,000 → $15,000 debit balance. Swap the sides → $15,000 credit balance."
+        }
+      ]
+    },
+    {
+      "key": "acc100.w2.rules",
+      "legacySectionId": "rules",
+      "title": "The rules of debit and credit (and why they work)",
+      "summary": "Assets, expenses and drawings increase with a debit. Liabilities, capital and revenue increase with a credit. The rules come straight from the accounting equation.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You do not have to memorise the rules blindly. They come from where each item sits in the accounting equation (slides 23–24):"
+        },
+        {
+          "type": "formula",
+          "expression": "Assets (LEFT side) = Liabilities + Owner’s equity (RIGHT side)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Assets** live on the **left** of the equation, so they increase on the **left (debit)** side and decrease on the right (credit) side.",
+            "**Liabilities and owner’s equity** live on the **right**, so they increase on the **right (credit)** side and decrease on the left (debit) side."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now add the three parts of owner’s equity (slides 33–38):"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Revenue increases equity**, so it behaves *like capital*: increases with a **credit**.",
+            "**Expenses decrease equity**, so they behave the *opposite* way: increase with a **debit**.",
+            "**Drawings decrease equity**, so they also increase with a **debit**."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "ALORE movements: debit and credit rules (slides 25 and 39). Keep this handy!",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Debit",
+                  "Increase +",
+                  "Decrease −",
+                  "Decrease −",
+                  "Decrease −",
+                  "Increase +"
+                ],
+                [
+                  "Credit",
+                  "Decrease −",
+                  "Increase +",
+                  "Increase +",
+                  "Increase +",
+                  "Decrease −"
+                ],
+                [
+                  "Normal balance",
+                  "Dr",
+                  "Cr",
+                  "Cr",
+                  "Cr",
+                  "Dr"
+                ]
+              ],
+              "header": [
+                "",
+                "{{sky:A Assets}}",
+                "{{amber:L Liabilities}}",
+                "{{violet:O Owner’s equity}}",
+                "{{emerald:R Revenue}}",
+                "{{rose:E Expenses}}"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Drawings (part of owner’s equity) is the exception inside “O”: it **increases with a debit** and has a **debit** normal balance (Exhibit 8)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory trick: DEAD CLIC",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**DEAD**: **D**ebits increase **E**xpenses, **A**ssets, **D**rawings. **CLIC**: **C**redits increase **L**iabilities, **I**ncome (revenue), **C**apital. (This trick is not from your slides, but it matches the ALORE table exactly.)"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.DebitCreditFinder",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Normal balances (slides 35–37)"
+        },
+        {
+          "type": "paragraph",
+          "text": "An account’s **normal balance** is on the side where it increases. Normal **debit** balance: assets, expenses and drawings. Normal **credit** balance: liabilities, capital and revenue. Occasionally an account has the opposite balance: a credit balance in Cash means the bank account is overdrawn. Otherwise, an unusual balance may signal an **error**."
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Week 2 tutorial MCQ 15",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Which rule is correct? (a) Increases in assets are credits (b) Increases in expenses are credits (c) Increases in equity are credits (d) Increases in liabilities are debits.” → **(c)**. All the others are backwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w2.journal",
+      "legacySectionId": "journal",
+      "title": "Recording transactions in the journal",
+      "summary": "Identify the transaction, name the accounts and their types, decide increase/decrease, apply the debit/credit rules, then write the entry: date, debit first, indented credit, narration.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **journal** is the **book of original entry** (slide 30): every transaction is recorded there first, in date order. Your lecture uses the **general journal** only (special journals come later in the unit)."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Why use a journal? (slide 30)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It discloses the complete effects of a transaction in one place; it provides a chronological record; and it helps prevent or locate errors because the debit and credit amounts can be easily compared."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The four-step method (slide 27)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Identify** the transaction from the source document (invoice, receipt, deposit slip…).",
+            "**Specify each account** affected and classify it by type (asset, liability, owner’s equity, revenue, expense).",
+            "**Decide increase or decrease** for each account, then use the rules of debit and credit to decide debit or credit.",
+            "**Record the journal entry**: debit first, credit second, with a brief explanation (narration)."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The four parts of a journal entry (slide 28)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "The **date** of the transaction.",
+            "The **account debited** with the dollar amount (written first, against the left margin).",
+            "The **account credited**, **indented**, with the dollar amount.",
+            "A **brief explanation**."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Exhibit 6: Smart Touch Learning’s first entry",
+            "entries": [
+              {
+                "date": "May 1",
+                "lines": [
+                  {
+                    "acc": "Cash",
+                    "tag": "A+",
+                    "dr": 30000
+                  },
+                  {
+                    "acc": "Sheena Bright, capital",
+                    "tag": "Q+",
+                    "cr": 30000
+                  }
+                ],
+                "note": "Received initial investment from owner."
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Your textbook writes a tag in brackets after each account: (A+) = asset increasing, (L+) = liability increasing, (Q+) = capital (equity) increasing. Adding these tags in your own working is a great habit, because they make you check the rule every time."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "More lecture examples (slides 31–32)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Journalising SmartAus Inc",
+            "entries": [
+              {
+                "date": "Sept 1",
+                "lines": [
+                  {
+                    "acc": "Cash",
+                    "tag": "A+",
+                    "dr": 15000
+                  },
+                  {
+                    "acc": "Owner’s capital",
+                    "tag": "Q+",
+                    "cr": 15000
+                  }
+                ],
+                "note": "Dr Lodh invested cash in the business."
+              },
+              {
+                "date": "Sept 1",
+                "lines": [
+                  {
+                    "acc": "Equipment",
+                    "tag": "A+",
+                    "dr": 7000
+                  },
+                  {
+                    "acc": "Cash",
+                    "tag": "A−",
+                    "cr": 7000
+                  }
+                ],
+                "note": "Purchased computer equipment for cash."
+              },
+              {
+                "date": "July 1",
+                "lines": [
+                  {
+                    "acc": "Equipment (delivery truck)",
+                    "tag": "A+",
+                    "dr": 14000
+                  },
+                  {
+                    "acc": "Cash",
+                    "tag": "A−",
+                    "cr": 8000
+                  },
+                  {
+                    "acc": "Accounts payable",
+                    "tag": "L+",
+                    "cr": 6000
+                  }
+                ],
+                "note": "Compound entry: truck costing $14,000, $8,000 paid now, $6,000 on account."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Simple vs compound entries",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A **simple** entry has one debit and one credit. A **compound** entry has three or more lines, as in the truck example. It still must balance: debits $14,000 = credits $8,000 + $6,000."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Jul 1 Yarwood contributed $68,000 cash · 5 paid monthly rent on medical equipment $550 · 9 paid $17,000 cash for land · 10 bought office supplies on credit $1,800 · 19 borrowed $24,000 from the bank · 22 paid $1,700 on account · 28 received an advertising bill $290, to be paid in August · 31 revenues earned: $6,000 cash and $5,500 on credit · 31 paid salaries $2,000, office rent $1,000 and electricity and gas $550 (compound entry) · 31 received $1,260 for screening services to be performed next month · 31 Yarwood withdrew $7,400."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Jul 1–19",
+                  "entries": [
+                    {
+                      "date": "Jul 1",
+                      "lines": [
+                        {
+                          "acc": "Cash",
+                          "dr": 68000
+                        },
+                        {
+                          "acc": "Yarwood, capital",
+                          "cr": 68000
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Jul 5",
+                      "lines": [
+                        {
+                          "acc": "Rent expense",
+                          "dr": 550
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 550
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Jul 9",
+                      "lines": [
+                        {
+                          "acc": "Land",
+                          "dr": 17000
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 17000
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Jul 10",
+                      "lines": [
+                        {
+                          "acc": "Office supplies",
+                          "dr": 1800
+                        },
+                        {
+                          "acc": "Accounts payable",
+                          "cr": 1800
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Jul 19",
+                      "lines": [
+                        {
+                          "acc": "Cash",
+                          "dr": 24000
+                        },
+                        {
+                          "acc": "Loans payable",
+                          "cr": 24000
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Jul 22–28",
+                  "entries": [
+                    {
+                      "date": "Jul 22",
+                      "lines": [
+                        {
+                          "acc": "Accounts payable",
+                          "dr": 1700
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 1700
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Jul 28",
+                      "lines": [
+                        {
+                          "acc": "Advertising expense",
+                          "dr": 290
+                        },
+                        {
+                          "acc": "Advertising payable",
+                          "cr": 290
+                        }
+                      ],
+                      "note": "The advertising has appeared, so it is an expense now, even though it is paid in August."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Jul 31",
+                  "entries": [
+                    {
+                      "date": "Jul 31",
+                      "lines": [
+                        {
+                          "acc": "Cash",
+                          "dr": 6000
+                        },
+                        {
+                          "acc": "Accounts receivable",
+                          "dr": 5500
+                        },
+                        {
+                          "acc": "Service revenue",
+                          "cr": 11500
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Jul 31",
+                      "lines": [
+                        {
+                          "acc": "Salaries expense",
+                          "dr": 2000
+                        },
+                        {
+                          "acc": "Rent expense",
+                          "dr": 1000
+                        },
+                        {
+                          "acc": "Electricity and gas expense",
+                          "dr": 550
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 3550
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Jul 31",
+                      "lines": [
+                        {
+                          "acc": "Cash",
+                          "dr": 1260
+                        },
+                        {
+                          "acc": "Unearned revenue",
+                          "cr": 1260
+                        }
+                      ],
+                      "note": "Not revenue yet: the service is owed to the patient, so it is a liability."
+                    },
+                    {
+                      "date": "Jul 31",
+                      "lines": [
+                        {
+                          "acc": "Yarwood, withdrawals",
+                          "dr": 7400
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 7400
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Vincent Yarwood, GP (July 2022)",
+          "source": "Week 2 workshop, Question 3 (Requirement 1)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Eleven transactions, every one with debits = credits. (Entries worked out for this site; the sheet supplies a blank journal plus the ledger balances and trial balance total of $105,150, which these entries match.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w2.ledger",
+      "legacySectionId": "ledger",
+      "title": "Posting to the ledger",
+      "summary": "Posting copies each journal debit to the debit side, and each credit to the credit side, of the same account in the ledger. Then each account is balanced.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Once transactions are journalised, they are **posted** (copied) to the accounts in the ledger (slide 28). **Debits in a journal entry are posted as debits in the ledger, and credits as credits.** The ledger then shows, for each account, everything that has happened to it."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Flow of accounting data (Exhibit 9, slide 40)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Transaction occurs → source documents prepared → transaction analysis → transaction recorded as a journal entry → amounts posted to the ledger."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.JournalToLedger",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Other ledger formats"
+        },
+        {
+          "type": "paragraph",
+          "text": "T-accounts are great for learning (the lecture calls them “the most widely used format in pedagogy”, slide 16). Real systems use the **four-column account** (slide 52): date, item, debit, credit, plus two running-balance columns (debit balance and credit balance), so the balance is always visible after every posting. Computerised systems use three- or four-column formats."
+        },
+        {
+          "type": "collapsible",
+          "title": "Vincent Yarwood: ledger balances (Week 2 workshop, Requirement 2)",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Cash",
+                  "69,060",
+                  ""
+                ],
+                [
+                  "Accounts receivable",
+                  "5,500",
+                  ""
+                ],
+                [
+                  "Office supplies",
+                  "1,800",
+                  ""
+                ],
+                [
+                  "Land",
+                  "17,000",
+                  ""
+                ],
+                [
+                  "Accounts payable (1,800 − 1,700)",
+                  "",
+                  "100"
+                ],
+                [
+                  "Advertising payable",
+                  "",
+                  "290"
+                ],
+                [
+                  "Unearned revenue",
+                  "",
+                  "1,260"
+                ],
+                [
+                  "Loans payable",
+                  "",
+                  "24,000"
+                ],
+                [
+                  "Yarwood, capital",
+                  "",
+                  "68,000"
+                ],
+                [
+                  "Yarwood, withdrawals",
+                  "7,400",
+                  ""
+                ],
+                [
+                  "Service revenue",
+                  "",
+                  "11,500"
+                ],
+                [
+                  "Salaries expense",
+                  "2,000",
+                  ""
+                ],
+                [
+                  "Rent expense (550 + 1,000)",
+                  "1,550",
+                  ""
+                ],
+                [
+                  "Electricity and gas expense",
+                  "550",
+                  ""
+                ],
+                [
+                  "Advertising expense",
+                  "290",
+                  ""
+                ]
+              ],
+              "header": [
+                "Account",
+                "Debit balance",
+                "Credit balance"
+              ],
+              "foot": [
+                "Trial balance totals",
+                "105,150",
+                "105,150"
+              ],
+              "numericColumns": [
+                1,
+                2
+              ],
+              "compact": true
+            },
+            {
+              "type": "paragraph",
+              "text": "Cash: 68,000 − 550 − 17,000 + 24,000 − 1,700 + 6,000 − 3,550 + 1,260 − 7,400 = **69,060**. These match the balances printed on the workshop template."
+            },
+            {
+              "type": "callout",
+              "variant": "slide",
+              "title": "Template check",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The workshop template shows the Electricity and gas T-account with “Jul 28 … 290”. The 28 July $290 item is the **advertising** bill. Electricity and gas is the $550 paid on 31 July, and Advertising expense is $290. The trial balance total of $105,150 only works this way."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w2.trial-balance",
+      "legacySectionId": "trial-balance",
+      "title": "The trial balance",
+      "summary": "A list of every ledger account and its balance (assets first, then liabilities, then equity, revenue, expenses). Total debits must equal total credits; it is an internal check, not a financial statement.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 48",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A trial balance summarises the ledger by listing all the accounts with their balances: assets first, followed by liabilities, then owners’ equity (then revenues and expenses).",
+                "Throughout the accounting process, total debits should always equal total credits; if not, there is an error.",
+                "**Warning:** do not confuse the trial balance with the balance sheet. A trial balance is an **internal working document** which may be used to help prepare financial statements.",
+                "Computerised systems eliminate many, but not all, errors, because incorrect data may be input."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Cash",
+              "19,900",
+              ""
+            ],
+            [
+              "Accounts receivable",
+              "2,000",
+              ""
+            ],
+            [
+              "Office supplies",
+              "500",
+              ""
+            ],
+            [
+              "Land",
+              "11,000",
+              ""
+            ],
+            [
+              "Accounts payable",
+              "",
+              "200"
+            ],
+            [
+              "Sheena Bright, capital",
+              "",
+              "30,000"
+            ],
+            [
+              "Sheena Bright, drawings",
+              "2,000",
+              ""
+            ],
+            [
+              "Service revenue",
+              "",
+              "8,500"
+            ],
+            [
+              "Lease expense, computer",
+              "600",
+              ""
+            ],
+            [
+              "Rent expense, office",
+              "1,100",
+              ""
+            ],
+            [
+              "Salary expense",
+              "1,200",
+              ""
+            ],
+            [
+              "Electricity and gas expense",
+              "400",
+              ""
+            ]
+          ],
+          "header": [
+            "Account",
+            "Debit $",
+            "Credit $"
+          ],
+          "foot": [
+            "Total",
+            "38,700",
+            "38,700"
+          ],
+          "caption": "Exhibit 11: Smart Touch Learning, trial balance as at 31 May 2021",
+          "numericColumns": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Trial balance vs balance sheet",
+          "source": "Week 2, slide 48",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "The trial balance is a working list of EVERY account (including revenue, expenses and drawings) in two columns, debit and credit. The balance sheet is a formal financial statement showing only assets, liabilities and owner’s equity."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The trial balance exists to check the arithmetic of the double-entry system before statements are prepared. The balance sheet exists to communicate the financial position to users."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "If you see revenue or expense accounts listed in debit/credit columns → trial balance. If you see Assets = Liabilities + Owner’s equity laid out with headings → balance sheet."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Blitz Pty Ltd: Capital $15,000; Cash 2,000; Accounts payable 7,000; Inventory 5,500; Accounts receivable 9,500; Property, plant and equipment 15,000; Loan payable 24,000; Motor vehicles 14,000. Total debits and credits in the trial balance equal? (Week 2 tutorial MCQ 19)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Debits (assets) = 2,000 + 5,500 + 9,500 + 15,000 + 14,000 = **$46,000**. Credits = 15,000 + 7,000 + 24,000 = **$46,000**. Answer: **$46,000**."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What a trial balance can NOT detect (slide 53)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A trial balance only proves that debits = credits. It will still balance even when:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "a transaction is **not journalised** at all;",
+            "a correct journal entry is **not posted**;",
+            "a journal entry is **posted twice**;",
+            "**incorrect accounts** are used in journalising or posting (e.g. debiting Rent instead of Salaries);",
+            "**offsetting errors** are made in recording the amount of a transaction."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Week 2 tutorial MCQs 18 and 20",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The statement that is **not** true about a trial balance: “It will detect all errors in the ledger accounts.” If a $50 transaction is not recorded at all, the trial balance is **not affected** (both sides are missing $50)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w2.errors",
+      "legacySectionId": "errors",
+      "title": "Finding errors when the trial balance does not balance",
+      "summary": "Work out the difference. (1) Look for a missing account of that amount. (2) Divide by 2 to find a debit posted as a credit. (3) If divisible by 9, suspect a slide or transposition error.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When total debits ≠ total credits, calculate the difference, then follow these steps (slides 50–51):"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Search for missing accounts.** Trace each account from the ledger to the trial balance. Is an account with a balance equal to the difference missing?",
+            "**Divide the difference by 2.** Putting a debit on the credit side (or the reverse) *doubles* the error: one side loses the amount and the other side gains it. If a $100 debit is credited, the totals differ by $200. Dividing by 2 gives you the amount ($100) to look for.",
+            "**Is the difference divisible by 9?** If yes, it could be a **slide error** ($300 written as $30, or $2,000 instead of $20,000) or a **transposition error** ($65 written for $56). Dividing by 9 helps reveal the amount to trace."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Why does 9 work?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Write $56 as $65: difference = 9. Write $300 as $30: difference = 270 = 9 × 30. Any time digits are swapped or shifted one place, the difference is a multiple of 9. It is a neat property of our base-10 number system."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.ErrorFinder",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Two clerks each copy Smart Touch Learning’s ledger (correct totals $38,700) into a trial balance and make one mistake each. Clerk A gets debits **$37,600** and credits **$39,800**. Clerk B gets debits **$38,340** and credits **$38,700**. What did each do wrong?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Clerk A: difference = 39,800 − 37,600 = $2,200. No account has a $2,200 balance, so nothing is simply missing."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "÷ 2 = $1,100. Rent expense, office is $1,100 (a debit balance). Debits are $1,100 too low and credits $1,100 too high, so Clerk A put Rent expense in the CREDIT column."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Clerk B: difference = 38,700 − 38,340 = $360. ÷ 2 = 180 (no such account). ÷ 9 = 40, a whole number, so suspect a slide error."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Debits are short by $360. Electricity and gas expense is $400; written as $40 it would be $360 short. That is the slide error."
+              }
+            ]
+          ],
+          "title": "Spot the error",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Clerk A: Rent expense ($1,100) entered as a credit. Clerk B: Electricity and gas ($400) written as $40."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w2.workshop",
+      "legacySectionId": "workshop",
+      "title": "Workshop practice: analysing transactions",
+      "summary": "Video store and Sam’s Snack Foods: state the effect of each transaction on the accounting equation (which asset, liability or equity account goes up or down).",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Week 2 workshop asks you to describe the effect of each transaction in words. Try each one, then open the answer."
+        },
+        {
+          "type": "collapsible",
+          "title": "Question 1: Video store (try first, then open)",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "a",
+                  "Received cash of $10,000 from owner and gave capital",
+                  "Increase asset (Cash); increase equity (Vivian, capital) \\[given\\]"
+                ],
+                [
+                  "b",
+                  "Earned video rental revenue on credit, $2,800",
+                  "Increase asset (Accounts receivable); increase equity (Revenue)"
+                ],
+                [
+                  "c",
+                  "Purchased office furniture on credit, $300",
+                  "Increase asset (Office furniture); increase liability (Accounts payable)"
+                ],
+                [
+                  "d",
+                  "Received cash on account, $400",
+                  "Increase asset (Cash); decrease asset (Accounts receivable)"
+                ],
+                [
+                  "e",
+                  "Paid cash on account, $100",
+                  "Decrease asset (Cash); decrease liability (Accounts payable)"
+                ],
+                [
+                  "f",
+                  "Rented videos and received cash of $200",
+                  "Increase asset (Cash); increase equity (Revenue)"
+                ],
+                [
+                  "g",
+                  "Paid monthly office rent of $1,000",
+                  "Decrease asset (Cash); decrease equity (Rent expense)"
+                ],
+                [
+                  "h",
+                  "Paid $100 cash to purchase office supplies",
+                  "Increase asset (Office supplies); decrease asset (Cash)"
+                ]
+              ],
+              "header": [
+                "",
+                "Transaction",
+                "Effect"
+              ],
+              "compact": true
+            }
+          ]
+        },
+        {
+          "type": "collapsible",
+          "title": "Question 2: Sam’s Snack Foods (try first, then open)",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "a",
+                  "Received cash from the owner and gave capital",
+                  "Increase asset (Cash); increase equity (Sam, capital) \\[given\\]"
+                ],
+                [
+                  "b",
+                  "Cash purchase of land for a building site",
+                  "Increase asset (Land); decrease asset (Cash)"
+                ],
+                [
+                  "c",
+                  "Paid cash on accounts payable",
+                  "Decrease asset (Cash); decrease liability (Accounts payable)"
+                ],
+                [
+                  "d",
+                  "Purchased equipment, with a loan",
+                  "Increase asset (Equipment); increase liability (Loan payable)"
+                ],
+                [
+                  "e",
+                  "Performed service for a customer on credit",
+                  "Increase asset (Accounts receivable); increase equity (Service revenue)"
+                ],
+                [
+                  "f",
+                  "Employees worked for the week but will be paid next Tuesday",
+                  "Increase liability (Salaries/wages payable); decrease equity (Wages expense)"
+                ],
+                [
+                  "g",
+                  "Received cash from a customer on accounts receivable",
+                  "Increase asset (Cash); decrease asset (Accounts receivable)"
+                ],
+                [
+                  "h",
+                  "Borrowed money from the bank",
+                  "Increase asset (Cash); increase liability (Loan payable)"
+                ],
+                [
+                  "i",
+                  "Owner withdrew cash",
+                  "Decrease asset (Cash); decrease equity (Sam, drawings)"
+                ],
+                [
+                  "j",
+                  "Incurred electricity expense on credit",
+                  "Increase liability (Accounts payable); decrease equity (Electricity expense)"
+                ]
+              ],
+              "header": [
+                "",
+                "Transaction",
+                "Effect"
+              ],
+              "compact": true
+            },
+            {
+              "type": "paragraph",
+              "text": "Answers (b)–(j) worked out for this site; only (a) is given on the sheet."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Debit = left, credit = right. Neither means good or bad.",
+    "DEAD CLIC: debits increase Drawings, Expenses, Assets; credits increase Liabilities, Income (revenue), Capital.",
+    "A normal balance sits on the side where the account increases.",
+    "Journal = book of original entry (chronological). Ledger = all the accounts. Posting copies journal → ledger.",
+    "Journal entry: date, debit account and amount, indented credit account and amount, narration.",
+    "Trial balance lists every account; total debits must equal total credits, but it cannot detect every error.",
+    "If it does not balance: look for a missing account, ÷ 2, ÷ 9."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Credit means money coming in, so it is “good”.",
+      "right": "Credit just means the right-hand side. A credit to Cash DECREASES cash."
+    },
+    {
+      "wrong": "Revenue is debited when earned because cash comes in.",
+      "right": "Cash is debited (asset up). Revenue is CREDITED (equity up)."
+    },
+    {
+      "wrong": "Expenses are credited because money goes out.",
+      "right": "The expense is DEBITED (it increases). Cash is credited."
+    },
+    {
+      "wrong": "Drawings have a credit balance like capital.",
+      "right": "Drawings reduce equity, so they increase with a debit and have a normal DEBIT balance."
+    },
+    {
+      "wrong": "Writing the credit line first or not indenting it.",
+      "right": "Debit first, credit second and indented, plus a narration."
+    },
+    {
+      "wrong": "A balanced trial balance means there are no errors.",
+      "right": "Omitted, duplicated, wrong-account and offsetting errors all leave it balanced."
+    },
+    {
+      "wrong": "The trial balance and the balance sheet are the same thing.",
+      "right": "The trial balance is an internal check listing every account; the balance sheet is a formal statement of A, L and OE."
+    },
+    {
+      "wrong": "Cash received in advance is revenue.",
+      "right": "It is Unearned revenue, a LIABILITY, until the work is done."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Account",
+      "definition": "The detailed record of all the changes in a particular asset, liability or owner’s equity item (including revenue and expense) during a period."
+    },
+    {
+      "term": "Journal",
+      "definition": "The “book of original entry”: transactions are recorded in it first, in date (chronological) order."
+    },
+    {
+      "term": "Journal entry",
+      "definition": "The record of one transaction in the journal: date, account(s) debited and amount, account(s) credited (indented) and amount, and a short explanation."
+    },
+    {
+      "term": "Ledger (general ledger)",
+      "definition": "The record containing all the accounts (assets, liabilities, owner’s equity, revenues, expenses), to which journal entries are posted."
+    },
+    {
+      "term": "Posting",
+      "definition": "Copying (transferring) the amounts from journal entries into the ledger accounts. Debits go to the debit side, credits to the credit side."
+    },
+    {
+      "term": "Trial balance",
+      "definition": "A list of all ledger accounts and their balances, used to check that total debits equal total credits."
+    },
+    {
+      "term": "Chart of accounts",
+      "definition": "A list of all the accounts a business uses, with their account numbers (e.g. 1 = assets, 2 = liabilities, 3 = owner’s equity, 4 = revenues, 5 = expenses)."
+    },
+    {
+      "term": "T-account",
+      "definition": "A simple T-shaped form of an account: title on top, debit (left) side and credit (right) side."
+    },
+    {
+      "term": "Debit (Dr)",
+      "definition": "The LEFT side of an account. Increases assets, expenses and drawings; decreases liabilities, capital and revenue."
+    },
+    {
+      "term": "Credit (Cr)",
+      "definition": "The RIGHT side of an account. Increases liabilities, capital and revenue; decreases assets, expenses and drawings."
+    },
+    {
+      "term": "Double-entry system",
+      "definition": "Every transaction affects two or more accounts, with total debits equal to total credits, so the accounting equation stays in balance."
+    },
+    {
+      "term": "Normal balance",
+      "definition": "The side (debit or credit) on which an account increases, and so where its balance normally sits. Debit: assets, expenses, drawings. Credit: liabilities, capital, revenue."
+    },
+    {
+      "term": "Compound entry",
+      "definition": "A journal entry with more than one debit or more than one credit (e.g. buying a truck partly for cash and partly on credit)."
+    },
+    {
+      "term": "Source document",
+      "definition": "The evidence of a transaction: invoices, bank deposit slips, cheque stubs, receipts, credit card records."
+    },
+    {
+      "term": "Narration",
+      "definition": "The brief explanation written under a journal entry."
+    },
+    {
+      "term": "Four-column account",
+      "definition": "A ledger format with debit and credit columns plus a running debit-balance and credit-balance column; used by computerised systems."
+    },
+    {
+      "term": "Slide error",
+      "definition": "Moving the decimal point / adding or dropping zeros (e.g. $300 written as $30). Makes the difference divisible by 9."
+    },
+    {
+      "term": "Transposition error",
+      "definition": "Swapping digits (e.g. $56 written as $65). Also makes the difference divisible by 9."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Which accounts increase with a DEBIT?",
+      "back": "Assets, expenses and drawings (DEAD: Drawings, Expenses, Assets)."
+    },
+    {
+      "front": "Which accounts increase with a CREDIT?",
+      "back": "Liabilities, revenue (income) and capital (CLIC)."
+    },
+    {
+      "front": "Four parts of a journal entry",
+      "back": "Date; account debited and amount; indented account credited and amount; brief explanation."
+    },
+    {
+      "front": "What is posting?",
+      "back": "Copying journal entries into the ledger accounts: debits to debit sides, credits to credit sides."
+    },
+    {
+      "front": "Five errors a trial balance will not reveal",
+      "back": "Transaction not journalised; entry not posted; entry posted twice; wrong accounts used; offsetting errors."
+    },
+    {
+      "front": "Difference divisible by 9 suggests…",
+      "back": "A slide error (extra or missing zero) or a transposition error (digits swapped)."
+    },
+    {
+      "front": "Chart of accounts numbering",
+      "back": "1 assets, 2 liabilities, 3 owner’s equity, 4 revenues, 5 expenses."
+    },
+    {
+      "front": "Journal vs ledger",
+      "back": "Journal: chronological book of original entry. Ledger: collection of all accounts, organised by account."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Double-entry rule",
+      "formula": "Total debits = Total credits (for every entry and for the whole ledger)",
+      "use": "Checking every journal entry and the trial balance.",
+      "example": "Truck: Dr Equipment 14,000 = Cr Cash 8,000 + Cr AP 6,000."
+    },
+    {
+      "name": "Account balance",
+      "formula": "Balance = Total debits − Total credits (debit balance if positive, credit balance if negative)",
+      "use": "Balancing T-accounts.",
+      "example": "Cash: 45,500 Dr − 25,600 Cr = 19,900 Dr."
+    },
+    {
+      "name": "Trial balance error test 1",
+      "formula": "Difference ÷ 2 = amount posted to the wrong side",
+      "use": "When a debit was posted as a credit (or vice versa).",
+      "example": "$200 difference → look for a $100 item."
+    },
+    {
+      "name": "Trial balance error test 2",
+      "formula": "Difference ÷ 9 = whole number → slide or transposition error",
+      "use": "Digits swapped or zeros added/dropped.",
+      "example": "$65 for $56 → difference 9."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "acc100.journal-ledger",
+      "title": "Journal vs Ledger",
+      "a": "Journal",
+      "b": "Ledger",
+      "rows": [
+        [
+          "Nickname",
+          "Book of original entry",
+          "Book of accounts"
+        ],
+        [
+          "Organised by",
+          "Date (one entry per transaction)",
+          "Account (one page / T-account per account)"
+        ],
+        [
+          "Shows",
+          "Both sides of each transaction together",
+          "All movements and the balance of ONE account"
+        ],
+        [
+          "Order",
+          "Step 1: journalise",
+          "Step 2: post from the journal"
+        ]
+      ],
+      "tip": "Journal = diary. Ledger = filing cabinet sorted by account."
+    },
+    {
+      "key": "acc100.debit-credit",
+      "title": "Debit vs Credit",
+      "a": "Debit (left)",
+      "b": "Credit (right)",
+      "rows": [
+        [
+          "Increases",
+          "Assets, drawings, expenses",
+          "Liabilities, owner’s capital, revenue"
+        ],
+        [
+          "Decreases",
+          "Liabilities, capital, revenue",
+          "Assets, drawings, expenses"
+        ],
+        [
+          "Normal balance of",
+          "Assets, drawings, expenses",
+          "Liabilities, capital, revenue, accumulated depreciation"
+        ]
+      ],
+      "tip": "Debit does NOT mean “bad” and credit does NOT mean “good”. They just mean left and right."
+    },
+    {
+      "key": "acc100.tb-bs",
+      "title": "Trial balance vs Balance sheet",
+      "a": "Trial balance",
+      "b": "Balance sheet",
+      "rows": [
+        [
+          "Purpose",
+          "Internal check that debits = credits",
+          "Financial statement for users"
+        ],
+        [
+          "Contains",
+          "EVERY ledger account (incl. revenue and expenses)",
+          "Only assets, liabilities and equity"
+        ],
+        [
+          "Layout",
+          "Debit and credit columns",
+          "Assets vs liabilities + equity"
+        ],
+        [
+          "Finds errors?",
+          "Only errors that make the sides unequal",
+          "No"
+        ]
+      ],
+      "tip": "A balanced trial balance does not prove the books are correct."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 2 lecture, slides 1–4",
+      "covers": "Introduction, objectives, accounting cycle",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 2 lecture, slides 5–13",
+      "covers": "Accounts, ALORE review, chart of accounts",
+      "lessonKey": "acc100.w2.accounts"
+    },
+    {
+      "material": "Week 2 lecture, slides 14–24",
+      "covers": "Pacioli, debits and credits, T-accounts, double entry",
+      "lessonKey": "acc100.w2.debit-credit"
+    },
+    {
+      "material": "Week 2 lecture, slides 25, 35–40",
+      "covers": "Debit/credit rules and normal balances",
+      "lessonKey": "acc100.w2.rules"
+    },
+    {
+      "material": "Week 2 lecture, slides 26–34",
+      "covers": "Journal entries; simple and compound entries",
+      "lessonKey": "acc100.w2.journal"
+    },
+    {
+      "material": "Week 2 lecture, slides 41–46",
+      "covers": "The ledger and posting",
+      "lessonKey": "acc100.w2.ledger"
+    },
+    {
+      "material": "Week 2 lecture, slides 47–49",
+      "covers": "The trial balance",
+      "lessonKey": "acc100.w2.trial-balance"
+    },
+    {
+      "material": "Week 2 lecture, slides 50–53",
+      "covers": "Correcting errors; when a trial balance still balances",
+      "lessonKey": "acc100.w2.errors"
+    },
+    {
+      "material": "Week 2 lecture, slides 54–57",
+      "covers": "Summary and next week",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 2 workshop, Q1–Q2 (Video store, Sam’s Snack Foods)",
+      "covers": "Effects of transactions on the equation (Quiz practice)",
+      "lessonKey": "acc100.w2.rules"
+    },
+    {
+      "material": "Week 2 workshop, Q3 (Vincent Yarwood, GP)",
+      "covers": "Journal, T-accounts and trial balance",
+      "lessonKey": "acc100.w2.workshop"
+    },
+    {
+      "material": "Tutorial 2, MCQ 1–20 and Ch 4 exercises",
+      "covers": "Transactions, duality, debits/credits, trial balance (Quiz practice)",
+      "lessonKey": "acc100.w2.debit-credit"
+    },
+    {
+      "material": "Tutorial 2, Ch 4 4.17/4.18/4.21/4.33 tables",
+      "covers": "Missing values and Kathy Baker worksheet",
+      "lessonKey": "acc100.w2.workshop",
+      "note": "The tables for these exercises could not be read from the file; practise with the Yarwood and SmartAus examples"
+    }
+  ]
+}

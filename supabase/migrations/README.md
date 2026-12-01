@@ -1,0 +1,40 @@
+# Database migrations
+
+Every schema change is a timestamped SQL file here (`YYYYMMDDHHMMSS_description.sql`). No manual changes in the Supabase dashboard.
+Migrations are applied to the development project first and tested, then to production after approval.
+
+| File | What it adds |
+| --- | --- |
+| `…070000_profiles_and_roles` | `profiles` (one per login, role student/admin), sign-up trigger, `is_admin()` |
+| `…070100_content` | `content_items` (permanent keys), `content_versions` (insert-only), `content_releases`, `release_items`, `review_notes`, `audit_log`, the `published_content` view, and read-only security rules |
+| `…070200_student_data` | `lesson_progress`, `bookmarks`, `quiz_attempts`, `attempt_answers`, `flashcard_progress`, `learning_events`, `focus_sessions`, each visible only to its owner |
+| `…070300_release_functions` | The draft → review → publish workflow and the `content_publisher` role |
+| `…070400_foreign_key_indexes` | Indexes for foreign keys |
+
+## How content gets published
+
+1. Claude (server only, never the browser): `create_draft_release` → `add_release_items` → `submit_release`.
+   Nothing is visible to students yet.
+2. An admin reviews and calls `publish_release`, `request_release_changes`, `reject_release` or `add_review_note`.
+3. `publish_release` checks the person is an admin, then runs `_apply_release` as the `content_publisher` role.
+   That role has **no permissions on any student table**, so publishing cannot change or reset progress.
+   It switches every item in the release live in one transaction, refuses conflicts (an item changed by a
+   newer release) and refuses changes that would leave the site broken (a lesson without its week). On any
+   problem nothing changes and the release is marked `failed` with the reason.
+
+Content history is never deleted: versions, releases and the audit log refuse deletes, and a version can't be edited.
+
+## Security notes
+
+- Students read only published content (`published_content`) and only their own rows in student tables.
+- No app user can insert, update or delete content directly; there are no grants for it.
+- `role` on `profiles` has no update grant. Admins are made only by a migration run by the project owner.
+- Supabase's advisor lists the admin functions as "callable by signed-in users". That is intended: each one
+  checks `is_admin()` first and refuses everyone else (covered by tests).
+
+## Tests
+
+`supabase/tests/database.test.ts` runs all migrations in an in-memory Postgres (PGlite) with a small
+stand-in for Supabase's auth schema, then checks the security rules and a 10-step publishing simulation.
+`supabase/tests/migratedContent.test.ts` loads all migrated content as one release and publishes it.
+Both run with `npm test`.

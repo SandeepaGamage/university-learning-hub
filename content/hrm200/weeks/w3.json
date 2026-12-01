@@ -1,0 +1,1592 @@
+{
+  "unitId": "hrm200",
+  "number": 3,
+  "title": "HRM and the Law",
+  "shortTitle": "HRM and the law",
+  "description": "Sources of Australian employment law, key legislation, discrimination, privacy, training duties, employment contracts, the National Employment Standards, WHS and psychosocial hazards, bullying and harassment, discipline, grievances, investigations, industrial action and termination (unfair dismissal, serious misconduct, redundancy).",
+  "sources": "Topic 3 lecture (35 slides) · Reading: Stone et al. (2024), HRM and the law chapter · Topic 3 in-class activity (RetailCo and the Fair Work Ombudsman portal)",
+  "topicTitle": "HRM and the Law",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A store manager wants to cut a long-serving casual’s hours from 30 to 10 a week, today, without notice, and refuses to pay out anything. Is that allowed? What could happen to the business if it goes ahead? This is the kind of question HR answers every week, and it is the in-class scenario for this topic."
+    },
+    {
+      "type": "paragraph",
+      "text": "Employment law sets the **minimum rules** for how organisations treat people: from the job ad, through pay, leave, safety and privacy, to discipline and dismissal. The lecture’s key message is that HR must design policies **proactively**, not just react when someone complains. You do not need to become a lawyer, but you must know the main laws, the key terms, and the steps that make HR decisions fair and legally defensible."
+    },
+    {
+      "type": "callout",
+      "variant": "warn",
+      "title": "Study aid, not legal advice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This page teaches the lecture content for your quiz. Real cases depend on details, so in practice HR checks fairwork.gov.au or gets legal advice."
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Identify the main sources of employment law in Australia",
+    "Learn the key legal duties HR must follow, including discrimination, WHS, privacy and NES rules",
+    "Understand how the law affects HR tasks such as hiring, performance management and termination",
+    "Apply basic legal ideas to workplace situations to spot risks and support fair decisions"
+  ],
+  "lessons": [
+    {
+      "key": "hrm200.w3.why-law",
+      "legacySectionId": "why-law",
+      "title": "Why law matters for HR, and where employment law comes from",
+      "summary": "HR balances business efficiency with employee rights and must be proactive; Australian employment law comes from four sources: legislation, common law, industrial instruments and the NES.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why law matters (slide 4)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Balancing business and employee rights:** efficiency for the employer, fundamental rights for employees, a fair and productive workplace.",
+            "**Importance of compliance:** avoids costly litigation, penalties and reputational harm.",
+            "**Australian minimum standards:** wages, leave and safety safeguard welfare.",
+            "**Proactive policy design:** design and implement policies in advance, not just react to disputes."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The four sources of employment law (slide 5)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Think of employment law as layers. Each layer adds rules; none can go below the legal minimum."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Legislation",
+              "The primary source: Acts of Parliament providing the main legal framework.",
+              "Fair Work Act 2009 (Cth)"
+            ],
+            [
+              "Common law",
+              "Judge-made rules, especially about forming and ending employment contracts; fills in contractual details.",
+              "Implied duty of mutual trust and confidence"
+            ],
+            [
+              "Industrial instruments",
+              "Modern Awards and negotiated Enterprise Agreements setting terms tailored to industries and workplaces.",
+              "General Retail Industry Award; a supermarket’s enterprise agreement"
+            ],
+            [
+              "National Employment Standards (NES)",
+              "Statutory minimum entitlements for all national system employees: leave, hours, termination conditions.",
+              "Annual leave, notice of termination"
+            ]
+          ],
+          "header": [
+            "Source",
+            "What it is",
+            "Example"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "How the layers fit together",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The NES is the floor. An Award or Enterprise Agreement sits on top for a particular industry or workplace. The employment contract sits on top of that. Each layer can give **more** than the one below, but never **less**. Common law fills the gaps, especially about contracts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.legislation",
+      "legacySectionId": "legislation",
+      "title": "Key Australian legislation",
+      "summary": "Four laws matter most: the Fair Work Act 2009, federal and state anti-discrimination laws, WHS laws (duty of care on PCBUs) and the Privacy Act 1988 with the Australian Privacy Principles.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture (slide 6)",
+            "items": [
+              {
+                "title": "Fair Work Act 2009 (Cth)",
+                "body": "The core framework of the national workplace relations system: employee rights and employer obligations.",
+                "more": "Contains the NES, Modern Awards and enterprise bargaining rules, unfair dismissal, general protections and anti-bullying orders. Administered by the Fair Work Commission (tribunal) and Fair Work Ombudsman (regulator)."
+              },
+              {
+                "title": "Anti-discrimination laws",
+                "body": "Federal and state laws prohibit discrimination based on protected attributes, ensuring equal opportunity.",
+                "more": "Federal examples (extra): Sex Discrimination Act 1984, Racial Discrimination Act 1975, Disability Discrimination Act 1992, Age Discrimination Act 2004. Each state also has its own Act."
+              },
+              {
+                "title": "Work Health and Safety (WHS) laws",
+                "body": "Impose a duty of care on all businesses (PCBUs) to maintain safe, healthy work environments.",
+                "more": "The slide calls these “state-based”: each state and territory passes its own WHS Act, mostly based on a national model WHS Act (Victoria has its own OHS Act). So rules are very similar across Australia."
+              },
+              {
+                "title": "Privacy Act 1988 (Cth)",
+                "body": "Regulates how HR handles sensitive personal information through the Australian Privacy Principles (APPs).",
+                "more": "Covers collection, use, storage and disclosure of personal information. HR holds medical data, background checks, bank details, so this matters a lot."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.recruitment-law",
+      "legacySectionId": "recruitment-law",
+      "title": "Recruitment law and anti-discrimination in action",
+      "summary": "Hiring must be merit-based and free from discrimination; questions about family plans, religion or age are unlawful unless a genuine occupational requirement applies; discrimination can be direct or indirect.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Legal requirements for recruitment and selection (slide 7)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Merit-based hiring",
+              "Select the best person for the job."
+            ],
+            [
+              "Anti-discrimination laws",
+              "No bias in advertising, shortlisting or interviewing."
+            ],
+            [
+              "Lawful questioning",
+              "Questions about family plans, religion or age are unlawful unless a genuine occupational requirement applies."
+            ],
+            [
+              "Job description focus",
+              "Job descriptions must focus only on essential skills and experience, so they withstand legal scrutiny (links to Week 4)."
+            ],
+            [
+              "Global GDPR context",
+              "In the EU, strict limits on collecting personal data during recruitment; transparency and consent required."
+            ]
+          ],
+          "header": [
+            "Requirement",
+            "What it means"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Direct vs indirect discrimination (slide 8)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Direct discrimination",
+            "b": "Indirect discrimination",
+            "rows": [
+              [
+                "Definition",
+                "Explicitly treating someone less favourably because of a protected attribute (e.g. sex, race, age).",
+                "A neutral rule or policy that unfairly disadvantages a specific group, even if unintentional."
+              ],
+              [
+                "Is it obvious?",
+                "Yes: the attribute is the reason.",
+                "No: the rule applies to everyone but hurts one group more."
+              ],
+              [
+                "Example",
+                "“We don’t hire anyone over 50.”",
+                "“All applicants must be at least 180 cm tall” (disadvantages women and some ethnic groups) when height is not essential."
+              ]
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Cases and duties named on slide 8",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Murray v Telstra (2007):** discrimination based on *age assumptions* during a redundancy process, showing how assumptions can lead to unlawful bias.",
+                "**Positive duty:** under the Sex Discrimination Act, employers must take proactive measures to prevent harassment.",
+                "**US context:** the EEOC enforces Title VII, requiring large companies to show fair employment practices."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The slides give only a one-line summary of the Telstra case, so learn the lesson (assumptions about age are not a lawful basis for decisions) rather than case details."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Direct, indirect, or lawful?",
+            "categories": [
+              {
+                "id": "dir",
+                "label": "Direct"
+              },
+              {
+                "id": "ind",
+                "label": "Indirect"
+              },
+              {
+                "id": "ok",
+                "label": "Probably lawful"
+              }
+            ],
+            "items": [
+              {
+                "text": "An interviewer asks a female applicant whether she plans to have children soon, then rejects her.",
+                "answer": "dir",
+                "why": "She is treated less favourably because of sex/family responsibilities; the question itself is unlawful unless a genuine occupational requirement applies."
+              },
+              {
+                "text": "A call centre requires all staff to work full-time with no part-time option, though many roles could be done part-time. This disadvantages workers with caring responsibilities (mostly women).",
+                "answer": "ind",
+                "why": "A neutral rule that unfairly disadvantages a group."
+              },
+              {
+                "text": "A redundancy list targets older workers because the manager assumes they will retire soon anyway.",
+                "answer": "dir",
+                "why": "Decisions based on age assumptions: exactly the lesson of Murray v Telstra."
+              },
+              {
+                "text": "A job ad for a truck driver requires a current heavy-vehicle licence.",
+                "answer": "ok",
+                "why": "A genuine, essential requirement of the job."
+              },
+              {
+                "text": "An office job ad requires “a strong Australian accent”.",
+                "answer": "ind",
+                "why": "A requirement that disadvantages people of other national origins and is not essential to the job (could also be argued as direct race discrimination)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.privacy",
+      "legacySectionId": "privacy",
+      "title": "Privacy, data protection and monitoring employees",
+      "summary": "HR handles sensitive data governed by the Privacy Act 1988 and APPs; monitoring of email, internet and vehicles is allowed for legitimate purposes but state laws (e.g. NSW Workplace Surveillance Act 2005) require written notice.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Privacy and data protection in HR (slide 9)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Sensitive data management:** medical data, background checks and personal details need strict confidentiality and secure handling.",
+            "**Privacy Act 1988 and APPs:** regulate collection, use, storage and disclosure, ensuring lawful and transparent processes.",
+            "**Workplace monitoring:** permitted, but state laws require clear written notification and transparent policies.",
+            "**Global GDPR:** explicit consent and a lawful basis to process employee data; a high global standard."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Monitoring employees (slide 17)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Employer monitoring rights",
+              "Employers may generally monitor internet, email and vehicle use for legitimate business purposes (protecting assets, compliance)."
+            ],
+            [
+              "State law notice requirements",
+              "E.g. the NSW Workplace Surveillance Act 2005 requires WRITTEN notice of the type and extent of monitoring."
+            ],
+            [
+              "Balancing privacy and security",
+              "Protect organisational assets while respecting employees’ reasonable privacy expectations."
+            ],
+            [
+              "Global consent laws",
+              "In the EU and Germany, monitoring often needs explicit consent or works council approval."
+            ]
+          ],
+          "header": [
+            "Point",
+            "Explanation"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A logistics company installs GPS trackers in delivery vans. In NSW it must give drivers written notice of the tracking in advance and explain it in a policy. Secretly tracking them, or tracking their personal cars, would breach the law and destroy trust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.training-law",
+      "legacySectionId": "training-law",
+      "title": "Legal requirements for training and development",
+      "summary": "WHS training is mandatory, anti-harassment and anti-bullying training reduces vicarious liability, courts check that training was adequate, current and enforced, and HR must keep training records.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Mandatory WHS training",
+              "Proper instruction and training so employees can work safely and comply with WHS laws."
+            ],
+            [
+              "Compliance training",
+              "Anti-harassment and anti-bullying training minimises the employer’s vicarious liability for misconduct."
+            ],
+            [
+              "Court assessment criteria",
+              "In disputes, courts check whether training was adequate, current and regularly enforced."
+            ],
+            [
+              "Documentation importance",
+              "Accurate, accessible records of training and certifications prove compliance and support legal defence."
+            ]
+          ],
+          "header": [
+            "Requirement (slide 10)",
+            "Meaning"
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Why training protects the employer (vicarious liability)",
+          "source": "Slides 10 and 15",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Vicarious liability means the employer can be held responsible for what its employees do at work, such as harassing a colleague."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The law gives employers a way out: if they can show they took all reasonable steps to prevent it (policies, training, prompt investigations), they may avoid liability. Training is evidence of those reasonable steps."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Questions mentioning ‘employer responsible for employee’s conduct’ or ‘all reasonable steps’ are about vicarious liability."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Two companies each have a harassment complaint. Company A trained all staff last year, refreshes the training annually and keeps attendance records. Company B ran a training session once in 2015. A court is far more likely to find Company B liable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.contracts",
+      "legacySectionId": "contracts",
+      "title": "Contracts of employment",
+      "summary": "Employment contracts contain express terms (written or stated) and implied terms (added by law), and can never undercut the NES or an applicable Award.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Express terms",
+            "b": "Implied terms",
+            "rows": [
+              [
+                "What",
+                "Clearly stated clauses: salary, job title, duties, ordinary hours",
+                "Terms included by law even if not written down"
+              ],
+              [
+                "Examples",
+                "“Salary $70,000 per year”, “38 hours per week”",
+                "Duty of mutual trust and confidence; duty of care"
+              ],
+              [
+                "Source",
+                "The agreement between employer and employee",
+                "Common law (judge-made)"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "NES minimum entitlements (slide 11)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Australian contracts **cannot legally undercut** the National Employment Standards or an applicable Award. They form a mandatory safety net. A clause saying “no annual leave” is unenforceable; the employee still gets the NES entitlement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.nes",
+      "legacySectionId": "nes",
+      "title": "The National Employment Standards (NES)",
+      "summary": "The NES are the minimum entitlements every national system employee gets, including maximum weekly hours, parental, annual, personal/carer’s, community service and long service leave, public holidays, notice, redundancy pay and the Fair Work Information Statement.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Maximum weekly hours",
+              "Maximum 38 ordinary hours per week; extra hours only if reasonable.",
+              "Applies to full-time employees; an employee can refuse unreasonable extra hours."
+            ],
+            [
+              "Parental and adoption leave",
+              "Supports family changes while protecting job security.",
+              "Up to 12 months UNPAID leave, with the right to request 12 more (pay usually comes from the government Paid Parental Leave scheme)."
+            ],
+            [
+              "Annual leave",
+              "Paid leave for rest and recuperation.",
+              "4 weeks per year for full-time staff (pro rata for part-time)."
+            ],
+            [
+              "Personal/carer’s leave",
+              "Time off for illness or caring responsibilities without risking employment.",
+              "10 days paid per year for full-time staff."
+            ],
+            [
+              "Public holidays",
+              "Absence at base-rate pay; work may only be requested if reasonable.",
+              ""
+            ],
+            [
+              "Community service leave",
+              "E.g. jury duty, without loss of pay or job security.",
+              "Jury duty is paid (make-up pay) for permanent staff for up to 10 days; volunteer emergency work is unpaid."
+            ],
+            [
+              "Long service leave",
+              "Accrues for long service; rules vary by State and Territory.",
+              ""
+            ],
+            [
+              "Notice of termination",
+              "Notice or payment in lieu based on length of service.",
+              "1–4 weeks depending on service, +1 week if over 45 with 2+ years’ service."
+            ],
+            [
+              "Redundancy pay",
+              "Based on continuous service; exceptions for small business, serious misconduct and suitable alternative employment.",
+              "4–16 weeks’ pay depending on service (from 1 year)."
+            ],
+            [
+              "Fair Work Information Statement (FWIS)",
+              "New employees must receive it; casuals also get the Casual Employment Information Statement.",
+              ""
+            ]
+          ],
+          "header": [
+            "NES entitlement (slides 12–13)",
+            "Lecture description",
+            "Extra detail (FWO)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Note about the slides",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Slide 5 calls the NES “a set of **ten** statutory minimum entitlements”. The Fair Work Ombudsman now lists **11**: it adds *requests for flexible working arrangements* and *offers and requests for casual conversion* (casual employment), and groups notice with redundancy pay. Slide 12 also says “paid parental leave”: under the NES itself parental leave is unpaid; the pay usually comes from the government scheme. For the quiz, follow the lecture wording if asked “how many”, but know that flexible work requests are also a legal right."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory aid: “Happy People Always Pick Pleasant Coffee Late, Not Red FWIS”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**H**ours · **P**arental · **A**nnual · **P**ersonal/carer’s · **P**ublic holidays · **C**ommunity service · **L**ong service · **N**otice · **R**edundancy · **FWIS**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.whs",
+      "legacySectionId": "whs",
+      "title": "Work health and safety (WHS) and psychosocial hazards",
+      "summary": "The PCBU has a primary, non-delegable duty to ensure health and safety so far as is reasonably practicable, covering physical and psychosocial hazards, and officers must exercise due diligence.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Employer duty of care",
+              "The PCBU holds the primary and NON-DELEGABLE duty to ensure workers’ health and safety (it cannot hand this duty to someone else)."
+            ],
+            [
+              "Australian model WHS Act",
+              "Requires health and safety “so far as is reasonably practicable”, across a broad range of hazards."
+            ],
+            [
+              "Psychosocial hazards",
+              "Stress, bullying and fatigue are covered, not just physical risks."
+            ],
+            [
+              "Officer due diligence",
+              "Senior leaders (officers) must actively exercise due diligence to ensure compliance."
+            ],
+            [
+              "Global WHS standards",
+              "Similar standards worldwide, e.g. the US Occupational Safety and Health Administration (OSHA)."
+            ]
+          ],
+          "header": [
+            "WHS concept (slide 14)",
+            "Meaning"
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "“So far as is reasonably practicable”",
+          "source": "Slide 14 (extra explanation)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "The employer must do everything that is reasonably able to be done to keep people safe. It does not mean ‘eliminate every possible risk at any cost’, but it also does not allow ignoring cheap, obvious safety measures."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "It sets a realistic but demanding standard: the more likely and serious the harm, and the more available the controls, the more is expected."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A school must put a fence around a pool. It does not have to ban all water."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A warehouse must provide trolleys and training for heavy lifting (cheap, effective controls). Failing to do so breaches the duty if a worker is injured."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Managing psychosocial hazards (slide 15)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Nature:** arise from work design or management practices; cause stress and harm, including mental health issues.",
+            "**HR responsibilities:** identify risks proactively, implement controls, build a supportive culture addressing high job demands and lack of support.",
+            "**WHS regulations:** now explicitly require employers to assess and mitigate psychosocial hazards.",
+            "**Mitigation:** risk assessments, targeted training, and fair organisational justice."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A call centre has unrealistic call targets, constant abusive customers and no breaks. HR assesses the risk, introduces realistic targets, rotation off the phones, debriefing after abusive calls and manager training. That is managing psychosocial hazards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.bullying-harassment",
+      "legacySectionId": "bullying-harassment",
+      "title": "Workplace bullying and sexual harassment",
+      "summary": "Bullying is repeated, unreasonable behaviour creating a health and safety risk (reasonable management action is not bullying); sexual harassment is prohibited under the Sex Discrimination Act and Fair Work Act, and employers are vicariously liable unless they took all reasonable steps.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Workplace bullying: legal framework (slide 15)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture",
+            "items": [
+              {
+                "title": "Definition under the FW Act",
+                "body": "REPEATED, UNREASONABLE behaviour directed towards a worker that creates a health and safety risk.",
+                "more": "All three parts matter: repeated (not a one-off), unreasonable (a reasonable person would see it as victimising, humiliating or threatening), and a risk to health and safety."
+              },
+              {
+                "title": "Fair Work Commission orders",
+                "body": "The FWC can issue “Stop Bullying Orders” to prevent ongoing or future harmful conduct."
+              },
+              {
+                "title": "Reasonable management action",
+                "body": "Reasonable management actions carried out in a fair and proper manner are NOT bullying.",
+                "more": "A manager who fairly tells you your reports are late, sets a performance plan and follows a fair process is not bullying you, even if it feels uncomfortable."
+              },
+              {
+                "title": "HR investigation duties",
+                "body": "All complaints promptly investigated; any discipline fair, thorough and consistent with legal requirements."
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Bullying or reasonable management action?",
+            "categories": [
+              {
+                "id": "b",
+                "label": "Likely bullying"
+              },
+              {
+                "id": "r",
+                "label": "Reasonable management action"
+              },
+              {
+                "id": "n",
+                "label": "Not bullying (one-off)"
+              }
+            ],
+            "items": [
+              {
+                "text": "A supervisor mocks one employee’s accent in front of the team every week for months; she now has anxiety.",
+                "answer": "b",
+                "why": "Repeated, unreasonable and creating a health risk."
+              },
+              {
+                "text": "A manager meets privately with an employee, explains missed deadlines with evidence, and sets a fair improvement plan.",
+                "answer": "r",
+                "why": "Performance management carried out fairly and properly is not bullying."
+              },
+              {
+                "text": "A colleague snaps rudely once during a stressful deadline and apologises the next day.",
+                "answer": "n",
+                "why": "Unpleasant, but a single incident is not “repeated” behaviour."
+              },
+              {
+                "text": "A team leader deliberately excludes one worker from meetings and gives her impossible deadlines for weeks.",
+                "answer": "b",
+                "why": "Repeated unreasonable conduct (exclusion, setting up to fail) creating a risk to health."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Sexual harassment: legal landscape (slide 16)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Prohibited conduct",
+              "Prohibited under the Sex Discrimination Act 1984 and the Fair Work Act 2009: unwelcome sexual advances, requests for sexual favours, other verbal or physical conduct of a sexual nature."
+            ],
+            [
+              "Employer responsibilities",
+              "Take reasonable and proportionate measures to eliminate unlawful sexual conduct: policies, training and prompt investigation."
+            ],
+            [
+              "Vicarious liability",
+              "Employers are responsible for employees’ actions UNLESS they can show they took all reasonable steps to prevent the harassment."
+            ],
+            [
+              "Case example: Hughes v Hill (2020)",
+              "Employer liability for unwelcome advances even though they were argued to be “romantic” rather than harassing: prevention and response are essential."
+            ]
+          ],
+          "header": [
+            "Point",
+            "Explanation"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "The key word is “unwelcome”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "What matters is how the conduct is received, not what the person intended. “I was just being romantic / joking” is not a defence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.discipline",
+      "legacySectionId": "discipline",
+      "title": "Discipline, poor performance, grievances, investigations and industrial action",
+      "summary": "Before discipline, follow procedural fairness (notify, chance to respond, support person); manage poor performance with documentation, warnings and time to improve; run accessible, confidential grievance procedures without victimisation; investigate impartially; and know protected vs unprotected industrial action.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Disciplinary action and due process (slide 17)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "Procedural fairness: the steps that make discipline lawful",
+            "steps": [
+              {
+                "title": "Procedural fairness first",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Non-negotiable before any disciplinary or termination action."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Notification",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Clearly tell the employee the **specific allegations** so they understand and can prepare."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Opportunity to respond",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "A **genuine** chance to give their side of the story (not a decision already made)."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Support person",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Right to have a support person at any serious disciplinary meeting."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Decide on evidence",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Failing to follow the process can make a dismissal **harsh, unjust or unreasonable**, even if there was a valid reason."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Managing poor performance legally (slide 18)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Clear documentation:** objective records and consistent standards create a factual basis.",
+            "**Specific feedback and warnings:** detailed feedback and formal warnings outlining issues and expectations.",
+            "**Reasonable time to improve:** before taking further action.",
+            "**Valid termination reasons:** performance (capacity) must be the genuine reason for any final termination."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Employee grievance procedures (slide 19)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A **grievance** is a formal complaint by an employee. Good procedures are: a formal internal procedure for timely, fair resolution before issues escalate externally; clearly communicated and accessible; protect employees from **victimisation** (retaliation); and handled consistently, confidentially and with natural justice."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Workplace investigations (slide 21)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Required for serious misconduct, bullying or harassment claims to establish facts; must be impartial and procedurally fair; HR manages scope, trains internal investigators or engages external experts; discipline must be based solely on factual findings."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Industrial action and the law (slide 20)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Protected industrial action",
+            "b": "Unprotected industrial action",
+            "rows": [
+              [
+                "When",
+                "Only during enterprise agreement bargaining",
+                "Any other time"
+              ],
+              [
+                "Authorisation",
+                "Must be authorised by the Fair Work Commission, with legal requirements met first",
+                "Not authorised"
+              ],
+              [
+                "Consequence",
+                "Lawful: safeguards both sides in bargaining",
+                "May lead to penalties"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "During industrial action, HR manages operations for safety and compliance with FWC orders, using communication, risk management and contingency planning to minimise disruption."
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w3.termination",
+      "legacySectionId": "termination",
+      "title": "Termination: unfair dismissal, serious misconduct and redundancy",
+      "summary": "Terminations need notice (or pay in lieu) and correct final pay; unfair dismissal claims need the minimum employment period and are judged on valid reason and procedural fairness; serious misconduct allows instant dismissal; genuine redundancy is a complete defence, with NES redundancy pay unless an exception applies.",
+      "displayOrder": 11,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Termination overview (slide 22)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Manage every termination carefully to avoid claims of **unfair dismissal** or **unlawful termination**.",
+            "Give statutory **notice** or **payment in lieu** as required by the NES.",
+            "Final pay must include all outstanding wages and accrued leave entitlements."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Unfair dismissal in Australia (slide 23)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "FWC assessment",
+              "Was the dismissal harsh, unjust or unreasonable in the circumstances?"
+            ],
+            [
+              "Minimum employment period",
+              "Usually 6 or 12 months of service before the employee can apply (12 months for small businesses with fewer than 15 employees)."
+            ],
+            [
+              "Valid reason",
+              "Employer must prove a valid reason related to the employee’s capacity (performance) or conduct."
+            ],
+            [
+              "Procedural fairness",
+              "Chance to respond; transparent, just process."
+            ],
+            [
+              "Remedies",
+              "Reinstatement or compensation, capped at six months’ pay."
+            ]
+          ],
+          "header": [
+            "Element",
+            "What the lecture says"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Unfair dismissal case lessons (slide 24)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Even a **valid reason** can result in an unfair finding if the **process was flawed**.",
+                "Dismissal for **minor, isolated** misconduct may be ruled **harsh** if the employee has a long, unblemished record: the FWC balances severity against service history.",
+                "HR must ensure the whole process is documented (warnings, investigations, meetings) and legally defensible."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Serious misconduct (slide 25)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Behaviour justifying instant dismissal without notice (theft, serious safety breaches, fraud). Even then: **procedural fairness is still required**, and it does **not** shield the employer from **general protections** claims."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Genuine redundancy (slides 26–27)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Definition",
+              "The JOB is no longer required to be performed by anyone, due to operational changes or a downturn."
+            ],
+            [
+              "Consultation",
+              "Employer must strictly follow consultation obligations in the Award or Enterprise Agreement."
+            ],
+            [
+              "Redeployment",
+              "Employer must show redeployment within the business (or associated entities) was not reasonable."
+            ],
+            [
+              "Legal defence",
+              "Genuine redundancy is a COMPLETE defence to an unfair dismissal claim."
+            ],
+            [
+              "Redundancy pay",
+              "Mandated by the NES, based on length of continuous service."
+            ],
+            [
+              "Small business exemption",
+              "Employers with fewer than 15 employees are exempt from NES redundancy pay."
+            ],
+            [
+              "Exceptions to pay",
+              "None if dismissed for serious misconduct, or if the employee found a suitable alternative job."
+            ],
+            [
+              "HR responsibility",
+              "Accurate calculation and timely payment."
+            ]
+          ],
+          "header": [
+            "Requirement / rule",
+            "Explanation"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "It is the job that is redundant, not the person",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If the employer “makes Sarah redundant” and then hires someone else to do the same job, it is not a genuine redundancy."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "hrm200.DismissalChecker",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A RetailCo store manager wants to cut a long-serving casual’s hours from 30 to 10 a week without notice and refuses to pay out any entitlements. Advise the manager."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Which law applies?** The Fair Work Act 2009 (including the NES), the relevant Modern Award (e.g. the General Retail Industry Award), and the casual’s contract. The FWO portal (fairwork.gov.au) explains casual rights, hours changes and entitlements."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Key facts to check:** casuals have no guaranteed hours, but a long-serving casual working regular hours may have been offered (or be eligible to request) conversion to permanent employment; the Award may require notice of roster changes; any entitlements actually owed (wages for hours worked, casual loading, any long service leave accrued under state law) must be paid. Casuals do not accrue paid annual leave."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Risks if RetailCo proceeds:** breach of the Award or NES (FWO enforcement, back-pay and penalties); if the cut is so large it effectively ends the employment, a possible unfair dismissal claim (the employee is long-serving, so past the minimum period if employed on a regular and systematic basis); general protections risk if it is retaliation; reputational damage and low morale."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**3-bullet HR advice:** (1) RetailCo can adjust casual rosters, but must follow the Award’s consultation and notice rules for roster changes and must not use hours cuts to punish or avoid conversion obligations. (2) RetailCo cannot withhold wages or accrued entitlements owed. (3) Instead: talk to the employee, explain the business reason, consult, give proper notice, consider alternatives (other stores, gradual reduction), and document everything."
+              }
+            ]
+          ],
+          "title": "RetailCo and the long-serving casual (in-class activity)",
+          "source": "Topic 3 activity",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Proactive policy design (a clear rostering and hours-change policy that follows the Award) would prevent managers from acting on their own like this."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Note on the activity",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The lecture slides do not set out casual employees’ rights in detail. The points above about casual conversion and roster changes come from general Fair Work guidance (supplementary), so check the FWO portal for the exact Award rules, as the activity asks."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Four sources of employment law: legislation, common law, industrial instruments (Awards, Enterprise Agreements), NES.",
+    "Key laws: Fair Work Act 2009, anti-discrimination laws, WHS laws, Privacy Act 1988 (APPs).",
+    "Recruitment: merit-based; no unlawful questions on family plans, religion or age unless a genuine occupational requirement.",
+    "Direct discrimination = explicit less favourable treatment; indirect = neutral rule that disadvantages a group.",
+    "Contracts: express + implied terms; cannot undercut the NES or an Award.",
+    "WHS: PCBU’s non-delegable duty “so far as is reasonably practicable”, including psychosocial hazards; officers’ due diligence.",
+    "Bullying = repeated, unreasonable, health risk; reasonable management action is not bullying. Employers are vicariously liable for harassment unless all reasonable steps were taken.",
+    "Procedural fairness: notify, genuine chance to respond, support person, decide on evidence.",
+    "Unfair dismissal: minimum period (6/12 months), valid reason, fair process; remedies reinstatement or compensation capped at 6 months’ pay.",
+    "Genuine redundancy is a complete defence; NES redundancy pay is based on service, with small business (<15) exemption."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "A contract can give less than the NES if the employee signs it.",
+      "right": "Contracts cannot undercut the NES or an applicable Award. The NES is a mandatory safety net."
+    },
+    {
+      "wrong": "Indirect discrimination must be intentional.",
+      "right": "Indirect discrimination can be unintentional: a neutral rule that unfairly disadvantages a group."
+    },
+    {
+      "wrong": "Any criticism from a manager is bullying.",
+      "right": "Reasonable management action carried out fairly is not bullying. Bullying is repeated, unreasonable behaviour creating a health and safety risk."
+    },
+    {
+      "wrong": "If there is a valid reason, the dismissal is automatically fair.",
+      "right": "A flawed process can still make it unfair. Valid reason AND procedural fairness are both needed."
+    },
+    {
+      "wrong": "Serious misconduct means no process is needed.",
+      "right": "Instant dismissal is allowed, but procedural fairness is still required, and general protections claims are still possible."
+    },
+    {
+      "wrong": "Redundancy means getting rid of a poor performer.",
+      "right": "Redundancy is about the JOB no longer being needed. Poor performance is handled through performance management."
+    },
+    {
+      "wrong": "All employers must pay NES redundancy pay.",
+      "right": "Employers with fewer than 15 employees are exempt; none is owed for serious misconduct or where suitable alternative employment is found."
+    },
+    {
+      "wrong": "The WHS duty of care can be delegated to a contractor.",
+      "right": "The PCBU’s duty is non-delegable."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Legislation (statute)",
+      "definition": "Laws made by Parliament (Acts), e.g. the Fair Work Act 2009 (Cth). The primary source of employment law."
+    },
+    {
+      "term": "Common law",
+      "definition": "Judge-made rules from court decisions; especially governs forming and ending employment contracts."
+    },
+    {
+      "term": "Industrial instruments",
+      "definition": "Modern Awards and Enterprise Agreements that set specific pay and conditions for industries or workplaces."
+    },
+    {
+      "term": "Modern Award",
+      "definition": "An industry- or occupation-wide document setting minimum pay rates and conditions (e.g. General Retail Industry Award)."
+    },
+    {
+      "term": "Enterprise Agreement",
+      "definition": "An agreement negotiated (bargained) between an employer and its employees setting conditions for that workplace."
+    },
+    {
+      "term": "National Employment Standards (NES)",
+      "definition": "Statutory minimum entitlements for national system employees (hours, leave, notice, redundancy, FWIS, etc.) that contracts cannot undercut."
+    },
+    {
+      "term": "(Cth)",
+      "definition": "Commonwealth: a federal law that applies across Australia."
+    },
+    {
+      "term": "Fair Work Act 2009 (Cth)",
+      "definition": "The core law governing the national workplace relations system: rights, obligations, NES, unfair dismissal, bullying orders."
+    },
+    {
+      "term": "Fair Work Commission (FWC)",
+      "definition": "The national workplace tribunal: hears unfair dismissal claims, issues stop-bullying orders, authorises protected industrial action."
+    },
+    {
+      "term": "Fair Work Ombudsman (FWO)",
+      "definition": "The regulator that gives advice (fairwork.gov.au) and enforces workplace laws."
+    },
+    {
+      "term": "Protected attribute",
+      "definition": "A characteristic the law protects from discrimination, e.g. sex, race, age, disability, religion, sexual orientation."
+    },
+    {
+      "term": "Direct discrimination",
+      "definition": "Explicitly treating someone less favourably because of a protected attribute."
+    },
+    {
+      "term": "Indirect discrimination",
+      "definition": "A neutral-looking rule or policy that unfairly disadvantages a particular group, even if unintentional."
+    },
+    {
+      "term": "Genuine occupational requirement",
+      "definition": "A real, essential requirement of the job that can justify asking about or considering an attribute."
+    },
+    {
+      "term": "Positive duty",
+      "definition": "An employer’s legal duty under the Sex Discrimination Act to take proactive, reasonable and proportionate steps to prevent sexual harassment."
+    },
+    {
+      "term": "Vicarious liability",
+      "definition": "An employer being legally responsible for its employees’ actions (e.g. harassment) unless it took all reasonable steps to prevent them."
+    },
+    {
+      "term": "Privacy Act 1988 & APPs",
+      "definition": "Federal law and its Australian Privacy Principles regulating how personal information is collected, used, stored and disclosed."
+    },
+    {
+      "term": "GDPR",
+      "definition": "The EU’s General Data Protection Regulation: strict rules requiring consent or a lawful basis for processing personal data."
+    },
+    {
+      "term": "Express terms",
+      "definition": "Terms clearly written or stated in an employment contract: salary, job title, duties, hours."
+    },
+    {
+      "term": "Implied terms",
+      "definition": "Terms included by law even if not written, e.g. the duty of mutual trust and confidence and the duty of care."
+    },
+    {
+      "term": "Fair Work Information Statement (FWIS)",
+      "definition": "A document every new employee must receive explaining their rights, including the NES. Casuals also get the Casual Employment Information Statement."
+    },
+    {
+      "term": "PCBU",
+      "definition": "Person Conducting a Business or Undertaking: holds the primary, non-delegable WHS duty of care."
+    },
+    {
+      "term": "So far as is reasonably practicable",
+      "definition": "The WHS standard: do what is reasonably able to be done to ensure health and safety, weighing risk and the means to control it."
+    },
+    {
+      "term": "Psychosocial hazard",
+      "definition": "A hazard from work design or management (stress, bullying, fatigue, high demands, low support) that can cause psychological harm."
+    },
+    {
+      "term": "Officer due diligence",
+      "definition": "Senior leaders’ legal duty to actively ensure the business complies with WHS law."
+    },
+    {
+      "term": "Workplace bullying",
+      "definition": "Under the FW Act: repeated, unreasonable behaviour towards a worker that creates a risk to health and safety."
+    },
+    {
+      "term": "Reasonable management action",
+      "definition": "Fair, properly carried-out management action (e.g. performance management) which is NOT bullying."
+    },
+    {
+      "term": "Stop bullying order",
+      "definition": "An FWC order to prevent ongoing or future bullying."
+    },
+    {
+      "term": "Procedural fairness (natural justice)",
+      "definition": "A fair process: tell the person the allegations, give a genuine chance to respond, allow a support person, decide on evidence."
+    },
+    {
+      "term": "Victimisation",
+      "definition": "Punishing or retaliating against someone because they raised a complaint or grievance."
+    },
+    {
+      "term": "Protected industrial action",
+      "definition": "Lawful industrial action (e.g. a strike) taken during enterprise agreement bargaining and authorised under FWC rules."
+    },
+    {
+      "term": "Unfair dismissal",
+      "definition": "A dismissal the FWC finds harsh, unjust or unreasonable."
+    },
+    {
+      "term": "Minimum employment period",
+      "definition": "Service required before claiming unfair dismissal: usually 6 months, or 12 months for small businesses."
+    },
+    {
+      "term": "Serious misconduct",
+      "definition": "Behaviour (e.g. theft, fraud, serious safety breach) justifying instant dismissal without notice."
+    },
+    {
+      "term": "Genuine redundancy",
+      "definition": "The job is no longer required to be done by anyone, consultation obligations were met, and redeployment was not reasonable."
+    },
+    {
+      "term": "Payment in lieu of notice",
+      "definition": "Paying the employee for the notice period instead of having them work it."
+    },
+    {
+      "term": "General protections",
+      "definition": "Fair Work Act provisions protecting workplace rights (e.g. against adverse action for making a complaint)."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Four sources of employment law",
+      "back": "Legislation, common law, industrial instruments (Modern Awards, Enterprise Agreements), National Employment Standards."
+    },
+    {
+      "front": "Direct vs indirect discrimination",
+      "back": "Direct: explicit less favourable treatment because of a protected attribute. Indirect: a neutral rule that unfairly disadvantages a group, even unintentionally."
+    },
+    {
+      "front": "Express vs implied terms",
+      "back": "Express: clearly stated (salary, title, duties, hours). Implied: added by law (mutual trust and confidence, duty of care)."
+    },
+    {
+      "front": "What is a PCBU?",
+      "back": "Person Conducting a Business or Undertaking: holds the primary, non-delegable WHS duty of care."
+    },
+    {
+      "front": "Legal definition of workplace bullying",
+      "back": "Repeated, unreasonable behaviour directed towards a worker that creates a risk to health and safety (Fair Work Act)."
+    },
+    {
+      "front": "Vicarious liability",
+      "back": "The employer is responsible for employees’ conduct (e.g. harassment) unless it took all reasonable steps to prevent it."
+    },
+    {
+      "front": "Elements of procedural fairness",
+      "back": "Notify the specific allegations, genuine opportunity to respond, right to a support person, decide on the evidence."
+    },
+    {
+      "front": "Unfair dismissal: minimum employment period",
+      "back": "6 months, or 12 months for small businesses (fewer than 15 employees)."
+    },
+    {
+      "front": "Unfair dismissal remedies",
+      "back": "Reinstatement or compensation (capped at six months’ pay)."
+    },
+    {
+      "front": "Three requirements of genuine redundancy",
+      "back": "Job no longer required by anyone; consultation obligations met; redeployment not reasonable."
+    },
+    {
+      "front": "NES redundancy pay exceptions",
+      "back": "Small business (<15 employees), serious misconduct, suitable alternative employment found."
+    },
+    {
+      "front": "Protected industrial action",
+      "back": "Only during enterprise agreement bargaining and authorised by the FWC. Other action is unprotected and may attract penalties."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Unfair dismissal eligibility",
+      "formula": "Service ≥ 6 months (or ≥ 12 months if employer has < 15 employees)",
+      "use": "Deciding if an employee can bring an unfair dismissal claim.",
+      "example": "8 months at a 10-person café → not eligible; 8 months at a 200-person bank → eligible."
+    },
+    {
+      "name": "Compensation cap",
+      "formula": "Unfair dismissal compensation ≤ 6 months’ pay",
+      "use": "Remedies for unfair dismissal (slide 23).",
+      "example": "Salary $78,000 → cap of $39,000."
+    },
+    {
+      "name": "NES ordinary hours",
+      "formula": "Max 38 ordinary hours per week + reasonable additional hours",
+      "use": "Maximum weekly hours (NES Part 1).",
+      "example": "A request for 50 hours may be refused if unreasonable."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "hrm200.direct-indirect",
+      "title": "Direct vs Indirect discrimination",
+      "a": "Direct",
+      "b": "Indirect",
+      "rows": [
+        [
+          "Definition",
+          "Explicit less favourable treatment because of a protected attribute",
+          "A neutral rule that unfairly disadvantages a particular group"
+        ],
+        [
+          "Intention",
+          "Usually obvious",
+          "Can be unintentional"
+        ],
+        [
+          "Example",
+          "Refusing to hire anyone over 50",
+          "Unnecessary minimum height requirement"
+        ]
+      ],
+      "tip": "Direct = the attribute is the reason. Indirect = the rule looks neutral but the effect is unequal."
+    },
+    {
+      "key": "hrm200.express-implied",
+      "title": "Express terms vs Implied terms",
+      "a": "Express",
+      "b": "Implied",
+      "rows": [
+        [
+          "Where",
+          "Written or clearly stated in the contract",
+          "Added by law even if not written"
+        ],
+        [
+          "Examples",
+          "Salary, job title, duties, ordinary hours",
+          "Mutual trust and confidence; duty of care"
+        ]
+      ],
+      "tip": "Neither can undercut the NES or an applicable Award."
+    },
+    {
+      "key": "hrm200.bully-rma",
+      "title": "Workplace bullying vs Reasonable management action",
+      "a": "Bullying",
+      "b": "Reasonable management action",
+      "rows": [
+        [
+          "Definition",
+          "Repeated, unreasonable behaviour creating a health and safety risk",
+          "Fair, properly carried-out management action"
+        ],
+        [
+          "Examples",
+          "Ongoing humiliation, exclusion, impossible deadlines",
+          "Fair performance feedback, warnings, an improvement plan"
+        ],
+        [
+          "Legal remedy",
+          "FWC Stop Bullying Orders",
+          "Not bullying under the FW Act"
+        ]
+      ],
+      "tip": "Repeated + unreasonable + health risk = bullying."
+    },
+    {
+      "key": "hrm200.protected-unprotected",
+      "title": "Protected vs Unprotected industrial action",
+      "a": "Protected",
+      "b": "Unprotected",
+      "rows": [
+        [
+          "When",
+          "During enterprise agreement bargaining",
+          "Any other time"
+        ],
+        [
+          "Authorised by FWC?",
+          "Yes",
+          "No"
+        ],
+        [
+          "Consequence",
+          "Lawful",
+          "May lead to penalties"
+        ]
+      ],
+      "tip": "Protected action has to tick both boxes: bargaining period and FWC authorisation."
+    },
+    {
+      "key": "hrm200.dismissal-types",
+      "title": "Serious misconduct vs Genuine redundancy",
+      "a": "Serious misconduct",
+      "b": "Genuine redundancy",
+      "rows": [
+        [
+          "About",
+          "The employee’s behaviour (theft, fraud, serious safety breach)",
+          "The JOB no longer being needed"
+        ],
+        [
+          "Notice",
+          "Instant dismissal allowed (no notice)",
+          "NES notice or pay in lieu"
+        ],
+        [
+          "Process",
+          "Procedural fairness still required",
+          "Consultation obligations; redeployment considered"
+        ],
+        [
+          "Redundancy pay",
+          "None",
+          "NES pay by service (except small business <15)"
+        ],
+        [
+          "Unfair dismissal",
+          "Still possible if process unfair; general protections claims possible",
+          "Complete defence if genuine"
+        ]
+      ],
+      "tip": "Misconduct = the person’s conduct. Redundancy = the position disappears."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Topic 3 lecture, slides 1–3",
+      "covers": "Title, overview, learning resources",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 3 lecture, slides 4–5",
+      "covers": "Why law matters; four sources of employment law",
+      "lessonKey": "hrm200.w3.why-law"
+    },
+    {
+      "material": "Topic 3 lecture, slide 6",
+      "covers": "Key legislation: Fair Work Act, anti-discrimination, WHS, Privacy Act",
+      "lessonKey": "hrm200.w3.legislation"
+    },
+    {
+      "material": "Topic 3 lecture, slides 7–8",
+      "covers": "Recruitment law; direct and indirect discrimination; Murray v Telstra; positive duty",
+      "lessonKey": "hrm200.w3.recruitment-law"
+    },
+    {
+      "material": "Topic 3 lecture, slides 9, 17",
+      "covers": "Privacy and data protection; monitoring employees",
+      "lessonKey": "hrm200.w3.privacy"
+    },
+    {
+      "material": "Topic 3 lecture, slide 10",
+      "covers": "Legal requirements for training and development",
+      "lessonKey": "hrm200.w3.training-law"
+    },
+    {
+      "material": "Topic 3 lecture, slide 11",
+      "covers": "Contracts: express, implied, NES minimum",
+      "lessonKey": "hrm200.w3.contracts"
+    },
+    {
+      "material": "Topic 3 lecture, slides 12–13",
+      "covers": "National Employment Standards parts 1 and 2",
+      "lessonKey": "hrm200.w3.nes",
+      "note": "Slides say “ten” NES; the FWO now lists 11 (flagged on the page)"
+    },
+    {
+      "material": "Topic 3 lecture, slides 14–15",
+      "covers": "WHS law; managing psychosocial hazards",
+      "lessonKey": "hrm200.w3.whs"
+    },
+    {
+      "material": "Topic 3 lecture, slides 15–16",
+      "covers": "Workplace bullying; sexual harassment; Hughes v Hill",
+      "lessonKey": "hrm200.w3.bullying-harassment"
+    },
+    {
+      "material": "Topic 3 lecture, slides 17–21",
+      "covers": "Discipline and due process; poor performance; grievances; industrial action; investigations",
+      "lessonKey": "hrm200.w3.discipline"
+    },
+    {
+      "material": "Topic 3 lecture, slides 22–27",
+      "covers": "Termination; unfair dismissal; case example; serious misconduct; genuine redundancy; redundancy pay",
+      "lessonKey": "hrm200.w3.termination"
+    },
+    {
+      "material": "Topic 3 lecture, slides 28–35",
+      "covers": "Activity slide, wrap-up, after-class, next topic",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 3 in-class activity (RetailCo)",
+      "covers": "Explore the Fair Work Ombudsman portal: casual hours cut",
+      "lessonKey": "hrm200.w3.termination",
+      "note": "Casual rights are not in the slides; the model answer uses general Fair Work guidance"
+    }
+  ]
+}

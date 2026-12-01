@@ -1,0 +1,977 @@
+{
+  "unitId": "hrm200",
+  "week": 3,
+  "questions": [
+    {
+      "key": "hrm200.t3-a1",
+      "legacyId": "t3-a1",
+      "week": 3,
+      "type": "short",
+      "prompt": "A RetailCo store manager wants to cut a long-serving casual employee’s hours from 30 to 10 a week without notice and refuses to pay out any entitlements. Which laws apply, is this lawful, and what should HR advise?",
+      "explanation": "Name the legal sources, assess lawfulness with the right caveats, state the risk exposure and give practical alternatives. Note: casual-specific rules are supplementary to the slides; check fairwork.gov.au.",
+      "source": "workshop",
+      "sourceRef": "Topic 3 activity (RetailCo), Steps 2–3",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• Laws: Fair Work Act 2009 (including the NES), the relevant Modern Award (e.g. General Retail Industry Award) and the employment contract. The Fair Work Ombudsman portal explains how they apply.\n• Lawful? Casuals have no guaranteed hours, but RetailCo must follow Award rules on roster changes and consultation, must pay all wages and entitlements actually owed, and cannot use the cut to punish the employee or avoid casual conversion rights. A long-serving, regular casual may be able to claim unfair dismissal if the cut effectively ends the job.\n• Risks: FWO enforcement, back-pay and penalties, unfair dismissal or general protections claims, reputational damage, low morale.\n• Advice: consult the employee, explain the business reason, give proper notice under the Award, consider alternatives, pay everything owed, document the process, and create a proactive rostering policy."
+    },
+    {
+      "key": "hrm200.t3-m1",
+      "legacyId": "t3-m1",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is the PRIMARY source of employment law in Australia, according to the lecture?",
+      "explanation": "Legislation is the primary source, providing the main legal framework.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Common law",
+        "Legislation (e.g. the Fair Work Act 2009)",
+        "Company policies",
+        "Enterprise agreements"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Common law complements legislation, especially on contracts.",
+        null,
+        "Policies are not a source of law.",
+        "Enterprise agreements are industrial instruments built on the legislative framework."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m2",
+      "legacyId": "t3-m2",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Modern Awards and Enterprise Agreements are examples of:",
+      "explanation": "Industrial instruments set specific terms and conditions tailored to industries and workplaces.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "common law.",
+        "industrial instruments.",
+        "the Privacy Act.",
+        "WHS regulations."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Common law is judge-made.",
+        null,
+        "Not related.",
+        "WHS regulations cover safety."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m3",
+      "legacyId": "t3-m3",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Judge-made rules that particularly govern the formation and termination of employment contracts are called:",
+      "explanation": "Common law consists of judge-made rules, especially about contracts.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "legislation.",
+        "common law.",
+        "the NES.",
+        "a modern award."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Legislation is made by Parliament.",
+        null,
+        "The NES are statutory minimums.",
+        "Awards are industrial instruments."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m4",
+      "legacyId": "t3-m4",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which law regulates how HR handles sensitive personal employee information through the Australian Privacy Principles?",
+      "explanation": "The Privacy Act 1988 (Cth) and its APPs regulate personal information.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Fair Work Act 2009",
+        "Sex Discrimination Act 1984",
+        "Privacy Act 1988",
+        "Model WHS Act"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The FW Act is the workplace relations framework.",
+        "The SDA prohibits sex discrimination and harassment.",
+        null,
+        "WHS laws cover health and safety."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t1",
+      "legacyId": "t3-t1",
+      "week": 3,
+      "type": "tf",
+      "prompt": "The lecture says HR should design policies proactively, not just react to legal disputes or complaints.",
+      "explanation": "Proactive HR policy design is one of the four reasons law matters for HR.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-m5",
+      "legacyId": "t3-m5",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "During an interview for an accounts clerk role, the interviewer asks a candidate about her religion and plans to have children. Under the lecture’s principles this is:",
+      "explanation": "Questions about family plans, religion or age are unlawful unless a genuine occupational requirement applies. For an accounts clerk, none does.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 7",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "lawful because interviewers can ask anything.",
+        "unlawful unless a genuine occupational requirement applies.",
+        "required by the Fair Work Act.",
+        "lawful if the candidate is a casual."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Interview questions are restricted by anti-discrimination law.",
+        null,
+        "No law requires these questions.",
+        "Employment type does not change discrimination law."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m6",
+      "legacyId": "t3-m6",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A company requires all warehouse applicants to be at least 180 cm tall, although height is not needed for the job. This mostly excludes women. This is an example of:",
+      "explanation": "A neutral rule that unfairly disadvantages a group, even if unintentional, is indirect discrimination.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 8",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "direct discrimination.",
+        "indirect discrimination.",
+        "a genuine occupational requirement.",
+        "reasonable management action."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Direct discrimination explicitly treats someone less favourably because of the attribute.",
+        null,
+        "Height is not genuinely needed, so it is not a genuine requirement.",
+        "Reasonable management action relates to bullying law."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m7",
+      "legacyId": "t3-m7",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The lecture uses Murray v Telstra (2007) to show that:",
+      "explanation": "The case highlighted discrimination based on age assumptions during redundancy.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "assumptions about age during a redundancy process can lead to unlawful discrimination.",
+        "employers may monitor emails without notice.",
+        "casual employees cannot claim unfair dismissal.",
+        "redundancy pay is never required."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not related.",
+        "Not related.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t2",
+      "legacyId": "t3-t2",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Indirect discrimination only counts if the employer intended to disadvantage a group.",
+      "explanation": "Indirect discrimination can be unintentional: the effect of the neutral rule is what matters.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t3-t3",
+      "legacyId": "t3-t3",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Under the Sex Discrimination Act, employers have a positive duty to take proactive measures to prevent harassment.",
+      "explanation": "Slide 8 (and slide 16) describe this positive duty.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-m8",
+      "legacyId": "t3-m8",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A NSW employer wants to install GPS tracking in company delivery vans. What does the lecture say it must do?",
+      "explanation": "State laws such as the NSW Workplace Surveillance Act 2005 require written notice of the type and extent of monitoring.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 17 (privacy & monitoring)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Nothing: employers can monitor anything secretly.",
+        "Provide employees with written notice about the type and extent of monitoring.",
+        "Get approval from the Fair Work Commission.",
+        "Pay employees a monitoring allowance."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Monitoring is permitted only with proper notice and for legitimate purposes.",
+        null,
+        "FWC approval is not required.",
+        "No such allowance exists in the lecture."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m9",
+      "legacyId": "t3-m9",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which statement about the EU GDPR is consistent with the lecture?",
+      "explanation": "GDPR sets a high standard: explicit consent and a lawful basis to process data.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It has no rules about employee data.",
+        "It requires explicit consent and a lawful basis for processing employee data.",
+        "It applies only to Australian companies.",
+        "It replaces the Fair Work Act."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "GDPR is strict about personal data.",
+        null,
+        "It is an EU law.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m10",
+      "legacyId": "t3-m10",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Why is anti-harassment and anti-bullying training important legally?",
+      "explanation": "Compliance training is evidence of the reasonable steps that reduce vicarious liability.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It is optional and has no legal effect.",
+        "It helps minimise the employer’s vicarious liability for workplace misconduct.",
+        "It replaces the need for a grievance procedure.",
+        "It allows the employer to ignore complaints."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It has an important legal effect.",
+        null,
+        "Grievance procedures are still needed.",
+        "Complaints must still be promptly investigated."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t4",
+      "legacyId": "t3-t4",
+      "week": 3,
+      "type": "tf",
+      "prompt": "In disputes, courts assess whether the employer’s training was adequate, current and regularly enforced, so HR must keep accurate training records.",
+      "explanation": "Slide 10: court assessment criteria and documentation importance.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-m11",
+      "legacyId": "t3-m11",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The duty of mutual trust and confidence in an employment contract is an example of:",
+      "explanation": "Implied terms are incorporated by law even if not written down, e.g. mutual trust and confidence and the duty of care.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "an express term.",
+        "an implied term.",
+        "an NES entitlement.",
+        "an exception report."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Express terms are clearly stated (salary, title, duties, hours).",
+        null,
+        "The NES are statutory minimums like leave and notice.",
+        "An HRIS report type."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m12",
+      "legacyId": "t3-m12",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "An employment contract says the employee will receive no annual leave, and the employee signed it. What is the legal position?",
+      "explanation": "The NES (and any Award) are a mandatory safety net that contracts cannot undercut.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 11",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Valid, because the employee agreed.",
+        "Invalid on that point: contracts cannot undercut the NES or an applicable Award.",
+        "Valid for part-time staff only.",
+        "Valid if approved by the HR manager."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Agreement cannot remove a statutory minimum.",
+        null,
+        "Part-time employees also get NES entitlements (pro rata).",
+        "HR cannot override the law."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m13",
+      "legacyId": "t3-m13",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Under the NES, what is the maximum number of ordinary hours per week (plus reasonable additional hours)?",
+      "explanation": "The NES sets a maximum of 38 ordinary hours per week; additional hours only if reasonable.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "35",
+        "38",
+        "40",
+        "45"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not the NES figure.",
+        null,
+        "40 is the US standard week, not the NES.",
+        "Not the NES figure."
+      ],
+      "fixedOrder": true
+    },
+    {
+      "key": "hrm200.t3-m14",
+      "legacyId": "t3-m14",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which of the following is NOT one of the NES entitlements listed in the lecture?",
+      "explanation": "Bonuses are not an NES entitlement. The NES covers hours, leave, public holidays, notice, redundancy pay and the FWIS.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slides 12–13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Community service leave",
+        "Notice of termination",
+        "An annual performance bonus",
+        "Fair Work Information Statement"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Community service leave is in the NES (e.g. jury duty).",
+        "Notice of termination is in the NES.",
+        null,
+        "The FWIS is in the NES."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t5",
+      "legacyId": "t3-t5",
+      "week": 3,
+      "type": "tf",
+      "prompt": "New employees must receive the Fair Work Information Statement, and casual employees also receive the Casual Employment Information Statement.",
+      "explanation": "Slide 13 states this.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-t6",
+      "legacyId": "t3-t6",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Long service leave rules are identical in every Australian state and territory.",
+      "explanation": "Slide 13 notes that specific long service leave rules vary under State and Territory legislation.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t3-m15",
+      "legacyId": "t3-m15",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Under WHS law, who holds the primary and non-delegable duty of care to ensure workers’ health and safety?",
+      "explanation": "The PCBU holds the primary, non-delegable duty of care.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Each individual worker",
+        "The PCBU (Person Conducting a Business or Undertaking)",
+        "Safe Work Australia",
+        "The union delegate"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Workers have duties too, but not the primary one.",
+        null,
+        "Safe Work Australia develops policy; it is not the duty holder.",
+        "Unions do not hold the employer’s duty."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m16",
+      "legacyId": "t3-m16",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The model WHS Act requires employers to ensure health and safety:",
+      "explanation": "The standard is “so far as is reasonably practicable”.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "at any cost, eliminating every possible risk.",
+        "so far as is reasonably practicable.",
+        "only for permanent employees.",
+        "only for physical hazards."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The standard is reasonable practicability, not elimination at any cost.",
+        null,
+        "WHS covers all workers.",
+        "Psychosocial hazards are also covered."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m17",
+      "legacyId": "t3-m17",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Call-centre staff face unrealistic targets, constant abusive calls and no breaks, and many report stress. Under WHS law these are best described as:",
+      "explanation": "Psychosocial hazards arise from work design or management and must be assessed and controlled.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slides 14–15",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "not HR’s concern because they are not physical injuries.",
+        "psychosocial hazards that the employer must assess and mitigate.",
+        "reasonable management action.",
+        "protected industrial action."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "WHS explicitly covers psychosocial hazards.",
+        null,
+        "These conditions are a hazard, not a fair management process.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t7",
+      "legacyId": "t3-t7",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Senior leaders (officers) have a legal obligation to actively exercise due diligence to ensure the business complies with WHS laws.",
+      "explanation": "Officer due diligence is on slide 14.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-m18",
+      "legacyId": "t3-m18",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Under the Fair Work Act, workplace bullying is:",
+      "explanation": "All three elements are required: repeated, unreasonable, health and safety risk.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 15 (bullying)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "any single rude comment.",
+        "repeated, unreasonable behaviour directed towards a worker that creates a health and safety risk.",
+        "any performance feedback the employee dislikes.",
+        "a disagreement between two colleagues."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A single incident is not “repeated”.",
+        null,
+        "Reasonable management action is not bullying.",
+        "A disagreement alone is not bullying."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m19",
+      "legacyId": "t3-m19",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A manager meets an employee privately, shows evidence of repeated late reports, and sets a fair improvement plan. The employee says this is bullying. Under the lecture:",
+      "explanation": "Reasonable management action carried out fairly is not workplace bullying.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 15 (bullying)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "it is bullying because the employee feels uncomfortable.",
+        "it is reasonable management action carried out in a fair and proper manner, so it is not bullying.",
+        "the FWC must issue a stop bullying order.",
+        "it is sexual harassment."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Feeling uncomfortable does not make fair management action bullying.",
+        null,
+        "Orders are for real bullying.",
+        "Nothing sexual is involved."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m20",
+      "legacyId": "t3-m20",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "An employer is vicariously liable for an employee’s sexual harassment of a colleague UNLESS it can show that it:",
+      "explanation": "Employers are responsible unless they show they took all reasonable steps (policies, training, prompt investigation).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "did not know the employee personally.",
+        "took all reasonable steps to prevent the harassment.",
+        "paid the victim a bonus.",
+        "dismissed the victim."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not knowing the employee is no defence.",
+        null,
+        "Not a defence.",
+        "That would be victimisation and unlawful."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t8",
+      "legacyId": "t3-t8",
+      "week": 3,
+      "type": "tf",
+      "prompt": "In Hughes v Hill (2020), the employer avoided liability because the conduct was argued to be “romantic” rather than harassing.",
+      "explanation": "The case demonstrated employer LIABILITY for unwelcome advances despite the “romantic” argument.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t3-m21",
+      "legacyId": "t3-m21",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is NOT one of the procedural fairness steps before disciplinary action described in the lecture?",
+      "explanation": "Deciding in advance denies a genuine opportunity to respond and breaches procedural fairness.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 17",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Notify the employee of the specific allegations",
+        "Give a genuine opportunity to respond",
+        "Allow a support person at serious meetings",
+        "Decide the outcome before the meeting to save time"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "This is a required step.",
+        "This is a required step.",
+        "This is a required step.",
+        null
+      ]
+    },
+    {
+      "key": "hrm200.t3-m22",
+      "legacyId": "t3-m22",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "To manage poor performance legally, HR should:",
+      "explanation": "Slide 18: clear documentation, specific feedback and warnings, reasonable time to improve, and capacity as the genuine reason.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "dismiss immediately after one mistake.",
+        "document clearly, give specific feedback and warnings, and allow reasonable time to improve.",
+        "avoid giving any written warnings.",
+        "rely on the manager’s personal opinion of the employee."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not fair or defensible.",
+        null,
+        "Formal warnings are part of the process.",
+        "Decisions must rest on objective documentation."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m23",
+      "legacyId": "t3-m23",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "After an employee lodges a grievance, her manager removes her from the weekend roster as punishment. This breaches which grievance principle?",
+      "explanation": "Employees must be protected from victimisation or retaliation for raising grievances.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 19",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Clear communication and accessibility",
+        "Protection from victimisation",
+        "Formal internal procedure",
+        "Consistency of record-keeping"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not the main breach here.",
+        null,
+        "The procedure may exist; the problem is retaliation.",
+        "Not the main breach."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m24",
+      "legacyId": "t3-m24",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Protected industrial action (such as a strike) can only occur:",
+      "explanation": "Protected action is limited to enterprise agreement bargaining and must be FWC-authorised. Other action is unprotected and may lead to penalties.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "at any time employees are unhappy.",
+        "during enterprise agreement bargaining and when authorised by the Fair Work Commission.",
+        "with the employer’s written permission only.",
+        "during probation."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That would be unprotected action.",
+        null,
+        "FWC authorisation is the requirement.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t9",
+      "legacyId": "t3-t9",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Disciplinary decisions after a workplace investigation must be based solely on the factual findings of the investigation.",
+      "explanation": "Slide 21: discipline based on findings keeps actions justified and defensible.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 21",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-m25",
+      "legacyId": "t3-m25",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Jai has worked for a 9-person accounting firm for 8 months and is dismissed. Can he usually make an unfair dismissal claim?",
+      "explanation": "The minimum employment period is usually 6 months, or 12 months for small businesses. Jai has only 8 months at a small business.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 23",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Yes, everyone can claim after 1 day.",
+        "No: a small business (fewer than 15 employees) has a 12-month minimum employment period.",
+        "Yes, because 8 months is more than 6 months for all employers.",
+        "No: only managers can claim."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A minimum period applies.",
+        null,
+        "The 6-month period applies only to employers with 15 or more employees.",
+        "Not true."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m26",
+      "legacyId": "t3-m26",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which remedies can the FWC order for unfair dismissal, according to the lecture?",
+      "explanation": "Remedies are reinstatement or compensation capped at six months of the employee’s pay.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Imprisonment of the manager",
+        "Reinstatement or compensation (capped at six months’ pay)",
+        "Unlimited compensation",
+        "Only a written apology"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not a remedy.",
+        null,
+        "Compensation is capped.",
+        "Not the remedy listed."
+      ]
+    },
+    {
+      "key": "hrm200.t3-n1",
+      "legacyId": "t3-n1",
+      "week": 3,
+      "type": "num",
+      "prompt": "An employee earning $84,000 a year is found to have been unfairly dismissed. What is the maximum compensation under the lecture’s cap (in dollars)?",
+      "explanation": "Compensation is capped at six months’ pay. (In practice it is also capped at half the high income threshold, a detail not in the slides.)",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 23",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 42000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Cap = six months’ pay.",
+        "84,000 × 6/12 = $42,000."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m27",
+      "legacyId": "t3-m27",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A worker with 15 years’ unblemished service is dismissed for one minor, isolated mistake. Based on the lecture’s case lessons, the FWC may find the dismissal:",
+      "explanation": "The FWC balances the severity of conduct against service history. Dismissal for minor, isolated misconduct after long good service may be harsh.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 24",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "automatically fair because there was a reason.",
+        "harsh, because the severity of the conduct is balanced against the long service record.",
+        "a genuine redundancy.",
+        "serious misconduct."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A reason alone is not enough.",
+        null,
+        "Redundancy is about the job no longer being needed.",
+        "A minor mistake is not serious misconduct."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m28",
+      "legacyId": "t3-m28",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which statement about dismissal for serious misconduct is correct?",
+      "explanation": "Slide 25: instant dismissal is allowed, procedural fairness is still required, and it does not shield the employer from general protections claims.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 25",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "No procedure at all is required.",
+        "Instant dismissal without notice is allowed, but procedural fairness is still required and general protections claims remain possible.",
+        "The employee is entitled to redundancy pay.",
+        "The employee must receive four weeks’ notice."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Procedural fairness is still required.",
+        null,
+        "Serious misconduct excludes redundancy pay.",
+        "Serious misconduct allows dismissal without notice."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m29",
+      "legacyId": "t3-m29",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is a requirement of a GENUINE redundancy?",
+      "explanation": "All three elements are needed; genuine redundancy is then a complete defence to unfair dismissal.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 26",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The employee performed poorly.",
+        "The job is no longer required to be performed by anyone, consultation obligations were met and redeployment was not reasonable.",
+        "The employer hires a replacement for the same job.",
+        "The employee is over 50."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Poor performance is handled through performance management.",
+        null,
+        "Replacing the person means the job still exists.",
+        "Choosing by age would be discrimination."
+      ]
+    },
+    {
+      "key": "hrm200.t3-m30",
+      "legacyId": "t3-m30",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A café with 8 employees makes a barista’s job redundant after 4 years’ service. Under the NES, how much redundancy pay is required?",
+      "explanation": "The small business exemption: fewer than 15 employees → no NES redundancy pay. (Notice of termination is still required.)",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 27",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "8 weeks’ pay",
+        "None: employers with fewer than 15 employees are exempt",
+        "4 weeks’ pay",
+        "12 weeks’ pay"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That would be the figure for a larger employer.",
+        null,
+        "Not applicable to a small business.",
+        "Not applicable."
+      ]
+    },
+    {
+      "key": "hrm200.t3-n2",
+      "legacyId": "t3-n2",
+      "week": 3,
+      "type": "num",
+      "prompt": "A large employer makes a role genuinely redundant. The employee has 4 years and 3 months of continuous service and earns $1,500 per week. NES redundancy pay for 4 to under 5 years is 8 weeks. How much redundancy pay is owed (in dollars)?",
+      "explanation": "Redundancy pay is based on length of continuous service. The week table is from the Fair Work Ombudsman (supplementary to the slides).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slides 22, 27 (NES table from FWO)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 12000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Service band: 4 to under 5 years → 8 weeks.",
+        "8 × $1,500 = $12,000."
+      ]
+    },
+    {
+      "key": "hrm200.t3-t10",
+      "legacyId": "t3-t10",
+      "week": 3,
+      "type": "tf",
+      "prompt": "No NES redundancy pay is required if the employee finds a suitable alternative job.",
+      "explanation": "Slide 27 lists this as an exception (alongside serious misconduct).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 27",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-t11",
+      "legacyId": "t3-t11",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Final pay on termination must include outstanding wages and accrued leave entitlements.",
+      "explanation": "Slide 22: final pay must accurately include all outstanding wages and accrued leave.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 22",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t3-s1",
+      "legacyId": "t3-s1",
+      "week": 3,
+      "type": "short",
+      "prompt": "A manager dismissed an employee for poor performance in a five-minute meeting, without prior warnings. Explain the legal risks and what HR should have done.",
+      "explanation": "Combine the “managing poor performance legally” steps with procedural fairness and unfair dismissal criteria.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slides 17, 23–24",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "• Risk: an unfair dismissal claim (if the employee has served the minimum employment period). Even with a valid reason (capacity), a flawed process can make the dismissal harsh, unjust or unreasonable. Remedies include reinstatement or compensation up to six months’ pay.\n• What HR should have done: document performance objectively; give specific feedback and formal warnings; allow reasonable time to improve; notify the employee of the specific concerns; give a genuine chance to respond; allow a support person; base the final decision on evidence; give NES notice or pay in lieu and correct final pay."
+    },
+    {
+      "key": "hrm200.t3-s2",
+      "legacyId": "t3-s2",
+      "week": 3,
+      "type": "short",
+      "prompt": "Identify the four sources of employment law in Australia and give an example of each.",
+      "explanation": "One clear example per source.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 3 lecture, slide 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "1. Legislation: Acts of Parliament, e.g. Fair Work Act 2009 (Cth).\n2. Common law: judge-made rules, e.g. the implied duty of mutual trust and confidence in contracts.\n3. Industrial instruments: Modern Awards (e.g. General Retail Industry Award) and Enterprise Agreements.\n4. National Employment Standards: statutory minimums, e.g. annual leave, notice of termination."
+    }
+  ]
+}
