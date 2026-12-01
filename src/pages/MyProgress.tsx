@@ -1,5 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { Badge, Bar, ErrorState, LoadingState, PageHeader } from '@/components/ui'
 import { Icon } from '@/components/Icon'
 import { progress, useProgress, type GoalKind } from '@/features/progress/store'
@@ -29,6 +29,7 @@ import {
 import { useActivity, useQuestionStats } from '@/features/insights/useInsights'
 import { KIND_LABEL, MIN_ANSWERS, WEAK_BELOW, groupRows, type GroupDef, type GroupRow } from '@/features/insights/weakTopics'
 import { usePlannerData, type UnitPlanData } from '@/features/planner/usePlannerData'
+import { BadgesSection } from '@/features/achievements/Badges'
 
 /** Daily goal and streak, the study heatmap and weak topics. */
 export function MyProgress() {
@@ -39,11 +40,16 @@ export function MyProgress() {
   const [from, to] = yearRange(today)
   const { activity, fromAccount } = useActivity(from, to)
   const month = totals(activity, addDays(today, -29), today)
+  const { hash } = useLocation()
+  // Links such as /progress#badges open at that section.
+  useEffect(() => {
+    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView?.()
+  }, [hash])
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:py-10">
       <PageHeader eyebrow="Progress" title="My progress">
-        Your daily goal, your streak, every day you studied this year, and the topics that need more practice. Only real study counts: focus time, finished lessons, answered questions and flashcard
+        Your daily goal, your streak, every day you studied this year, the topics that need more practice, and your badges. Only real study counts: focus time, finished lessons, answered questions and flashcard
         reviews.
         {!session && (configured ? ' Signed out, this shows only what this device remembers.' : ' This shows what this device remembers.')}
       </PageHeader>
@@ -67,6 +73,7 @@ export function MyProgress() {
 
       <Heatmap activity={activity} from={from} today={today} goals={state.goals} />
       <WeakTopics />
+      <BadgesSection />
     </div>
   )
 }
@@ -454,14 +461,14 @@ function WeakTopics() {
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
-        <div role="group" aria-label="Time range" className="inline-flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+        <div role="group" aria-label="Time range" className="flex max-w-full flex-wrap rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
           {RANGES.map((r) => (
             <button
               key={r.id}
               type="button"
               aria-pressed={range === r.id}
               onClick={() => setRange(r.id)}
-              className={`whitespace-nowrap rounded-lg px-2.5 py-1 text-sm font-semibold sm:px-3 ${range === r.id ? 'bg-white shadow-sm dark:bg-slate-700' : 'text-slate-600 dark:text-slate-300'}`}
+              className={`whitespace-nowrap rounded-lg px-2 py-1 text-sm font-semibold sm:px-3 ${range === r.id ? 'bg-white shadow-sm dark:bg-slate-700' : 'text-slate-600 dark:text-slate-300'}`}
             >
               {r.label}
             </button>

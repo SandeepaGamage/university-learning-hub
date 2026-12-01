@@ -6,6 +6,8 @@ export interface Profile {
   id: string
   display_name: string
   role: 'student' | 'admin'
+  /** The profile picture in the private avatars bucket, if any. */
+  avatar_path?: string | null
 }
 
 export interface AuthState {
@@ -27,7 +29,7 @@ export function AuthProvider({ children, client = defaultClient }: { children: R
 
   const loadProfile = async (s: Session | null) => {
     if (!client || !s) return setProfile(null)
-    const { data } = await client.from('profiles').select('id, display_name, role').eq('id', s.user.id).maybeSingle()
+    const { data } = await client.from('profiles').select('*').eq('id', s.user.id).maybeSingle()
     setProfile((data as Profile | null) ?? null)
   }
 

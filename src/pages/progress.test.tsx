@@ -91,4 +91,25 @@ describe('my progress', () => {
     expect(within(strip).getByText('1 day streak')).toBeInTheDocument()
     expect(within(strip).getByText(/goal met/)).toBeInTheDocument()
   })
+
+  it('shows badges, and the dashboard announces a new one once', async () => {
+    localStorage.removeItem('ulh-badges-seen-v1')
+    focus(today(), 65)
+    const first = renderAt('/progress')
+    const badges = await screen.findByRole('region', { name: 'Badges' })
+    expect(within(badges).getByText(/of 21 earned/)).toBeInTheDocument()
+    expect(within(badges).getByText('In the zone')).toBeInTheDocument()
+    first.unmount()
+
+    const dash = renderAt('/')
+    const note = await screen.findByText('New badge earned!')
+    expect(note.parentElement).toHaveTextContent('In the zone')
+    fireEvent.click(screen.getByRole('button', { name: 'Close' }))
+    expect(screen.queryByText('New badge earned!')).not.toBeInTheDocument()
+    dash.unmount()
+    renderAt('/')
+    await screen.findByText(/badges$/)
+    expect(screen.queryByText('New badge earned!')).not.toBeInTheDocument()
+  })
 })
+

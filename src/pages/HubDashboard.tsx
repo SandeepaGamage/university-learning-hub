@@ -15,6 +15,8 @@ import { dueSummary, remaining } from '@/features/review/deck'
 import { addDays, daysBetween } from '@/lib/dates'
 import { UNIT_WORD, currentStreak, goalFor, goalProgress, yearRange } from '@/features/insights/activity'
 import { useActivity } from '@/features/insights/useInsights'
+import { Reminders } from '@/features/reminders/Reminders'
+import { BadgeCard, NewBadges } from '@/features/achievements/Badges'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -44,7 +46,8 @@ export function HubDashboard() {
     .sort(([, a], [, b]) => b - a)
     .map(([k]) => byKey.get(k))
     .filter((x): x is Found => !!x)
-  const attempts = state.attempts.slice(0, 6)
+    .slice(0, 5)
+  const attempts = state.attempts.slice(0, 5)
   const unitById = new Map(list.map((u) => [u.id, u]))
   const comingUp = Object.entries(state.assessments)
     .map(([id, a]) => ({ id, a, days: daysBetween(today, dates.dayKey(a.due)) }))
@@ -87,6 +90,20 @@ export function HubDashboard() {
             : 'All your units in one place. Your progress is saved on this device.'}
       </PageHeader>
 
+      <Reminders
+        today={today}
+        input={{
+          cardsLeft,
+          assessments: Object.entries(state.assessments)
+            .filter(([, a]) => !a.completed)
+            .map(([id, a]) => ({ id, title: a.title, unitCode: unitById.get(a.unit)?.code ?? a.unit, days: daysBetween(today, dates.dayKey(a.due)) })),
+          goalMet: goalDone >= goalNeed,
+          hour: Math.floor((Date.now() - dayStart) / 3_600_000),
+        }}
+      />
+
+      <NewBadges />
+
       <section aria-label="Coming up" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Link to="/progress" className="card flex items-center gap-3 p-4 transition hover:shadow-md">
             <Icon name="flame" className={`h-9 w-9 shrink-0 ${streak ? 'text-amber-500' : 'text-slate-300 dark:text-slate-600'}`} />
@@ -105,6 +122,7 @@ export function HubDashboard() {
               </div>
             </div>
           </Link>
+          <BadgeCard />
           {comingUp.map(({ id, a, days }) => {
             const u = unitById.get(a.unit)
             return (
@@ -179,7 +197,7 @@ export function HubDashboard() {
       </section>
 
       <div className="mt-10 grid gap-4 lg:grid-cols-3">
-        <Panel icon="clock" title="Continue learning">
+        <Panel icon="clock" title="Continue learning" more={{ to: '/progress', label: 'My progress' }}>
           {recent.length ? (
             <ul className="space-y-2">
               {recent.map((l) => (
@@ -190,7 +208,7 @@ export function HubDashboard() {
             <Empty>Lessons you open will appear here.</Empty>
           )}
         </Panel>
-        <Panel icon="trophy" title="Recent quiz practice">
+        <Panel icon="trophy" title="Recent quiz practice" more={{ to: '/progress#weak-heading', label: 'Weak topics' }}>
           {attempts.length ? (
             <ul className="space-y-2">
               {attempts.map((a) => {
@@ -215,7 +233,7 @@ export function HubDashboard() {
             <Empty>Finish a practice set and your scores will appear here.</Empty>
           )}
         </Panel>
-        <Panel icon="bookmark" title="Bookmarks">
+        <Panel icon="bookmark" title="Bookmarks" more={{ to: '/library?tab=saved', label: 'All saved' }}>
           {bookmarks.length ? (
             <ul className="space-y-2">
               {bookmarks.map((l) => (
@@ -232,12 +250,19 @@ export function HubDashboard() {
   )
 }
 
-function Panel({ icon, title, children }: { icon: 'clock' | 'trophy' | 'bookmark'; title: string; children: React.ReactNode }) {
+function Panel({ icon, title, more, children }: { icon: 'clock' | 'trophy' | 'bookmark'; title: string; more?: { to: string; label: string }; children: React.ReactNode }) {
   return (
     <section className="card p-5" aria-label={title}>
-      <h2 className="mb-3 flex items-center gap-2 font-bold">
-        <Icon name={icon} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
-      </h2>
+      <div className="mb-3 flex items-center justify-between gap-2">
+        <h2 className="flex items-center gap-2 font-bold">
+          <Icon name={icon} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
+        </h2>
+        {more && (
+          <Link to={more.to} className="text-xs font-semibold text-accent-700 hover:underline dark:text-accent-300">
+            {more.label}
+          </Link>
+        )}
+      </div>
       {children}
     </section>
   )
