@@ -7,6 +7,7 @@ import { renderInline } from '@/content/inline'
 import { Badge, EmptyState, ErrorState, LoadingState, PageHeader, ProgressRing } from '@/components/ui'
 import { Icon } from '@/components/Icon'
 import { useProgress } from '@/features/progress/store'
+import { useAuth } from '@/features/auth/auth'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -15,6 +16,9 @@ export function HubDashboard() {
   const list = units.data ?? []
   const lessonQs = useQueries({ queries: list.map((u) => ({ queryKey: ['lessons', u.id], queryFn: () => contentRepo.listLessons(u.id) })) })
   const state = useProgress()
+  const { configured, session, profile } = useAuth()
+  const dayStart = new Date().setHours(0, 0, 0, 0)
+  const focusToday = Math.round(state.focus.filter((f) => f.startedAt >= dayStart).reduce((n, f) => n + f.focusedSeconds, 0) / 60)
 
   const byKey = new Map<string, Found>()
   lessonQs.forEach((q, i) => q.data?.forEach((l) => byKey.set(l.key, { ...l, unit: list[i] })))
@@ -32,8 +36,20 @@ export function HubDashboard() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:py-10">
-      <PageHeader eyebrow="Dashboard" title="Welcome to your Learning Hub">
-        All your units in one place. Your progress is saved on this device for now, and will follow you to every device once accounts are switched on.
+      <PageHeader
+        eyebrow="Dashboard"
+        title={profile?.display_name ? `Welcome back, ${profile.display_name}` : 'Welcome to your Learning Hub'}
+        actions={
+          <Link to="/focus" className="btn-soft">
+            <Icon name="clock" className="h-4 w-4" /> Focus timer · {focusToday} min today
+          </Link>
+        }
+      >
+        {session
+          ? 'All your units in one place. Your progress is saved to your account, so it follows you to every device.'
+          : configured
+            ? 'All your units in one place. Your progress is saved on this device. Sign in to keep it on every device.'
+            : 'All your units in one place. Your progress is saved on this device.'}
       </PageHeader>
 
       <section aria-labelledby="units-heading">

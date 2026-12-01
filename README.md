@@ -34,6 +34,10 @@ npm run check      # lint + type check + tests + production build (what CI runs)
 | `scripts/migrate-legacy/` | The tool that converted the four original study sites. |
 | `docs/` | Architecture and workflow notes. |
 
+## More documentation
+- [Architecture](docs/ARCHITECTURE.md)
+- [Accounts, sync, focus timer and offline mode](docs/ACCOUNTS_AND_OFFLINE.md)
+
 ## Plan
 
 The approved audit and architecture plan: https://claude.ai/artifact/2Gv1b2Qu7foPqNKetwRMAR

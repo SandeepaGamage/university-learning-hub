@@ -1,38 +1,51 @@
-import { Route, Routes } from 'react-router-dom'
-import { AppShell } from '@/layout/AppShell'
-import { UnitLayout } from '@/layout/UnitLayout'
-import { HubDashboard } from '@/pages/HubDashboard'
-import { UnitHome } from '@/pages/UnitHome'
-import { WeekPage } from '@/pages/WeekPage'
-import { LessonPage } from '@/pages/LessonPage'
-import { NotFound } from '@/pages/NotFound'
-import { QuizHub } from '@/pages/unit/QuizHub'
-import { PracticeSession } from '@/pages/unit/PracticeSession'
-import { Flashcards } from '@/pages/unit/Flashcards'
-import { Comparisons, Coverage, Formulas, Glossary, Revision } from '@/pages/unit/Reference'
-import { Search } from '@/pages/unit/Search'
+import { Route, Routes } from "react-router-dom";
+import { AppShell } from "@/layout/AppShell";
+import { UnitLayout } from "@/layout/UnitLayout";
+import { HubDashboard } from "@/pages/HubDashboard";
+import { UnitHome } from "@/pages/UnitHome";
+import { WeekPage } from "@/pages/WeekPage";
+import { LessonPage } from "@/pages/LessonPage";
+import { NotFound } from "@/pages/NotFound";
+import { Account } from "@/pages/Account";
+import { Focus } from "@/pages/Focus";
+import { AuthProvider } from "@/features/auth/auth";
+import { QuizHub } from "@/pages/unit/QuizHub";
+import { PracticeSession } from "@/pages/unit/PracticeSession";
+import { Flashcards } from "@/pages/unit/Flashcards";
+import {
+  Comparisons,
+  Coverage,
+  Formulas,
+  Glossary,
+  Revision,
+} from "@/pages/unit/Reference";
+import { Search } from "@/pages/unit/Search";
 
 export default function App() {
   return (
-    <Routes>
-      <Route element={<AppShell />}>
-        <Route index element={<HubDashboard />} />
-        <Route path="units/:slug" element={<UnitLayout />}>
-          <Route index element={<UnitHome />} />
-          <Route path="weeks/:number" element={<WeekPage />} />
-          <Route path="lessons/:lessonKey" element={<LessonPage />} />
-          <Route path="quiz" element={<QuizHub />} />
-          <Route path="practice" element={<PracticeSession />} />
-          <Route path="flashcards" element={<Flashcards />} />
-          <Route path="glossary" element={<Glossary />} />
-          <Route path="formulas" element={<Formulas />} />
-          <Route path="compare" element={<Comparisons />} />
-          <Route path="revision" element={<Revision />} />
-          <Route path="search" element={<Search />} />
-          <Route path="coverage" element={<Coverage />} />
+    <AuthProvider>
+      <Routes>
+        <Route element={<AppShell />}>
+          <Route index element={<HubDashboard />} />
+          <Route path="account" element={<Account />} />
+          <Route path="focus" element={<Focus />} />
+          <Route path="units/:slug" element={<UnitLayout />}>
+            <Route index element={<UnitHome />} />
+            <Route path="weeks/:number" element={<WeekPage />} />
+            <Route path="lessons/:lessonKey" element={<LessonPage />} />
+            <Route path="quiz" element={<QuizHub />} />
+            <Route path="practice" element={<PracticeSession />} />
+            <Route path="flashcards" element={<Flashcards />} />
+            <Route path="glossary" element={<Glossary />} />
+            <Route path="formulas" element={<Formulas />} />
+            <Route path="compare" element={<Comparisons />} />
+            <Route path="revision" element={<Revision />} />
+            <Route path="search" element={<Search />} />
+            <Route path="coverage" element={<Coverage />} />
+          </Route>
+          <Route path="*" element={<NotFound />} />
         </Route>
-        <Route path="*" element={<NotFound />} />
-      </Route>
-    </Routes>
-  )
+      </Routes>
+    </AuthProvider>
+  );
 }
