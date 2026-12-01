@@ -2,6 +2,7 @@ import { render, screen, fireEvent } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { Settings } from './Settings'
 import { preferences } from '@/features/preferences/preferences'
+import { applyReading } from '@/features/preferences/reading'
 
 const renderSettings = () =>
   render(
@@ -31,5 +32,26 @@ describe('settings page', () => {
     expect(preferences.get().prefs.theme).toBe('dark')
     fireEvent.click(screen.getByRole('button', { name: 'Yes, restore defaults' }))
     expect(preferences.get().prefs.theme).toBe('system')
+  })
+
+  it('reading comfort settings are saved and applied to the page', () => {
+    renderSettings()
+    fireEvent.click(screen.getByRole('radio', { name: 'Extra large' }))
+    fireEvent.click(screen.getByRole('radio', { name: /Dyslexia-friendly/ }))
+    fireEvent.click(screen.getByRole('radio', { name: 'Roomy' }))
+    fireEvent.click(screen.getByRole('radio', { name: 'Narrow' }))
+    fireEvent.click(screen.getByRole('radio', { name: 'High' }))
+    fireEvent.click(screen.getByRole('radio', { name: 'Fewer' }))
+    const p = preferences.get().prefs
+    expect(p).toMatchObject({ textSize: 'xlarge', font: 'dyslexic', lineSpacing: 'relaxed', readingWidth: 'narrow', contrast: 'high', motion: 'reduce' })
+    const html = document.createElement('html')
+    applyReading(p, html)
+    expect(html.style.fontSize).toBe('125%')
+    expect(html.style.getPropertyValue('--read-leading')).toBe('2.05')
+    expect(html.style.getPropertyValue('--read-width')).toBe('38rem')
+    expect(html.style.getPropertyValue('--font-read')).toMatch(/OpenDyslexic/)
+    expect([...html.classList].sort()).toEqual(['hc', 'reduce-motion'])
+    applyReading({ ...p, contrast: 'normal', motion: 'full', font: 'default' }, html)
+    expect([...html.classList]).toEqual(['motion-full'])
   })
 })

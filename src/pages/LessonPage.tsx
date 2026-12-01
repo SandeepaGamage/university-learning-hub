@@ -8,6 +8,7 @@ import { Icon } from '@/components/Icon'
 import { Blocks } from '@/features/lesson/BlockRenderer'
 import { LessonAnnotations } from '@/features/notes/LessonAnnotations'
 import { progress, useProgress } from '@/features/progress/store'
+import { focusReadingMode, useFocusReading } from '@/features/preferences/reading'
 import { NotFound } from './NotFound'
 
 const R = renderInline
@@ -21,6 +22,16 @@ export function LessonPage() {
   const state = useProgress()
   const found = !!lesson.data
   const body = useRef<HTMLDivElement>(null)
+  const reading = useFocusReading()
+
+  // Focus reading ends with Esc, and when leaving the lesson page.
+  useEffect(() => {
+    if (!reading) return
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && !e.defaultPrevented && focusReadingMode.set(false)
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [reading])
+  useEffect(() => () => focusReadingMode.set(false), [])
 
   useEffect(() => {
     if (found && lessonKey) progress.openLesson(lessonKey)
@@ -41,8 +52,13 @@ export function LessonPage() {
   const base = `/units/${unit.slug}`
 
   return (
-    <article className="max-w-3xl">
-      <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-1 text-sm text-slate-500 dark:text-slate-400">
+    <article data-reading style={{ maxWidth: 'var(--read-width, 48rem)' }}>
+      {reading && (
+        <button type="button" className="btn-primary fixed bottom-4 right-4 z-40 shadow-lg" onClick={() => focusReadingMode.set(false)}>
+          <Icon name="x" className="h-4 w-4" /> Exit focus reading
+        </button>
+      )}
+      <nav data-chrome aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-1 text-sm text-slate-500 dark:text-slate-400">
         <Link to={base} className="hover:text-accent-700 dark:hover:text-accent-300">
           {unit.code}
         </Link>
@@ -54,8 +70,18 @@ export function LessonPage() {
         )}
       </nav>
       <header className="mb-6">
-        <div className="flex items-start justify-between gap-3">
+        <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1">
           <div className="text-xs font-bold uppercase tracking-wider text-accent-600 dark:text-accent-400">{R(l.topicTitle)}</div>
+          <div className="flex shrink-0 items-center gap-1">
+          <button
+            type="button"
+            onClick={() => focusReadingMode.set(!reading)}
+            aria-pressed={reading}
+            title="Hide everything except the lesson (Esc to leave)"
+            className="flex shrink-0 items-center gap-1 rounded-lg px-2 py-1 text-sm font-medium text-slate-500 transition hover:bg-slate-100 dark:hover:bg-slate-800"
+          >
+            <Icon name="book" className="h-4 w-4" /> Focus reading
+          </button>
           <button
             type="button"
             onClick={() => progress.toggleBookmark(l.key)}
@@ -64,9 +90,10 @@ export function LessonPage() {
           >
             <Icon name="bookmark" className="h-4 w-4" /> {bookmarked ? 'Bookmarked' : 'Bookmark'}
           </button>
+          </div>
         </div>
         <h1 className="mt-1 text-2xl font-extrabold tracking-tight sm:text-3xl">{R(l.title)}</h1>
-        <p className="mt-2 text-[15px] leading-7 text-slate-600 dark:text-slate-400">{R(l.summary)}</p>
+        <p className="mt-2 text-[0.94rem] leading-relaxed text-slate-600 dark:text-slate-400">{R(l.summary)}</p>
       </header>
       {l.objectives.length > 0 && (
         <section className="card mb-6 p-5" aria-labelledby="objectives">

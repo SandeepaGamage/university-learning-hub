@@ -29,6 +29,14 @@ export const PreferencesSchema = z.object({
   studyDays: z.number().int().min(1).max(127).catch(127),
   /** Minutes of study the planner aims for on each study day. */
   planMinutes: z.number().int().min(15).max(600).catch(60),
+  /** Reading comfort. Text size scales the whole site. */
+  textSize: z.enum(['small', 'normal', 'large', 'xlarge']).catch('normal'),
+  font: z.enum(['default', 'serif', 'legible', 'dyslexic']).catch('default'),
+  lineSpacing: z.enum(['compact', 'normal', 'relaxed', 'loose']).catch('normal'),
+  readingWidth: z.enum(['narrow', 'normal', 'wide']).catch('normal'),
+  contrast: z.enum(['normal', 'high']).catch('normal'),
+  /** 'system' follows the device's "reduce motion" setting. */
+  motion: z.enum(['system', 'reduce', 'full']).catch('system'),
 })
 export type Preferences = z.infer<typeof PreferencesSchema>
 const KNOWN = Object.keys(PreferencesSchema.shape) as (keyof Preferences)[]

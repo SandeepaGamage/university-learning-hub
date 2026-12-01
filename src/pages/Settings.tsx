@@ -17,7 +17,7 @@ export function Settings() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:py-10">
       <PageHeader eyebrow="Settings" title="Settings">
-        Choose how the Learning Hub looks and how it shows dates and times. Changes apply straight away.
+        Choose how the Learning Hub looks, how comfortable it is to read, and how it shows dates and times. Changes apply straight away.
       </PageHeader>
       <SaveStatus dirty={stored.dirty} />
 
@@ -32,6 +32,87 @@ export function Settings() {
             { value: 'system', label: 'System default', hint: "Follows your device's light or dark setting" },
           ]}
         />
+      </Section>
+
+      <Section icon="book" title="Reading comfort" id="reading">
+        <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">Make lessons easier on your eyes. Text size, font and contrast apply to the whole site; spacing and width apply to lesson text.</p>
+        <div className="grid gap-5">
+          <Segmented<Preferences['textSize']>
+            legend="Text size"
+            value={p.textSize}
+            onChange={(textSize) => set({ textSize })}
+            options={[
+              { value: 'small', label: 'Small' },
+              { value: 'normal', label: 'Normal' },
+              { value: 'large', label: 'Large' },
+              { value: 'xlarge', label: 'Extra large' },
+            ]}
+          />
+          <Choice<Preferences['font']>
+            legend="Font"
+            value={p.font}
+            onChange={(font) => set({ font })}
+            options={[
+              { value: 'default', label: 'Standard (Inter)', hint: 'Clean and compact' },
+              { value: 'serif', label: 'Book style (Source Serif)', hint: 'Like a printed textbook' },
+              { value: 'legible', label: 'Extra-clear letters (Atkinson Hyperlegible)', hint: 'Letters like I, l and 1 are easy to tell apart' },
+              { value: 'dyslexic', label: 'Dyslexia-friendly (OpenDyslexic)', hint: 'Heavier letter bottoms and wider spacing; some readers with dyslexia find it easier' },
+            ]}
+          />
+          <div className="grid gap-5 sm:grid-cols-2">
+            <Segmented<Preferences['lineSpacing']>
+              legend="Line spacing"
+              value={p.lineSpacing}
+              onChange={(lineSpacing) => set({ lineSpacing })}
+              options={[
+                { value: 'compact', label: 'Tight' },
+                { value: 'normal', label: 'Normal' },
+                { value: 'relaxed', label: 'Roomy' },
+                { value: 'loose', label: 'Extra' },
+              ]}
+            />
+            <Segmented<Preferences['readingWidth']>
+              legend="Lesson width"
+              value={p.readingWidth}
+              onChange={(readingWidth) => set({ readingWidth })}
+              options={[
+                { value: 'narrow', label: 'Narrow' },
+                { value: 'normal', label: 'Normal' },
+                { value: 'wide', label: 'Wide' },
+              ]}
+            />
+            <Segmented<Preferences['contrast']>
+              legend="Contrast"
+              value={p.contrast}
+              onChange={(contrast) => set({ contrast })}
+              options={[
+                { value: 'normal', label: 'Normal' },
+                { value: 'high', label: 'High' },
+              ]}
+            />
+            <Segmented<Preferences['motion']>
+              legend="Animations"
+              value={p.motion}
+              onChange={(motion) => set({ motion })}
+              options={[
+                { value: 'system', label: 'Like my device' },
+                { value: 'reduce', label: 'Fewer' },
+                { value: 'full', label: 'All' },
+              ]}
+            />
+          </div>
+        </div>
+        <div className="mt-5 rounded-xl border border-slate-200 p-4 dark:border-slate-700" aria-label="Preview">
+          <div className="mb-1 text-xs font-bold uppercase tracking-wider text-slate-500">Preview</div>
+          <div className="prose-lesson" style={{ maxWidth: 'var(--read-width)' }}>
+            <p>
+              <strong>Opportunity cost</strong> is what you give up when you make a choice. If you spend Saturday studying instead of working a shift, the opportunity cost is the money you could have earned. Every choice has one, because time and money are limited.
+            </p>
+          </div>
+        </div>
+        <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
+          Tip: on any lesson, press <span className="font-semibold">Focus reading</span> to hide everything except the lesson. Press Esc to leave.
+        </p>
       </Section>
 
       <Section icon="clock" title="Time and dates" id="regional">
@@ -58,7 +139,7 @@ export function Settings() {
 
       <Section icon="layers" title="More settings" id="more">
         <p className="text-sm leading-6 text-slate-600 dark:text-slate-400">
-          Reading comfort, notifications, privacy and profile settings are being added in the next updates. Sign-in, sync and offline options are on your{' '}
+          Notifications, privacy and profile settings are being added in the next updates. Sign-in, sync and offline options are on your{' '}
           <Link to="/account" className="font-semibold text-accent-700 underline-offset-2 hover:underline dark:text-accent-300">
             Account page
           </Link>
@@ -142,6 +223,25 @@ function Choice<T extends string>({ legend, value, onChange, options }: { legend
               <span className="block text-sm font-semibold">{o.label}</span>
               {o.hint && <span className="block text-xs text-slate-500 dark:text-slate-400">{o.hint}</span>}
             </span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  )
+}
+
+function Segmented<T extends string>({ legend, value, onChange, options }: { legend: string; value: T; onChange: (v: T) => void; options: { value: T; label: string }[] }) {
+  return (
+    <fieldset>
+      <legend className="mb-2 text-sm font-bold">{legend}</legend>
+      <div className="flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+        {options.map((o) => (
+          <label
+            key={o.value}
+            className={`flex-1 cursor-pointer whitespace-nowrap rounded-lg px-3 py-1.5 text-center text-sm font-semibold transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent-500 ${value === o.value ? 'bg-white text-accent-700 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'}`}
+          >
+            <input type="radio" className="sr-only" name={legend} value={o.value} checked={value === o.value} onChange={() => onChange(o.value)} />
+            {o.label}
           </label>
         ))}
       </div>
