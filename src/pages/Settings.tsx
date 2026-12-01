@@ -1,11 +1,12 @@
-import { useMemo, useState, type ReactNode } from 'react'
-import { Link } from 'react-router-dom'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import { PageHeader } from '@/components/ui'
 import { Icon, type IconName } from '@/components/Icon'
 import { useAuth } from '@/features/auth/auth'
 import { datesFor, preferences, useStoredPreferences, type Preferences, type Theme } from '@/features/preferences/preferences'
 import { allTimeZones, deviceTimeZone } from '@/lib/dates'
 import { useOnline } from '@/lib/online'
+import { alertsSupported } from '@/features/reminders/reminders'
 
 /** Settings: appearance and regional preferences. Saved on this device and to the student's account. */
 export function Settings() {
@@ -13,11 +14,16 @@ export function Settings() {
   const p = stored.prefs
   const set = (patch: Partial<Preferences>) => preferences.update(patch)
   const [confirmReset, setConfirmReset] = useState(false)
+  const { hash } = useLocation()
+  // Links such as /settings#notifications open at that section.
+  useEffect(() => {
+    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView?.()
+  }, [hash])
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:py-10">
       <PageHeader eyebrow="Settings" title="Settings">
-        Choose how the Learning Hub looks, how comfortable it is to read, and how it shows dates and times. Changes apply straight away.
+        Choose how the Learning Hub looks, how comfortable it is to read, how it shows dates and times, and which reminders you see. Changes apply straight away.
       </PageHeader>
       <SaveStatus dirty={stored.dirty} />
 
@@ -137,9 +143,31 @@ export function Settings() {
         <Preview p={p} />
       </Section>
 
-      <Section icon="layers" title="More settings" id="more">
+      <Section icon="bell" title="Reminders" id="notifications">
+        <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">
+          Reminders appear at the top of your home page. Close one and it stays hidden until tomorrow. Nothing is sent to your email.
+        </p>
+        <div className="grid gap-4">
+          <Toggle label="Flashcards waiting for review" hint="When you have flashcards due today." checked={p.remindDue} onChange={(remindDue) => set({ remindDue })} />
+          <Segmented<string>
+            legend="Tests and assignments coming up"
+            value={String(p.remindAssessmentDays)}
+            onChange={(v) => set({ remindAssessmentDays: Number(v) })}
+            options={[
+              { value: '0', label: 'Off' },
+              { value: '1', label: '1 day before' },
+              { value: '3', label: '3 days before' },
+              { value: '7', label: '1 week before' },
+            ]}
+          />
+          <Toggle label="Daily goal not met yet" hint="From 5 pm, if you haven't reached today's study goal." checked={p.remindGoal} onChange={(remindGoal) => set({ remindGoal })} />
+          <BrowserAlerts on={p.browserAlerts} onChange={(browserAlerts) => set({ browserAlerts })} />
+        </div>
+      </Section>
+
+      <Section icon="user" title="Account and privacy" id="more">
         <p className="text-sm leading-6 text-slate-600 dark:text-slate-400">
-          Notifications, privacy and profile settings are being added in the next updates. Sign-in, sync and offline options are on your{' '}
+          Your name and picture, email and password, downloading your notes and data, signing out on every device and deleting your account are on your{' '}
           <Link to="/account" className="font-semibold text-accent-700 underline-offset-2 hover:underline dark:text-accent-300">
             Account page
           </Link>
@@ -198,7 +226,7 @@ function SaveStatus({ dirty }: { dirty: boolean }) {
 
 function Section({ icon, title, id, children }: { icon: IconName; title: string; id: string; children: ReactNode }) {
   return (
-    <section className="card mb-5 p-5 sm:p-6" aria-labelledby={`${id}-h`}>
+    <section id={id} className="card mb-5 scroll-mt-20 p-5 sm:p-6" aria-labelledby={`${id}-h`}>
       <h2 id={`${id}-h`} className="mb-4 flex items-center gap-2 text-lg font-bold">
         <Icon name={icon} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
       </h2>
@@ -227,6 +255,46 @@ function Choice<T extends string>({ legend, value, onChange, options }: { legend
         ))}
       </div>
     </fieldset>
+  )
+}
+
+function Toggle({ label, hint, checked, onChange }: { label: string; hint?: string; checked: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <label className="flex cursor-pointer items-start justify-between gap-4">
+      <span>
+        <span className="block text-sm font-bold">{label}</span>
+        {hint && <span className="block text-xs text-slate-500 dark:text-slate-400">{hint}</span>}
+      </span>
+      <input type="checkbox" role="switch" className="peer sr-only" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+      <span
+        aria-hidden
+        className={`relative mt-0.5 h-6 w-11 shrink-0 rounded-full transition peer-focus-visible:ring-2 peer-focus-visible:ring-accent-500 ${checked ? 'bg-accent-600' : 'bg-slate-300 dark:bg-slate-600'}`}
+      >
+        <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-all ${checked ? 'left-[1.375rem]' : 'left-0.5'}`} />
+      </span>
+    </label>
+  )
+}
+
+function BrowserAlerts({ on, onChange }: { on: boolean; onChange: (v: boolean) => void }) {
+  const [note, setNote] = useState<string | null>(null)
+  const change = async (want: boolean) => {
+    setNote(null)
+    if (!want) return onChange(false)
+    if (!alertsSupported()) return setNote('This browser cannot show alerts. Your reminders still appear on the home page.')
+    const perm = Notification.permission === 'default' ? await Notification.requestPermission() : Notification.permission
+    if (perm !== 'granted') return setNote('Your browser is blocking alerts for this site. You can allow them in the browser\'s site settings, then try again.')
+    onChange(true)
+  }
+  return (
+    <div>
+      <Toggle label="Also show a browser alert" hint="Once a day, when you open the hub. Only on this browser, and only if you allow it." checked={on && alertsSupported()} onChange={(v) => void change(v)} />
+      {note && (
+        <p role="status" className="mt-2 text-xs text-amber-700 dark:text-amber-300">
+          {note}
+        </p>
+      )}
+    </div>
   )
 }
 

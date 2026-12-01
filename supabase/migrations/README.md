@@ -16,6 +16,7 @@ Migrations are applied to the development project first and tested, then to prod
 | `…220000_goals_and_activity` | `study_goals` (each change of daily goal, from the day it starts, visible only to its owner), `apply_goal_ops`, and `my_activity` / `my_question_stats`, which count study days and right answers straight from existing records |
 | `…230000_library` | `saved_links` (web addresses only, with title, note and tags) and `collections` (named groups that hold references such as `lesson:<key>` or `note:<id>`, never copies), each visible only to its owner, and the `apply_library_ops` / `my_library` functions |
 | `…240000_documents` | private Storage bucket `documents` (10 MB a file, safe types only) with folder-per-student rules, the `documents` table (name, type, size, unit, note, tags), and `start_document_upload` / `finish_document_upload` / `my_document_usage`, which keep each student within 100 MB |
+| `…250000_account_settings` | private Storage bucket `avatars` (1 MB pictures, at most 3 per student) and `profiles.avatar_path`; `my_data_export` (every row of the student's own data as JSON); `delete_my_account`, which removes the login and all study data, refuses admins, and refuses while the student still has files in Storage |
 
 ## How content gets published
 

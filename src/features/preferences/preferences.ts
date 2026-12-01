@@ -37,6 +37,13 @@ export const PreferencesSchema = z.object({
   contrast: z.enum(['normal', 'high']).catch('normal'),
   /** 'system' follows the device's "reduce motion" setting. */
   motion: z.enum(['system', 'reduce', 'full']).catch('system'),
+  /** Reminders on the home page (and as a browser alert, if allowed). */
+  remindDue: z.boolean().catch(true),
+  /** Remind this many days before a test or assignment is due. 0 = no reminder. */
+  remindAssessmentDays: z.number().int().min(0).max(14).catch(3),
+  remindGoal: z.boolean().catch(true),
+  /** Also show reminders as a browser alert once a day, when the hub is opened. */
+  browserAlerts: z.boolean().catch(false),
 })
 export type Preferences = z.infer<typeof PreferencesSchema>
 const KNOWN = Object.keys(PreferencesSchema.shape) as (keyof Preferences)[]

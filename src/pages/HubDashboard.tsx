@@ -15,6 +15,7 @@ import { dueSummary, remaining } from '@/features/review/deck'
 import { addDays, daysBetween } from '@/lib/dates'
 import { UNIT_WORD, currentStreak, goalFor, goalProgress, yearRange } from '@/features/insights/activity'
 import { useActivity } from '@/features/insights/useInsights'
+import { Reminders } from '@/features/reminders/Reminders'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -86,6 +87,18 @@ export function HubDashboard() {
             ? 'All your units in one place. Your progress is saved on this device. Sign in to keep it on every device.'
             : 'All your units in one place. Your progress is saved on this device.'}
       </PageHeader>
+
+      <Reminders
+        today={today}
+        input={{
+          cardsLeft,
+          assessments: Object.entries(state.assessments)
+            .filter(([, a]) => !a.completed)
+            .map(([id, a]) => ({ id, title: a.title, unitCode: unitById.get(a.unit)?.code ?? a.unit, days: daysBetween(today, dates.dayKey(a.due)) })),
+          goalMet: goalDone >= goalNeed,
+          hour: Math.floor((Date.now() - dayStart) / 3_600_000),
+        }}
+      />
 
       <section aria-label="Coming up" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Link to="/progress" className="card flex items-center gap-3 p-4 transition hover:shadow-md">

@@ -14,6 +14,7 @@ import { chime, focus, formatClock, remainingSeconds, useFocusTimer, useNow } fr
 import { useOnline } from '@/lib/online'
 import { UpdatePrompt } from '@/lib/pwa'
 import { promptInstall, useInstall } from '@/lib/install'
+import { Avatar } from '@/features/account/Avatar'
 
 export function AppShell() {
   const dark = useApplyTheme()
@@ -121,13 +122,12 @@ function InstallButton() {
 }
 
 function AccountButton() {
-  const { configured, session, profile } = useAuth()
+  const { configured, session } = useAuth()
   const sync = useSyncStatus()
-  const initial = (profile?.display_name || session?.user.email || '?').trim()[0]?.toUpperCase()
   return (
     <Link to="/account" className="btn-ghost relative !px-2.5" aria-label={session ? 'Your account' : 'Sign in'}>
       {session ? (
-        <span className="grid h-6 w-6 place-items-center rounded-full bg-accent-600 text-xs font-bold text-white">{initial}</span>
+        <Avatar />
       ) : (
         <>
           <Icon name="user" />

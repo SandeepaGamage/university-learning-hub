@@ -54,4 +54,23 @@ describe('settings page', () => {
     applyReading({ ...p, contrast: 'normal', motion: 'full', font: 'default' }, html)
     expect([...html.classList]).toEqual(['motion-full'])
   })
+
+  it('reminder settings are saved, and browser alerts need permission', async () => {
+    renderSettings()
+    fireEvent.click(screen.getByRole('switch', { name: /Flashcards waiting for review/ }))
+    fireEvent.click(screen.getByRole('radio', { name: '1 week before' }))
+    expect(preferences.get().prefs).toMatchObject({ remindDue: false, remindAssessmentDays: 7, remindGoal: true, browserAlerts: false })
+
+    const ask = vi.fn(async () => 'denied')
+    vi.stubGlobal('Notification', Object.assign(function () {}, { permission: 'default', requestPermission: ask }))
+    fireEvent.click(screen.getByRole('switch', { name: /browser alert/ }))
+    expect(await screen.findByText(/blocking alerts/)).toBeInTheDocument()
+    expect(ask).toHaveBeenCalled()
+    expect(preferences.get().prefs.browserAlerts).toBe(false)
+
+    vi.stubGlobal('Notification', Object.assign(function () {}, { permission: 'granted', requestPermission: ask }))
+    fireEvent.click(screen.getByRole('switch', { name: /browser alert/ }))
+    await vi.waitFor(() => expect(preferences.get().prefs.browserAlerts).toBe(true))
+    vi.unstubAllGlobals()
+  })
 })
