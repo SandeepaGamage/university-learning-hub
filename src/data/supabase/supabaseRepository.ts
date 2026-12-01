@@ -64,10 +64,9 @@ const COLUMNS = 'item_id, key, kind, unit_id, week_number, version, body'
 
 /** Reads published content from Supabase. The database's security rules hide drafts. */
 export function createSupabaseRepository(client: SupabaseClient): ContentRepository {
-  async function rows(filter: { kind: PublishedRow['kind']; unitId?: string; key?: string }): Promise<PublishedRow[]> {
+  async function rows(filter: { kind: PublishedRow['kind']; unitId?: string }): Promise<PublishedRow[]> {
     let q = client.from('published_content').select(COLUMNS).eq('kind', filter.kind)
     if (filter.unitId) q = q.eq('unit_id', filter.unitId)
-    if (filter.key) q = q.eq('key', filter.key)
     const { data, error } = await q
     if (error) throw new Error(error.message)
     return (data ?? []) as PublishedRow[]
@@ -91,7 +90,8 @@ export function createSupabaseRepository(client: SupabaseClient): ContentReposit
         .sort((a, b) => a.displayOrder - b.displayOrder)
     },
     async getLesson(unitId, lessonKey) {
-      const [r] = await rows({ kind: 'lesson', unitId, key: lessonKey })
+      // Same request as the unit's lesson list, so a unit saved for offline use has every lesson.
+      const r = (await rows({ kind: 'lesson', unitId })).find((x) => x.key === lessonKey)
       if (!r) return null
       const titles = await weekTitles(unitId)
       return {

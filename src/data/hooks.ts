@@ -6,8 +6,8 @@ import { supabase } from '@/lib/supabase'
 
 // Content comes from Supabase once sign-in exists (Phase 6) and VITE_CONTENT_SOURCE=supabase is set.
 // Until then the site reads the content files bundled with it.
-export const contentRepo: ContentRepository =
-  import.meta.env.VITE_CONTENT_SOURCE === 'supabase' && supabase ? createSupabaseRepository(supabase) : contentRepository
+export const contentFromDatabase = import.meta.env.VITE_CONTENT_SOURCE === 'supabase' && !!supabase
+export const contentRepo: ContentRepository = contentFromDatabase && supabase ? createSupabaseRepository(supabase) : contentRepository
 
 export const useUnits = () => useQuery({ queryKey: ['units'], queryFn: () => contentRepo.listUnits() })
 export const useUnit = (slug: string | undefined) => useQuery({ queryKey: ['unit', slug], queryFn: () => contentRepo.getUnitBySlug(slug!), enabled: !!slug })
