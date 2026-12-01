@@ -1,0 +1,546 @@
+{
+  "unitId": "eco100",
+  "week": 3,
+  "questions": [
+    {
+      "key": "eco100.t3-w1",
+      "legacyId": "t3-w1",
+      "week": 3,
+      "type": "num",
+      "prompt": "The price of iPhones rises 12% but quantity demanded falls only 3%. What is the PED?",
+      "explanation": "PED = −0.25. |PED| < 1, so iPhone demand is price inelastic.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -0.25,
+      "tolerance": 0.01,
+      "absOk": true,
+      "steps": [
+        "PED = %ΔQd ÷ %ΔP.",
+        "= −3% ÷ 12%.",
+        "= −0.25."
+      ]
+    },
+    {
+      "key": "eco100.t3-w2",
+      "legacyId": "t3-w2",
+      "week": 3,
+      "type": "num",
+      "prompt": "Quantity demanded of running shoes falls from 300 to 280 when the price rises from $140 to $160. Using the midpoint method, what is the PED (2 decimal places)?",
+      "explanation": "PED ≈ −0.52, so demand is price inelastic.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q2",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -0.52,
+      "tolerance": 0.015,
+      "absOk": true,
+      "steps": [
+        "%ΔQ = (280 − 300) ÷ \\[(300 + 280) ÷ 2\\] = −20 ÷ 290 = −6.90%.",
+        "%ΔP = (160 − 140) ÷ \\[(140 + 160) ÷ 2\\] = 20 ÷ 150 = 13.33%.",
+        "PED = −6.90 ÷ 13.33 = −0.52."
+      ]
+    },
+    {
+      "key": "eco100.t3-w3",
+      "legacyId": "t3-w3",
+      "week": 3,
+      "type": "num",
+      "prompt": "The price of hamburgers increases by 25% and quantity demanded falls by 50%. What is the PED?",
+      "explanation": "PED = −2. |PED| > 1, so demand is price elastic.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q3",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -2,
+      "tolerance": 0.01,
+      "absOk": true,
+      "steps": [
+        "PED = −50% ÷ 25%.",
+        "= −2."
+      ]
+    },
+    {
+      "key": "eco100.t3-w4",
+      "legacyId": "t3-w4",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "If quantity demanded changes by LESS (in %) than the price, then |PED| is:",
+      "explanation": "A small %ΔQ divided by a bigger %ΔP gives a number below 1, which means inelastic: buyers are not very responsive.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "greater than 1: price elastic",
+        "less than 1: price inelastic",
+        "exactly 1: unit elastic",
+        "zero: perfectly inelastic"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That happens when quantity changes by MORE than price.",
+        null,
+        "Unit elastic needs the two % changes to be equal.",
+        "Perfectly inelastic means quantity does not change at all."
+      ]
+    },
+    {
+      "key": "eco100.t3-w5",
+      "legacyId": "t3-w5",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is more price ELASTIC, and so has the FLATTER demand curve: seeing a dentist, or a box of teabags?",
+      "explanation": "Teabags have many close substitutes, so buyers switch easily when price rises: elastic, with a flatter curve. Dental care is a necessity with few substitutes: inelastic, with a steeper curve.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q5",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Seeing a dentist, because it is a necessity",
+        "A box of teabags, because there are many substitutes (brands, coffee)",
+        "Both are equally elastic",
+        "Seeing a dentist, because it is expensive"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Necessities are INELASTIC, not elastic.",
+        null,
+        "Their substitutes and necessity differ a lot.",
+        "Being a necessity with few substitutes matters more here; dentist demand is inelastic."
+      ]
+    },
+    {
+      "key": "eco100.t3-w6a",
+      "legacyId": "t3-w6a",
+      "week": 3,
+      "type": "num",
+      "prompt": "Sydney Trains: at $4.40 it sells 100K tickets a day. At $6.00 sales would fall to 80K. Using the midpoint method, what is the PED (2 d.p.)?",
+      "explanation": "PED ≈ −0.72, so train demand is price inelastic.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q6a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -0.72,
+      "tolerance": 0.015,
+      "absOk": true,
+      "steps": [
+        "%ΔQ = (80 − 100) ÷ 90 = −22.2%.",
+        "%ΔP = (6.00 − 4.40) ÷ 5.20 = 30.8%.",
+        "PED = −22.2 ÷ 30.8 = −0.72."
+      ]
+    },
+    {
+      "key": "eco100.t3-w6b",
+      "legacyId": "t3-w6b",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Sydney Trains’ demand is inelastic (PED ≈ −0.72). To raise MORE revenue it should:",
+      "explanation": "With inelastic demand, price and total revenue move in the same direction. Revenue rises from $440K (4.40 × 100K) to $480K (6.00 × 80K).",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q6b",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "raise fares",
+        "cut fares",
+        "keep fares the same",
+        "it cannot change revenue through price"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Cutting fares would LOWER revenue when demand is inelastic.",
+        "A fare rise would increase revenue.",
+        "Price changes affect revenue, and elasticity tells us how."
+      ]
+    },
+    {
+      "key": "eco100.t3-w7",
+      "legacyId": "t3-w7",
+      "week": 3,
+      "type": "num",
+      "prompt": "Quantity supplied changes by 12% when the price changes by 9%. What is the PES (2 d.p.)?",
+      "explanation": "PES = 1.33 > 1, so supply is elastic and the supply curve slopes upwards (relatively flat).",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q7",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 1.33,
+      "tolerance": 0.01,
+      "steps": [
+        "PES = %ΔQs ÷ %ΔP.",
+        "= 12 ÷ 9 = 1.33."
+      ]
+    },
+    {
+      "key": "eco100.t3-w8",
+      "legacyId": "t3-w8",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The cross elasticity of demand (CED) between beer and peanuts is −1.8. Beer and peanuts are:",
+      "explanation": "A NEGATIVE CED means a rise in one price lowers demand for the other: they are used together, so they are complements.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "substitutes",
+        "complements",
+        "normal goods",
+        "inferior goods"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Substitutes have a POSITIVE CED.",
+        null,
+        "Normal/inferior is decided by income elasticity, not CED.",
+        "Normal/inferior is decided by income elasticity, not CED."
+      ]
+    },
+    {
+      "key": "eco100.t3-w9",
+      "legacyId": "t3-w9",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The income elasticity of demand (IED) for LV handbags is +2.4. LV handbags are:",
+      "explanation": "Positive IED means a normal good. Because it is above 1, demand rises faster than income: a luxury.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "inferior goods",
+        "normal goods (luxuries, since IED > 1)",
+        "complements",
+        "price inelastic"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Inferior goods have a NEGATIVE IED.",
+        null,
+        "Complements are about CED.",
+        "IED says nothing about price elasticity."
+      ]
+    },
+    {
+      "key": "eco100.t3-w10",
+      "legacyId": "t3-w10",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Your demand for brandy rises when the price of whisky goes up. The CED is ___ and the goods are ___.",
+      "explanation": "Whisky price up → brandy demand up: both changes have the same sign, so CED is positive. People switch to brandy, so they are substitutes.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q10",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "positive; substitutes",
+        "negative; complements",
+        "positive; complements",
+        "negative; substitutes"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Both changes are in the same direction, so CED is positive.",
+        "Positive CED means substitutes, not complements.",
+        "The sign is positive here."
+      ]
+    },
+    {
+      "key": "eco100.t3-w11a",
+      "legacyId": "t3-w11a",
+      "week": 3,
+      "type": "num",
+      "prompt": "A 14% rise in the price of scallops lowers scallop demand by 24%. What is the PED for scallops (2 d.p.)?",
+      "explanation": "PED = −1.71, so scallop demand is price elastic.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q11a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -1.71,
+      "tolerance": 0.015,
+      "absOk": true,
+      "steps": [
+        "PED = −24% ÷ 14%.",
+        "= −1.71."
+      ]
+    },
+    {
+      "key": "eco100.t3-w11b",
+      "legacyId": "t3-w11b",
+      "week": 3,
+      "type": "num",
+      "prompt": "The same 14% rise in the price of scallops raises the quantity of prawns demanded by 20%. What is the cross elasticity (2 d.p.)?",
+      "explanation": "CED = +1.43 (positive), so scallops and prawns are substitutes.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q11b",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 1.43,
+      "tolerance": 0.015,
+      "steps": [
+        "CED = %ΔQ prawns ÷ %ΔP scallops.",
+        "= 20 ÷ 14 = +1.43."
+      ]
+    },
+    {
+      "key": "eco100.t3-l1",
+      "legacyId": "t3-l1",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A firm cuts its price and its total revenue FALLS. What can you conclude?",
+      "explanation": "If price and total revenue move in the SAME direction, demand is inelastic: the price cut did not attract enough extra buyers to make up for it.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture (total revenue test)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Demand is elastic",
+        "Demand is inelastic",
+        "Demand is unit elastic",
+        "Supply is elastic"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "With elastic demand, a price cut RAISES revenue.",
+        null,
+        "With unit elastic demand, revenue stays the same.",
+        "The total revenue test is about demand, not supply."
+      ]
+    },
+    {
+      "key": "eco100.t3-l2",
+      "legacyId": "t3-l2",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A perfectly inelastic demand curve is:",
+      "explanation": "Perfectly inelastic (PED = 0) means quantity does not change at all when price changes, so the curve is vertical. An example is a life-saving medicine.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture (five cases)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "horizontal",
+        "vertical",
+        "upward sloping",
+        "a rectangular hyperbola"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Horizontal means perfectly ELASTIC (PED = ∞).",
+        null,
+        "Demand curves slope downwards (or are vertical/horizontal in extreme cases).",
+        "That shape is unit elastic all the way along."
+      ]
+    },
+    {
+      "key": "eco100.t3-l3",
+      "legacyId": "t3-l3",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "On a straight-line (linear) demand curve, demand is:",
+      "explanation": "The slope is constant, but elasticity uses PERCENTAGES. At high prices a $1 change is a small % of price but a big % of the small quantity, so demand is elastic. The reverse holds at low prices. It is unit elastic at the midpoint.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture (along a linear demand curve)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the same elasticity everywhere",
+        "elastic at high prices and inelastic at low prices",
+        "inelastic at high prices and elastic at low prices",
+        "always unit elastic"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The slope is constant, but elasticity changes along the line.",
+        null,
+        "This is the wrong way round.",
+        "It is unit elastic only at the midpoint."
+      ]
+    },
+    {
+      "key": "eco100.t3-l4",
+      "legacyId": "t3-l4",
+      "week": 3,
+      "type": "num",
+      "prompt": "The bus fare is $0.50 and 1,000 tickets are sold a day. If the fare rises to $1.00, sales fall to 600. Using the midpoint method, what is the PED?",
+      "explanation": "PED = −0.75, so demand is inelastic and raising the fare increases revenue.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture (bus fare example)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -0.75,
+      "tolerance": 0.01,
+      "absOk": true,
+      "steps": [
+        "%ΔQ = (600 − 1000) ÷ 800 = −50%.",
+        "%ΔP = (1.00 − 0.50) ÷ 0.75 = 66.7%.",
+        "PED = −50 ÷ 66.7 = −0.75.",
+        "Check: TR rises from $500 to $600, which confirms inelastic demand."
+      ]
+    },
+    {
+      "key": "eco100.t3-l4b",
+      "legacyId": "t3-l4b",
+      "week": 3,
+      "type": "num",
+      "prompt": "Income rises from $600 to $800 a week and your wine consumption falls from 7 to 5 bottles. Using the midpoint method, what is the income elasticity of demand (2 d.p.)?",
+      "explanation": "IED = −1.17. It is negative, so for this person wine is an inferior good.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture, slide 23 (wine)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -1.17,
+      "tolerance": 0.015,
+      "steps": [
+        "%ΔQ = (5 − 7) ÷ 6 = −33.3%.",
+        "%ΔIncome = (800 − 600) ÷ 700 = 28.6%.",
+        "IED = −33.3 ÷ 28.6 = −1.17."
+      ]
+    },
+    {
+      "key": "eco100.t3-l5",
+      "legacyId": "t3-l5",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which factor makes demand MORE price elastic?",
+      "explanation": "The more close substitutes there are, the easier it is to switch when price rises, so demand is more elastic.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture (determinants of PED)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The good is a necessity",
+        "The good takes a tiny share of income",
+        "There are many close substitutes",
+        "The time period is very short"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Necessities have inelastic demand.",
+        "A small share of the budget makes demand LESS elastic (people barely notice).",
+        null,
+        "In the short run, buyers have less time to adjust, so demand is less elastic."
+      ]
+    },
+    {
+      "key": "eco100.t3-l6",
+      "legacyId": "t3-l6",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Supply is usually MORE elastic:",
+      "explanation": "Given more time, firms can build factories, hire workers and enter the market, so supply responds more to a price change in the long run.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture (PES determinants)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "in the short run than in the long run",
+        "in the long run than in the short run",
+        "when the good cannot be stored",
+        "when production uses very specialised inputs"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It is the other way round.",
+        null,
+        "Goods that cannot be stored make supply LESS elastic.",
+        "Specialised inputs make it harder to expand output, so supply is less elastic."
+      ]
+    },
+    {
+      "key": "eco100.t3-e1",
+      "legacyId": "t3-e1",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A cinema has elastic demand for its tickets (PED = −2.5). The manager wants more revenue. What should they do?",
+      "explanation": "With elastic demand, price and revenue move in OPPOSITE directions. A price cut attracts proportionally more customers, so revenue rises.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Raise ticket prices",
+        "Lower ticket prices",
+        "Keep prices the same",
+        "Raise prices and also show fewer films"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "With elastic demand, a price rise loses so many customers that revenue falls.",
+        null,
+        "Lowering the price would raise revenue.",
+        "This would reduce revenue further."
+      ]
+    },
+    {
+      "key": "eco100.t3-e2",
+      "legacyId": "t3-e2",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The income elasticity of demand for bus travel is −0.4. Bus travel is:",
+      "explanation": "Negative IED means demand falls as income rises: an inferior good. As people earn more, many switch to driving.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a luxury",
+        "a normal necessity",
+        "an inferior good",
+        "a complement to cars"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "A luxury has IED > 1.",
+        "A normal necessity has IED between 0 and 1.",
+        null,
+        "Complements are identified by CED, not IED."
+      ]
+    },
+    {
+      "key": "eco100.t3-e3",
+      "legacyId": "t3-e3",
+      "week": 3,
+      "type": "num",
+      "prompt": "A café sells 200 coffees a day at $4. It raises the price to $5 and sells 150. Using the midpoint method, what is the PED (2 d.p.)?",
+      "explanation": "PED ≈ −1.29, so demand is elastic. Revenue fell from $800 to $750, which confirms it.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -1.29,
+      "tolerance": 0.015,
+      "absOk": true,
+      "steps": [
+        "%ΔQ = (150 − 200) ÷ 175 = −28.57%.",
+        "%ΔP = (5 − 4) ÷ 4.5 = 22.22%.",
+        "PED = −28.57 ÷ 22.22 = −1.29."
+      ]
+    },
+    {
+      "key": "eco100.t3-e4",
+      "legacyId": "t3-e4",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A steeper demand curve always means demand is more elastic.",
+      "explanation": "False. As a rule of thumb, steeper curves are LESS elastic (more inelastic) when compared at the same point. And remember elasticity also changes along a straight line.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "eco100.t3-e5",
+      "legacyId": "t3-e5",
+      "week": 3,
+      "type": "tf",
+      "prompt": "When demand is unit elastic, a price change leaves total revenue unchanged.",
+      "explanation": "True. With |PED| = 1, the % change in quantity exactly offsets the % change in price, so P × Q stays the same.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    }
+  ]
+}

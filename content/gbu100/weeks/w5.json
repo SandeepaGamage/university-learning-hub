@@ -1,0 +1,1175 @@
+{
+  "unitId": "gbu100",
+  "number": 5,
+  "title": "Presentations, Debate & Persuasion",
+  "shortTitle": "Presentations & persuasion",
+  "description": "The six steps to prepare a presentation, professional vs academic structures, effective visuals, delivery skills, engaging the audience, handling questions, what a debate is and why we use it, and the elements of persuasion including credibility = trust + expertise.",
+  "sources": "Week 5 slides: Video 1 (Preparing your Presentation), Video 2 (Delivering your Presentation), Video 3 (Debate), Video 4 (Persuasion)",
+  "topicTitle": "Presentations, Debate & Persuasion",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Many people are more afraid of public speaking than almost anything else. The good news: a strong presentation is mostly **preparation**, and preparation is a process you can learn. Topic 5 gives you that process, then the skills for **delivering** it confidently."
+    },
+    {
+      "type": "paragraph",
+      "text": "The second half is about arguing well: **debate** (a structured contest of arguments) and **persuasion** (changing or reinforcing other people’s attitudes and behaviour), a critical skill for managers who can no longer just give orders."
+    }
+  ],
+  "objectives": [
+    "Outline the six steps to prepare a presentation",
+    "Compare the professional (problem–solution) and academic presentation structures",
+    "Explain how to develop effective visuals",
+    "Describe strategies to speak effectively, project a positive image, engage the audience and handle questions",
+    "Define debate, its nature (bilateral, fairness, rationality), its benefits and its structure",
+    "Define persuasion, explain why it matters in business, and describe its four elements",
+    "Explain credibility = trust + expertise, and ways to build each"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w5.prepare",
+      "legacySectionId": "prepare",
+      "title": "Preparing a presentation: the six steps",
+      "summary": "Define your objective (inform, persuade, sell), understand the audience, decide what to say, get organised, develop effective visuals, and rehearse.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the six steps to prepare a presentation",
+            "source": "Lecture: Week 5 Video 1",
+            "extra": false,
+            "steps": [
+              "Define your objectives",
+              "Understand the audience",
+              "Decide what to say",
+              "Get organised",
+              "Develop effective visuals",
+              "Rehearse"
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 1: Define your objectives"
+        },
+        {
+          "type": "paragraph",
+          "text": "The objective will **drive** the development of your presentation. The slide gives three: **inform**, **persuade**, **sell**."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 2: Understand the audience"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Who are your audience members, and what is their relationship to the topic?",
+            "How well informed are they about the subject? What do they need to know?",
+            "What do they expect from the presentation?"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 3: Decide what to say"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Define your key message.",
+            "Identify the arguments or ideas that support your message.",
+            "Identify at which point you need audience participation, agreement or buy-in."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 5: Develop effective visuals"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why visuals? The slide gives three statistics:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "75% of what people know is acquired through visuals.",
+            "A picture is 3 times more effective (than words alone).",
+            "Words and pictures combined are 6 times more effective."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warn",
+          "title": "About these numbers",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "These figures come from your lecture source (Harvard Business School Press, 2003), so learn them for the quiz. They are widely repeated in business books, but they are rough estimates rather than precise research results, so don’t rely on them as hard facts in your own assignments."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep visuals to a minimum, clear and simple: use keywords, limit the number of ideas per visual, and limit colours, highlights and graphics."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 6: Rehearse"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Learn your lines.",
+            "Practise delivering them: stand in front of a mirror; record yourself.",
+            "Go back over the rough spots.",
+            "Do a dress rehearsal in front of peers."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w5.organise",
+      "legacySectionId": "organise",
+      "title": "Step 4: get organised (professional vs academic structure)",
+      "summary": "A professional presentation follows Introduction → Problem/need → Solution → Action step; an academic presentation follows Introduction → Body (main points + evidence) → Conclusion/recommendations.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "header": [
+            "Professional presentation",
+            "Academic presentation"
+          ],
+          "rows": [
+            [
+              "1. Introduction",
+              "1. Introduction"
+            ],
+            [
+              "2. Problem or need",
+              "2. Body (main points and supporting evidence)"
+            ],
+            [
+              "3. Solution",
+              "3. Conclusion / recommendations"
+            ],
+            [
+              "4. Action step",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "Inside the professional structure (click each part)",
+            "source": "Lecture: Week 5 Video 1",
+            "items": [
+              {
+                "label": "1. Introduction",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "State the purpose of the presentation",
+                        "Establish your credibility",
+                        "Describe the importance of the topic",
+                        "Preview the main points"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "2. Need / problem",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Be clear on why the audience should care about your message",
+                        "Develop a clear need or problem",
+                        "Ask for their suggestions or address their needs and issues"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "3. Solution",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Explain how the problem should be solved",
+                        "Help the audience visualise the benefits of the solution",
+                        "Phrase your solution in terms of the audience’s needs"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "4. Call to action",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Reiterate the presentation’s key message",
+                        "Integrate your opening points into your closing comments",
+                        "Recommend action; suggest agreement",
+                        "Obtain commitment or buy-in",
+                        "Provide closure"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: which part of a professional presentation?",
+            "intro": "You are pitching a new online booking system to the managers of a hair salon.",
+            "items": [
+              {
+                "text": "“I’ve managed booking systems for 8 years, and today I’ll show you how to cut no-shows in half.”",
+                "cat": "intro",
+                "why": "Purpose, credibility and preview."
+              },
+              {
+                "text": "“Last month you lost $3,200 to customers who didn’t turn up.”",
+                "cat": "need"
+              },
+              {
+                "text": "“Automatic SMS reminders mean clients confirm or reschedule the day before.”",
+                "cat": "sol"
+              },
+              {
+                "text": "“Imagine Saturday mornings with a full, confirmed diary.”",
+                "cat": "sol",
+                "why": "Helping the audience visualise the benefits."
+              },
+              {
+                "text": "“Can we agree to a one-month free trial starting Monday?”",
+                "cat": "act",
+                "why": "Obtaining commitment."
+              },
+              {
+                "text": "“So, remember: no more empty chairs.”",
+                "cat": "act",
+                "why": "Reiterating the key message."
+              }
+            ],
+            "cats": [
+              {
+                "id": "intro",
+                "label": "Introduction"
+              },
+              {
+                "id": "need",
+                "label": "Need / problem"
+              },
+              {
+                "id": "sol",
+                "label": "Solution"
+              },
+              {
+                "id": "act",
+                "label": "Call to action"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w5.deliver",
+      "legacySectionId": "deliver",
+      "title": "Delivering your presentation",
+      "summary": "Speak effectively (no script, no jargon, face and move around the audience, natural gestures, pauses), project a positive image (dress, expressions, eye contact, posture, no defensive body language), keep the audience engaged, and handle questions well.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Speaking effectively"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Don’t talk from a script.",
+            "Avoid jargon and terms unfamiliar to listeners.",
+            "Face your audience and address different sections in turn.",
+            "Use your space; try not to stay in one spot.",
+            "Gesture in a relaxed, natural way; avoid other distracting behaviours.",
+            "Pause and take deep breaths."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Project a positive image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Image contributes to effective speaking. Your demeanour and body language are noticed: your **message will be discounted** if you don’t show confidence or commitment. So:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Dress appropriately",
+            "Be aware of your facial expressions",
+            "Make eye contact with the audience",
+            "Keep good posture",
+            "Avoid “defensive” body language (e.g. crossed arms)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Link to Topic 1",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This is the **nonverbal** part of communication from the definition in Topic 1. Your body sends a message at the same time as your words, just like the transaction model says."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Keeping the audience engaged"
+        },
+        {
+          "type": "paragraph",
+          "text": "Six strategies: change what you’re doing · ask a question · ask for a show of hands · put your audience in the “hot seat” · add humour · use visuals to good effect."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Handling questions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Questions can help **engage the audience** and **clarify or elaborate** on a point. Let the audience know when you’ll take questions: this prevents interruptions, and the audience will have heard the whole presentation before asking. Questions are great for engagement, but you can lose control."
+        },
+        {
+          "type": "paragraph",
+          "text": "The slide shows five actions for handling questions (arranged in a circle, so there is no fixed order):"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Action",
+            "What it means (extra explanation)"
+          ],
+          "rows": [
+            [
+              "Anticipate likely questions",
+              "Before you present, list the questions people will probably ask and prepare answers."
+            ],
+            [
+              "Paraphrase the question",
+              "Repeat it in your own words, so you check you understood and everyone hears it."
+            ],
+            [
+              "Clarify the issue",
+              "If the question is unclear, ask what they mean before answering."
+            ],
+            [
+              "Demonstrate empathy",
+              "Show you understand the person’s concern (“That’s a fair worry…”)."
+            ],
+            [
+              "Give feedback",
+              "Respond to the question, and check that your answer helped."
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: helps or hurts the delivery?",
+            "items": [
+              {
+                "text": "Reading every word from your notes",
+                "cat": "hurt"
+              },
+              {
+                "text": "Looking at people on the left, centre and right of the room in turn",
+                "cat": "help"
+              },
+              {
+                "text": "Standing behind the lectern with crossed arms the whole time",
+                "cat": "hurt",
+                "why": "Defensive body language and staying in one spot."
+              },
+              {
+                "text": "Pausing to breathe before your key point",
+                "cat": "help"
+              },
+              {
+                "text": "Using acronyms the audience hasn’t heard of",
+                "cat": "hurt",
+                "why": "Avoid jargon."
+              },
+              {
+                "text": "Asking “Hands up if you’ve ever missed a deadline?”",
+                "cat": "help",
+                "why": "A show of hands keeps the audience engaged."
+              }
+            ],
+            "cats": [
+              {
+                "id": "help",
+                "label": "Helps"
+              },
+              {
+                "id": "hurt",
+                "label": "Hurts"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w5.debate",
+      "legacySectionId": "debate",
+      "title": "Debate",
+      "summary": "A debate is a structured contest of argumentation where two sides argue for or against a motion; it is bilateral, fair and rational, builds critical thinking and leadership skills, and is judged by a neutral third party.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Three definitions",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A “structured way of exploring the range of views on an issue” and a “structured contest of argumentation” (UNSW Sydney, 2016)."
+            },
+            {
+              "type": "paragraph",
+              "text": "“A speaking game in which two sides role play arguing for or against an agreed upon proposition” (Gillespie, n.d.)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The nature of debate (Gillespie, n.d.)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Bilateral**: two sides both get to make their case.",
+            "**Fairness**: equal time and equal rules for each side.",
+            "**Rationality**: arguments are based on reasons and evidence, not insults or emotion alone."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why use debate?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Debates allow learners to: consider the facts and implications of a situation; think critically and strategically; engage and commit to a position or idea; engage in research; and develop listening and oratory (speaking) skills."
+        },
+        {
+          "type": "paragraph",
+          "text": "They also lead to **leadership skills**: analysing a problem; presenting thoughts logically and elegantly; speaking confidently; listening carefully and interpreting information quickly; developing empathy and broadening your worldview."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What is in a debate?"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "**Topic or motion**",
+              "A statement that is usually controversial or has two opposing views, e.g. “Working from home should be the default for office workers.”"
+            ],
+            [
+              "**Two teams**",
+              "Affirmative vs Negative (also called Proposition vs Opposition)"
+            ],
+            [
+              "**Structure**",
+              "Introduction, argument/reasons, rebuttal, conclusion"
+            ],
+            [
+              "**Time**",
+              "An equal amount of time is given to each side"
+            ],
+            [
+              "**Judging**",
+              "A neutral third party decides which team is more cogent (clear and logical) and convincing"
+            ],
+            [
+              "**Personal opinion**",
+              "Is irrelevant in a formal debate: you argue your side even if you personally disagree"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: “Mutual 3rd party”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide says a “mutual 3rd party” decides the winner. The usual term is a **neutral** third party (an adjudicator or judge who doesn’t favour either side). It means the same thing here."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common misunderstanding",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In a formal debate you might be given the side you disagree with. That is fine and expected: **personal opinion is irrelevant**. This is why debate builds empathy and broadens your worldview."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the parts of a debate speech/case",
+            "steps": [
+              "Introduction",
+              "Argument / reasons",
+              "Rebuttal",
+              "Conclusion"
+            ],
+            "source": "Lecture: Week 5 Video 3",
+            "extra": false
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w5.persuasion",
+      "legacySectionId": "persuasion",
+      "title": "Persuasion and its four elements",
+      "summary": "Persuasion is a process that changes or reinforces others’ attitudes, opinions or behaviours by combining a rational case with emotional appeal; it matters because managers can no longer just command; its elements are credibility, understanding the audience, a solid argument and effective communication.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Persuasion",
+          "source": "Week 5 Video 4 (Harvard Business School Press, 2005)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A “process that enables a person or group to **change or reinforce** others’ attitudes, opinions, or behaviors.” It is a combination of making a **rational case** and **appealing to emotion**."
+            },
+            {
+              "type": "paragraph",
+              "text": "A good persuader can “capture the audience, sway its opinion and convince opponents to align with their cause.”"
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Persuasion is a critical managerial skill because:"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "organisations are steering away from a “command-and-control” approach",
+                "people are more accustomed to questioning authority",
+                "managers cannot simply issue orders"
+              ]
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Note “change OR reinforce”: persuasion also includes strengthening attitudes people already have (e.g. reminding loyal customers why they love a brand)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A manager wants staff to adopt new software. Instead of ordering it, they show how it saves 3 hours a week (rational) and how it will end frustrating late nights (emotional)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The four elements of persuasion"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Credibility**",
+            "**An understanding of the audience**",
+            "**A solid argument**",
+            "**Effective communication**"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Understand the audience"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Identify the decision makers, key stakeholders and the network of influence.",
+            "Analyse your audience’s likely receptivity (how open they will be).",
+            "Determine how the people you want to persuade will make the decision."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w5.credibility",
+      "legacySectionId": "credibility",
+      "title": "Building credibility: trust + expertise",
+      "summary": "Credibility = Trust + Expertise. Earn trust by telling both sides, delivering on promises, keeping confidences, being consistent, encouraging ideas and putting others first; build expertise through research, first-hand experience, trusted sources, mastering the language, showing credentials, credible allies and endorsements.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Credibility = Trust + Expertise"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How can you earn trust?"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Action",
+            "Why it works (slide)"
+          ],
+          "rows": [
+            [
+              "Tell both sides of the story",
+              "Be candid about the pros and cons"
+            ],
+            [
+              "Deliver your promises",
+              "If you deliver your promises, people notice"
+            ],
+            [
+              "Keep confidences",
+              "Respecting confidential information builds a reputation for trustworthiness"
+            ],
+            [
+              "Be consistent in your values",
+              "You don’t need to agree with everyone"
+            ],
+            [
+              "Encourage the exploration of ideas",
+              "Listening to others’ concerns demonstrates openness"
+            ],
+            [
+              "Put others’ best interests first",
+              "Putting others’ interests before yours gains trust"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How do you build expertise?"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Research your ideas",
+            "Get first-hand experience",
+            "Cite trusted sources (prove it)",
+            "Master the language of the topic",
+            "Don’t hide your credentials",
+            "Team up with credible allies",
+            "Gather endorsements"
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: does it build TRUST or EXPERTISE?",
+            "items": [
+              {
+                "text": "Admitting the downsides of your own proposal",
+                "cat": "trust",
+                "why": "Telling both sides of the story."
+              },
+              {
+                "text": "Mentioning your accounting qualification",
+                "cat": "exp",
+                "why": "Don’t hide your credentials."
+              },
+              {
+                "text": "Quoting a peer-reviewed study",
+                "cat": "exp",
+                "why": "Cite trusted sources."
+              },
+              {
+                "text": "Not sharing a colleague’s private salary information",
+                "cat": "trust",
+                "why": "Keeping confidences."
+              },
+              {
+                "text": "Finishing the analysis by the date you promised",
+                "cat": "trust",
+                "why": "Delivering your promises."
+              },
+              {
+                "text": "Getting the respected finance director to support your plan",
+                "cat": "exp",
+                "why": "Gathering endorsements / credible allies."
+              },
+              {
+                "text": "Visiting the warehouse yourself before proposing changes",
+                "cat": "exp",
+                "why": "First-hand experience."
+              },
+              {
+                "text": "Inviting the team to raise concerns about your idea",
+                "cat": "trust",
+                "why": "Encouraging the exploration of ideas."
+              }
+            ],
+            "cats": [
+              {
+                "id": "trust",
+                "label": "Builds trust"
+              },
+              {
+                "id": "exp",
+                "label": "Builds expertise"
+              }
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You want your manager to approve a 4-day compressed working week trial for your team."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Credibility:** trust: be candid about risks (customer cover on Fridays); expertise: research other companies’ trials and cite them."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Understand the audience:** the decision maker is your manager, but the operations director influences her (network of influence). She cares about customer service."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Solid argument:** data on productivity and staff turnover, plus a plan for Friday cover."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Effective communication:** use the professional structure: problem (burnout, turnover), solution (trial), call to action (“Can we start a 3-month trial in July?”)."
+              }
+            ]
+          ],
+          "title": "Plan a persuasive pitch with the four elements",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Each element answers a different question: Why believe me? Who decides and what do they care about? Why is this right? How do I say it?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Prepare in six steps: objectives, audience, what to say, organise, visuals, rehearse.",
+    "Professional structure: introduction → need/problem → solution → call to action. Academic: introduction → body → conclusion.",
+    "Deliver without a script, avoid jargon, use space and eye contact, avoid defensive body language, and engage the audience.",
+    "Handle questions: anticipate, paraphrase, clarify, show empathy, answer; tell the audience when you’ll take them.",
+    "Debate: bilateral, fair, rational; two teams; intro, arguments, rebuttal, conclusion; a neutral third party judges.",
+    "Persuasion changes or reinforces attitudes; elements: credibility, audience understanding, solid argument, effective communication.",
+    "Credibility = Trust + Expertise."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Start a presentation by deciding what slides to make.",
+      "right": "Start by defining your objective; it drives everything else. Visuals are step 5."
+    },
+    {
+      "wrong": "More slides and more text make a better presentation.",
+      "right": "Keep visuals to a minimum, clear and simple: keywords, few ideas per visual, limited colours."
+    },
+    {
+      "wrong": "Reading from a script is safest.",
+      "right": "The lecture says don’t talk from a script; rehearse until you know your lines."
+    },
+    {
+      "wrong": "In a debate you should argue what you personally believe.",
+      "right": "Personal opinion is irrelevant in a formal debate; you argue your assigned side."
+    },
+    {
+      "wrong": "Persuasion only means changing someone’s mind.",
+      "right": "Persuasion can change OR reinforce attitudes, opinions or behaviours."
+    },
+    {
+      "wrong": "Credibility comes only from qualifications.",
+      "right": "Credibility = trust + expertise. Credentials build expertise, but you also need trust."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Presentation objective",
+      "definition": "What the presentation aims to achieve: to inform, persuade or sell. It drives how the presentation is developed."
+    },
+    {
+      "term": "Audience analysis",
+      "definition": "Finding out who the audience is, their relationship to the topic, how informed they are, what they need to know and what they expect."
+    },
+    {
+      "term": "Key message",
+      "definition": "The single main idea you want the audience to remember."
+    },
+    {
+      "term": "Buy-in",
+      "definition": "The audience’s agreement with and commitment to your idea."
+    },
+    {
+      "term": "Call to action",
+      "definition": "The closing part of a professional presentation: restate the key message, recommend action, and obtain commitment."
+    },
+    {
+      "term": "Credibility (presenter)",
+      "definition": "Why the audience should believe you; established in the introduction."
+    },
+    {
+      "term": "Rehearsal",
+      "definition": "Practising your presentation: learning and delivering lines, reviewing rough spots, and a dress rehearsal in front of peers."
+    },
+    {
+      "term": "Jargon",
+      "definition": "Specialised terms that listeners may not understand."
+    },
+    {
+      "term": "Demeanour",
+      "definition": "How you come across through your behaviour and manner."
+    },
+    {
+      "term": "Defensive body language",
+      "definition": "Postures such as crossed arms that make you look closed or nervous."
+    },
+    {
+      "term": "Paraphrasing a question",
+      "definition": "Repeating an audience question in your own words to check understanding and let everyone hear it."
+    },
+    {
+      "term": "Debate",
+      "definition": "A “structured way of exploring the range of views on an issue”; a “structured contest of argumentation”; a “speaking game in which two sides role play arguing for or against an agreed upon proposition”."
+    },
+    {
+      "term": "Motion (topic)",
+      "definition": "The statement being debated; usually controversial or with two opposing views."
+    },
+    {
+      "term": "Affirmative / Proposition",
+      "definition": "The team arguing FOR the motion."
+    },
+    {
+      "term": "Negative / Opposition",
+      "definition": "The team arguing AGAINST the motion."
+    },
+    {
+      "term": "Rebuttal",
+      "definition": "Responding to and attacking the other team’s arguments."
+    },
+    {
+      "term": "Bilateral",
+      "definition": "Two-sided: both sides get to present their case."
+    },
+    {
+      "term": "Cogent",
+      "definition": "Clear, logical and convincing."
+    },
+    {
+      "term": "Persuasion",
+      "definition": "A “process that enables a person or group to change or reinforce others’ attitudes, opinions, or behaviors.”"
+    },
+    {
+      "term": "Command-and-control",
+      "definition": "A management style based on giving orders; managers are steering away from it."
+    },
+    {
+      "term": "Credibility (persuasion)",
+      "definition": "Credibility = Trust + Expertise."
+    },
+    {
+      "term": "Endorsement",
+      "definition": "Public support from a respected person that adds to your credibility."
+    },
+    {
+      "term": "Stakeholders",
+      "definition": "People who are affected by, or can affect, a decision."
+    },
+    {
+      "term": "Network of influence",
+      "definition": "The people who influence the decision makers."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Three presentation objectives",
+      "back": "Inform, persuade, sell."
+    },
+    {
+      "front": "Three audience questions (Step 2)",
+      "back": "Who are they and what is their relationship to the topic? How well informed are they / what do they need to know? What do they expect?"
+    },
+    {
+      "front": "Four jobs of a professional introduction",
+      "back": "State the purpose, establish credibility, describe the importance of the topic, preview the main points."
+    },
+    {
+      "front": "Six ways to keep an audience engaged",
+      "back": "Change what you’re doing; ask a question; show of hands; put them in the hot seat; add humour; use visuals well."
+    },
+    {
+      "front": "Five actions for handling questions",
+      "back": "Anticipate likely questions; paraphrase the question; clarify the issue; demonstrate empathy; give feedback."
+    },
+    {
+      "front": "Why tell the audience when you’ll take questions?",
+      "back": "It prevents interruptions, and they will have heard the whole presentation before asking."
+    },
+    {
+      "front": "Five benefits of debate for learners",
+      "back": "Consider facts and implications; think critically and strategically; commit to a position; engage in research; develop listening and oratory skills."
+    },
+    {
+      "front": "Why persuasion matters for managers",
+      "back": "Moving away from command-and-control; people question authority more; managers can’t simply issue orders."
+    },
+    {
+      "front": "Six ways to earn trust",
+      "back": "Tell both sides; deliver promises; keep confidences; be consistent in values; encourage exploration of ideas; put others’ interests first."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Six steps to prepare",
+      "formula": "Objectives → Audience → What to say → Get organised → Visuals → Rehearse",
+      "use": "Planning any presentation.",
+      "example": "Objective: inform, persuade or sell."
+    },
+    {
+      "name": "Professional structure",
+      "formula": "Introduction → Problem/need → Solution → Action step",
+      "use": "Business presentations.",
+      "example": "End by obtaining commitment."
+    },
+    {
+      "name": "Academic structure",
+      "formula": "Introduction → Body (main points + evidence) → Conclusion/recommendations",
+      "use": "University presentations.",
+      "example": "Like an essay, spoken."
+    },
+    {
+      "name": "Why visuals (slide figures)",
+      "formula": "75% of knowledge via visuals · picture 3× more effective · words + pictures 6× more effective",
+      "use": "Justifying visuals.",
+      "example": "Keep visuals minimal, clear and simple."
+    },
+    {
+      "name": "Handling questions",
+      "formula": "Anticipate likely questions · Paraphrase the question · Clarify the issue · Demonstrate empathy · Give feedback",
+      "use": "Q&A time.",
+      "example": "Tell the audience when you’ll take questions."
+    },
+    {
+      "name": "Nature of debate",
+      "formula": "Bilateral · Fairness · Rationality",
+      "use": "Defining debate.",
+      "example": "Equal time for each side."
+    },
+    {
+      "name": "Debate structure",
+      "formula": "Introduction · Argument/reasons · Rebuttal · Conclusion",
+      "use": "Preparing a debate.",
+      "example": "Affirmative vs Negative."
+    },
+    {
+      "name": "Elements of persuasion",
+      "formula": "Credibility · Understanding of audience · Solid argument · Effective communication",
+      "use": "Planning to persuade.",
+      "example": "Analyse the network of influence."
+    },
+    {
+      "name": "Credibility",
+      "formula": "Credibility = Trust + Expertise",
+      "use": "Building credibility.",
+      "example": "Credentials = expertise; keeping promises = trust."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.pro-academic",
+      "title": "Professional vs Academic presentation structure",
+      "a": "Professional",
+      "b": "Academic",
+      "rows": [
+        [
+          "Parts",
+          "Introduction → Problem/need → Solution → Action step",
+          "Introduction → Body → Conclusion/recommendations"
+        ],
+        [
+          "Goal",
+          "Get the audience to act (buy-in)",
+          "Present main points and evidence"
+        ],
+        [
+          "Ending",
+          "Call to action: obtain commitment",
+          "Conclusion or recommendations"
+        ]
+      ],
+      "tip": "Professional presentations are built around a PROBLEM the audience cares about."
+    },
+    {
+      "key": "gbu100.trust-expertise",
+      "title": "Trust vs Expertise (Credibility = Trust + Expertise)",
+      "a": "Trust",
+      "b": "Expertise",
+      "rows": [
+        [
+          "Question it answers",
+          "Can I rely on you?",
+          "Do you know what you’re talking about?"
+        ],
+        [
+          "Built by",
+          "Telling both sides, delivering promises, keeping confidences, consistent values, encouraging ideas, putting others first",
+          "Research, first-hand experience, citing trusted sources, mastering the language, showing credentials, credible allies, endorsements"
+        ]
+      ],
+      "tip": "You need BOTH: an expert you don’t trust is not credible, and nor is a trustworthy person with no knowledge."
+    },
+    {
+      "key": "gbu100.debate-persuasion",
+      "title": "Debate vs Persuasion",
+      "a": "Debate",
+      "b": "Persuasion",
+      "rows": [
+        [
+          "What it is",
+          "A structured contest of argumentation between two sides",
+          "A process to change or reinforce others’ attitudes, opinions or behaviours"
+        ],
+        [
+          "Personal opinion",
+          "Irrelevant (you argue your side)",
+          "Central (you want others to agree with you)"
+        ],
+        [
+          "Who decides",
+          "A neutral third party",
+          "The audience / decision makers"
+        ]
+      ],
+      "tip": "Debate is a game with rules; persuasion is an everyday business skill."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 5 Video 1, slides 3–7",
+      "covers": "Six steps; objectives; audience; deciding what to say",
+      "lessonKey": "gbu100.w5.prepare"
+    },
+    {
+      "material": "Week 5 Video 1, slides 8–12",
+      "covers": "Get organised: professional vs academic structures",
+      "lessonKey": "gbu100.w5.organise"
+    },
+    {
+      "material": "Week 5 Video 1, slides 13–15",
+      "covers": "Effective visuals; rehearsing",
+      "lessonKey": "gbu100.w5.prepare"
+    },
+    {
+      "material": "Week 5 Video 2",
+      "covers": "Speaking effectively, positive image, engagement, handling questions",
+      "lessonKey": "gbu100.w5.deliver"
+    },
+    {
+      "material": "Week 5 Video 3",
+      "covers": "Debate: definitions, nature, benefits, structure",
+      "lessonKey": "gbu100.w5.debate"
+    },
+    {
+      "material": "Week 5 Video 4, slides 3–5",
+      "covers": "Persuasion: definition, importance, four elements",
+      "lessonKey": "gbu100.w5.persuasion"
+    },
+    {
+      "material": "Week 5 Video 4, slides 6–9",
+      "covers": "Credibility = trust + expertise; understand the audience",
+      "lessonKey": "gbu100.w5.credibility"
+    }
+  ]
+}

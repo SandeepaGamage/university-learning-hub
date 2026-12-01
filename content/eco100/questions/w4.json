@@ -1,0 +1,471 @@
+{
+  "unitId": "eco100",
+  "week": 4,
+  "questions": [
+    {
+      "key": "eco100.t4-w1a",
+      "legacyId": "t4-w1a",
+      "week": 4,
+      "type": "num",
+      "prompt": "Peter’s restaurant: revenue $750,000; rent, wages and other expenses $650,000. He gave up a job paying $120,000. What is his ACCOUNTING profit?",
+      "explanation": "Accounting profit = $100,000.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q1a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 100000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Accounting cost = explicit costs only = $650,000.",
+        "Accounting profit = 750,000 − 650,000 = $100,000."
+      ]
+    },
+    {
+      "key": "eco100.t4-w1b",
+      "legacyId": "t4-w1b",
+      "week": 4,
+      "type": "num",
+      "prompt": "Same restaurant. What is Peter’s ECONOMIC profit? (Use a minus sign for a loss.)",
+      "explanation": "Economic profit = −$20,000: an economic loss. Peter would be $20,000 better off back in his old job.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q1b",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": -20000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Economic cost = explicit + implicit = 650,000 + 120,000 (the salary given up) = $770,000.",
+        "Economic profit = 750,000 − 770,000 = −$20,000."
+      ]
+    },
+    {
+      "key": "eco100.t4-w1c",
+      "legacyId": "t4-w1c",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "From the economic point of view, is Peter’s restaurant profitable?",
+      "explanation": "Economists count the opportunity cost (his $120,000 salary). Total economic cost is $770,000, more than revenue, so it is not profitable economically.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q1c",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Yes, it makes $100,000 profit",
+        "No, it makes an economic loss of $20,000 because his opportunity cost is not covered",
+        "Yes, it breaks even",
+        "It cannot be judged without the tax rate"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "$100,000 is the accounting profit, which ignores implicit costs.",
+        null,
+        "Break-even would need economic profit of exactly zero.",
+        "Tax is not needed to compare revenue with economic cost."
+      ]
+    },
+    {
+      "key": "eco100.t4-w2",
+      "legacyId": "t4-w2",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Economic profits are usually higher than accounting profits.",
+      "explanation": "False. Economic profit subtracts implicit (opportunity) costs as well as explicit costs, so it is usually LOWER than accounting profit.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "eco100.t4-w3a",
+      "legacyId": "t4-w3a",
+      "week": 4,
+      "type": "num",
+      "prompt": "Output 0–6. Total cost: $50, $80, $105, $125, $155, $195, $250. What is the average variable cost (AVC) of producing 3 units?",
+      "explanation": "AVC = $25.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q3a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 25,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "TFC = TC at 0 output = $50.",
+        "TVC at Q = 3 = 125 − 50 = $75.",
+        "AVC = TVC ÷ Q = 75 ÷ 3 = $25."
+      ]
+    },
+    {
+      "key": "eco100.t4-w3b",
+      "legacyId": "t4-w3b",
+      "week": 4,
+      "type": "num",
+      "prompt": "Same table. What is the marginal cost (MC) of the 6th unit?",
+      "explanation": "MC of the 6th unit = $55.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q3b",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 55,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "MC = ΔTC ÷ ΔQ.",
+        "= (250 − 195) ÷ (6 − 5) = $55."
+      ]
+    },
+    {
+      "key": "eco100.t4-w4",
+      "legacyId": "t4-w4",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "What is the difference between diminishing returns and diseconomies of scale?",
+      "explanation": "Diminishing returns happen when you add more of a variable input to a FIXED input (short run). Diseconomies of scale happen when the whole firm gets too big, with all inputs changed (long run).",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Diminishing returns apply in the long run; diseconomies of scale in the short run",
+        "Diminishing returns apply in the short run (one input fixed); diseconomies of scale in the long run (all inputs variable)",
+        "They are the same thing",
+        "Both apply only in the long run"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "This is the wrong way round.",
+        null,
+        "They describe different time periods and causes.",
+        "Diminishing returns need a fixed input, which only exists in the short run."
+      ]
+    },
+    {
+      "key": "eco100.t4-w5",
+      "legacyId": "t4-w5",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Zero economic profit (normal profit) means:",
+      "explanation": "Normal profit means revenue just covers ALL costs, including the opportunity cost of the owner’s time and money. The owner earns exactly what they could elsewhere.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Total revenue − explicit costs = 0",
+        "Total revenue − (explicit costs + implicit costs) = 0",
+        "The firm is making a loss and should close",
+        "Accounting profit is zero"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is zero ACCOUNTING profit.",
+        null,
+        "Zero economic profit is fine: the owner is doing as well as their next-best option.",
+        "Accounting profit is usually positive when economic profit is zero."
+      ]
+    },
+    {
+      "key": "eco100.t4-w6a",
+      "legacyId": "t4-w6a",
+      "week": 4,
+      "type": "num",
+      "prompt": "Fixed cost = $50. Variable cost for Q = 1–6: $15, $22, $33, $56, $90, $130. What is the average total cost (ATC) at Q = 4?",
+      "explanation": "ATC = $26.50.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q6a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 26.5,
+      "tolerance": 0.01,
+      "unit": "$",
+      "steps": [
+        "TC at Q = 4 = FC + VC = 50 + 56 = $106.",
+        "ATC = TC ÷ Q = 106 ÷ 4 = $26.50."
+      ]
+    },
+    {
+      "key": "eco100.t4-w6b",
+      "legacyId": "t4-w6b",
+      "week": 4,
+      "type": "num",
+      "prompt": "Same table (FC $50; VC $15, $22, $33, $56, $90, $130). What is the marginal cost of the 5th unit?",
+      "explanation": "MC of the 5th unit = $34. Fixed cost never affects MC.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q6a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 34,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "MC = ΔVC (or ΔTC) ÷ ΔQ.",
+        "= 90 − 56 = $34."
+      ]
+    },
+    {
+      "key": "eco100.t4-w6c",
+      "legacyId": "t4-w6c",
+      "week": 4,
+      "type": "num",
+      "prompt": "Same table. What is the average fixed cost (AFC) at Q = 5?",
+      "explanation": "AFC = $10. AFC keeps falling as output rises, because the same fixed cost is spread over more units.",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q6a",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 10,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "AFC = FC ÷ Q.",
+        "= 50 ÷ 5 = $10."
+      ]
+    },
+    {
+      "key": "eco100.t4-w7",
+      "legacyId": "t4-w7",
+      "week": 4,
+      "type": "num",
+      "prompt": "Price $6, quantity 150. TFC = $300 and TVC = $300. What is the profit?",
+      "explanation": "Profit = $300, which is the highest profit in the table (the same as at P = $5, Q = 200).",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q7",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 300,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "TR = P × Q = 6 × 150 = $900.",
+        "TC = TFC + TVC = 300 + 300 = $600.",
+        "Profit = 900 − 600 = $300."
+      ]
+    },
+    {
+      "key": "eco100.t4-w9",
+      "legacyId": "t4-w9",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Ahmed can build a small factory (ATC1) or a large one (ATC2). On the workshop graph, ATC1 lies below ATC2 at low output and above it at high output. If he expects to make 3,600 sweaters a month, he should build:",
+      "explanation": "Choose the plant with the lowest average total cost at the output you expect. At 3,600, ATC1 is below ATC2. (At 5,000 the larger factory is cheaper.)",
+      "source": "workshop",
+      "sourceRef": "Week 4 workshop, Q9",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "the smaller factory, because its ATC is lower at 3,600",
+        "the larger factory, because bigger is always cheaper",
+        "either, because costs are the same",
+        "neither, because he cannot cover fixed costs"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Bigger is only cheaper at high output, where economies of scale are used.",
+        "The curves differ at 3,600.",
+        "Nothing in the question says revenue is too low."
+      ]
+    },
+    {
+      "key": "eco100.t4-l1",
+      "legacyId": "t4-l1",
+      "week": 4,
+      "type": "num",
+      "prompt": "T-shirts: with 0–5 workers, total product is 0, 4, 10, 13, 15, 16. What is the marginal product of the 3rd worker?",
+      "explanation": "MP of the 3rd worker = 3. MP rose from 4 to 6 and then fell to 3: diminishing marginal returns start after the 2nd worker.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture (T-shirt production)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 3,
+      "tolerance": 0,
+      "unit": "T-shirts",
+      "steps": [
+        "MP = ΔTP ÷ ΔL.",
+        "= 13 − 10 = 3."
+      ]
+    },
+    {
+      "key": "eco100.t4-l2",
+      "legacyId": "t4-l2",
+      "week": 4,
+      "type": "num",
+      "prompt": "Same T-shirt data (TP 0, 4, 10, 13, 15, 16). What is the average product (AP) with 4 workers?",
+      "explanation": "AP = 3.75 T-shirts per worker.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture (T-shirt production)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 3.75,
+      "tolerance": 0.01,
+      "unit": "T-shirts per worker",
+      "steps": [
+        "AP = TP ÷ L.",
+        "= 15 ÷ 4 = 3.75."
+      ]
+    },
+    {
+      "key": "eco100.t4-l3",
+      "legacyId": "t4-l3",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "The marginal cost (MC) curve cuts the ATC and AVC curves:",
+      "explanation": "When MC is below an average it pulls the average down; when it is above it pulls it up. So MC crosses ATC and AVC exactly at their lowest points.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture (cost curves)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "at their maximum points",
+        "at their minimum points",
+        "where they equal AFC",
+        "it never crosses them"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They are U-shaped, so the crossing is at the bottom.",
+        null,
+        "AFC is not part of this rule.",
+        "It always crosses them at their minimums."
+      ]
+    },
+    {
+      "key": "eco100.t4-l4",
+      "legacyId": "t4-l4",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which of these is a FIXED cost for a café in the short run?",
+      "explanation": "Rent stays the same whether the café sells 10 or 500 coffees, so it is fixed. The others rise with output, so they are variable.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture (fixed vs variable costs)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Coffee beans",
+        "Milk",
+        "Monthly rent on the shop",
+        "Wages for casual staff paid per hour"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "More coffees need more beans: variable.",
+        "Variable: rises with output.",
+        null,
+        "Hourly casual wages rise with how busy the café is: variable."
+      ]
+    },
+    {
+      "key": "eco100.t4-l5",
+      "legacyId": "t4-l5",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "On the long-run average cost (LRAC) curve, the downward-sloping part shows:",
+      "explanation": "When average cost falls as the firm grows (bulk buying, specialisation), the firm enjoys economies of scale.",
+      "source": "lecture",
+      "sourceRef": "Week 4 lecture (long-run costs)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "diseconomies of scale",
+        "constant returns to scale",
+        "economies of scale",
+        "diminishing marginal returns"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Diseconomies are on the RISING part.",
+        "Constant returns are on the flat part.",
+        null,
+        "Diminishing returns are a short-run idea."
+      ]
+    },
+    {
+      "key": "eco100.t4-e1",
+      "legacyId": "t4-e1",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Average fixed cost (AFC) rises as output increases.",
+      "explanation": "False. Fixed cost stays the same, so dividing it by a larger output makes AFC FALL continuously.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "eco100.t4-e2",
+      "legacyId": "t4-e2",
+      "week": 4,
+      "type": "num",
+      "prompt": "A bakery’s TC is $400 at 100 loaves and $430 at 110 loaves. What is the marginal cost per loaf?",
+      "explanation": "MC = $3 per extra loaf.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 3,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "ΔTC = 430 − 400 = $30.",
+        "ΔQ = 110 − 100 = 10.",
+        "MC = 30 ÷ 10 = $3 per loaf."
+      ]
+    },
+    {
+      "key": "eco100.t4-e3",
+      "legacyId": "t4-e3",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A tech start-up founder leaves a $90,000 job and uses $50,000 of savings that could have earned 4% interest. Which is an IMPLICIT cost?",
+      "explanation": "Implicit costs are opportunity costs that involve no cash payment: the salary given up and the interest the savings could have earned (4% × 50,000 = $2,000).",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Office rent paid each month",
+        "The $90,000 salary given up and $2,000 of lost interest",
+        "Wages paid to employees",
+        "The cost of laptops bought"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Rent is an explicit (cash) cost.",
+        null,
+        "Wages are explicit costs.",
+        "Laptop purchases are explicit costs."
+      ]
+    },
+    {
+      "key": "eco100.t4-e4",
+      "legacyId": "t4-e4",
+      "week": 4,
+      "type": "tf",
+      "prompt": "In the long run, all inputs are variable.",
+      "explanation": "True. The long run is defined as a period long enough for the firm to change ALL inputs, including factory size. In the short run at least one input is fixed.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "eco100.t4-e5",
+      "legacyId": "t4-e5",
+      "week": 4,
+      "type": "num",
+      "prompt": "A firm produces 20 units. TFC = $200 and AVC = $15. What is the ATC?",
+      "explanation": "ATC = $25.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 25,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "AFC = 200 ÷ 20 = $10.",
+        "ATC = AFC + AVC = 10 + 15 = $25."
+      ]
+    }
+  ]
+}

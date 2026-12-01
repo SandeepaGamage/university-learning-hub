@@ -1,0 +1,569 @@
+{
+  "unitId": "gbu100",
+  "week": 3,
+  "questions": [
+    {
+      "key": "gbu100.t3-1",
+      "legacyId": "t3-1",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The predominating attitudes and behaviour that characterise the functioning of a group or organisation are called:",
+      "explanation": "Micro-culture = a group or organisation. Macro-culture = the arts, beliefs, institutions etc. of a whole community, race or nationality.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Macro-culture",
+        "Micro-culture",
+        "Acculturation",
+        "Intercultural communication"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Macro-culture is a whole community or nationality.",
+        null,
+        "Acculturation is the meeting of cultures and the changes that result.",
+        "Intercultural communication is communication between cultures."
+      ]
+    },
+    {
+      "key": "gbu100.t3-2",
+      "legacyId": "t3-2",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "According to the lecture, culture is based on:",
+      "explanation": "The slide lists beliefs, values, attitudes and norms. Food, flags and festivals are only the visible tip of Hall’s iceberg.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Beliefs, values, attitudes and norms",
+        "Food, flags, festivals and music",
+        "Language, religion and money",
+        "Power, uncertainty and time"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These are surface culture (the visible tip of the iceberg).",
+        "Not the lecture’s list.",
+        "These relate to some of Hofstede’s dimensions."
+      ]
+    },
+    {
+      "key": "gbu100.t3-3",
+      "legacyId": "t3-3",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Acculturation is “the process of the meeting of cultures and the changes which result from such meetings.”",
+      "explanation": "True. This is the lecture definition. Bennett’s developmental model describes how people’s intercultural sensitivity develops.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t3-4",
+      "legacyId": "t3-4",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "In Bennett’s developmental model, which stage comes immediately after Minimisation?",
+      "explanation": "Order: Denial → Defense/reversal → Minimisation → Acceptance → Adaptation → Integration.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Denial",
+        "Defense / reversal",
+        "Acceptance",
+        "Integration"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Denial is the first stage.",
+        "Defense/reversal comes before minimisation.",
+        null,
+        "Integration is the last stage."
+      ]
+    },
+    {
+      "key": "gbu100.t3-5",
+      "legacyId": "t3-5",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "After two years in Australia, Hana feels comfortable switching between her home culture and Australian ways, and sees herself as a combination of both. Which Bennett stage is she in?",
+      "explanation": "Integration: people begin to define themselves as a combination of two or more cultures.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Minimisation",
+        "Acceptance",
+        "Adaptation",
+        "Integration"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Minimisation sees only superficial similarities.",
+        "Acceptance accepts differences as equally human, but doesn’t yet build a combined identity.",
+        "Adaptation is empathy and understanding of the other culture.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t3-6",
+      "legacyId": "t3-6",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A manager says: “Deep down everyone is the same, so I don’t need to change how I communicate with staff from other countries.” This reflects Bennett’s:",
+      "explanation": "Minimisation: people start to perceive universals at a superficial level (“we’re all the same”), so they underestimate real differences.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Denial",
+        "Minimisation",
+        "Acceptance",
+        "Adaptation"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Denial is having little experience of other cultures (and, on the slide, aggression to “the other”).",
+        null,
+        "Acceptance recognises and accepts real differences.",
+        "Adaptation involves changing behaviour with empathy, the opposite of this manager."
+      ]
+    },
+    {
+      "key": "gbu100.t3-7",
+      "legacyId": "t3-7",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Hofstede defines culture as:",
+      "explanation": "Hofstede’s definition emphasises that culture is learned (“programming”) and shared by a group (“collective”).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "“The collective programming of the mind which distinguishes the members of one group or category of people from another”",
+        "“A symbolic exchange process where people negotiate shared meaning”",
+        "“The process of the meeting of cultures”",
+        "“All the arts and beliefs of a nationality”"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is the definition of intercultural communication (Ting-Toomey & Chung).",
+        "That is acculturation.",
+        "That is close to macro-culture."
+      ]
+    },
+    {
+      "key": "gbu100.t3-8",
+      "legacyId": "t3-8",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "In Company X, employees never question their manager’s decisions and always use formal titles. Which Hofstede dimension best explains this?",
+      "explanation": "Power distance is how people react to differences in status and social power. Accepting a strict hierarchy suggests HIGH power distance.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Low power distance",
+        "High power distance",
+        "Low uncertainty avoidance",
+        "Femininity"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Low power distance would mean questioning the boss and using first names.",
+        null,
+        "Uncertainty avoidance is about comfort with ambiguity.",
+        "Femininity is about nurturing and supporting values."
+      ]
+    },
+    {
+      "key": "gbu100.t3-9",
+      "legacyId": "t3-9",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "On the lecture’s slide, which country is placed at the HIGH uncertainty-avoidance end of the scale?",
+      "explanation": "The slide shows Greece at the high uncertainty-avoidance end and Singapore at the low end, with Japan, Australia and the USA in between.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Singapore",
+        "USA",
+        "Greece",
+        "Australia"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Singapore is at the low end.",
+        "The USA is towards the low end.",
+        null,
+        "Australia is in the middle."
+      ]
+    },
+    {
+      "key": "gbu100.t3-10",
+      "legacyId": "t3-10",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is a limitation of Hofstede’s model mentioned in the lecture?",
+      "explanation": "Limitations: data collected 1967–1973 and 1985 (old), self-report surveys, and data from one large organisation (too narrow). Still a major accomplishment.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It only studied two countries",
+        "The data came from one large organisation and self-report surveys",
+        "It was collected in 2020 so it is too recent",
+        "It ignores power distance"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It covered many countries.",
+        null,
+        "The data is old, not recent.",
+        "Power distance is one of its dimensions."
+      ]
+    },
+    {
+      "key": "gbu100.t3-11",
+      "legacyId": "t3-11",
+      "week": 3,
+      "type": "tf",
+      "prompt": "According to the lecture’s implications of Hofstede’s model, the slogan should be “think locally, act globally” rather than “think globally, act locally”.",
+      "explanation": "True. The slide says “think globally, act locally” is naive and arrogant because no-one can think globally; we should recognise that we think differently but can still resolve common problems.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t3-12",
+      "legacyId": "t3-12",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "How does House’s GLOBE model compare with Hofstede’s?",
+      "explanation": "GLOBE was developed by House and associates as a larger, more complex study; like Hofstede, it draws more on management and leadership studies.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It is smaller and simpler",
+        "It is a larger and more complex study, also drawing on management and leadership studies",
+        "It only has two dimensions: high and low context",
+        "It is based on the iceberg model"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The opposite: larger and more complex.",
+        null,
+        "High/low context is Hall’s model.",
+        "The iceberg is Hall’s."
+      ]
+    },
+    {
+      "key": "gbu100.t3-13",
+      "legacyId": "t3-13",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which of these is one of House’s GLOBE dimensions that does NOT appear in Hofstede’s list?",
+      "explanation": "GLOBE adds dimensions such as humane orientation, performance orientation, assertiveness and in-group collectivism. Power distance and uncertainty avoidance appear in both.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Power distance",
+        "Uncertainty avoidance",
+        "Humane orientation",
+        "Individualism"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Appears in both models.",
+        "Appears in both models.",
+        null,
+        "Hofstede has individualism–collectivism."
+      ]
+    },
+    {
+      "key": "gbu100.t3-14",
+      "legacyId": "t3-14",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "In House’s GLOBE clusters (from the slide), Australia belongs to which cluster?",
+      "explanation": "The Anglo cluster includes England, Australia, South Africa (white sample), Canada, New Zealand, Ireland and the United States.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Anglo",
+        "Germanic Europe",
+        "Confucian Asia",
+        "Nordic Europe"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Germanic Europe: Austria, Switzerland, the Netherlands, Germany.",
+        "Confucian Asia: Taiwan, Singapore, Hong Kong, South Korea, China, Japan.",
+        "Nordic Europe: Finland, Sweden, Denmark."
+      ]
+    },
+    {
+      "key": "gbu100.t3-15",
+      "legacyId": "t3-15",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A business partner says “that might be difficult” when they mean “no”, expecting you to understand from the situation and their tone. This reflects:",
+      "explanation": "In high-context cultures, messages are placed in context to be understood, nonverbal cues are important, and ambiguity of words is explained by context.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "A low-context culture",
+        "A high-context culture",
+        "Low power distance",
+        "Minimisation"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Low-context cultures prefer clear, explicit language.",
+        null,
+        "Power distance is about status and hierarchy.",
+        "Minimisation is a Bennett stage."
+      ]
+    },
+    {
+      "key": "gbu100.t3-16",
+      "legacyId": "t3-16",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is a feature of a LOW-context culture, according to the slides?",
+      "explanation": "Low-context: messages exchanged without needing context, procedures and goals, low nonverbal use, private space, written agreements, explicit language.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Spoken agreements",
+        "Space is shared",
+        "Written agreements and clear, explicit language",
+        "High use of nonverbal language"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Spoken agreements are high-context.",
+        "Shared space is high-context.",
+        null,
+        "High nonverbal use is high-context."
+      ]
+    },
+    {
+      "key": "gbu100.t3-17",
+      "legacyId": "t3-17",
+      "week": 3,
+      "type": "tf",
+      "prompt": "The lecture says better intercultural communication is a sufficient condition for ending conflict between cultures.",
+      "explanation": "False. It is probably NECESSARY but NOT SUFFICIENT. Intercultural communication does not always solve problems.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t3-18",
+      "legacyId": "t3-18",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "According to the note-taking slide, which three forms can you use to capture information?",
+      "explanation": "Notes can capture information as summaries, paraphrases or quotations, always with bibliographic details.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Summarise, paraphrase, quotations",
+        "Copy, paste, highlight",
+        "Introduction, body, conclusion",
+        "Currency, relevance, authority"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Copying without marking it as a quote risks plagiarism.",
+        "That is essay structure.",
+        "Those are CRAAP criteria."
+      ]
+    },
+    {
+      "key": "gbu100.t3-19",
+      "legacyId": "t3-19",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Original: “The stages that children pass through in the development of language are very consistent. However, the exact age when they hit these milestones varies a lot.” Which is the best paraphrase?",
+      "explanation": "This is version #1 from the slides: it uses different wording but keeps the same meaning, and includes a citation.",
+      "source": "lecture",
+      "sourceRef": "Week 3 Video 3 paraphrase activity",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "As children develop language skills, they usually go through the same stages, but they may reach the stages at different ages (American Speech Language Hearing Association, 2012).",
+        "The stages that are passed through by children in language development are very consistent. However, the exact time when they hit these milestones can be different (American Speech Language Hearing Association, 2012).",
+        "Language development is very different for different children, and there can be variation in the stages they go through (American Speech Language Hearing Association, 2012).",
+        "Children all learn language at exactly the same age."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Too similar to the original: chunks of phrases were copied.",
+        "The meaning has changed: the original says the STAGES are consistent; only the AGES vary.",
+        "Wrong meaning and no citation."
+      ]
+    },
+    {
+      "key": "gbu100.t3-20",
+      "legacyId": "t3-20",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "What is the main difference between a summary and a paraphrase?",
+      "explanation": "A paraphrase restates a short section in your own words (similar length). A summary picks out the main points and is much shorter. Both need citations.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "A summary doesn’t need a citation",
+        "A summary identifies only the most important points and is much shorter than the original",
+        "A paraphrase uses the author’s exact words",
+        "A paraphrase must be longer than the original"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Both need citations.",
+        null,
+        "Exact words are a quotation, not a paraphrase.",
+        "A paraphrase is usually about the same length."
+      ]
+    },
+    {
+      "key": "gbu100.t3-21",
+      "legacyId": "t3-21",
+      "week": 3,
+      "type": "tf",
+      "prompt": "When summarising, you should change technical terms into everyday words.",
+      "explanation": "False. The slides say use your own words, but do NOT change technical terms.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t3-22",
+      "legacyId": "t3-22",
+      "week": 3,
+      "type": "short",
+      "prompt": "List at least four strategies for paraphrasing from the lecture.",
+      "explanation": "Using only one strategy (e.g. synonyms) usually leaves the text too close to the original.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Use synonyms or similar expressions; change the sentence structure; change the length of sentences; change the order of information; take out words you don’t need; change abstract ideas into concrete ones; use reporting verbs to highlight the author’s view. You need to use multiple strategies.",
+      "keyPoints": [
+        "At least four of: synonyms, structure, sentence length, order, remove unnecessary words, abstract → concrete, reporting verbs",
+        "Mentions using multiple strategies together"
+      ]
+    },
+    {
+      "key": "gbu100.t3-23",
+      "legacyId": "t3-23",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which in-text citation is correct for a DIRECT QUOTATION in APA 7th?",
+      "explanation": "Direct quotations need the author surname(s), year and page or paragraph number.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "(Orchiston & Espiner, 2018, p. 251)",
+        "(Orchiston & Espiner)",
+        "(2018, Orchiston & Espiner)",
+        "Orchiston & Espiner, 2018, page two hundred and fifty one"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Missing the year and page.",
+        "Wrong order.",
+        "Wrong format."
+      ]
+    },
+    {
+      "key": "gbu100.t3-24",
+      "legacyId": "t3-24",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is TRUE about the reference list in APA 7th?",
+      "explanation": "The reference list starts on a new page at the end, has a centred “References” title, is alphabetical by first author, double-spaced, with a hanging indent of about 1.25 cm. Each source appears once.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It is ordered by date of publication",
+        "It is in alphabetical order, double-spaced, with a hanging indent",
+        "Each source can appear several times",
+        "It goes at the start of the assignment"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It is alphabetical, not by date.",
+        null,
+        "Each source appears only once in the list (in-text citations can repeat).",
+        "It goes at the end."
+      ]
+    },
+    {
+      "key": "gbu100.t3-25",
+      "legacyId": "t3-25",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "“Youssef (2013) argued that…” is an example of an in-text reference that emphasises:",
+      "explanation": "Putting the author’s name as part of the sentence (narrative citation) emphasises the author. Putting the citation at the end of the sentence emphasises the information.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The information",
+        "The author",
+        "The page number",
+        "The publisher"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Citation at the end of the sentence emphasises the information.",
+        null,
+        "No page number is shown.",
+        "Publishers appear in the reference list, not in-text."
+      ]
+    },
+    {
+      "key": "gbu100.t3-26",
+      "legacyId": "t3-26",
+      "week": 3,
+      "type": "short",
+      "prompt": "Give four reasons for referencing, according to the lecture.",
+      "explanation": "These four reasons link back to academic integrity in Topic 1.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Referencing gives proper credit to the source used, lets readers find the information if needed, provides strength to your argument, and helps you avoid plagiarism.",
+      "keyPoints": [
+        "Give credit to the source",
+        "Readers can find it",
+        "Strengthens your argument",
+        "Avoids plagiarism"
+      ]
+    }
+  ]
+}

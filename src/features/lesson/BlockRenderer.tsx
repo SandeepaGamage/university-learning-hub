@@ -1,7 +1,8 @@
-import type { ReactNode } from 'react'
-import type { Block, ListItem } from '@/content/schema/blocks'
+import { useState, type ReactNode } from 'react'
+import type { Block, ListItem, TableCell } from '@/content/schema/blocks'
 import { renderInline } from '@/content/inline'
 import { Callout, Collapsible, Source } from '@/components/ui'
+import { Icon } from '@/components/Icon'
 import { InteractiveBlock } from '@/interactives/InteractiveBlock'
 
 /** Renders validated lesson blocks with trusted components only. */
@@ -118,36 +119,14 @@ function BlockView({ block }: { block: Block }): ReactNode {
       return (
         <figure className="my-4">
           {block.label && <figcaption className="mb-1 text-sm font-semibold">{renderInline(block.label)}</figcaption>}
-          <div className="formula">{block.expression}</div>
+          <div className="formula">{renderInline(block.expression)}</div>
           {block.explanation && <p className="!mt-1 text-sm text-slate-600 dark:text-slate-400">{renderInline(block.explanation)}</p>}
         </figure>
       )
     case 'table':
-      return (
-        <div className="overflow-x-auto">
-          <table>
-            {block.caption && <caption className="mb-2 text-left text-sm font-semibold">{renderInline(block.caption)}</caption>}
-            <thead>
-              <tr>
-                {block.header.map((h, i) => (
-                  <th key={i} scope="col">
-                    {renderInline(h)}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {block.rows.map((r, i) => (
-                <tr key={i}>
-                  {r.map((c, j) => (
-                    <td key={j}>{renderInline(c)}</td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )
+      return <TableView block={block} />
+    case 'example':
+      return <WorkedExample block={block} />
     case 'collapsible':
       return (
         <Collapsible title={renderInline(block.title)} tone={block.tone}>
@@ -155,6 +134,106 @@ function BlockView({ block }: { block: Block }): ReactNode {
         </Collapsible>
       )
     case 'interactive':
-      return <InteractiveBlock component={block.component} props={block.props} title={block.title} caption={block.caption} />
+      return <InteractiveBlock component={block.component} props={block.props} title={block.title} caption={block.caption} frame={block.frame} />
   }
+}
+
+type TableBlock = Extract<Block, { type: 'table' }>
+
+function Cell({ cell, as, numeric }: { cell: TableCell; as: 'td' | 'th'; numeric: boolean }) {
+  const c = typeof cell === 'string' ? { text: cell } : cell
+  const Tag = c.header ? 'th' : as
+  return (
+    <Tag colSpan={c.colSpan} rowSpan={c.rowSpan} scope={Tag === 'th' && as === 'th' ? 'col' : undefined} className={numeric ? 'whitespace-nowrap text-right font-mono tabular-nums' : undefined}>
+      {renderInline(c.text)}
+    </Tag>
+  )
+}
+
+function TableView({ block }: { block: TableBlock }) {
+  const num = new Set(block.numericColumns ?? [])
+  return (
+    <div className="overflow-x-auto">
+      <table className={block.compact ? 'text-[13px]' : undefined}>
+        {block.caption && <caption className="mb-2 text-left text-sm font-semibold">{renderInline(block.caption)}</caption>}
+        {block.header && (
+          <thead>
+            <tr>
+              {block.header.map((h, i) => (
+                <Cell key={i} cell={h} as="th" numeric={num.has(i)} />
+              ))}
+            </tr>
+          </thead>
+        )}
+        <tbody>
+          {block.rows.map((r, i) => (
+            <tr key={i}>
+              {r.map((c, j) => (
+                <Cell key={j} cell={c} as="td" numeric={num.has(j)} />
+              ))}
+            </tr>
+          ))}
+        </tbody>
+        {block.foot && (
+          <tfoot>
+            <tr className="font-bold">
+              {block.foot.map((c, j) => (
+                <Cell key={j} cell={c} as="td" numeric={num.has(j)} />
+              ))}
+            </tr>
+          </tfoot>
+        )}
+      </table>
+    </div>
+  )
+}
+
+function WorkedExample({ block }: { block: Extract<Block, { type: 'example' }> }) {
+  const [shown, setShown] = useState(0)
+  const done = shown >= block.steps.length
+  return (
+    <div className="card my-6 p-5">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2 text-sm font-bold text-emerald-700 dark:text-emerald-300">
+          <Icon name="calc" className="h-4 w-4" /> Worked example{block.title ? <>: {renderInline(block.title)}</> : null}
+        </div>
+        {block.source && <Source extra={block.extra}>{renderInline(block.source)}</Source>}
+      </div>
+      <div className="[&>p:first-child]:mt-0">
+        <Blocks blocks={block.problem} />
+      </div>
+      <ol className="!my-3 !list-none space-y-2 !pl-0" aria-live="polite">
+        {block.steps.slice(0, shown).map((s, i) => (
+          <li key={i} className="animate-fadeUp flex gap-3 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+            <span className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-600 text-[11px] font-bold text-white">{i + 1}</span>
+            <div className="min-w-0 flex-1 [&>p]:my-0.5">
+              <Blocks blocks={s} />
+            </div>
+          </li>
+        ))}
+      </ol>
+      {done && block.result && (
+        <div className="animate-fadeUp rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 dark:border-emerald-900 dark:bg-emerald-950/40 [&>p]:my-1">
+          <Blocks blocks={block.result} />
+        </div>
+      )}
+      <div className="mt-3 flex flex-wrap gap-2">
+        {!done && (
+          <button type="button" className="btn-soft" onClick={() => setShown((n) => n + 1)}>
+            {shown === 0 ? 'Show the first step' : 'Next step'}
+          </button>
+        )}
+        {!done && (
+          <button type="button" className="btn-ghost" onClick={() => setShown(block.steps.length)}>
+            Show all
+          </button>
+        )}
+        {shown > 0 && (
+          <button type="button" className="btn-ghost" onClick={() => setShown(0)}>
+            <Icon name="redo" className="h-4 w-4" /> Start again
+          </button>
+        )}
+      </div>
+    </div>
+  )
 }

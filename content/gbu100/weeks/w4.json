@@ -1,0 +1,1239 @@
+{
+  "unitId": "gbu100",
+  "number": 4,
+  "title": "Professional Writing, Reports vs Essays & Peer Feedback",
+  "shortTitle": "Writing & reports",
+  "description": "What makes professional and academic writing effective (clarity, accuracy, conciseness, coherence), the four-step writing process and outlines, the differences between essays and reports, their structures, and how to give and receive peer feedback.",
+  "sources": "Week 4 slides: Video 1 (The Writing Process), Video 2 (Report vs Essay), Video 3 (Peer Feedback)",
+  "topicTitle": "Professional Writing, Reports vs Essays & Peer Feedback",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Writing at university and at work is very different from texting a friend. It is **more formal**, more **objective**, and it has to give the reader exactly the information they need. Topic 4 teaches you what effective writing looks like, a **step-by-step process** for producing it, and the two most common formats you will write: the **essay** and the **report**."
+    },
+    {
+      "type": "paragraph",
+      "text": "It finishes with **peer feedback**: how to comment usefully on a classmate’s work, and how to receive comments on yours without getting defensive."
+    }
+  ],
+  "objectives": [
+    "Describe the features of professional and academic writing",
+    "Explain the four qualities of effective writing: clarity, accuracy, conciseness and coherence",
+    "Outline the four steps of the writing process and build an outline",
+    "Compare essays and reports on purpose, structure, style and audience",
+    "Describe the structure of an essay and of a report, including what goes in each report section",
+    "Give feedback using “2 stars and 1 wish” and “plus, minus, what’s next”, and receive feedback well"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w4.professional",
+      "legacySectionId": "professional",
+      "title": "Professional and academic writing",
+      "summary": "Professional and academic writing is more formal, objective, sometimes technical and explicit; it lets you build arguments and communicate ideas effectively.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Compare these two messages about the same thing:"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Text to a friend",
+            "Professional writing"
+          ],
+          "rows": [
+            [
+              "“omg sales were sooo bad last month lol 😬”",
+              "“Sales fell by 18% in March compared with February, mainly because of reduced foot traffic during road works.”"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture lists what makes professional and academic writing different:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "It is different from writing a text message to a friend.",
+            "**More formal.**",
+            "**Objective (impersonal):** based on evidence, not feelings.",
+            "**Technical** (in some cases): uses the correct terms of the field.",
+            "**Explicit:** provides the reader with the information they need.",
+            "It allows you to build arguments and communicate ideas effectively.",
+            "The style of professional and academic writing may differ, but certain writing skills overlap."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w4.four-cs",
+      "legacySectionId": "four-cs",
+      "title": "Effective writing: clarity, accuracy, conciseness, coherence",
+      "summary": "Good writing is clear, accurate, concise and coherent, so readers understand the writer’s thoughts; bad writing is ambiguous, vague, confusing and wordy.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Writers and readers communicate through texts. **Good writing** is clear, accurate, concise and coherent, so readers can understand the writer’s thoughts. **Bad writing** has ambiguity, vagueness, confusion and wordiness, which prevent readers from understanding the writer’s point of view."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "The four Cs of effective writing (click each)",
+            "source": "Lecture: Week 4 Video 1",
+            "items": [
+              {
+                "label": "Clarity",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "**Simplicity:** getting to the point.",
+                        "**Familiarity:** easily recognised ideas and words.",
+                        "**Visibility:** creating mental pictures with words."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "*Unclear:* “The utilisation of the aforementioned resource was suboptimal.” *Clear:* “We didn’t use the new software enough.”"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Accuracy",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "**Precision** and **exactness**.",
+                        "**Attention to detail** and **close observation**."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "*Inaccurate:* “Lots of customers complained recently.” *Accurate:* “42 customers complained between 1 and 15 May.”"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Conciseness",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Getting to the point; brevity and succinctness.",
+                        "Avoid **tautology**: needless repetition (“the end result”, “past history”, “free gift”).",
+                        "Avoid **verbosity**: long-windedness (“due to the fact that” → “because”)."
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Coherence",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Coherence means unity and emphasis:"
+                    },
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Shaping the sentence to emphasise ideas.",
+                        "Linking thoughts in the sentence to achieve unity.",
+                        "Consistent, smooth linking of ideas (using transitions).",
+                        "Placement of ideas can alter their impact (e.g. the main point first)."
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: which quality does this sentence most need to fix?",
+            "items": [
+              {
+                "text": "“The meeting is at the usual time sometime next week.”",
+                "cat": "acc",
+                "why": "Not precise or exact: which day and time?"
+              },
+              {
+                "text": "“In my personal opinion, I personally think that…”",
+                "cat": "con",
+                "why": "Tautology: “personal”, “my” and “I personally” repeat the same idea."
+              },
+              {
+                "text": "“The paradigm shift leverages synergistic deliverables.”",
+                "cat": "cla",
+                "why": "Not simple or familiar; jargon creates no mental picture."
+              },
+              {
+                "text": "A paragraph jumps from pricing to staff holidays to pricing again with no linking words.",
+                "cat": "coh",
+                "why": "Ideas are not linked smoothly; no unity."
+              },
+              {
+                "text": "“At this point in time, owing to the fact that the budget has been exceeded…”",
+                "cat": "con",
+                "why": "Verbosity: “now, because the budget is over…”"
+              },
+              {
+                "text": "A report says the survey had “about 200-ish people” when it had 187.",
+                "cat": "acc"
+              }
+            ],
+            "cats": [
+              {
+                "id": "cla",
+                "label": "Clarity"
+              },
+              {
+                "id": "acc",
+                "label": "Accuracy"
+              },
+              {
+                "id": "con",
+                "label": "Conciseness"
+              },
+              {
+                "id": "coh",
+                "label": "Coherence"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w4.process",
+      "legacySectionId": "process",
+      "title": "The writing process: prewriting, drafting, revising, editing",
+      "summary": "Step 1 prewriting (develop topic, research, evaluate sources, outline); Step 2 drafting from the outline; Step 3 revising content and organisation; Step 4 editing and proofreading.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the four steps of the writing process",
+            "source": "Lecture: Week 4 Video 1",
+            "extra": false,
+            "steps": [
+              "Prewriting",
+              "Drafting",
+              "Revising",
+              "Editing & proofreading"
+            ],
+            "explain": "Big-picture changes (revising) come BEFORE small surface fixes (editing and proofreading). There is no point fixing commas in a paragraph you might delete."
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 1: Prewriting"
+        },
+        {
+          "type": "paragraph",
+          "text": "Develop your topic → research support → evaluate sources → outline the structure. (The first three are exactly the research steps from Topics 2 and 3.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "**To create an outline:** write your **thesis statement** at the beginning; list the major points that support it; list supporting ideas or arguments for each point; keep sub-dividing until the outline is fully developed. The structure changes depending on the assignment or type of writing."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Part",
+            "What goes in it (slide outline)"
+          ],
+          "rows": [
+            [
+              "Introduction",
+              "Introduce the area of focus · background information / context · thesis statement"
+            ],
+            [
+              "Point 1, 2, 3…",
+              "Minor points related to the point · evidence · analysis of evidence"
+            ],
+            [
+              "Conclusion",
+              "Restatement of thesis and summary of main points · next steps or recommendations · limitations"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 2: Drafting"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Use your outline to start writing.",
+            "Keep writing: it doesn’t have to be perfect.",
+            "Put in the information from your notes, but make sure you don’t plagiarise."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 3: Revising"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Read through your draft.",
+            "Rearrange words, sentences or paragraphs into a clear and logical order.",
+            "Add or take out parts; do more research if needed.",
+            "Change words that are overused or unclear; add transitions.",
+            "Have someone read it and give you feedback (see peer feedback, section 6)."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 4: Edit and proofread"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Check for errors in spelling, capitalisation and punctuation.",
+            "Check for grammatical errors.",
+            "Check for appropriate style formatting (use the style guide from the previous week, i.e. APA 7th)."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: which step of the writing process is this?",
+            "items": [
+              {
+                "text": "Writing your thesis statement and listing three main points",
+                "cat": "pre"
+              },
+              {
+                "text": "Writing the whole first version quickly, without stopping to fix sentences",
+                "cat": "draft"
+              },
+              {
+                "text": "Moving paragraph 4 to the start because it makes the argument clearer",
+                "cat": "rev"
+              },
+              {
+                "text": "Fixing “thier” to “their” and checking APA formatting",
+                "cat": "edit"
+              },
+              {
+                "text": "Asking a friend to read the draft and give feedback",
+                "cat": "rev"
+              },
+              {
+                "text": "Evaluating sources with the CRAAP test",
+                "cat": "pre"
+              }
+            ],
+            "cats": [
+              {
+                "id": "pre",
+                "label": "1. Prewriting"
+              },
+              {
+                "id": "draft",
+                "label": "2. Drafting"
+              },
+              {
+                "id": "rev",
+                "label": "3. Revising"
+              },
+              {
+                "id": "edit",
+                "label": "4. Editing & proofreading"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w4.essay-vs-report",
+      "legacySectionId": "essay-vs-report",
+      "title": "Essays vs reports",
+      "summary": "Essays present a writer’s argument in paragraphs for marks in the academic world; reports present objective information in headed sections for a specific audience in the world of work, usually with a summary and recommendations.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This is a very likely quiz area, because the lecture gives a detailed comparison. Learn the pattern: essays are about an **argument**; reports are about **facts that help someone decide**."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Feature",
+            "Essay",
+            "Report"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Presents a particular writer’s claim or argument",
+              "Provides objective information; can be constructed collaboratively"
+            ],
+            [
+              "Structure",
+              "Paragraphs, with key points in topic sentences",
+              "Highly structured into sections identified using headings"
+            ],
+            [
+              "How it is read",
+              "From beginning to end; paragraphs read in the context of the whole",
+              "Sections can be read in isolation; the reader can dip in and out"
+            ],
+            [
+              "Nature",
+              "Subjective argument or interpretation",
+              "Objective report and analysis of facts"
+            ],
+            [
+              "Theory / practice",
+              "Grounded in theory, sometimes linked to practice",
+              "Grounded in practice, often linked to theory"
+            ],
+            [
+              "Audience",
+              "A generalised audience",
+              "A specific audience"
+            ],
+            [
+              "Visuals",
+              "Meaning conveyed through text and sentences",
+              "Includes tables, graphs and diagrams; dot points for conciseness"
+            ],
+            [
+              "Context",
+              "Academic world: submitted for marks; one of many submitted",
+              "World of work: submitted to aid decision-making and problem solving; usually only one submitted"
+            ],
+            [
+              "Summary",
+              "Not often included",
+              "Usually given, mentioning key conclusions and recommendations"
+            ],
+            [
+              "Recommendations",
+              "Not usually made",
+              "Usually made: a specific course of action the reader may take"
+            ],
+            [
+              "Paragraphs",
+              "Tend to be longer",
+              "Tend to be shorter"
+            ],
+            [
+              "Numbering",
+              "Sections and subsections not often numbered",
+              "Often numbered; clear signposts to structure"
+            ],
+            [
+              "Bullet points",
+              "Not often used",
+              "Sometimes used"
+            ],
+            [
+              "Opinions",
+              "Often expressed throughout",
+              "Reserved for conclusions and recommendations"
+            ],
+            [
+              "Style",
+              "Impersonal and objective, or personal and subjective",
+              "Tends to be impersonal and objective"
+            ],
+            [
+              "Referencing",
+              "May be extensive; secondary data predominate",
+              "Usually light; primary data may be used as much as secondary"
+            ],
+            [
+              "Authorship",
+              "Usually individual",
+              "Often collective"
+            ],
+            [
+              "Presentation",
+              "Usually does not lead to a spoken presentation",
+              "Can often lead to an oral presentation"
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: essay or report?",
+            "items": [
+              {
+                "text": "Has numbered sections like 2.1 and 2.2",
+                "cat": "r"
+              },
+              {
+                "text": "Presents the writer’s own argument from beginning to end",
+                "cat": "e"
+              },
+              {
+                "text": "Includes an executive summary and recommendations",
+                "cat": "r"
+              },
+              {
+                "text": "Written by one student for marks, among many submitted on the same question",
+                "cat": "e"
+              },
+              {
+                "text": "The reader can jump straight to the section they need",
+                "cat": "r"
+              },
+              {
+                "text": "Extensive referencing, mostly secondary sources",
+                "cat": "e"
+              },
+              {
+                "text": "Uses survey data the team collected itself (primary data)",
+                "cat": "r"
+              },
+              {
+                "text": "Opinions appear throughout, not just at the end",
+                "cat": "e"
+              }
+            ],
+            "cats": [
+              {
+                "id": "e",
+                "label": "Essay"
+              },
+              {
+                "id": "r",
+                "label": "Report"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w4.structures",
+      "legacySectionId": "structures",
+      "title": "Essay structure and report structure",
+      "summary": "Essay: introduction (topic, thesis, outline), body (main ideas, evidence), conclusion (restate, sum up, big picture). Report: title page, executive summary, contents, introduction, method, results, discussion, conclusion, recommendations, references, appendices.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Essay structure"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Part",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "Introduction",
+              "Introduce the topic/content · state your argument (thesis statement) · outline the main points"
+            ],
+            [
+              "Body",
+              "Main ideas · supporting evidence"
+            ],
+            [
+              "Conclusion",
+              "Restate the argument · sum up the main points · relate to the broader topic or “big picture”"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Report structure"
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: put the report sections in order",
+            "source": "Lecture: Week 4 Video 2",
+            "extra": false,
+            "steps": [
+              "Title page",
+              "Executive summary (abstract)",
+              "Table of contents",
+              "Introduction",
+              "Method",
+              "Results",
+              "Discussion",
+              "Conclusion",
+              "Recommendations",
+              "References",
+              "Appendices"
+            ],
+            "explain": "Beginning: title page, executive summary, contents, introduction. Middle: method, results, discussion. End: conclusion, recommendations, references, appendices."
+          }
+        },
+        {
+          "type": "table",
+          "header": [
+            "Section",
+            "What it contains (slides)"
+          ],
+          "rows": [
+            [
+              "Executive summary / abstract",
+              "A quick version of the report: summarises the main points and gives an overview, including the aim, scope and main findings, without supporting evidence"
+            ],
+            [
+              "Introduction",
+              "**Background** (the circumstances that led to the report) · **Purpose** of the report · **Scope** (the issues discussed)"
+            ],
+            [
+              "Method / Results",
+              "Relevant if you are conducting research. Method: participants and the research methods used to collect data. Results: details of the findings; present the data here"
+            ],
+            [
+              "Discussion",
+              "The **largest section**, which determines the quality of the report. The argument is developed clearly and logically, divided into sections and subsections. State the main findings or themes, interpret and weave the results together to show what they mean, and link them to other research"
+            ],
+            [
+              "Conclusion",
+              "Briefly summarise what has been said, leading to the conclusion; reinforce the reader’s understanding and relate to the objectives; give the writer’s interpretation and evaluation"
+            ],
+            [
+              "Recommendations",
+              "The final section (sometimes included in the conclusion). Suggest specific actions, based on the conclusions"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mix-ups",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Executive summary vs introduction:** the summary gives the main *findings* (it is a mini version of the whole report); the introduction gives the *background, purpose and scope* (it sets up the report)."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Conclusion vs recommendations:** the conclusion says what the findings *mean*; recommendations say what the reader should *do*, and they must be based on the conclusions."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A café chain asked you to investigate falling weekend sales."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "“Weekend sales fell 15% in 2025. This report investigates why and recommends three actions.” → **Executive summary** (main findings in brief)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "“This report was requested after six months of falling sales. It covers the three Sydney stores only.” → **Introduction** (background and scope)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "“120 customers completed an online survey.” → **Method**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "“68% of respondents said queues were too long.” → **Results**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "“Long queues appear to be the main cause, which matches research on customer waiting time.” → **Discussion**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "“Hire two extra baristas on Saturdays.” → **Recommendations**."
+              }
+            ]
+          ],
+          "title": "Which report section does each sentence belong to?",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Notice how each section has a different job. A good report puts each piece of information in the right place."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w4.peer",
+      "legacySectionId": "peer",
+      "title": "Peer feedback: giving and receiving",
+      "summary": "Peer feedback is students exchanging information about performance against learning intentions and success criteria; it is not about grades. Use 2 Stars & 1 Wish or Plus/Minus/What’s next, follow the tips for giving, and be Explicit, Attentive, Aware and Silent when receiving.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Peer feedback",
+          "source": "Week 4 Video 3",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Peer feedback involves students giving and receiving information about performance or understanding in relation to learning intentions and success criteria (what the task is trying to achieve and how it is judged)."
+            }
+          ],
+          "why": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "It is not about judgments (not giving grades).",
+                "Specific comments “pinpoint” areas for development.",
+                "Giving feedback and talking about assessment helps students build a better understanding of quality."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Two practical techniques"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Technique",
+            "How it works",
+            "Example (extra)"
+          ],
+          "rows": [
+            [
+              "**2 Stars & 1 Wish**",
+              "Two positive comments (stars) and one constructive comment (wish)",
+              "⭐ Your introduction clearly states your argument. ⭐ Your evidence in paragraph 2 is very convincing. 🙏 I wish the conclusion linked back to the thesis."
+            ],
+            [
+              "**Plus, minus, what’s next**",
+              "Comment on what was done well, point out a misconception or misunderstanding, and suggest a strategy",
+              "+ Clear headings. − The executive summary only describes the background. → Add your main findings and recommendations to it."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Tips on giving feedback"
+        },
+        {
+          "type": "paragraph",
+          "text": "Be realistic and specific · be sensitive to the goals of the person · be descriptive · be consciously non-judgmental · be diligent · be direct · be positive · be aware of your own emotions · don’t compare."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Tips on receiving feedback: E-A-A-S"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Be…",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Explicit**",
+              "Be clear about what kind of feedback you are seeking"
+            ],
+            [
+              "**Attentive**",
+              "Focus on what the person wants you to know"
+            ],
+            [
+              "**Aware**",
+              "Notice your own reactions; acting as if the feedback is for someone else helps with negative reactions"
+            ],
+            [
+              "**Silent**",
+              "Refrain from responding; listen carefully. If you need to explain, wait"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: typo",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide spells the last one “Silient”. It means **Silent**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: good feedback or poor feedback?",
+            "items": [
+              {
+                "text": "“Your second paragraph needs a source to support the 40% statistic.”",
+                "cat": "good",
+                "why": "Specific and descriptive."
+              },
+              {
+                "text": "“This is bad.”",
+                "cat": "poor",
+                "why": "Judgmental and not specific."
+              },
+              {
+                "text": "“Mine was much better than yours.”",
+                "cat": "poor",
+                "why": "Don’t compare."
+              },
+              {
+                "text": "“Your headings make the report easy to navigate, and your charts are clear. One wish: add recommendations.”",
+                "cat": "good",
+                "why": "2 Stars & 1 Wish."
+              },
+              {
+                "text": "“I’d give it 5 out of 10.”",
+                "cat": "poor",
+                "why": "Peer feedback is not about grades."
+              },
+              {
+                "text": "Receiving feedback and immediately arguing with every point",
+                "cat": "poor",
+                "why": "When receiving, be silent and listen; explain later if needed."
+              }
+            ],
+            "cats": [
+              {
+                "id": "good",
+                "label": "Good feedback practice"
+              },
+              {
+                "id": "poor",
+                "label": "Poor feedback practice"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Professional/academic writing is formal, objective, sometimes technical and explicit.",
+    "Effective writing = clarity, accuracy, conciseness, coherence; avoid ambiguity, vagueness, confusion and wordiness.",
+    "Writing process: prewriting (incl. outline with a thesis) → drafting → revising → editing & proofreading.",
+    "Essays argue a claim in paragraphs for marks; reports present objective facts in headed sections to help a specific reader decide.",
+    "Report: summary, introduction (background, purpose, scope), method, results, discussion (largest), conclusion, recommendations.",
+    "Peer feedback: 2 Stars & 1 Wish, or Plus/Minus/What’s next. Receive it by being Explicit, Attentive, Aware and Silent."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Editing and revising are the same.",
+      "right": "Revising = big changes to content and order. Editing/proofreading = spelling, grammar, punctuation and formatting."
+    },
+    {
+      "wrong": "Your draft should be perfect.",
+      "right": "The lecture says keep writing; the draft doesn’t have to be perfect. You fix it when revising."
+    },
+    {
+      "wrong": "Reports are written for a general audience.",
+      "right": "Reports are for a specific audience; essays are for a generalised audience."
+    },
+    {
+      "wrong": "Essays usually include recommendations and an executive summary.",
+      "right": "Those are report features. Essays rarely have a summary or recommendations."
+    },
+    {
+      "wrong": "The executive summary is the same as the introduction.",
+      "right": "The executive summary gives the main findings; the introduction gives background, purpose and scope."
+    },
+    {
+      "wrong": "Peer feedback means giving your classmate a mark.",
+      "right": "Peer feedback is not about judgments or grades; it pinpoints areas for development."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Professional / academic writing",
+      "definition": "Formal, objective (impersonal), sometimes technical, explicit writing that gives readers the information they need and builds arguments effectively."
+    },
+    {
+      "term": "Objective",
+      "definition": "Based on facts and evidence rather than personal feelings (impersonal)."
+    },
+    {
+      "term": "Explicit",
+      "definition": "Stated clearly and fully, leaving nothing for the reader to guess."
+    },
+    {
+      "term": "Clarity",
+      "definition": "Writing that is simple, familiar and visible (creates mental pictures), so readers easily understand."
+    },
+    {
+      "term": "Accuracy",
+      "definition": "Writing that is precise and exact, with attention to detail and close observation."
+    },
+    {
+      "term": "Conciseness",
+      "definition": "Getting to the point with brevity and succinctness; avoiding tautology and verbosity."
+    },
+    {
+      "term": "Coherence",
+      "definition": "Unity and emphasis: ideas are linked smoothly and consistently, and placed for the right impact."
+    },
+    {
+      "term": "Tautology",
+      "definition": "Needless repetition, saying the same thing twice (e.g. “free gift”, “past history”)."
+    },
+    {
+      "term": "Verbosity",
+      "definition": "Long-windedness: using more words than needed."
+    },
+    {
+      "term": "Thesis statement",
+      "definition": "A sentence (or two) in the introduction stating your main argument and outlining your main points."
+    },
+    {
+      "term": "Outline",
+      "definition": "A plan of your writing: thesis, major points, and supporting ideas for each point."
+    },
+    {
+      "term": "Prewriting",
+      "definition": "Step 1 of the writing process: developing the topic, researching, evaluating sources and outlining."
+    },
+    {
+      "term": "Drafting",
+      "definition": "Step 2: writing a first version from your outline without worrying about perfection."
+    },
+    {
+      "term": "Revising",
+      "definition": "Step 3: improving the content and organisation (rearranging, adding, cutting, more research, transitions, feedback)."
+    },
+    {
+      "term": "Editing & proofreading",
+      "definition": "Step 4: checking spelling, capitalisation, punctuation, grammar and style formatting."
+    },
+    {
+      "term": "Transition",
+      "definition": "A word or phrase that links ideas (e.g. however, therefore, in addition)."
+    },
+    {
+      "term": "Essay",
+      "definition": "An academic text presenting a writer’s claim or argument, structured by paragraphs and read from beginning to end."
+    },
+    {
+      "term": "Report",
+      "definition": "A highly structured, objective document with headed sections, written for a specific audience to aid decision-making and problem solving."
+    },
+    {
+      "term": "Executive summary / abstract",
+      "definition": "A quick version of a report: its aim, scope and main findings, without supporting evidence."
+    },
+    {
+      "term": "Scope",
+      "definition": "The boundaries of a report: which issues it covers."
+    },
+    {
+      "term": "Recommendations",
+      "definition": "Specific actions suggested to the reader, based on the report’s conclusions."
+    },
+    {
+      "term": "Appendices",
+      "definition": "Extra supporting material placed at the end of a report."
+    },
+    {
+      "term": "Primary data",
+      "definition": "Information you collect yourself (e.g. a survey you run)."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Information collected by someone else (e.g. journal articles, government statistics)."
+    },
+    {
+      "term": "Peer feedback",
+      "definition": "Students giving and receiving information about performance or understanding in relation to learning intentions and success criteria."
+    },
+    {
+      "term": "2 Stars & 1 Wish",
+      "definition": "A feedback technique: two positive comments (stars) and one constructive comment (wish)."
+    },
+    {
+      "term": "Plus, minus, what’s next",
+      "definition": "A feedback technique: what was done well, a misconception or misunderstanding, and a strategy to improve."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Signs of bad writing",
+      "back": "Ambiguity, vagueness, confusion and wordiness."
+    },
+    {
+      "front": "The three parts of clarity",
+      "back": "Simplicity (getting to the point), familiarity (easily recognised ideas), visibility (mental pictures)."
+    },
+    {
+      "front": "Tautology vs verbosity",
+      "back": "Tautology = needless repetition (“free gift”). Verbosity = long-windedness (“at this point in time”)."
+    },
+    {
+      "front": "What goes in the conclusion of an outline?",
+      "back": "Restatement of thesis and summary of main points; next steps or recommendations; limitations."
+    },
+    {
+      "front": "Which report section is the largest?",
+      "back": "The discussion: it determines the quality of the report."
+    },
+    {
+      "front": "Three parts of a report introduction",
+      "back": "Background, purpose, scope."
+    },
+    {
+      "front": "Essay vs report: referencing and data",
+      "back": "Essays: referencing may be extensive; secondary data predominate. Reports: referencing usually light; primary data used as much as secondary."
+    },
+    {
+      "front": "Nine tips for giving feedback",
+      "back": "Realistic & specific; sensitive to goals; descriptive; non-judgmental; diligent; direct; positive; aware of your emotions; don’t compare."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Professional writing",
+      "formula": "Formal · Objective (impersonal) · Technical (sometimes) · Explicit",
+      "use": "Describe academic/professional writing.",
+      "example": "Not like a text to a friend."
+    },
+    {
+      "name": "Effective writing: the 4 Cs",
+      "formula": "Clarity · Accuracy · Conciseness · Coherence",
+      "use": "Judge or improve writing.",
+      "example": "“Due to the fact that” → “because” (conciseness)."
+    },
+    {
+      "name": "Clarity",
+      "formula": "Simplicity · Familiarity · Visibility",
+      "use": "Clarity questions.",
+      "example": "Create mental pictures with words."
+    },
+    {
+      "name": "Writing process",
+      "formula": "1 Prewriting → 2 Drafting → 3 Revising → 4 Editing & proofreading",
+      "use": "Any writing task.",
+      "example": "Outline belongs to prewriting."
+    },
+    {
+      "name": "Essay structure",
+      "formula": "Introduction (topic, thesis, outline) · Body (ideas + evidence) · Conclusion (restate, sum up, big picture)",
+      "use": "Essay questions.",
+      "example": "Thesis statement goes in the introduction."
+    },
+    {
+      "name": "Report structure",
+      "formula": "Title page · Executive summary · Contents · Introduction · Method · Results · Discussion · Conclusion · Recommendations · References · Appendices",
+      "use": "Report questions.",
+      "example": "Discussion = largest section."
+    },
+    {
+      "name": "Report introduction",
+      "formula": "Background · Purpose · Scope",
+      "use": "Writing an introduction.",
+      "example": "Scope = issues covered."
+    },
+    {
+      "name": "Feedback techniques",
+      "formula": "2 Stars & 1 Wish · Plus, minus, what’s next",
+      "use": "Giving peer feedback.",
+      "example": "Two positives + one improvement."
+    },
+    {
+      "name": "Receiving feedback",
+      "formula": "Explicit · Attentive · Aware · Silent",
+      "use": "Receiving peer feedback.",
+      "example": "Listen first; explain later."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.essay-report",
+      "title": "Essay vs Report",
+      "a": "Essay",
+      "b": "Report",
+      "rows": [
+        [
+          "Purpose",
+          "Writer’s claim or argument",
+          "Objective information to aid decisions"
+        ],
+        [
+          "Structure",
+          "Paragraphs, topic sentences",
+          "Headed, often numbered sections"
+        ],
+        [
+          "Reading",
+          "Beginning to end",
+          "Dip in and out"
+        ],
+        [
+          "Audience",
+          "Generalised",
+          "Specific"
+        ],
+        [
+          "Summary & recommendations",
+          "Not usually",
+          "Usually"
+        ],
+        [
+          "Opinions",
+          "Throughout",
+          "In conclusions and recommendations"
+        ],
+        [
+          "Data & referencing",
+          "Extensive referencing; mostly secondary",
+          "Light referencing; primary data used too"
+        ],
+        [
+          "Authorship",
+          "Usually individual",
+          "Often collective"
+        ]
+      ],
+      "tip": "Essay = an argument for marks. Report = facts for someone who has to make a decision."
+    },
+    {
+      "key": "gbu100.revise-edit",
+      "title": "Revising vs Editing & proofreading",
+      "a": "Revising (step 3)",
+      "b": "Editing & proofreading (step 4)",
+      "rows": [
+        [
+          "Focus",
+          "Content and organisation",
+          "Surface correctness"
+        ],
+        [
+          "Actions",
+          "Rearrange, add or cut parts, more research, add transitions, get feedback",
+          "Spelling, capitalisation, punctuation, grammar, style formatting"
+        ],
+        [
+          "Scale",
+          "Big picture",
+          "Sentence level"
+        ]
+      ],
+      "tip": "Revise first, then edit: don’t polish a paragraph you might delete."
+    },
+    {
+      "key": "gbu100.summary-intro",
+      "title": "Executive summary vs Introduction (report)",
+      "a": "Executive summary",
+      "b": "Introduction",
+      "rows": [
+        [
+          "Job",
+          "A quick version of the whole report",
+          "Sets up the report"
+        ],
+        [
+          "Contains",
+          "Aim, scope and main findings (no evidence)",
+          "Background, purpose, scope"
+        ],
+        [
+          "Includes findings?",
+          "Yes",
+          "No"
+        ]
+      ],
+      "tip": "A busy manager might read ONLY the executive summary, so it must contain the findings."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 4 Video 1, slides 3–4",
+      "covers": "Objectives; professional and academic writing",
+      "lessonKey": "gbu100.w4.professional"
+    },
+    {
+      "material": "Week 4 Video 1, slides 5–10",
+      "covers": "Effective writing: clarity, accuracy, conciseness, coherence",
+      "lessonKey": "gbu100.w4.four-cs"
+    },
+    {
+      "material": "Week 4 Video 1, slides 11–16",
+      "covers": "Writing process: prewriting and outlines, drafting, revising, editing",
+      "lessonKey": "gbu100.w4.process"
+    },
+    {
+      "material": "Week 4 Video 2, slides 3–5",
+      "covers": "Essay vs report comparison tables",
+      "lessonKey": "gbu100.w4.essay-vs-report"
+    },
+    {
+      "material": "Week 4 Video 2, slides 6–15",
+      "covers": "Essay structure; report structure and sections",
+      "lessonKey": "gbu100.w4.structures"
+    },
+    {
+      "material": "Week 4 Video 3",
+      "covers": "Peer feedback: what, why, techniques, giving and receiving tips",
+      "lessonKey": "gbu100.w4.peer"
+    }
+  ]
+}

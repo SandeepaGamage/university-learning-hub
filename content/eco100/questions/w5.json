@@ -1,0 +1,819 @@
+{
+  "unitId": "eco100",
+  "week": 5,
+  "questions": [
+    {
+      "key": "eco100.t5-t1",
+      "legacyId": "t5-t1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which of the following is NOT a characteristic of a perfectly competitive market?",
+      "explanation": "Perfectly competitive firms are price TAKERS: each is too small to affect the market price. The other three are genuine features.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "There is a large number of small firms",
+        "Firms sell a homogeneous product",
+        "Firms can easily enter or exit the market",
+        "Firms are price makers, not price takers"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "This IS a feature of perfect competition.",
+        "This IS a feature: products are identical.",
+        "This IS a feature: there are no barriers to entry.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t5-t2",
+      "legacyId": "t5-t2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Under perfect competition, a firm is a price taker because:",
+      "explanation": "Products are identical and there are many sellers, so if one firm charges even slightly more, buyers simply go elsewhere. Its demand curve is horizontal at the market price.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "setting a higher price results in profits as other firms enter",
+        "each firm’s product is perceived as different",
+        "each firm has a significant market share",
+        "setting a price higher than the going price results in zero sales, as consumers can choose between many producers"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "A higher price brings zero sales, not profits.",
+        "Products are identical in perfect competition.",
+        "Each firm has a tiny market share.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t5-t3",
+      "legacyId": "t5-t3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The monopolistic competition market structure is characterised by:",
+      "explanation": "Monopolistic competition has many small firms, differentiated products and easy entry and exit (think cafés, hairdressers, restaurants).",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "many small firms and easy market entry and exit",
+        "many large firms and differentiated products",
+        "many small firms and a homogeneous product",
+        "few firms and a homogeneous product"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The firms are small, not large.",
+        "Products are differentiated, not homogeneous (that is perfect competition).",
+        "Few firms describes oligopoly."
+      ]
+    },
+    {
+      "key": "eco100.t5-t4",
+      "legacyId": "t5-t4",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Firms in monopolistic competition can charge a higher price (than perfectly competitive firms).",
+      "explanation": "True. Because their product is differentiated (brand, location, style), each firm has a downward-sloping demand curve and some power to set a higher price.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "eco100.t5-t5",
+      "legacyId": "t5-t5",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Because monopolistically competitive firms can charge a higher price when they differentiate their product, advertising is irrelevant to their success.",
+      "explanation": "False under standard theory: advertising is one of the main ways these firms differentiate their product and build brand loyalty, so it is very relevant. Note: the answer key printed in the tutorial sheet lists “T” for this item, which looks like a typo. Check with your tutor before the quiz.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "note": "The tutorial answer key says True. Standard economics says False. Ask your tutor.",
+      "answer": false
+    },
+    {
+      "key": "eco100.t5-t6",
+      "legacyId": "t5-t6",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "An oligopoly is characterised by having:",
+      "explanation": "An oligopoly is dominated by a few large firms, so a small number of firms hold most of the market: a HIGH concentration ratio.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a low concentration ratio and a few large independent firms",
+        "a high concentration ratio and a few large independent firms",
+        "many small firms that cannot dominate the market",
+        "a few large independent firms"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A few dominant firms means a high concentration ratio, not low.",
+        null,
+        "That describes perfect or monopolistic competition.",
+        "True but incomplete: the best answer also mentions the high concentration ratio."
+      ]
+    },
+    {
+      "key": "eco100.t5-t7",
+      "legacyId": "t5-t7",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "An oligopoly is a market structure in which:",
+      "explanation": "Oligopolies have a few firms. The product can be identical (petrol, steel) or differentiated (cars, smartphones).",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "one firm has 100% of the market",
+        "there are many small firms",
+        "there are many small firms with no control over price",
+        "there are few firms selling either a homogeneous or differentiated product"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "That is a monopoly.",
+        "Many firms describes competitive structures.",
+        "That is perfect competition.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t5-t8",
+      "legacyId": "t5-t8",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "When Pepsi considers a price rise, it must think about how Coke will react. This is called:",
+      "explanation": "In an oligopoly each firm’s best decision depends on what its rivals do. That is mutual interdependence, the reason game theory is used.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 8",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "mutual interdependence",
+        "price leadership",
+        "collusion",
+        "monopolistic competition"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Price leadership is when one firm sets the price and others follow.",
+        "Collusion is an agreement to fix prices or output.",
+        "Coke and Pepsi are an oligopoly, not monopolistic competition."
+      ]
+    },
+    {
+      "key": "eco100.t5-t9",
+      "legacyId": "t5-t9",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The oligopoly market structure does NOT have which characteristic?",
+      "explanation": "Oligopolies have a FEW large sellers, never many small ones. Their product can be homogeneous or differentiated.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Few sellers",
+        "Homogeneous product",
+        "Differentiated product",
+        "Many small sellers"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Few sellers is the defining feature.",
+        "Some oligopolies sell identical products.",
+        "Some oligopolies sell differentiated products.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t5-t10",
+      "legacyId": "t5-t10",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Under monopoly, consumers:",
+      "explanation": "There is only one seller and no close substitutes, so the consumer’s only choice is to buy from the monopolist or go without.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "can influence the price",
+        "have a choice of many producers",
+        "have a choice to buy the product or do without it",
+        "can get a variety of products from several suppliers"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "The monopolist sets the price, not consumers.",
+        "There is only one producer.",
+        null,
+        "There is only one supplier."
+      ]
+    },
+    {
+      "key": "eco100.t5-t11",
+      "legacyId": "t5-t11",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which barrier to entry creates a NATURAL monopoly such as a water provider?",
+      "explanation": "When the fixed costs are huge (pipes, networks), one firm can supply the whole market more cheaply than two or more could. Economies of scale make it “natural” to have one firm.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Legal barriers like government franchises",
+        "Economies of scale",
+        "Ownership of a vital resource",
+        "Patents and copyright"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That creates a legal monopoly.",
+        null,
+        "That is a resource monopoly.",
+        "Patents create legal monopolies."
+      ]
+    },
+    {
+      "key": "eco100.t5-t12",
+      "legacyId": "t5-t12",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The only dentist in a small, isolated country town is an example of:",
+      "explanation": "One seller with no close local substitute is a (local) monopoly.",
+      "source": "workshop",
+      "sourceRef": "T5 Market Structure tutorial, MCQ 12",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "an oligopoly",
+        "a monopolistically competitive firm",
+        "a monopoly",
+        "a competitive firm"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "An oligopoly needs a few firms.",
+        "That needs many competing firms.",
+        null,
+        "That needs many sellers of an identical product."
+      ]
+    },
+    {
+      "key": "eco100.t5-w1",
+      "legacyId": "t5-w1",
+      "week": 5,
+      "type": "num",
+      "prompt": "A perfectly competitive firm: TFC = $100; TVC for Q = 1–5 is $120, $200, $290, $430, $590. The market price is $150. How many units maximise profit?",
+      "explanation": "Produce 4 units for an economic profit of $70. The firm breaks even at 2 units (profit = 0).",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section A Q1",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 4,
+      "tolerance": 0,
+      "unit": "units",
+      "steps": [
+        "TR = 150 × Q: 150, 300, 450, 600, 750.",
+        "TC = 100 + TVC: 220, 300, 390, 530, 690.",
+        "Profit = TR − TC: −70, 0, 60, 70, 60.",
+        "The highest profit is $70, at Q = 4. (Check: MC of the 4th unit = $140 < $150, MC of the 5th = $160 > $150.)"
+      ]
+    },
+    {
+      "key": "eco100.t5-w1b",
+      "legacyId": "t5-w1b",
+      "week": 5,
+      "type": "num",
+      "prompt": "Same firm (TFC $100; TVC $120, $200, $290, $430, $590; price $150). At what output does the firm break even (profit = 0)?",
+      "explanation": "The firm breaks even at 2 units.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section A Q1",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 2,
+      "tolerance": 0,
+      "unit": "units",
+      "steps": [
+        "At Q = 2: TR = $300, TC = 100 + 200 = $300.",
+        "Profit = 0, so the firm breaks even."
+      ]
+    },
+    {
+      "key": "eco100.t5-w2",
+      "legacyId": "t5-w2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "“Regardless of short run or long run, a firm should keep operating as long as P > AVC.” Is this right?",
+      "explanation": "Short run: fixed costs are sunk, so operating while P > AVC reduces the loss. Long run: nothing is fixed, so a firm that cannot cover average TOTAL cost should exit.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section A Q2 (also T5 tutorial Q8)",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Agree: P > AVC is always enough",
+        "Disagree: in the short run P > AVC is enough (fixed costs must be paid anyway), but in the long run the firm must cover ALL costs (P ≥ ATC) or it should leave",
+        "Disagree: the firm should always shut down if it makes a loss",
+        "Agree, but only for monopolies"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It is only true in the short run.",
+        null,
+        "In the short run, staying open while P > AVC makes the loss smaller than shutting down.",
+        "The rule applies to all firms, and it is about the time period."
+      ]
+    },
+    {
+      "key": "eco100.t5-w3",
+      "legacyId": "t5-w3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "In perfect competition, the INDUSTRY has a ___ demand curve while each FIRM has a ___ demand curve.",
+      "explanation": "The market demand curve slopes down as normal. Each tiny firm can sell all it wants at the market price, so its own demand curve is horizontal (P = AR = MR).",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section A Q3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "horizontal; downward-sloping",
+        "downward-sloping; perfectly elastic (horizontal)",
+        "vertical; horizontal",
+        "downward-sloping; downward-sloping"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "This is the wrong way round.",
+        null,
+        "Industry demand is not vertical.",
+        "The individual firm is a price taker, so its curve is flat."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb1",
+      "legacyId": "t5-wb1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which of the following is NOT a feature of a perfectly competitive market?",
+      "explanation": "One firm is far too small to affect the market by cutting its own output. It is a price taker, so it cannot raise the price.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "A firm can increase the price it receives by limiting its supply, causing D > S",
+        "All firms make a break-even (normal) profit in the long run",
+        "A new business can easily set up in the industry",
+        "All firms in the long run are productively and allocatively efficient",
+        "Many firms produce products that are perfect substitutes"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "This IS true: entry and exit remove economic profit in the long run.",
+        "This IS true: no barriers to entry.",
+        "This IS true: P = MC and P = minimum ATC in the long run.",
+        "This IS true: products are identical."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb3",
+      "legacyId": "t5-wb3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A perfectly competitive business will break even (zero economic profit) when:",
+      "explanation": "Profit per unit = AR (price) − ATC. When they are equal, profit is zero: normal profit.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "AR > ATC",
+        "AR < ATC",
+        "AR = ATC",
+        "AR = MC",
+        "AFC = AVC"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That gives an economic profit.",
+        "That gives a loss.",
+        null,
+        "AR = MC is the profit-maximising rule, not break-even.",
+        "This has no special meaning."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb4",
+      "legacyId": "t5-wb4",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A perfectly competitive business making a LOSS in the short run will NOT:",
+      "explanation": "In the short run fixed costs cannot be escaped, so the firm cannot just leave right away. It compares P with AVC to decide whether to keep producing, and exits only in the long run.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "leave the industry in the long run (if losses continue)",
+        "keep producing in the short run if price covers AVC",
+        "try to minimise its loss in the short run",
+        "shut down in the short run if price does not cover AVC",
+        "close and leave the industry immediately"
+      ],
+      "answer": 4,
+      "whyWrong": [
+        "It WILL leave in the long run if losses continue.",
+        "It WILL keep producing if P > AVC.",
+        "It WILL try to minimise its loss.",
+        "It WILL shut down if P < AVC.",
+        null
+      ]
+    },
+    {
+      "key": "eco100.t5-wb5",
+      "legacyId": "t5-wb5",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Because perfectly competitive firms make zero economic profit in the long run, they are NOT:",
+      "explanation": "With only normal profit there is little money left to invest in research and innovation, so perfect competition is said to lack dynamic efficiency. It IS allocatively and productively efficient.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "dynamically efficient (they cannot spend much on R&D)",
+        "allocatively efficient",
+        "productively efficient",
+        "minimising costs in the long run",
+        "operating where supply equals demand"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "They ARE allocatively efficient (P = MC).",
+        "They ARE productively efficient (minimum ATC).",
+        "They DO minimise costs.",
+        "The market DOES clear where S = D."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb6",
+      "legacyId": "t5-wb6",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is NOT a reason a monopolist has market power?",
+      "explanation": "A monopolist controls SUPPLY, but demand comes from consumers. It must still choose a point on the market demand curve: a higher price means fewer sales.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It is the only seller, so it controls supply",
+        "It is the only seller, so it controls both supply and demand",
+        "It uses patents and copyrights to block entry",
+        "It merges with or takes over competitors",
+        "It controls key resources others cannot access"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "This IS a reason.",
+        null,
+        "This IS a source of monopoly power.",
+        "This IS a way monopolies are created.",
+        "This IS a barrier to entry."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb7",
+      "legacyId": "t5-wb7",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "For a natural monopoly, all of the following are true EXCEPT:",
+      "explanation": "Many small firms would each have to build their own expensive network, so costs per unit would be much higher. That is exactly why a natural monopoly exists.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 7",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Natural monopolies exist in infrastructure services for cities",
+        "Fixed costs are very high, but one firm spreads them so AFC is lower",
+        "Reasonable profits are justified if used to maintain and upgrade the service",
+        "Perfectly competitive firms would be just as efficient as a monopoly in infrastructure industries",
+        "Many natural monopolies are government owned to avoid exploitation"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "True: water, electricity grids, rail.",
+        "True: economies of scale.",
+        "True according to the workshop.",
+        null,
+        "True: many are publicly owned or regulated."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb8",
+      "legacyId": "t5-wb8",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A monopoly can come into being through all of the following EXCEPT:",
+      "explanation": "Restrictive trade practices (competition) laws are designed to PROMOTE competition and stop monopolies forming, not to block new firms.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "controlling key resource inputs",
+        "merging with or taking over competitors",
+        "the government using restrictive trade practices laws to prevent firms from entering",
+        "patents and copyrights",
+        "very high set-up costs"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "This creates a resource monopoly.",
+        "This removes competitors.",
+        null,
+        "This creates a legal monopoly.",
+        "High set-up costs are a barrier to entry."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb9",
+      "legacyId": "t5-wb9",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A monopoly:",
+      "explanation": "A monopolist restricts output to where MR = MC and charges a price above MC, so price is higher (and output lower) than under perfect competition.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "is dynamically inefficient",
+        "is allocatively efficient",
+        "is productively efficient",
+        "compared with a perfectly competitive industry, sells at a higher price",
+        "compared with a perfectly competitive industry, supplies more output"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Monopolies can afford R&D, so they are often said to be dynamically efficient.",
+        "P > MC, so not allocatively efficient.",
+        "It usually does not produce at minimum ATC.",
+        null,
+        "It supplies LESS output."
+      ]
+    },
+    {
+      "key": "eco100.t5-wb10",
+      "legacyId": "t5-wb10",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A pure monopoly produces a product with no close substitutes. Which statement is INCORRECT?",
+      "explanation": "The monopolist faces the whole market demand curve, which slopes downwards. With no close substitutes demand tends to be INELASTIC, not perfectly elastic.",
+      "source": "workshop",
+      "sourceRef": "Week 5 workshop, Section B MCQ 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "A pure monopoly has demand for its product that is perfectly price elastic",
+        "Sydney Airport and Australia Post are not pure monopolies",
+        "A pure monopoly can exist in the short run but less so in the long run",
+        "A pure monopoly is unlikely to run at a loss",
+        "It would be unwise to exploit monopoly power, as the government may regulate it"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Correct: they face some substitutes (other airports, couriers, email).",
+        "Correct: substitutes and new entrants appear over time.",
+        "Correct: it has strong pricing power.",
+        "Correct: regulation is a real threat."
+      ]
+    },
+    {
+      "key": "eco100.t5-g1",
+      "legacyId": "t5-g1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Two firms in a cartel can Conform or Cheat. Payoffs (Firm B, Firm A): both conform ($2, $2); B conforms and A cheats (−$1, $3); B cheats and A conforms ($3, −$1); both cheat ($0, $0). What is the Nash equilibrium?",
+      "explanation": "Cheating is a dominant strategy for each firm: if the rival conforms, cheating pays $3 instead of $2; if the rival cheats, cheating pays $0 instead of −$1. So both cheat and earn $0, even though both conforming ($2 each) would be better. This is a prisoner’s dilemma.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 6 (case study), cartel game",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Both conform",
+        "Both cheat",
+        "A cheats, B conforms",
+        "There is no equilibrium"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Both would be better off here, but each has an incentive to cheat, so it is not stable.",
+        null,
+        "A’s choice is a best response, but B would also switch to cheating.",
+        "Both cheating is a Nash equilibrium: neither wants to change alone."
+      ]
+    },
+    {
+      "key": "eco100.t5-g2",
+      "legacyId": "t5-g2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A Nash equilibrium is a situation where:",
+      "explanation": "At a Nash equilibrium no player can do better by changing their own strategy alone. It does not have to be the best outcome for the group (see the prisoner’s dilemma).",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture (game theory)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "both players get the highest possible combined payoff",
+        "each player is doing the best they can, given what the other player is doing",
+        "one player always wins",
+        "players cooperate through a binding contract"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A Nash equilibrium can be worse for both, as in the prisoner’s dilemma.",
+        null,
+        "Both players can be in equilibrium together.",
+        "Nash equilibrium is about non-cooperative choices."
+      ]
+    },
+    {
+      "key": "eco100.t5-g3",
+      "legacyId": "t5-g3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "A dominant strategy is:",
+      "explanation": "A strategy is dominant if it is the best response to EVERY choice the rival could make.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture (game theory)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the strategy that gives the highest payoff in only one situation",
+        "the best strategy for a player whatever the other player does",
+        "the strategy chosen by the bigger firm",
+        "any strategy that leads to collusion"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It must be best in every situation.",
+        null,
+        "Firm size is irrelevant.",
+        "Dominant strategies often break collusion."
+      ]
+    },
+    {
+      "key": "eco100.t5-l1",
+      "legacyId": "t5-l1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Every profit-maximising firm, in any market structure, produces where:",
+      "explanation": "Keep producing while an extra unit adds more to revenue than to cost (MR > MC). Profit is highest where MR = MC.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture (profit maximisation)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "P = ATC",
+        "MR = MC",
+        "TR is highest",
+        "AFC is lowest"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is the break-even point.",
+        null,
+        "Maximum revenue is not maximum profit, because costs matter too.",
+        "Fixed costs do not affect the output decision."
+      ]
+    },
+    {
+      "key": "eco100.t5-l2",
+      "legacyId": "t5-l2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "In the LONG run, firms in monopolistic competition earn:",
+      "explanation": "Short-run profits attract new firms (entry is easy). Each firm’s demand shrinks until price = ATC and economic profit is zero.",
+      "source": "lecture",
+      "sourceRef": "Week 5 lecture (monopolistic competition)",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "large economic profits, protected by barriers",
+        "zero economic profit (normal profit), because new firms enter",
+        "losses forever",
+        "the same profit as a monopoly"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "There are no significant barriers to entry.",
+        null,
+        "Firms making losses leave, so losses do not last.",
+        "Free entry removes profit, unlike a monopoly."
+      ]
+    },
+    {
+      "key": "eco100.t5-e1",
+      "legacyId": "t5-e1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Australia’s big four banks remove ATM fees within days of each other. This shows which market feature?",
+      "explanation": "A few large banks dominate, and when one changes its policy the others quickly follow. That is mutual interdependence in an oligopoly. (This is based on the news item in T5 tutorial Q4.)",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Perfect competition: price taking",
+        "Oligopoly: mutual interdependence (firms react to each other)",
+        "Monopoly: one seller",
+        "Monopolistic competition: many small firms"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Banks are large firms that set their own fees.",
+        null,
+        "There are four main banks, not one.",
+        "The banking market is dominated by a few large firms."
+      ]
+    },
+    {
+      "key": "eco100.t5-e2",
+      "legacyId": "t5-e2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which market structure best describes local coffee shops?",
+      "explanation": "There are many cafés, each offering a slightly different product (taste, atmosphere, location), and it is easy to open one: monopolistic competition.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Perfect competition",
+        "Monopolistic competition",
+        "Oligopoly",
+        "Monopoly"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Coffees are not identical; each café has some loyal customers.",
+        null,
+        "There are many cafés, not a few dominant ones.",
+        "There are many sellers."
+      ]
+    },
+    {
+      "key": "eco100.t5-e3",
+      "legacyId": "t5-e3",
+      "week": 5,
+      "type": "num",
+      "prompt": "A perfectly competitive firm sells at $20. At its profit-maximising output of 50 units, ATC = $16. What is its economic profit?",
+      "explanation": "Economic profit = $200 (in the short run). In the long run new firms would enter and push this to zero.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 200,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Profit per unit = P − ATC = 20 − 16 = $4.",
+        "Total profit = 4 × 50 = $200."
+      ]
+    },
+    {
+      "key": "eco100.t5-e4",
+      "legacyId": "t5-e4",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A monopolist can charge any price it likes and still sell the same quantity.",
+      "explanation": "False. The monopolist faces the downward-sloping market demand curve: if it raises the price, it sells less. It chooses the quantity where MR = MC and reads the price off the demand curve.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    }
+  ]
+}

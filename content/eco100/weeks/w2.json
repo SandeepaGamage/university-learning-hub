@@ -1,0 +1,1463 @@
+{
+  "unitId": "eco100",
+  "number": 2,
+  "title": "The Market Forces of Supply and Demand",
+  "shortTitle": "Supply & Demand",
+  "description": "How buyers and sellers interact in competitive markets to set the price and quantity of goods.",
+  "sources": "Week 2 lecture (35 slides) · Reading: Principles of Microeconomics, Ch. 4 (to p. 79) · Week 2 workshop",
+  "topicTitle": "The Market Forces of Supply and Demand",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Why are strawberries cheap in summer and expensive in winter? Why did banana prices jump after Cyclone Larry? Why did face masks sell out in 2020? All of these are explained by one of the most powerful tools in economics: **supply and demand**."
+    },
+    {
+      "type": "paragraph",
+      "text": "In this topic you’ll learn how **buyers** (demand) and **sellers** (supply) behave, how their interaction sets the **equilibrium price (Pe)** and **equilibrium quantity (Qe)**, and how to predict what happens to price and quantity when something in the market changes. This is the single most examined skill in Quiz 1."
+    }
+  ],
+  "objectives": [
+    "Describe a competitive market",
+    "Define normal and inferior goods (and substitutes and complements)",
+    "Examine the law of demand and the law of supply",
+    "Tell the difference between a movement along a curve and a shift of a curve",
+    "Understand how supply and demand work together to achieve market equilibrium",
+    "Consider the key role of price in allocating resources (surpluses and shortages)"
+  ],
+  "lessons": [
+    {
+      "key": "eco100.w2.market",
+      "legacySectionId": "market",
+      "title": "What is a market? Competitive markets",
+      "summary": "A market is a group of buyers and sellers. In a competitive market there are so many of each that nobody can affect the price: everyone is a price taker.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **market** is simply **a group of buyers and sellers of a particular good or service**. It doesn’t need a building: the market for Australian dollars exists across banks and apps worldwide. Economists believe markets are generally **a good way to organise economic activity**."
+        },
+        {
+          "type": "paragraph",
+          "text": "Markets come in different **structures**: the competitive market (perfect competition) and imperfect competition (monopoly, oligopoly, monopolistic competition). You’ll study all of these in Topic 5. In Topic 2 we assume a **competitive market**."
+        },
+        {
+          "type": "concept",
+          "title": "Competitive market and price takers",
+          "source": "Week 2, slides 3–4",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A competitive market has so many buyers and sellers that no single one can change the price. Each one is too small to matter on its own, so they all ‘take’ the price the market sets."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "If you’re one of 500 fish sellers at a market and you raise your price above everyone else’s, buyers just walk to the next stall. If you’re one of thousands of buyers, refusing to buy won’t move the price either."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Check for the three features of a **perfectly competitive** market: (1) **many suppliers** (and buyers), (2) a **homogeneous (identical) product**, (3) **no barriers to entry**."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "At a farmers’ market, every stall sells nearly identical tomatoes at roughly the same price per kilo."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Lecture examples: farm produce, fish markets, shares, the foreign exchange market, commodities (gold, wheat, iron ore)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“What is a market and what are the characteristics of a competitive market? Give an example.” (Week 2 workshop, Q1)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "A market is a group of buyers and sellers of a particular good or service. A competitive market has (a) many buyers and sellers, (b) an identical/homogeneous product, (c) no barriers to entry, so each participant is a price taker. Example: the fish market, or the share market."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Buyers determine **demand**; sellers determine **supply**. Their interaction decides the **price (P)** and **quantity (Q)**."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.demand",
+      "legacySectionId": "demand",
+      "title": "Demand and the law of demand",
+      "summary": "Demand is what consumers are willing AND able to buy. Law of demand: ceteris paribus, price up → quantity demanded down, because of the substitution and income effects.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definitions (slide 5)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Demand**: the quantity of a good that consumers are **willing** and **able** to purchase."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Law of demand**: “Ceteris paribus, the higher the price of a good, the smaller is the quantity demanded; or the lower the price of a good, the greater is the quantity demanded.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both words matter: wanting a Ferrari isn’t demand unless you can also afford it. **Ceteris paribus** means “all other things held constant”. We only let the *price* change and freeze everything else (income, tastes, etc.) so we can see the pure effect of price."
+        },
+        {
+          "type": "concept",
+          "title": "Why does the law of demand work?",
+          "source": "Week 2, slide 6",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "When something gets more expensive, people buy less of it, for two separate reasons."
+            }
+          ],
+          "why": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Substitution effect**: as the price rises, its *relative price* (its opportunity cost compared with other goods) rises, so rational people **substitute** a similar, cheaper product.",
+                "**Income effect**: as the price rises, the good takes up a bigger *proportion of your income*. Since income is fixed, you can’t afford as much, so you **buy less**."
+              ]
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "If a question asks WHY quantity demanded falls when price rises, the answer is the substitution effect and/or the income effect."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Coffee goes from $5 to $7. You switch to tea some days (substitution effect), and your weekly budget now buys fewer coffees (income effect)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "When Netflix raises its subscription price, some customers switch to Stan or Disney+ (substitution) and some students simply can’t fit it in their budget (income)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Demand schedule and demand curve"
+        },
+        {
+          "type": "paragraph",
+          "text": "A **demand schedule** is a table of prices and quantities demanded. Plot it on a graph (price on the vertical axis, quantity on the horizontal) and you get the **demand curve**, which slopes **downwards** because of the law of demand."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adding up everyone’s individual schedules at each price gives **market (aggregate) demand**. Try switching buyers on and off:"
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.MarketDemandBuilder",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The demand curve as an equation (slide 8)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The market demand table on slide 8 ($1 → 50, $2 → 40 … $5 → 10) lies on a straight line:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "y-intercept (price where nobody buys) = $6.00; x-intercept (quantity if the good were free) = 60",
+            "slope = Δy ÷ Δx = 1 ÷ 10 = 0.1 (negative, because the line slopes down)"
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "P = 6 − 0.1Q (or 10P = 60 − Q)",
+          "explanation": "Week 2, slide 8"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check: when Q = 30, P = 6 − 0.1(30) = $3. ✔ (The table says $3 → 30.)"
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Do any products break the law of demand? (slide 10)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The lecture points out **needs**, essential products such as **water and medicine**. For a life-saving medicine, people buy the same quantity whatever the price, so the demand curve is **vertical** (“perfectly inelastic”). You’ll study this properly in Topic 3 (elasticity)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.move-shift-d",
+      "legacySectionId": "move-shift-d",
+      "title": "Movement along vs shift of the demand curve",
+      "summary": "A change in the good’s OWN price → movement along the curve (change in quantity demanded). A change in anything else → the whole curve shifts (change in demand).",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This is the idea most students get wrong, so read slowly."
+        },
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Movement ALONG the curve",
+            "SHIFT of the curve"
+          ],
+          "rows": [
+            [
+              "Caused by",
+              "A change in the good’s **own price** only",
+              "A change in any **other** factor (income, related goods’ prices, tastes, expectations, number of buyers)"
+            ],
+            [
+              "Correct name",
+              "Change in **quantity demanded** (Qd)",
+              "Change in **demand** (increase = shift right, decrease = shift left)"
+            ],
+            [
+              "Picture",
+              "Sliding up or down the same line",
+              "A whole new line"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "The lecture’s “useful general lesson” (slide 15)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A curve **shifts** whenever there is a change in a relevant variable that does **not appear on either axis**. Price is on the axis → movement along. Income is not on the axis → shift."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The demand curve for cinema tickets passes through ($20, 20 tickets) and ($15, 30 tickets). The price falls from $20 to $15. What happens?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "At $20, Qd = 20 tickets. At $15, Qd = 30 tickets."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Price fell, quantity demanded rose. That is consistent with the law of demand."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Only the ticket’s own price changed, so this is a movement ALONG the demand curve (a change in quantity demanded), not a shift."
+              }
+            ]
+          ],
+          "title": "Cinema tickets",
+          "source": "Week 2 lecture, slide 11 (Class exercise #1)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Quantity demanded **rises from 20 to 30**: a movement down along the existing demand curve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.determinants-d",
+      "legacySectionId": "determinants-d",
+      "title": "What shifts demand? (determinants of demand)",
+      "summary": "Income (normal vs inferior goods), prices of related goods (substitutes and complements), tastes and preferences, expectations (future prices, income), number of buyers (population).",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Slide 13 lists the factors that shift the demand curve. A handy memory aid (supplementary): **“I-R-T-E-N”**: Income, Related goods, Tastes, Expectations, Number of buyers."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Determinant",
+            "Example that INCREASES demand (shift right)"
+          ],
+          "rows": [
+            [
+              "Income",
+              "Incomes rise → more demand for *normal* goods like overseas holidays (but less for inferior goods)"
+            ],
+            [
+              "Price of a substitute",
+              "GM cars get *dearer* → buyers switch → demand for Fords increases (and a *cheaper* GM would decrease demand for Fords)"
+            ],
+            [
+              "Price of a complement",
+              "Big Macs get cheaper → more Big Macs sold → more demand for Coke"
+            ],
+            [
+              "Tastes & preferences",
+              "A study shows potato chips raise grades (lecture slide 33)"
+            ],
+            [
+              "Expectations",
+              "People expect the price to rise next month, so they buy now"
+            ],
+            [
+              "Number of buyers / population",
+              "Population grows → more demand for hospitals (workshop Q4c)"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Normal vs inferior goods",
+          "source": "Week 2, slide 14",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "These describe how demand reacts to a change in INCOME. Normal good: income up → buy more. Inferior good: income up → buy less (you trade up to something better)."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "As people get richer, they can afford better options. They buy more nice things (normal goods) and switch away from the cheap ‘make-do’ options (inferior goods)."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask: “If this person got a pay rise, would they buy more or less of it?” More = normal. Less = inferior."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A student living on noodles graduates and gets a job: they buy fewer instant noodles (inferior) and eat at restaurants more (normal)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Lecture examples: normal goods include overseas holidays and luxury cars; inferior goods include $2 shops, discount shops and fast-food chains. A discount retailer may do better in a recession."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Substitutes vs complements",
+          "source": "Week 2 workshop, Q8–9",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Substitutes are used INSTEAD of each other. Complements are used TOGETHER."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "If a substitute gets dearer, people switch to your product, so demand for yours rises. If a complement gets dearer, people buy less of the pair, so demand for yours falls."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask: “Would I use one in place of the other (substitute) or alongside the other (complement)?”"
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Tea and coffee are substitutes. Cereal and milk are complements."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Ford and General Motors are substitutes; Big Mac and Coke are complements."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“The price of a GM vehicle decreases. What happens in the Ford market?” (Week 2 workshop, Q8)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "In the GM market, a lower price is a movement along GM’s demand curve: quantity demanded of GM **rises**. Because Ford is a **substitute**, some buyers switch from Ford to the now-cheaper GM, so the **demand for Fords falls**: the Ford demand curve shifts **left**, giving a **lower price and lower quantity** of Fords."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Saying “the price of Coke changes, so the demand for Coke shifts”. No: a change in Coke’s own price is a movement *along* Coke’s demand curve. It is the **other** good’s demand curve that shifts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.supply",
+      "legacySectionId": "supply",
+      "title": "Supply and the law of supply",
+      "summary": "Supply is what sellers are willing AND able to sell. Law of supply: ceteris paribus, price up → quantity supplied up. The supply curve slopes upwards.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definitions (slide 16)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Supply**: the quantity of a good that sellers are **willing** and **able** to sell."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Law of supply**: “Ceteris paribus, the higher the price of a good, the greater is the quantity supplied (Qs); or the lower the price of a good, the smaller is the quantity supplied.”"
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Why does supply slope upwards?",
+          "source": "Week 2, slides 16–19 (explanation supplementary)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "When the price is higher, producing and selling becomes more rewarding, so sellers offer more."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "A higher price means more **profit** per unit, which encourages existing firms to produce more and can attract new ones. It also lets firms cover the **rising marginal cost** of producing extra units (overtime pay, using older machines). This links back to Topic 1: MC rises as you produce more."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "If price and quantity supplied move in the SAME direction, that’s the law of supply (a movement along the supply curve)."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "If a café paid $40 an hour instead of $25, more students would be willing to work extra shifts."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "When avocado prices are high, farmers plant more avocado trees and import more stock."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Just like demand: a **supply schedule** lists quantities supplied at each price. Adding all firms’ schedules gives **market supply** (slide 17: four firms add up to 20, 25, 30, 35, 40 units at $1–$5)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The supply curve as an equation (slide 18)"
+        },
+        {
+          "type": "paragraph",
+          "text": "From the market supply table ($1 → 20, $2 → 25 … $5 → 40): every $1 rise adds 5 units, so Q = 15 + 5P. Rearranged for price:"
+        },
+        {
+          "type": "formula",
+          "expression": "P = −3 + 0.2Q (or Q = 15 + 5P)",
+          "explanation": "Week 2, slide 18"
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: a small error on slide 18",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Slide 18 says the *y*-intercept “will be −$15”. From P = −3 + 0.2Q, when Q = 0, P = −$3, so the price (y) intercept is **−$3**. The number 15 is the **quantity (x) intercept** (Q = 15 when P = 0). The equation and the slope (0.2) on the slide are correct."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The supply curve for cinema tickets passes through ($10, 20 tickets) and ($15, 30 tickets). Ticket prices rise from $10 to $15. True or false: the quantity of tickets supplied will decrease?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "At $10, Qs = 20. At $15, Qs = 30."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Price rose and quantity supplied rose, which is the law of supply. So the statement is FALSE."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Change in Qs = 30 − 20 = +10 tickets."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Only the ticket price changed → movement ALONG the supply curve."
+              }
+            ]
+          ],
+          "title": "Cinema tickets supply",
+          "source": "Week 2 lecture, slide 20 (Class exercise #2)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "False: Qs **increases by 10** (20 → 30), a movement along the supply curve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.determinants-s",
+      "legacySectionId": "determinants-s",
+      "title": "What shifts supply? (determinants of supply)",
+      "summary": "Prices of factors of production (inputs), prices of related goods, future price expectations, number of suppliers, technology, nature and environment.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A change in price moves us **along** the supply curve. Anything else shifts the **whole** curve (slides 22–23):"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Determinant (slide 22)",
+            "Effect on supply"
+          ],
+          "rows": [
+            [
+              "Prices of factors of production (land, labour, capital)",
+              "Input costs UP → supply DECREASES (shift left). e.g. mask elastic price +50% → fewer masks supplied at every price"
+            ],
+            [
+              "Prices of related goods",
+              "If a farmer can grow wheat or canola and canola’s price rises, they switch land to canola → wheat supply falls"
+            ],
+            [
+              "Future price expectations",
+              "Sellers expect higher prices next month → hold stock back now → current supply falls"
+            ],
+            [
+              "Number of suppliers (firms in the market)",
+              "More firms → supply INCREASES (shift right)"
+            ],
+            [
+              "Technology",
+              "Better technology lowers costs → supply INCREASES (e.g. electric car production)"
+            ],
+            [
+              "Nature & environment",
+              "Cyclones, droughts, floods → supply DECREASES (Cyclone Larry and bananas)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Direction trick",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "On a supply diagram, an **increase** in supply shifts the curve to the **right** (more at every price). A **decrease** shifts it **left**. Don’t think “up/down”: a decrease in supply looks like the curve moving *up*, which confuses people. Always think left/right."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 23’s notes stress the key point: for a shift, “while the quantity has changed, the **price has not**”. At the same $3, the firm now offers a different amount."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.equilibrium",
+      "legacySectionId": "equilibrium",
+      "title": "Market equilibrium",
+      "summary": "Equilibrium is where demand and supply intersect (Qd = Qs). Solve by table, graph or algebra: 6 − 0.1Q = −3 + 0.2Q → Q = 30, P = $3. Equilibrium is efficient.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Law of supply & demand (slide 25)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“The price of a good will adjust to bring supply and demand for that good into balance.” **Equilibrium** is the point at which the demand and supply curves intersect."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Three ways to find equilibrium. Use whichever the question gives you:"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "1. From a table: find the price where Qd = Qs"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Price",
+            "Qs",
+            "Qd"
+          ],
+          "rows": [
+            [
+              "$1",
+              "20",
+              "50"
+            ],
+            [
+              "$2",
+              "25",
+              "40"
+            ],
+            [
+              "**$3**",
+              "**30**",
+              "**30**"
+            ],
+            [
+              "$4",
+              "35",
+              "20"
+            ],
+            [
+              "$5",
+              "40",
+              "10"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "2. From a graph: where the curves cross"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "3. With algebra (slide 26)"
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Demand: P = 6 − 0.1Q. Supply: P = −3 + 0.2Q. Find the equilibrium price and quantity."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "At equilibrium both curves give the same price, so set them equal: 6 − 0.1Q = −3 + 0.2Q"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Move the Q terms to one side and numbers to the other: 6 + 3 = 0.2Q + 0.1Q → 9 = 0.3Q"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Divide: Q = 9 ÷ 0.3 = 30"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Substitute back into demand: P = 6 − 0.1(30) = 6 − 3 = $3 (check with supply: −3 + 0.2(30) = $3 ✔)"
+              }
+            ]
+          ],
+          "title": "Solving for equilibrium",
+          "source": "Week 2 lecture, slide 26",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Equilibrium quantity Qe = **30**, equilibrium price Pe = **$3.00**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "An efficient outcome (slide 27)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Equilibrium is an **efficient outcome**: society maximises the benefits it receives from its scarce resources. **Price plays a major role in allocating resources** in a market economy."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "At $55 per kilo, Qd = 600 and Qs = 600. At $50, Qd = 650 and Qs = 550. At $75, Qd = 400, Qs = 800. Find the equilibrium and describe the market at $50."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Equilibrium is where Qd = Qs: at $55, both are 600. So Pe = $55, Qe = 600."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "At $50: Qd = 650 > Qs = 550."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Qd − Qs = 650 − 550 = 100 → a shortage of 100 units."
+              }
+            ]
+          ],
+          "title": "Fillet beef",
+          "source": "Week 2 workshop, Q6 (advanced)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Pe = **$55**, Qe = **600**. At $50 there is a **shortage of 100 kg** because the price is below equilibrium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.surplus-shortage",
+      "legacySectionId": "surplus-shortage",
+      "title": "Surplus, shortage and how the market adjusts",
+      "summary": "Price too high → surplus (Qs > Qd), sellers cut prices. Price too low → shortage (Qd > Qs), buyers bid prices up. Either way the market moves back to equilibrium.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Surplus and shortage",
+          "source": "Week 2, slides 27–29, 31",
+          "meaning": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Surplus (excess supply)**: price is **too high**, so quantity supplied is greater than quantity demanded. Unsold goods pile up.",
+                "**Shortage (excess demand)**: price is **too low**, so quantity demanded is greater than quantity supplied. Goods sell out."
+              ]
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "At any price other than equilibrium, the plans of buyers and sellers don’t match. With a surplus, **sellers compete for buyers by cutting their price**. With a shortage, **buyers compete for goods by paying a higher price**. These forces push the price back to equilibrium."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Compare the given price with the equilibrium price. Above Pe → surplus. Below Pe → shortage. The size = |Qd − Qs| at that price."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Concert tickets priced too low sell out in minutes (shortage) and resellers charge much more. A shop that over-prices winter jackets ends up with a clearance sale (surplus)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Supermarkets mark down bread late in the day when they have a surplus."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Cinema market: equilibrium is $15 and 30 tickets. If the price is $20, will there be a surplus or a shortage, and how does the market adjust? (Week 2 lecture, class exercise #3)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "At $20 the demand curve gives Qd = 20 but the supply curve gives Qs = 40. Qs > Qd → a **surplus of 20 tickets**. Cinemas have empty seats, so they cut prices until they reach $15 and 30 tickets. At $10 the reverse happens: Qd = 40, Qs = 20 → a **shortage of 20**, and the price is pushed up to $15."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the lab below: switch to “Set the price” and drag the price away from $3."
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.SupplyDemandLab",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 29 asks the same with a market where equilibrium is $50 and 125 units: at $75 or $62 (above) → **surplus**; at $25 (below) → **shortage**; at $50 → equilibrium."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w2.comparative-statics",
+      "legacySectionId": "comparative-statics",
+      "title": "Changes in equilibrium (comparative statics)",
+      "summary": "Ask: is it a demand or supply change? Which way does the curve shift? Then read the new Pe and Qe. D right → P↑ Q↑. D left → P↓ Q↓. S right → P↓ Q↑. S left → P↑ Q↓.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Comparative statics** means comparing the old equilibrium with the new one. Slide 30 gives a three-step method:"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Is the change supply-driven or demand-driven?** (Does it affect buyers or sellers?)",
+            "**What caused the change?** A change in the good’s own price → movement along. Any other factor → shift of the existing curve (and which direction?).",
+            "**What is the new equilibrium price (P) and quantity (Q)?**"
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "Change",
+            "Price (Pe)",
+            "Quantity (Qe)"
+          ],
+          "rows": [
+            [
+              "Demand increases (D shifts right)",
+              "↑ rises",
+              "↑ rises"
+            ],
+            [
+              "Demand decreases (D shifts left)",
+              "↓ falls",
+              "↓ falls"
+            ],
+            [
+              "Supply increases (S shifts right)",
+              "↓ falls",
+              "↑ rises"
+            ],
+            [
+              "Supply decreases (S shifts left)",
+              "↑ rises",
+              "↓ falls"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory aid (supplementary)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Demand shifts move P and Q in the **same** direction. Supply shifts move P and Q in **opposite** directions."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Comparative statics #1: Cyclone Larry and bananas",
+          "source": "Week 2, slide 32",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A cyclone destroyed much of the North Queensland banana harvest."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The cyclone affects SELLERS (they have fewer bananas to sell), so it is a supply change. It is ‘nature & environment’, not the price of bananas, so the supply curve SHIFTS."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Step 1: supply-driven. Step 2: nature/environment → supply decreases → S shifts LEFT. Step 3: new equilibrium."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "After the cyclone, bananas cost several dollars each in supermarkets."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Banana growers outside the cyclone zone earned much higher prices for their crops."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "What impact would Cyclone Larry have on the market for bananas?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Supply decreases (S shifts left). At the old price there is now a shortage, so price rises. New equilibrium: HIGHER price, LOWER quantity of bananas. Try the “Cyclone” button in the lab above."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Comparative statics #2: a study says potato chips raise grades",
+          "source": "Week 2, slide 33",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A new study shows eating potato chips helps students increase their grades by at least 10%."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "This affects BUYERS’ tastes and preferences, so it’s a demand change and the demand curve shifts."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Step 1: demand-driven. Step 2: tastes and preferences improve → demand increases → D shifts RIGHT. Step 3: new equilibrium."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Students start buying chips before every exam."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Chip makers enjoy higher prices and sell more packets."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "What impact would this information have on supply and demand for potato chips?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Demand increases (D shifts right). Supply curve doesn’t move (the study doesn’t change producers’ costs), but we move along it. New equilibrium: HIGHER price and HIGHER quantity."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "(a) The government makes masks compulsory in public areas. (b) The price of mask elastic, an essential input, rises by 50%. What happens in the face-mask market in each case?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "(a) Compulsory masks affects buyers → demand INCREASES → D shifts right."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(a) Result: equilibrium price rises and equilibrium quantity rises."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(b) Elastic is an input → a ‘price of factors of production’ change → supply DECREASES → S shifts left."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(b) Result: equilibrium price rises and equilibrium quantity falls."
+              }
+            ]
+          ],
+          "title": "Face masks",
+          "source": "Week 2 workshop, Q5",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "(a) D → right: **P↑, Q↑**. (b) S → left: **P↑, Q↓**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistake: “the price rose, so supply increased”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Never use the result as the cause. In (b) above, price rises *because* supply decreased. The price rise then causes a movement along the demand curve (people buy fewer masks), not a shift of demand."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "A competitive market has many buyers and sellers, an identical product and no barriers to entry: everyone is a price taker.",
+    "Law of demand: P↑ → Qd↓ (substitution and income effects). Law of supply: P↑ → Qs↑.",
+    "Own price change → movement along the curve. Any other factor → shift of the curve.",
+    "Demand shifters: income, related goods, tastes, expectations, number of buyers. Supply shifters: input prices, related goods, expectations, number of sellers, technology, nature.",
+    "Equilibrium is where Qd = Qs. Above it there is a surplus, below it a shortage, and the price adjusts back.",
+    "Comparative statics: D shifts move P and Q the same way; S shifts move them opposite ways."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "A change in a good’s own price shifts its demand curve.",
+      "right": "Own price → movement ALONG the curve (change in quantity demanded). Only other factors shift the curve."
+    },
+    {
+      "wrong": "“Demand increased” and “quantity demanded increased” mean the same.",
+      "right": "Demand = the whole curve (shift). Quantity demanded = one point on it (movement)."
+    },
+    {
+      "wrong": "A price above equilibrium causes a shortage.",
+      "right": "Above equilibrium → SURPLUS (Qs > Qd). Below → SHORTAGE."
+    },
+    {
+      "wrong": "An increase in supply moves the curve up.",
+      "right": "An increase in supply shifts the curve RIGHT (which looks lower on the graph)."
+    },
+    {
+      "wrong": "All goods are normal goods.",
+      "right": "Inferior goods (e.g. discount shop items) are bought LESS when income rises."
+    },
+    {
+      "wrong": "When input costs rise, demand falls.",
+      "right": "Input costs affect SELLERS → supply falls (shifts left). Demand doesn’t shift; we move along it."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Market",
+      "definition": "A group of buyers and sellers of a particular good or service."
+    },
+    {
+      "term": "Competitive market",
+      "definition": "A market with many buyers and sellers, each with a negligible impact on the market price."
+    },
+    {
+      "term": "Perfectly competitive market",
+      "definition": "Many suppliers, a homogeneous (identical) product and no barriers to entry."
+    },
+    {
+      "term": "Price taker",
+      "definition": "A buyer or seller who cannot influence the price; they accept the market (equilibrium) price."
+    },
+    {
+      "term": "Demand",
+      "definition": "The quantity of a good that consumers are willing AND able to purchase at each price."
+    },
+    {
+      "term": "Quantity demanded (Qd)",
+      "definition": "The amount buyers want to buy at ONE particular price."
+    },
+    {
+      "term": "Law of demand",
+      "definition": "Ceteris paribus, the higher the price of a good, the lower the quantity demanded (and vice versa)."
+    },
+    {
+      "term": "Ceteris paribus",
+      "definition": "Latin for “all other things being equal”: we change one thing and hold everything else constant."
+    },
+    {
+      "term": "Substitution effect",
+      "definition": "When a good’s price rises, its relative price (opportunity cost) rises, so people switch to cheaper substitutes."
+    },
+    {
+      "term": "Income effect",
+      "definition": "When a good’s price rises it takes a bigger share of a fixed income, so people can afford less of it."
+    },
+    {
+      "term": "Demand schedule",
+      "definition": "A table showing the quantity demanded at each price."
+    },
+    {
+      "term": "Market (aggregate) demand",
+      "definition": "The sum of all individual demand schedules at each price."
+    },
+    {
+      "term": "Normal good",
+      "definition": "A good people buy MORE of when their income rises (e.g. overseas holidays, luxury cars)."
+    },
+    {
+      "term": "Inferior good",
+      "definition": "A good people buy LESS of when their income rises (e.g. $2 shops, discount shops, some fast food)."
+    },
+    {
+      "term": "Substitutes",
+      "definition": "Goods used in place of each other (Ford and GM cars; beef and chicken). If one gets dearer, demand for the other rises."
+    },
+    {
+      "term": "Complements",
+      "definition": "Goods used together (Big Mac and Coke). If one gets dearer, demand for the other falls."
+    },
+    {
+      "term": "Supply",
+      "definition": "The quantity of a good that sellers are willing AND able to sell at each price."
+    },
+    {
+      "term": "Law of supply",
+      "definition": "Ceteris paribus, the higher the price of a good, the greater the quantity supplied (and vice versa)."
+    },
+    {
+      "term": "Market (aggregate) supply",
+      "definition": "The sum of all individual firms’ supply schedules at each price."
+    },
+    {
+      "term": "Equilibrium",
+      "definition": "The point where the demand and supply curves intersect: quantity demanded = quantity supplied."
+    },
+    {
+      "term": "Equilibrium price (Pe)",
+      "definition": "The price that balances supply and demand (the market-clearing price)."
+    },
+    {
+      "term": "Equilibrium quantity (Qe)",
+      "definition": "The quantity bought and sold when the price has adjusted to balance supply and demand."
+    },
+    {
+      "term": "Surplus (excess supply)",
+      "definition": "When price is above equilibrium: Qs > Qd. Sellers cut prices to sell their stock."
+    },
+    {
+      "term": "Shortage (excess demand)",
+      "definition": "When price is below equilibrium: Qd > Qs. Buyers compete and push the price up."
+    },
+    {
+      "term": "Comparative statics",
+      "definition": "Comparing the old equilibrium with the new equilibrium after something changes."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Demand right (increase)",
+      "back": "Equilibrium price ↑ and quantity ↑."
+    },
+    {
+      "front": "Supply left (decrease)",
+      "back": "Equilibrium price ↑ and quantity ↓."
+    },
+    {
+      "front": "Supply right (increase)",
+      "back": "Equilibrium price ↓ and quantity ↑."
+    },
+    {
+      "front": "Demand left (decrease)",
+      "back": "Equilibrium price ↓ and quantity ↓."
+    },
+    {
+      "front": "Price above equilibrium creates…",
+      "back": "A surplus (excess supply): Qs > Qd. Sellers cut prices."
+    },
+    {
+      "front": "Price below equilibrium creates…",
+      "back": "A shortage (excess demand): Qd > Qs. Buyers bid prices up."
+    },
+    {
+      "front": "5 determinants of demand",
+      "back": "Income, prices of related goods (substitutes/complements), tastes & preferences, expectations, number of buyers (population)."
+    },
+    {
+      "front": "6 determinants of supply",
+      "back": "Prices of factors of production, prices of related goods, future price expectations, number of suppliers, technology, nature & environment."
+    },
+    {
+      "front": "The “useful general lesson” for shift vs movement",
+      "back": "A curve shifts when a relevant variable NOT on either axis changes."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Demand curve (lecture example)",
+      "formula": "P = 6 − 0.1Q  ⇔  Qd = 60 − 10P",
+      "use": "Finding Qd at any price.",
+      "example": "P = $2 → Qd = 60 − 20 = 40."
+    },
+    {
+      "name": "Supply curve (lecture example)",
+      "formula": "P = −3 + 0.2Q  ⇔  Qs = 15 + 5P",
+      "use": "Finding Qs at any price.",
+      "example": "P = $2 → Qs = 15 + 10 = 25."
+    },
+    {
+      "name": "Equilibrium condition",
+      "formula": "Qd = Qs  (set the two equations equal)",
+      "use": "Solving for Pe and Qe.",
+      "example": "6 − 0.1Q = −3 + 0.2Q → Q = 30, P = $3."
+    },
+    {
+      "name": "Surplus / shortage",
+      "formula": "Surplus = Qs − Qd (P > Pe);  Shortage = Qd − Qs (P < Pe)",
+      "use": "Size of the market imbalance at a given price.",
+      "example": "Fillet beef at $50: 650 − 550 = shortage of 100."
+    },
+    {
+      "name": "Slope of a straight line",
+      "formula": "slope = Δy ÷ Δx = ΔP ÷ ΔQ",
+      "use": "Writing a demand or supply equation from a table.",
+      "example": "Demand: $1 change per 10 units → slope 0.1."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "eco100.move-shift",
+      "title": "Movement along vs Shift of a curve",
+      "a": "Movement along",
+      "b": "Shift of the curve",
+      "rows": [
+        [
+          "Caused by",
+          "A change in the good’s OWN price only",
+          "A change in any OTHER factor (income, tastes, input costs, technology…)"
+        ],
+        [
+          "Wording",
+          "“Change in quantity demanded / supplied”",
+          "“Change in demand / supply”"
+        ],
+        [
+          "On the graph",
+          "Slide from one point to another on the same curve",
+          "The whole curve moves left or right"
+        ]
+      ],
+      "tip": "Ask: did the price of THIS good change first? Yes → movement along. No → shift."
+    },
+    {
+      "key": "eco100.surplus-shortage",
+      "title": "Surplus vs Shortage",
+      "a": "Surplus (excess supply)",
+      "b": "Shortage (excess demand)",
+      "rows": [
+        [
+          "Price is",
+          "ABOVE equilibrium",
+          "BELOW equilibrium"
+        ],
+        [
+          "Quantities",
+          "Qs > Qd",
+          "Qd > Qs"
+        ],
+        [
+          "What happens",
+          "Unsold stock → sellers cut prices",
+          "Queues, sell-outs → prices are pushed up"
+        ]
+      ],
+      "tip": "Either way the price moves back towards equilibrium."
+    },
+    {
+      "key": "eco100.normal-inferior",
+      "title": "Normal vs Inferior goods",
+      "a": "Normal good",
+      "b": "Inferior good",
+      "rows": [
+        [
+          "When income rises",
+          "Demand RISES (shifts right)",
+          "Demand FALLS (shifts left)"
+        ],
+        [
+          "Income elasticity (Topic 3)",
+          "Positive (+)",
+          "Negative (−)"
+        ],
+        [
+          "Examples",
+          "Restaurant meals, new cars, holidays",
+          "Instant noodles, home-brand products, bus travel"
+        ]
+      ],
+      "tip": "Inferior does not mean “bad quality”: it just means people buy less of it as they get richer."
+    },
+    {
+      "key": "eco100.subs-comps",
+      "title": "Substitutes vs Complements",
+      "a": "Substitutes",
+      "b": "Complements",
+      "rows": [
+        [
+          "Meaning",
+          "Used INSTEAD of each other",
+          "Used TOGETHER"
+        ],
+        [
+          "Price of A rises →",
+          "Demand for B rises",
+          "Demand for B falls"
+        ],
+        [
+          "Cross elasticity (Topic 3)",
+          "Positive (+)",
+          "Negative (−)"
+        ],
+        [
+          "Examples",
+          "Coke & Pepsi, Ford & GM, brandy & whisky",
+          "Big Mac & Coke, beer & peanuts, printers & ink"
+        ]
+      ],
+      "tip": "Substitutes move in the SAME direction (price of one, demand for the other); complements in OPPOSITE directions."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 2 lecture, slides 1–4",
+      "covers": "Markets and competitive markets",
+      "lessonKey": "eco100.w2.market"
+    },
+    {
+      "material": "Week 2 lecture, slides 5–8",
+      "covers": "Law of demand, demand schedule, market demand, demand equation",
+      "lessonKey": "eco100.w2.demand"
+    },
+    {
+      "material": "Week 2 lecture, slides 9–11",
+      "covers": "Movements along the demand curve; goods that defy the law; cinema exercise",
+      "lessonKey": "eco100.w2.move-shift-d"
+    },
+    {
+      "material": "Week 2 lecture, slides 12–15",
+      "covers": "Shifts in demand and their determinants; summary",
+      "lessonKey": "eco100.w2.determinants-d"
+    },
+    {
+      "material": "Week 2 lecture, slides 16–20",
+      "covers": "Law of supply, market supply, supply equation; cinema exercise",
+      "lessonKey": "eco100.w2.supply"
+    },
+    {
+      "material": "Week 2 lecture, slides 21–23",
+      "covers": "Shifts in supply and their determinants",
+      "lessonKey": "eco100.w2.determinants-s"
+    },
+    {
+      "material": "Week 2 lecture, slides 24–27",
+      "covers": "Market equilibrium",
+      "lessonKey": "eco100.w2.equilibrium"
+    },
+    {
+      "material": "Week 2 lecture, slides 28–30",
+      "covers": "Surplus and shortage",
+      "lessonKey": "eco100.w2.surplus-shortage"
+    },
+    {
+      "material": "Week 2 lecture, slides 31–34",
+      "covers": "Class exercise: changes in equilibrium",
+      "lessonKey": "eco100.w2.comparative-statics"
+    },
+    {
+      "material": "Week 2 workshop, Q1–Q3",
+      "covers": "Competitive markets, movement vs shift",
+      "lessonKey": "eco100.w2.move-shift-d"
+    },
+    {
+      "material": "Week 2 workshop, Q4–Q5",
+      "covers": "Shift scenarios (electric cars, hospitals, face masks…)",
+      "lessonKey": "eco100.w2.comparative-statics"
+    },
+    {
+      "material": "Week 2 workshop, Q6–Q7",
+      "covers": "Fillet beef table, strawberry market",
+      "lessonKey": "eco100.w2.surplus-shortage"
+    },
+    {
+      "material": "Week 2 workshop, Q8–Q9",
+      "covers": "Substitutes (Ford/GM) and complements (Big Mac/Coke)",
+      "lessonKey": "eco100.w2.determinants-d"
+    }
+  ]
+}

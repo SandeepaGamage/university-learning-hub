@@ -1,0 +1,1129 @@
+{
+  "unitId": "hrm200",
+  "week": 4,
+  "questions": [
+    {
+      "key": "hrm200.t4-a1",
+      "legacyId": "t4-a1",
+      "week": 4,
+      "type": "short",
+      "prompt": "ConnectAU is redesigning its Client Relationship Manager role for hybrid work (3 days remote, 2 in-office). Identify the five most important duties and explain how the hybrid context changes the role.",
+      "explanation": "Use strong action verbs (not “handles” or “deals with”) and link the hybrid changes to the lecture’s remote-work design points (output-based, clear expectations, deliberate connection).",
+      "source": "workshop",
+      "sourceRef": "Topic 4 activity (ConnectAU), Step 1",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "Five duties (using action verbs):\n1. Builds and maintains relationships with key clients through virtual and in-person meetings.\n2. Identifies client needs and coordinates consulting teams to deliver solutions.\n3. Prepares proposals and reports on client outcomes.\n4. Resolves client issues within agreed timeframes.\n5. Grows revenue through renewals and new engagements.\nHybrid changes: stronger digital communication and self-management skills; planning office days for client meetings and team collaboration; output-based KPIs (client satisfaction, revenue, response time) rather than presence; deliberate effort to maintain team cohesion."
+    },
+    {
+      "key": "hrm200.t4-a2",
+      "legacyId": "t4-a2",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A GenAI-generated job specification for ConnectAU says: “Young, energetic native English speaker preferred.” What is the main problem?",
+      "explanation": "“Young” targets age and “native English speaker” targets national origin/race. These are not genuine requirements and risk discrimination. The activity asks you to check AI output for gender or cultural bias.",
+      "source": "workshop",
+      "sourceRef": "Topic 4 activity (ConnectAU), Step 3",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "It is too short.",
+        "It contains biased criteria that risk breaching EEO and anti-discrimination law.",
+        "It uses too many action verbs.",
+        "It should mention the office address."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Length is not the issue.",
+        null,
+        "Not the issue.",
+        "Not the issue."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m1",
+      "legacyId": "t4-m1",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Job analysis is best defined as:",
+      "explanation": "It answers “What does this person actually do?”",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "a systematic process for determining the skills, duties and knowledge required for a job.",
+        "a method of setting the CEO’s salary.",
+        "deciding which employees to dismiss.",
+        "designing the office layout."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Job analysis can feed into pay, but that is not its definition.",
+        "Not its purpose (although it supports defensible decisions).",
+        "That is closer to ergonomics."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m2",
+      "legacyId": "t4-m2",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A supermarket employs 40 checkout operators. How many JOBS and POSITIONS are there for this role?",
+      "explanation": "A job is a group of duties (checkout operator). A position is the duties performed by one individual, so 40 people = 40 positions.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slides 5 and 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "40 jobs and 1 position",
+        "1 job and 40 positions",
+        "40 jobs and 40 positions",
+        "1 job and 1 position"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Reversed.",
+        null,
+        "There is only one job type.",
+        "Each person holds a separate position."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m3",
+      "legacyId": "t4-m3",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is the SMALLEST unit of work?",
+      "explanation": "A task is a distinct activity for a distinct purpose, the smallest unit contributing to a duty.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Duty",
+        "Position",
+        "Task",
+        "Job family"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "A duty is made up of several tasks.",
+        "A position is one person’s collection of duties.",
+        null,
+        "A job family groups several jobs."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m4",
+      "legacyId": "t4-m4",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Assistant in nursing, enrolled nurse, registered nurse and nurse unit manager together form a:",
+      "explanation": "A job family is a group of jobs involving similar work at different skill levels.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "task.",
+        "duty.",
+        "position.",
+        "job family."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Too small.",
+        "Too small.",
+        "A position is one person’s role.",
+        null
+      ]
+    },
+    {
+      "key": "hrm200.t4-t1",
+      "legacyId": "t4-t1",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A new job analysis is needed when autonomous haulage trucks turn mine truck drivers into remote system operators.",
+      "explanation": "The lecture’s automation example: significant change creates a completely new job.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 7",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t4-m5",
+      "legacyId": "t4-m5",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "What is the key difference between job analysis and job design?",
+      "explanation": "Analysis is investigative; design structures work using the analysis data.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "They are identical.",
+        "Job analysis gathers information about existing jobs; job design uses that data to structure tasks and responsibilities.",
+        "Job design always comes before job analysis.",
+        "Job analysis is only used for pay."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They are different.",
+        null,
+        "Analysis provides the data foundation for design.",
+        "It underlies all HR functions."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m6",
+      "legacyId": "t4-m6",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "How does job analysis support legal compliance?",
+      "explanation": "Job-related requirements are defensible under EEO law.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It validates selection criteria as job-related, helping defend against discrimination claims under EEO laws.",
+        "It allows employers to ignore the NES.",
+        "It removes the need for job descriptions.",
+        "It guarantees no employee will ever complain."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Nothing overrides the NES.",
+        "It produces job descriptions.",
+        "No guarantee."
+      ]
+    },
+    {
+      "key": "hrm200.t4-t2",
+      "legacyId": "t4-t2",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Misalignment between roles and expectations creates role ambiguity, which increases employee stress.",
+      "explanation": "Slide 10.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t4-m7",
+      "legacyId": "t4-m7",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Broadening responsibilities away from rigid job descriptions so employees take on varied tasks is called:",
+      "explanation": "De-jobbing is part of the changing nature of jobs.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Taylorism",
+        "de-jobbing",
+        "job specialisation",
+        "the Hawthorne effect"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Taylorism narrows jobs.",
+        null,
+        "Specialisation narrows jobs.",
+        "A bias in observation."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m8",
+      "legacyId": "t4-m8",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "What is the correct order of the job analysis process?",
+      "explanation": "The six steps: review, select, collect, verify, develop, maintain.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slides 13–15",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Collect data → review background → verify → select jobs → develop → maintain",
+        "Review background → select jobs → collect data → verify data → develop job descriptions → maintain & update",
+        "Develop job descriptions → collect data → verify → review → select → maintain",
+        "Select jobs → develop job descriptions → collect data → review → verify → maintain"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Review comes first.",
+        null,
+        "You cannot develop descriptions before collecting data.",
+        "Data collection and verification come before writing descriptions."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m9",
+      "legacyId": "t4-m9",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Why does the lecture recommend verifying job analysis data with job incumbents and supervisors?",
+      "explanation": "Step 4 (verify) confirms accuracy and builds buy-in.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "To confirm accuracy and completeness, create buy-in and reduce resistance",
+        "To reduce employees’ pay",
+        "Because the law forbids analysts from writing job descriptions",
+        "To shorten the process"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not the purpose.",
+        "Not true.",
+        "It adds a step but improves quality."
+      ]
+    },
+    {
+      "key": "hrm200.t4-t3",
+      "legacyId": "t4-t3",
+      "week": 4,
+      "type": "tf",
+      "prompt": "When selecting jobs to analyse, the lecture suggests prioritising critical or high-turnover roles and using representative sampling.",
+      "explanation": "Step 2 on slide 13.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 13",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t4-m10",
+      "legacyId": "t4-m10",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is a key limitation of OBSERVATION as a job analysis method?",
+      "explanation": "Observation misses thinking and rare tasks, and suffers from the Hawthorne effect.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It is too cheap.",
+        "It does not capture mental processes or infrequent critical tasks, and employees may change behaviour when watched.",
+        "It can only be used for managers.",
+        "It always has low response rates."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Cost is not the limitation.",
+        null,
+        "It suits manual, repetitive jobs, not managers.",
+        "Low response rates are a questionnaire problem."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m11",
+      "legacyId": "t4-m11",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Employees changing their behaviour because they know they are being watched is called the:",
+      "explanation": "The Hawthorne effect is a limitation of observation.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 16",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "halo effect.",
+        "Hawthorne effect.",
+        "contrast error.",
+        "similar-to-me effect."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The halo effect is an interview bias (Week 5).",
+        null,
+        "An interview bias (Week 5).",
+        "An interview bias (Week 5)."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m12",
+      "legacyId": "t4-m12",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A postal operator needs to analyse sorting roles across several states quickly and cheaply. Which method suits best?",
+      "explanation": "Questionnaires are quick, inexpensive and reach geographically dispersed employees at once (the lecture’s own example).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 18",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Observation of every worker",
+        "Questionnaires",
+        "Critical incident technique",
+        "Individual interviews with every worker"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Too slow and expensive across states.",
+        null,
+        "CIT focuses on very effective or ineffective behaviours, not a wide overview.",
+        "Too slow and expensive."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m13",
+      "legacyId": "t4-m13",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "The Position Analysis Questionnaire (PAQ) contains how many items, in how many divisions?",
+      "explanation": "The PAQ has 194 items in six divisions: information input, mental processes, work output, relationships with others, job context, other characteristics.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 19",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "50 items, 3 divisions",
+        "194 items, 6 divisions",
+        "100 items, 4 divisions",
+        "300 items, 10 divisions"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Incorrect.",
+        null,
+        "Incorrect.",
+        "Incorrect."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m14",
+      "legacyId": "t4-m14",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Functional Job Analysis classifies jobs based on interactions with:",
+      "explanation": "FJA scores the complexity of interactions with Data, People and Things.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Data, People and Things",
+        "Customers, Suppliers and Competitors",
+        "Knowledge, Skills and Attitudes",
+        "Input, Process and Output"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not FJA.",
+        "Those are KSAs (competency profiling).",
+        "Not FJA."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m15",
+      "legacyId": "t4-m15",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which method records specific behaviours that led to highly effective or ineffective performance, and is excellent for developing appraisal criteria?",
+      "explanation": "CIT asks: what happened, what did the employee do, what was the outcome?",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 21",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Diary/log method",
+        "Critical Incident Technique",
+        "PAQ",
+        "Observation"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Diaries record daily activities and time.",
+        null,
+        "The PAQ is a standardised questionnaire.",
+        "Observation records tasks as they occur."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m16",
+      "legacyId": "t4-m16",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "An office manager’s tasks vary greatly from day to day. Which method best captures the frequency and duration of these tasks?",
+      "explanation": "The diary/log method suits managerial or administrative roles with high task variety.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 22",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Observation for one hour",
+        "Diary/log method",
+        "PAQ only",
+        "Functional Job Analysis only"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "One hour would miss most of the variety.",
+        null,
+        "The PAQ compares jobs, but does not log daily task time.",
+        "FJA classifies interactions, not daily time use."
+      ]
+    },
+    {
+      "key": "hrm200.t4-t4",
+      "legacyId": "t4-t4",
+      "week": 4,
+      "type": "tf",
+      "prompt": "The lecture says there is one perfect job analysis method that should be used for all jobs.",
+      "explanation": "No single perfect method: a combination (triangulation) is best.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 23",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t4-m17",
+      "legacyId": "t4-m17",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Organisational Network Analysis (ONA) uses which data to reveal real collaboration patterns?",
+      "explanation": "ONA analyses email and calendar data.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 24",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Email traffic and calendar data",
+        "Payslips",
+        "Job advertisements",
+        "Exit interview transcripts only"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not ONA.",
+        "Not ONA.",
+        "Not ONA."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m18",
+      "legacyId": "t4-m18",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is a key section of a JOB DESCRIPTION?",
+      "explanation": "The job description’s key sections are title, summary, relationships, responsibilities and authority.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 25",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Essential and desirable criteria",
+        "Job title, summary, relationships, responsibilities and authority",
+        "The candidate’s referees",
+        "The employee’s performance rating"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Those belong to the job SPECIFICATION.",
+        null,
+        "Not part of a job description.",
+        "Not part of a job description."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m19",
+      "legacyId": "t4-m19",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which phrase is the BEST example of how to write a job description line?",
+      "explanation": "Use strong action verbs and specifics; avoid “handles”, “deals with” and “assists with”.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 26",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "“Handles customer stuff.”",
+        "“Deals with reports.”",
+        "“Prepares weekly sales reports for the regional manager.”",
+        "“Assists with various things.”"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Vague verb, no specifics.",
+        "Vague verb.",
+        null,
+        "Vague verb, no specifics."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m20",
+      "legacyId": "t4-m20",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Why should a job description include a miscellaneous clause such as “other duties as assigned”?",
+      "explanation": "It preserves flexibility as roles change.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 26",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "To allow flexibility for changing responsibilities",
+        "To avoid paying overtime",
+        "To replace the job specification",
+        "To make the role confidential"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "It does not affect overtime obligations.",
+        "The specification is still needed.",
+        "Not its purpose."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m21",
+      "legacyId": "t4-m21",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "For a hardware retail sales role, the lecture classifies a forklift licence as:",
+      "explanation": "Trade knowledge is essential; a forklift licence is desirable (trainable).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 27",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "essential, because it is a licence.",
+        "desirable, because it is trainable on the job.",
+        "illegal to ask for.",
+        "part of the job description, not the specification."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A licence that can be obtained after hire is desirable.",
+        null,
+        "It can lawfully be asked for as desirable.",
+        "Qualifications belong to the specification."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m22",
+      "legacyId": "t4-m22",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "What is the legal risk of listing desirable items as ESSENTIAL criteria?",
+      "explanation": "Unnecessary “essential” requirements can exclude groups unfairly: indirect discrimination.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slides 27 and 29",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "None",
+        "Indirect discrimination under EEO law",
+        "Breach of the Privacy Act",
+        "It voids the employment contract"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "There is a risk.",
+        null,
+        "Not a privacy issue.",
+        "Not the consequence."
+      ]
+    },
+    {
+      "key": "hrm200.t4-t5",
+      "legacyId": "t4-t5",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A competency is a cluster of related knowledge, skills and attitudes (KSAs), and competency profiles suit fluid, flat organisations better than rigid task lists.",
+      "explanation": "Slide 28.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 28",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "hrm200.t4-m23",
+      "legacyId": "t4-m23",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A mining company requires applicants to lift 30 kg because the role regularly involves lifting 30 kg equipment, based on safety evidence. Under the lecture:",
+      "explanation": "Physical requirements based on safety evidence and real job demands, not stereotypes, are legitimate BFOQs.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 29",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "this is unlawful because it may exclude some women.",
+        "this can be a legitimate bona fide occupational qualification because it is based on genuine job demands.",
+        "mining companies cannot set physical requirements.",
+        "this is direct discrimination."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "If it is genuinely essential, it is justified.",
+        null,
+        "They can, if job-related.",
+        "It is not treating anyone less favourably because of sex."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m24",
+      "legacyId": "t4-m24",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "How does job analysis reduce early turnover through recruitment?",
+      "explanation": "Accurate job information supports realistic job previews, so new hires know what to expect.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 30",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "By supporting a realistic job preview that gives candidates an honest picture of the job",
+        "By hiring only internal candidates",
+        "By removing interviews",
+        "By paying the highest salary"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not the mechanism described.",
+        "Job analysis informs interview questions; it does not remove them.",
+        "Not the mechanism described."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m25",
+      "legacyId": "t4-m25",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A manager rates employees mainly on whether they are “fun to be around”. Why is this risky?",
+      "explanation": "Appraisal criteria must come from job analysis (the job description), not manager preference.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 31",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Appraisals based on personality rather than job-related criteria are legally vulnerable and biased.",
+        "Being fun is always the most important job criterion.",
+        "It breaches the Privacy Act.",
+        "It is required by the NES."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Only if it is a genuine job requirement.",
+        "Not a privacy issue.",
+        "Not an NES matter."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m26",
+      "legacyId": "t4-m26",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of job specialisation (Taylorism)?",
+      "explanation": "Specialisation is efficient and cheap to train for, but causes boredom and disengagement.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 33",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "High training costs",
+        "Boredom, low satisfaction, disengagement and high absenteeism",
+        "Low efficiency",
+        "Too much autonomy"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Training costs are LOW.",
+        null,
+        "Efficiency is HIGH.",
+        "Specialised jobs have little autonomy."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m27",
+      "legacyId": "t4-m27",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Job enlargement is also called:",
+      "explanation": "Enlargement adds more tasks at the same level: horizontal loading.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 35",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "vertical loading.",
+        "horizontal loading.",
+        "job enrichment.",
+        "job sharing."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Vertical loading = enrichment.",
+        null,
+        "Enrichment adds responsibility and autonomy.",
+        "Job sharing is a flexible work arrangement."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m28",
+      "legacyId": "t4-m28",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Engineers are allowed to choose their own tools and methods, plan their work and get direct feedback. This is:",
+      "explanation": "Adding autonomy, control and feedback is enrichment (vertical loading), the lecture’s own example.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 36",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "job enlargement.",
+        "job rotation.",
+        "job enrichment.",
+        "job specialisation."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Enlargement adds same-level tasks only.",
+        "Rotation moves people between jobs.",
+        null,
+        "Specialisation narrows jobs."
+      ]
+    },
+    {
+      "key": "hrm200.t4-t6",
+      "legacyId": "t4-t6",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Job enlargement, on its own, increases employees’ autonomy and responsibility.",
+      "explanation": "The slide stresses that enlargement does NOT increase autonomy or responsibility on its own.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 35",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t4-m29",
+      "legacyId": "t4-m29",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Job enrichment is based on which theory?",
+      "explanation": "Enrichment adds motivators (responsibility, achievement), from Herzberg’s Two-Factor Theory.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 36",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Herzberg’s Two-Factor Theory",
+        "Markov analysis",
+        "The Delphi technique",
+        "Taylor’s scientific management"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "An HR planning technique.",
+        "A forecasting technique.",
+        "Taylorism underpins specialisation."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m30",
+      "legacyId": "t4-m30",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is a benefit of job rotation listed in the lecture?",
+      "explanation": "Rotation reduces boredom and RSI, cross-trains staff and signals investment in development.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 34",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Reduces boredom and repetitive strain injuries through task variety",
+        "Eliminates the need for training",
+        "Reduces skill variety",
+        "Lowers employee flexibility"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Rotation involves cross-training.",
+        "It increases variety.",
+        "It increases flexibility."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m31",
+      "legacyId": "t4-m31",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which list contains the five core characteristics of the Job Characteristics Model?",
+      "explanation": "The JCM’s five core job characteristics.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 37",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Skill variety, task identity, task significance, autonomy, feedback",
+        "Pay, security, conditions, supervision, policy",
+        "Data, people, things, tools, time",
+        "Planning, organising, leading, controlling, staffing"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These resemble Herzberg’s hygiene factors.",
+        "Not the JCM.",
+        "These are management functions."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m32",
+      "legacyId": "t4-m32",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "A furniture maker builds a whole chair from start to finish instead of only sanding legs. Which core characteristic has increased most?",
+      "explanation": "Task identity = completing a whole, identifiable piece of work from start to finish.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 37",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Feedback",
+        "Task identity",
+        "Autonomy",
+        "Task significance"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not mainly about performance information.",
+        null,
+        "Not mainly about freedom in decisions.",
+        "Not mainly about impact on others."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m33",
+      "legacyId": "t4-m33",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "In the JCM, autonomy leads to which psychological state?",
+      "explanation": "Autonomy → responsibility for outcomes. Feedback → knowledge of results. The first three characteristics → meaningfulness.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 38",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Meaningfulness of work",
+        "Responsibility for outcomes",
+        "Knowledge of results",
+        "Role ambiguity"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "From skill variety, task identity and task significance.",
+        null,
+        "From feedback.",
+        "Not a JCM state."
+      ]
+    },
+    {
+      "key": "hrm200.t4-n1",
+      "legacyId": "t4-n1",
+      "week": 4,
+      "type": "num",
+      "prompt": "A job scores 4 for skill variety, 3 for task identity, 5 for task significance, 2 for autonomy and 3 for feedback (each out of 5). Using MPS = ((SV + TI + TS) ÷ 3) × A × F, what is the motivating potential score?",
+      "explanation": "Low autonomy pulls the score down because it multiplies. The MPS formula is from Hackman & Oldham, not your slides.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slides 37–38 (MPS is supplementary)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 24,
+      "tolerance": 0,
+      "steps": [
+        "(4 + 3 + 5) ÷ 3 = 4.",
+        "4 × 2 × 3 = 24."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m34",
+      "legacyId": "t4-m34",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Socio-technical systems design typically uses:",
+      "explanation": "STS balances technical efficiency with social needs, using autonomous teams and flat structures.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 39",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "autonomous work teams that manage their own tasks, breaks and quality control",
+        "strict individual specialisation",
+        "removing all technology",
+        "tall hierarchies with tight supervision"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is Taylorism.",
+        "STS balances technology with social needs; it does not remove technology.",
+        "STS needs flat structures."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m35",
+      "legacyId": "t4-m35",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Quality of work life (QWL) is defined in the lecture as:",
+      "explanation": "QWL includes fair pay, safe conditions, social integration and work-life balance.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 40",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "the extent to which employees satisfy personal needs through their work.",
+        "the number of hours worked per week.",
+        "the quality of the office furniture.",
+        "the organisation’s profit per employee."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Too narrow.",
+        "Ergonomics is one part, not the definition.",
+        "A financial measure."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m36",
+      "legacyId": "t4-m36",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Two part-time employees share one full-time marketing coordinator role. This flexible work arrangement is:",
+      "explanation": "Job sharing = two employees share one full-time role.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 42",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "flextime.",
+        "job sharing.",
+        "compressed workweek.",
+        "telecommuting."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Flextime = choose start/finish around core hours.",
+        null,
+        "Compressed week = full hours in fewer days.",
+        "Telecommuting = working remotely."
+      ]
+    },
+    {
+      "key": "hrm200.t4-t7",
+      "legacyId": "t4-t7",
+      "week": 4,
+      "type": "tf",
+      "prompt": "The lecture says COVID-19 shifted job design from output-based to time-based models.",
+      "explanation": "It is the other way round: from TIME-based to OUTPUT-based. Deliverables, not presence, show productivity.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 43",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "hrm200.t4-m37",
+      "legacyId": "t4-m37",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which is a solution the lecture recommends for remote-work challenges such as isolation?",
+      "explanation": "Solutions: clear role expectations, output-based KPIs, deliberate social connection and regular check-ins.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 43",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Deliberate social connection and regular team check-ins",
+        "More video meetings all day",
+        "Removing all KPIs",
+        "Requiring cameras on at all times"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Too many video calls cause digital fatigue.",
+        "Clear output-based KPIs are recommended.",
+        "Not recommended."
+      ]
+    },
+    {
+      "key": "hrm200.t4-m38",
+      "legacyId": "t4-m38",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Employees fear that job analysis signals job cuts. According to the lecture, how should HR respond?",
+      "explanation": "Employee fear is reduced with proactive communication and transparency.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slide 45",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Keep the analysis secret",
+        "Proactive communication and transparency",
+        "Stop all job analysis",
+        "Only analyse managers’ jobs"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Secrecy increases fear.",
+        null,
+        "Analysis is still needed.",
+        "Not the recommended response."
+      ]
+    },
+    {
+      "key": "hrm200.t4-s1",
+      "legacyId": "t4-s1",
+      "week": 4,
+      "type": "short",
+      "prompt": "Distinguish between job enlargement and job enrichment, giving an example of each.",
+      "explanation": "The key contrast is breadth (same level) vs depth (responsibility and autonomy).",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slides 35–36",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "• Job enlargement (horizontal loading): adds more tasks at the same level of difficulty. Reduces boredom through variety but does not add autonomy or responsibility. Example: a data-entry clerk also processes three more kinds of forms.\n• Job enrichment (vertical loading): adds responsibility, autonomy and control (planning, decision-making, direct feedback). Based on Herzberg’s motivators. Example: engineers choose their own tools and methods and own a project from start to finish."
+    },
+    {
+      "key": "hrm200.t4-s2",
+      "legacyId": "t4-s2",
+      "week": 4,
+      "type": "short",
+      "prompt": "Recommend data collection methods for analysing (a) a factory packer’s job and (b) a hospital doctor’s job. Justify your choices.",
+      "explanation": "Match each method to the job type and mention triangulation and method limitations.",
+      "source": "extra",
+      "sourceRef": "Tests Topic 4 lecture, slides 16–23",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "(a) Factory packer: observation, because the job is manual, repetitive and short-cycle so tasks can be seen and recorded; add a short questionnaire or interview to capture rare tasks (triangulation).\n(b) Doctor: interviews (individual) to capture judgement and decision-making that observation misses; critical incident technique to define effective vs ineffective performance; possibly a diary/log because tasks vary. Observation alone misses mental processes, and the Hawthorne effect may distort it.\nOverall: no single perfect method; consider the job, resources and workforce."
+    }
+  ]
+}

@@ -1,0 +1,1615 @@
+{
+  "unitId": "hrm200",
+  "number": 5,
+  "title": "Recruitment and Selection",
+  "shortTitle": "Recruitment & selection",
+  "description": "Strategic recruitment, employer branding and EVP, recruitment policy, legal context and EEO, internal vs external recruitment, recruitment methods, recruitment metrics, the selection process, reliability and validity, interviews and biases, employment tests, checks, selection decisions, job offers, candidate experience, probation, AI and diversity hiring.",
+  "sources": "Topic 5 lecture (52 slides) · Reading: Stone et al. (2024), recruitment and selection chapters · Topic 5 in-class activity (mock structured interview)",
+  "topicTitle": "Recruitment and Selection",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Hiring the wrong person is expensive: you pay for advertising, interviews and training, then they leave or perform badly and you start again. Hiring the right person is one of the most valuable things HR does. This topic follows a hire from beginning to end."
+    },
+    {
+      "type": "paragraph",
+      "text": "Two words to separate from the start. **Recruitment** is about *attracting* a pool of suitable applicants (getting people to apply). **Selection** is about *choosing* the best person from that pool. The lecture sums it up: “Recruitment attracts talent; selection identifies the best fit.”"
+    },
+    {
+      "type": "callout",
+      "variant": "info",
+      "title": "Links to earlier weeks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Recruitment starts from HR planning (Week 2: how many and which people), must obey the law (Week 3: EEO, discrimination, privacy, NES) and depends on job analysis (Week 4: the job description and essential criteria)."
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Define recruitment and selection and explain their strategic importance",
+    "Discuss the impact of EEO and anti-discrimination laws on hiring",
+    "Compare and contrast internal and external recruitment methods",
+    "Explain key selection criteria, including reliability and validity",
+    "Evaluate selection techniques such as interviews and psychometric testing"
+  ],
+  "lessons": [
+    {
+      "key": "hrm200.w5.strategic",
+      "legacySectionId": "strategic",
+      "title": "Strategic recruitment, employer branding and modern trends",
+      "summary": "Strategic recruitment identifies, pre-screens and attracts qualified candidates in line with strategy and culture; it is a two-way process, and modern trends include employer branding, values-driven hiring and technology such as gamification.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Definition",
+              "Identifying, pre-screening and attracting qualified candidates to fill vacancies effectively and efficiently."
+            ],
+            [
+              "Strategic alignment",
+              "Recruitment is linked to the organisation’s strategic objectives and culture: the right person for the right role."
+            ],
+            [
+              "Competitive advantage",
+              "Talented people are key drivers of business success and sustainability."
+            ],
+            [
+              "Cost impact",
+              "Hiring and training replacements is costly, so getting it right matters."
+            ],
+            [
+              "Two-way process",
+              "Meets the organisation’s needs AND helps candidates decide whether they want to join: mutual fit."
+            ]
+          ],
+          "header": [
+            "Idea (slide 5)",
+            "Meaning"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Two-way process: an interview is also the candidate interviewing you",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Good candidates have choices. A slow, rude or confusing process tells them what working there will be like."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Modern trends (slide 6)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "cols": 3,
+            "source": "Lecture (slide 6)",
+            "items": [
+              {
+                "title": "Employer branding",
+                "body": "A differentiated image conveying values and culture, making the organisation attractive to potential employees."
+              },
+              {
+                "title": "Values-driven hiring & ethical authenticity",
+                "body": "Younger workers prefer organisations with positive social and environmental impact; avoid “greenwashing”; act ethically even in crises."
+              },
+              {
+                "title": "Technological innovation",
+                "body": "Analytics and “serious games” match skills with requirements; leading employers use gamification and social media to source talent."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The recruitment policy (slide 7)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A framework for consistency and legal compliance; decides the focus on internal promotion vs external hiring; sets standards for diversity, merit-based selection and candidate care; aligns hiring with strategy and culture (many large retailers prioritise internal mobility to grow leaders)."
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.legal",
+      "legacySectionId": "legal",
+      "title": "The legal context, EEO and job analysis as the foundation",
+      "summary": "Recruitment must comply with the Fair Work Act and anti-discrimination law, provide reasonable adjustments for disability, follow EEO (merit, affirmative action, bias training, gender targets) and start from an up-to-date job description and specification.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Fair Work Act 2009",
+              "Governs employment practices; recruitment must comply with national workplace laws."
+            ],
+            [
+              "Anti-discrimination legislation",
+              "Recruitment materials must not discriminate on age, race, sex or disability."
+            ],
+            [
+              "Reasonable adjustments for disabilities",
+              "Accommodate candidates with disability during recruitment and selection (e.g. accessible venue, extra time in a test, screen-reader-friendly forms)."
+            ]
+          ],
+          "header": [
+            "Legal context (slide 8)",
+            "What it means for recruiters"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Equal employment opportunity (slide 9)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**EEO aims:** every applicant gets a fair chance based on **merit**, regardless of background.",
+            "**Affirmative action:** programs supporting disadvantaged groups to improve diversity.",
+            "**Unconscious bias training:** recruiters trained to avoid bias in screening.",
+            "**Gender balance targets:** organisations may set targets to promote inclusivity."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Job analysis: the foundation (slide 10)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Recruitment cannot start without an up-to-date job description and specification. Job analysis identifies essential and desirable criteria, makes sure ads reflect real duties and conditions, prevents the “**square peg in a round hole**” hiring error, and gives a defensible framework for decisions (Week 4)."
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.evp",
+      "legacySectionId": "evp",
+      "title": "The employee value proposition (EVP)",
+      "summary": "The EVP is the balance of rewards and benefits offered in return for performance (culture, salary, development, flexibility); a strong EVP attracts passive candidates and improves retention.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Employee value proposition (EVP)",
+          "source": "Slide 11",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "The EVP is the deal an employer offers: what you get (pay, culture, career development, flexibility, purpose) in return for your performance."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Candidates compare deals. A strong, compelling EVP differentiates an employer, attracts passive candidates (people not job hunting) and improves retention and engagement."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for the package of reasons to join and stay: salary, culture, career development, work-life flexibility, perks, social impact."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Choosing between two part-time jobs: one pays $1 more per hour, the other has flexible shifts, friendly staff and training. The second has the better EVP for many students."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A tech company attracts global talent with its EVP: hybrid work, learning budgets, share options and a mission people believe in."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "A recruiter wants to attract experienced engineers who are happily employed elsewhere. Which concept should the company strengthen?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Its EVP (and employer brand). Passive candidates are not looking, so they will only move for a clearly better overall deal: culture, pay, development and flexibility."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.internal-external",
+      "legacySectionId": "internal-external",
+      "title": "Internal vs external recruitment",
+      "summary": "Internal recruitment boosts morale, costs less, is faster and less risky but limits new ideas and diversity and creates a chain of vacancies; external recruitment brings new ideas and wider talent but costs more, takes longer and risks cultural mismatch.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Internal recruitment (slide 12)",
+            "b": "External recruitment (slide 13)",
+            "rows": [
+              [
+                "Pros",
+                "Morale booster (rewards existing staff); lower cost; faster induction (knows culture and processes); known performance history reduces risk",
+                "New ideas and perspectives; wider talent pool; drives change with fresh skills; essential when skills are missing or growth is rapid"
+              ],
+              [
+                "Cons",
+                "“Inbreeding” of ideas limits innovation; internal politics; creates a new vacancy (chain reaction); may limit diversity",
+                "Higher cost (advertising, onboarding); longer adjustment time; risk of cultural mismatch"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "BrightMart needs (a) a manager for a new distribution centre and (b) 60 warehouse operators, in a market short of logistics professionals."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**(a) Manager:** an experienced internal store manager knows BrightMart’s culture and systems and is a known performer: internal (morale boost, faster, lower risk). Plan to backfill the store manager role (the chain reaction)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**(b) 60 operators:** too many to find internally, so external (job boards, temp agencies for peaks, educational institutions for trainees)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Balance:** also hire one external logistics expert to bring fresh ideas and skills BrightMart lacks."
+              }
+            ]
+          ],
+          "title": "Which source should BrightMart use?",
+          "source": "Extra example (links to Week 2 tutorial)",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Most organisations mix internal and external recruitment according to the role and the skills available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.methods",
+      "legacySectionId": "methods",
+      "title": "Recruitment methods",
+      "summary": "Main methods: digital and social media, private and temporary employment agencies, executive search, educational institutions, employee referrals and gig platforms, each suited to different roles and costs.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture (slides 14–19)",
+            "items": [
+              {
+                "title": "Digital and social media",
+                "body": "Online professional networks and job boards dominate in Australia; social recruiting reaches passive candidates; AI targets ads to specific demographic groups; needs a strong digital employer brand."
+              },
+              {
+                "title": "Private employment agencies",
+                "body": "For specialist roles or when confidentiality is needed; fee = a percentage of the candidate’s salary; wider talent pool; outsource screening."
+              },
+              {
+                "title": "Temporary employment agencies",
+                "body": "Short-term needs and seasonal peaks; flexibility; less admin for temporary hiring; project or peak staffing."
+              },
+              {
+                "title": "Executive search (headhunters)",
+                "body": "Targets senior and C-suite roles; approaches EMPLOYED executives not actively looking; deep research and discreet networking; high cost."
+              },
+              {
+                "title": "Educational institutions",
+                "body": "Universities and TAFEs for graduate and apprentice programs; career fairs and internships; builds a future talent pipeline and succession."
+              },
+              {
+                "title": "Employee referrals",
+                "body": "Staff recommend contacts, often for a bonus; better cultural fit and retention; faster and cheaper; RISK: less diversity if people refer people like themselves."
+              },
+              {
+                "title": "The gig economy",
+                "body": "Freelancers and contractors for projects; high flexibility; lower long-term labour cost; needs different legal contracts; platforms let organisations scale quickly."
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Which recruitment method fits best?",
+            "categories": [
+              {
+                "id": "dig",
+                "label": "Digital / social"
+              },
+              {
+                "id": "temp",
+                "label": "Temp agency"
+              },
+              {
+                "id": "exec",
+                "label": "Executive search"
+              },
+              {
+                "id": "edu",
+                "label": "Educational institutions"
+              },
+              {
+                "id": "ref",
+                "label": "Employee referral"
+              },
+              {
+                "id": "gig",
+                "label": "Gig / freelance"
+              }
+            ],
+            "items": [
+              {
+                "text": "A listed company needs a new CEO and wants to approach successful executives at competitors quietly.",
+                "answer": "exec",
+                "why": "Senior roles, employed candidates, discretion = executive search."
+              },
+              {
+                "text": "A toy store needs 25 extra staff for six weeks over Christmas.",
+                "answer": "temp",
+                "why": "Short-term seasonal peak = temporary employment agency."
+              },
+              {
+                "text": "An engineering firm wants 15 graduates each year for a two-year development program.",
+                "answer": "edu",
+                "why": "Graduate programs recruit through universities (and TAFEs for apprentices)."
+              },
+              {
+                "text": "A start-up needs a logo designed this month and has no ongoing design work.",
+                "answer": "gig",
+                "why": "A one-off project suits a freelancer."
+              },
+              {
+                "text": "A café owner offers staff $200 if a friend they recommend is hired and stays 3 months.",
+                "answer": "ref",
+                "why": "Incentivised employee referral."
+              },
+              {
+                "text": "A bank targets data analysts who are not job hunting through a professional networking site.",
+                "answer": "dig",
+                "why": "Social recruiting reaches passive candidates."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.metrics",
+      "legacySectionId": "metrics",
+      "title": "Evaluating recruitment effectiveness",
+      "summary": "Recruitment is measured by cost per hire (total costs ÷ hires), time to fill (days open), yield ratio (% progressing between stages) and quality of hire (performance and retention of new hires).",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Cost per hire",
+              "Total recruiting costs ÷ number of hires",
+              "Whether the recruitment budget is controlled"
+            ],
+            [
+              "Time to fill",
+              "Number of days a position remains open",
+              "Efficiency; where bottlenecks are"
+            ],
+            [
+              "Yield ratio",
+              "Applicants progressing to the next stage ÷ applicants at that stage × 100",
+              "How well each stage (and source) produces suitable candidates"
+            ],
+            [
+              "Quality of hire",
+              "New employees’ performance and retention",
+              "Long-term success of the hiring"
+            ]
+          ],
+          "header": [
+            "Metric (slide 20)",
+            "Formula / meaning",
+            "Tells you"
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A retailer spent $48,000 (ads, agency fees, interview time) to hire 12 people. 400 people applied and 40 passed screening. The first job opened on 1 March and the offer was accepted on 5 April."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Cost per hire = $48,000 ÷ 12 = **$4,000**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Yield ratio at screening = 40 ÷ 400 × 100 = **10%**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Time to fill = 1 March → 5 April = **35 days**."
+              }
+            ]
+          ],
+          "title": "Calculating recruitment metrics",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Then check quality of hire after 6–12 months (performance ratings, how many stayed)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "hrm200.RecruitMetrics",
+          "frame": "card",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.reliability-validity",
+      "legacySectionId": "reliability-validity",
+      "title": "The selection process: reliability and validity",
+      "summary": "Selection is a systematic hurdle process from screening to job offer; good selection tools are reliable (consistent) and valid (measure what they claim, e.g. predictive and content validity), so avoid tools like handwriting analysis.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Selection process overview (slide 21)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A series of steps to decide whom to hire; ideally a **hurdle** process (pass each stage to continue); starts with screening applications and ends with the job offer; must be systematic for objectivity and fairness."
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Reliability (slide 22)",
+            "b": "Validity (slide 23)",
+            "rows": [
+              [
+                "Question",
+                "Is it CONSISTENT?",
+                "Does it measure what it CLAIMS to measure?"
+              ],
+              [
+                "Definition",
+                "A candidate taking the test twice should score similarly each time",
+                "The extent a tool measures what it claims, so it is accurate and meaningful for hiring"
+              ],
+              [
+                "Why it matters",
+                "Prevents random errors that unfairly advantage or disadvantage people",
+                "Ensures hiring decisions predict real job success"
+              ],
+              [
+                "Problem example",
+                "Interviewers asking different questions → inconsistent, biased evaluations",
+                "Handwriting analysis: no scientific validity"
+              ],
+              [
+                "How to improve",
+                "Standardised processes: structured interviews, consistent testing",
+                "Use tools with predictive and content validity (e.g. work samples)"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "concept",
+          "title": "Two types of validity",
+          "source": "Slide 23",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Predictive validity: test scores correlate with future job performance (people who score high later perform well). Content validity: the test represents actual situations the employee will face on the job."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "A test can be perfectly consistent (reliable) yet useless (invalid), like a bathroom scale that always says 60 kg whoever stands on it. Selection tools must be both."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A driving test where you actually drive (content validity) is better than a quiz about car colours."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A typing test for a data-entry role has content validity. If people who score well in an aptitude test are later rated top performers, the test has predictive validity."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Dartboard picture",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Reliable but not valid: darts tightly grouped, but far from the bullseye. Valid and reliable: tightly grouped ON the bullseye. You need both."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Initial screening (slide 24)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review résumés and cover letters against **essential criteria**; shortlist a manageable pool; **ATS** software scans résumés for keywords; large employers use AI screening for thousands of applications."
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.interviews",
+      "legacySectionId": "interviews",
+      "title": "Interviews: structured, behavioural, situational, group and virtual; and interviewer biases",
+      "summary": "Interviews are the most common selection tool in Australia but prone to bias; structured interviews are more reliable, valid and defensible; behavioural questions ask about past behaviour (STAR), situational ones ask hypothetical questions; watch for halo, contrast, stereotyping and similar-to-me biases.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The employment interview is the **most common selection tool in Australia** (slide 25): two-way communication and cultural fit; face-to-face, phone or video; susceptible to bias if not structured."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Structured vs unstructured (slide 26)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Structured",
+              "All candidates asked the same questions",
+              "Fairness; higher validity and reliability; recommended (e.g. by Stone) for legal defensibility",
+              "Can feel rigid; less rapport"
+            ],
+            [
+              "Semi-structured",
+              "Core questions plus flexibility to probe",
+              "Balance of consistency and depth",
+              "Some bias risk from flexible questions"
+            ],
+            [
+              "Unstructured",
+              "Conversational, no set questions",
+              "Relaxed; may ease nerves",
+              "High bias risk; low validity and reliability; may miss job criteria"
+            ]
+          ],
+          "header": [
+            "Type",
+            "What it is",
+            "Strengths",
+            "Weaknesses"
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Behavioural interviewing (slide 27)",
+            "b": "Situational interviewing (slide 28)",
+            "rows": [
+              [
+                "Premise",
+                "Past behaviour is the best predictor of future behaviour",
+                "How would you handle a future situation?"
+              ],
+              [
+                "Question style",
+                "“Tell me about a time you…”",
+                "“What would you do if…?”"
+              ],
+              [
+                "Answer method",
+                "STAR: Situation, Task, Action, Result",
+                "Describe intended approach and reasoning"
+              ],
+              [
+                "Strength",
+                "Hard to fake; concrete evidence",
+                "Good for candidates with limited experience (graduates); tests problem-solving and ethical judgement"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Question 1 for a part-time retail sales assistant: “Can you tell me about a time you helped a customer or another person who needed assistance?”"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Situation:** “At my volunteer job at a community food bank, an elderly man arrived confused about which forms he needed.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Task:** “My role was to help him register so he could receive food that day.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Action:** “I sat with him, explained each form in simple words, filled them in with him and walked him to the pick-up area.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Result:** “He got his food parcel in 15 minutes and thanked our coordinator, who asked me to train new volunteers on registration.”"
+              }
+            ]
+          ],
+          "title": "Answering a behavioural question with STAR (mock interview activity)",
+          "source": "Topic 5 activity",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "A specific, real example with a clear result. Q3 (“How would you cope during a stressful shift?”) is situational: describe what you WOULD do."
+            }
+          ]
+        },
+        {
+          "type": "collapsible",
+          "title": "Mock interview: classify the five questions",
+          "tone": "answer",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "number",
+              "items": [
+                "Helped a customer → **behavioural** (past example; shows customer service).",
+                "Worked in a team, your role → **behavioural** (teamwork).",
+                "Cope during a stressful shift → **situational** (hypothetical; resilience).",
+                "Flexibility for evening and weekend shifts → **screening / job-requirement** question (availability, an inherent requirement of the role).",
+                "Why follow store rules and procedures → **values / understanding** question (reliability, safety, compliance)."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Because every candidate gets the same five questions in order, the activity is a **structured interview**, which makes the decision fair, consistent and effective (the activity’s key learning)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Common interview biases (slide 29)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture (slide 29)",
+            "items": [
+              {
+                "title": "Halo effect",
+                "body": "One positive trait overshadows weaknesses, giving an overly favourable impression.",
+                "more": "The candidate went to a prestigious university and is very charming, so the interviewer overlooks that they could not answer the technical questions."
+              },
+              {
+                "title": "Contrast error",
+                "body": "Comparing a candidate with the previous applicant instead of an objective standard.",
+                "more": "An average candidate seems brilliant because the one before was terrible."
+              },
+              {
+                "title": "Stereotyping",
+                "body": "Assumptions based on group membership rather than individual merit.",
+                "more": "“She’s a young mum so she won’t want weekend shifts.”"
+              },
+              {
+                "title": "Similar-to-me bias",
+                "body": "Preferring candidates who share the interviewer’s background, risking homogeneity and less diversity.",
+                "more": "“He supports the same football team and went to my school; I like him.”"
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Spot the interviewer bias",
+            "categories": [
+              {
+                "id": "halo",
+                "label": "Halo effect"
+              },
+              {
+                "id": "con",
+                "label": "Contrast error"
+              },
+              {
+                "id": "ster",
+                "label": "Stereotyping"
+              },
+              {
+                "id": "sim",
+                "label": "Similar-to-me"
+              }
+            ],
+            "items": [
+              {
+                "text": "After three weak candidates, the interviewer rates the fourth (an average one) as “outstanding”.",
+                "answer": "con",
+                "why": "Judged against previous applicants, not the standard."
+              },
+              {
+                "text": "The interviewer assumes a 58-year-old applicant will struggle with new software.",
+                "answer": "ster",
+                "why": "An assumption based on age group, not the individual."
+              },
+              {
+                "text": "A candidate who was a state-level athlete is assumed to be good at everything, including accounting.",
+                "answer": "halo",
+                "why": "One impressive trait overshadows everything else."
+              },
+              {
+                "text": "The manager prefers the candidate who also grew up in a small country town, “just like me”.",
+                "answer": "sim",
+                "why": "Preferring someone similar to yourself."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Group and virtual interviews (slides 30–31)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Group interviews",
+            "b": "Virtual and asynchronous interviews",
+            "rows": [
+              [
+                "How",
+                "Several candidates interviewed or observed together",
+                "Candidates record video answers to pre-set questions in their own time; reviewed later"
+              ],
+              [
+                "Good for",
+                "Teamwork, leadership and communication; high-volume roles (customer service)",
+                "Efficiency, fewer scheduling conflicts, remote hiring and wider talent pools"
+              ],
+              [
+                "Watch out",
+                "Quieter candidates may be overlooked",
+                "May disadvantage candidates uncomfortable with or lacking access to technology"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.tests-checks",
+      "legacySectionId": "tests-checks",
+      "title": "Employment tests, cultural fit, medicals and background checks",
+      "summary": "Psychometric tests (aptitude and personality) must be job-relevant; work samples have high predictive validity; cultural fit must not be a cover for discrimination; medicals must relate to inherent requirements; reference checks need consent; social media and police checks have strict limits and uses.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Aptitude tests (slide 32)",
+            "b": "Personality tests (slide 32)",
+            "rows": [
+              [
+                "Measure",
+                "Cognitive ability, reasoning, capacity to learn, problem-solving and critical thinking",
+                "Traits such as extroversion and emotional stability (Big Five)"
+              ],
+              [
+                "Useful for",
+                "Predicting performance in roles needing mental agility",
+                "Predicting cultural fit and work behaviour"
+              ],
+              [
+                "Rules",
+                "Must be relevant to the job for fairness",
+                "Administered by qualified professionals; only used if job-relevant"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "The Big Five (supplementary)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Openness, Conscientiousness, Extroversion, Agreeableness and Neuroticism (emotional stability). Memory aid: **OCEAN**."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Work samples (slide 33)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidates do a sample of the real work (coding test for IT, drafting a press release for PR). They have **high predictive validity** because they simulate real performance, are considered fair because they test job-specific skills, and support evidence-based decisions."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Cultural fit (slide 34)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Checks alignment with organisational values and norms; important for team cohesion and retention. But it **must not be a cover for discrimination** or “cloning” employees. Some employers reject brilliant candidates who do not fit their values."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Medical and physical examinations (slide 35)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine whether a candidate can physically perform the duties; must be strictly relevant to the job’s **inherent requirements**; common in mining, construction and aviation (e.g. remote, hot, physically demanding sites)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Background, reference, social media and police checks (slides 36–38)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Background & reference checks",
+              "Verify dates, titles and duties; talk to past supervisors; Australian privacy law requires the CANDIDATE’S CONSENT before contacting referees; uncovers résumé fraud and hidden disciplinary issues."
+            ],
+            [
+              "Social media checks",
+              "Pros: red flags (racism, drug use), public persona, current information. Cons: privacy and legal risks, unconscious bias from non-job information, may not reflect real ability. Best practice: limit to professional networks."
+            ],
+            [
+              "Police and integrity checks",
+              "Mandatory in finance, aged care and childcare; Working with Children Check for roles involving minors; police checks reveal relevant criminal history."
+            ]
+          ],
+          "header": [
+            "Check",
+            "Key points"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.decision",
+      "legacySectionId": "decision",
+      "title": "Making the decision, the job offer, candidate experience and probation",
+      "summary": "Decisions use a compensatory strategy or successive hurdles, with HR and line managers collaborating; the offer (verbal then written) must comply with the NES; candidate experience protects the employer brand; the process is evaluated; probation (3–6 months) is the final step.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Compensatory strategy",
+            "b": "Successive hurdles",
+            "rows": [
+              [
+                "Rule",
+                "Strengths in one area can offset weaknesses in another",
+                "Candidates must pass each stage in sequence"
+              ],
+              [
+                "Result",
+                "A balanced overall evaluation",
+                "Consistent minimum performance on every criterion"
+              ],
+              [
+                "Good when",
+                "Skills can trade off against each other",
+                "Every criterion is essential (e.g. a licence, a safety test)"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "hrm200.SelectionDecision",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "paragraph",
+          "text": "Decisions should draw on all the data (interviews, tests, checks), with **line managers and HR collaborating** so the choice fits organisational needs and compliance. Using both strategies balances fairness, thoroughness and practicality (slide 39)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The job offer (slide 40)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A verbal offer usually comes first, then a written offer letter with salary, start date, probation period and conditions. The offer and contract must comply with the **NES** (Week 3). Clear communication prevents disputes."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The soft-skills shift (slide 41)"
+        },
+        {
+          "type": "paragraph",
+          "text": "More focus on emotional intelligence (EQ), adaptability and resilience: technical skills are easier to train than attitude, so organisations hire for **potential** as well as current capability."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Candidate experience (slide 42)"
+        },
+        {
+          "type": "paragraph",
+          "text": "How applicants perceive the organisation during hiring. Poor communication and delays damage the employer brand; rejected candidates are often customers, so bad experiences can hurt sales; employers prioritise timely feedback to all applicants."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Evaluating the selection process (slide 43)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Did it identify a high performer? Was it cost-effective and legally compliant? What do new hires say about the experience? What is new-hire retention (e.g. turnover within the first 6 months)?"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The probationary period (slide 44)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A trial period, usually **3–6 months**, to assess performance in the real role. Protection against unfair dismissal is limited during this time. It is the **final step** of selection."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Link to Week 3",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Probation is separate from the unfair dismissal *minimum employment period* (6 months, or 12 for small business), but they often overlap, which is why unfair dismissal protection is limited early in employment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w5.contemporary",
+      "legacySectionId": "contemporary",
+      "title": "Contemporary issues: AI in selection and diversity hiring",
+      "summary": "AI ranks candidates and speeds high-volume hiring but can bake in historical bias, so it must be audited; diversity hiring uses blind recruitment, targeted sourcing, diverse panels and aligning the workforce with the customer base.",
+      "displayOrder": 11,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "AI in selection (slide 45)",
+            "b": "Diversity hiring (slide 46)",
+            "rows": [
+              [
+                "What",
+                "Algorithms rank candidates and predict success",
+                "Blind recruitment removes names and photos to reduce unconscious bias"
+              ],
+              [
+                "Benefit",
+                "Big efficiency gains in high-volume recruitment; can reduce human bias",
+                "Targeted sourcing reaches Indigenous Australians and people with disability"
+              ],
+              [
+                "Risk / requirement",
+                "Can bake in historical data bias; HR must audit AI tools regularly for fairness and ethics",
+                "Diverse selection panels for balanced decisions; workforce reflecting customers improves relevance"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "concept",
+          "title": "How can AI ‘bake in’ bias?",
+          "source": "Slide 45 (extra explanation)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "An AI tool learns from past hiring data. If the company mostly hired men for engineering in the past, the AI may learn that ‘looking like past hires’ means ‘good candidate’ and downgrade women."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The AI is not neutral just because it is a computer: it repeats patterns in its training data at scale."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Questions about algorithms, historical data and fairness point to this risk, and the answer usually includes regular auditing."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "An employer audits its AI screening tool each quarter, comparing shortlisting rates for men and women with the same qualifications, and adjusts the model if there is a gap."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Summary (slide 47)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Recruitment attracts talent; selection identifies the best fit. Processes must be legally compliant, valid and reliable. Technology (including AI) is transforming hiring. Strategic alignment ensures hiring supports goals and culture. Effective selection balances objective data with cultural and soft-skills considerations."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Recruitment attracts talent; selection identifies the best fit. Recruitment is a two-way process aligned with strategy and culture.",
+    "Employer branding and a strong EVP attract passive candidates.",
+    "Legal context: Fair Work Act, anti-discrimination law, reasonable adjustments, EEO (merit, affirmative action, bias training, targets); job analysis first.",
+    "Internal: morale, cheaper, faster, lower risk vs inbreeding, politics, chain vacancies, less diversity. External: new ideas, wider pool vs cost, time, mismatch.",
+    "Methods: digital/social, private and temp agencies, executive search, educational institutions, referrals, gig platforms.",
+    "Metrics: cost per hire, time to fill, yield ratio, quality of hire.",
+    "Good selection tools are reliable (consistent) and valid (predictive and content validity).",
+    "Structured interviews > unstructured. Behavioural (past, STAR) vs situational (hypothetical). Biases: halo, contrast, stereotyping, similar-to-me.",
+    "Tests: aptitude, personality (Big Five), work samples (high predictive validity); medicals only for inherent requirements; referee checks need consent.",
+    "Decisions: compensatory vs successive hurdles; offer complies with NES; candidate experience; probation 3–6 months; audit AI; blind recruitment for diversity."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Recruitment and selection mean the same thing.",
+      "right": "Recruitment attracts a pool of applicants; selection chooses the best person from the pool."
+    },
+    {
+      "wrong": "A reliable test is automatically valid.",
+      "right": "Reliability = consistency. Validity = measures what it claims. A test can be consistent but measure the wrong thing."
+    },
+    {
+      "wrong": "Behavioural questions ask what you would do in the future.",
+      "right": "Behavioural = past (“Tell me about a time…”). Situational = hypothetical (“What would you do if…?”)."
+    },
+    {
+      "wrong": "Unstructured interviews are best because they are natural.",
+      "right": "They have low reliability and validity and high bias risk. Structured interviews are recommended for fairness and legal defensibility."
+    },
+    {
+      "wrong": "Employee referrals always improve diversity.",
+      "right": "They often improve fit and retention but can reduce diversity, because people refer people like themselves."
+    },
+    {
+      "wrong": "Internal recruitment fills a vacancy with no knock-on effect.",
+      "right": "It creates a new vacancy (the promoted person’s old job): a chain reaction."
+    },
+    {
+      "wrong": "You can call a candidate’s former boss without asking.",
+      "right": "Australian privacy law requires the candidate’s consent before contacting referees."
+    },
+    {
+      "wrong": "AI screening is automatically unbiased.",
+      "right": "AI can bake in historical bias; HR must audit it regularly."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Recruitment",
+      "definition": "Identifying, pre-screening and attracting qualified candidates to fill vacancies."
+    },
+    {
+      "term": "Selection",
+      "definition": "A series of steps used to decide which recruits should be hired."
+    },
+    {
+      "term": "Employer branding",
+      "definition": "A differentiated image of the organisation as a place to work, conveying its values and culture."
+    },
+    {
+      "term": "Greenwashing",
+      "definition": "Claiming to be more environmentally or socially responsible than you really are."
+    },
+    {
+      "term": "Gamification / serious games",
+      "definition": "Game-like apps or assessments used to engage candidates and match skills with requirements."
+    },
+    {
+      "term": "Recruitment policy",
+      "definition": "A framework for consistent, legally compliant hiring: internal vs external focus, diversity, merit and candidate care."
+    },
+    {
+      "term": "Reasonable adjustments",
+      "definition": "Changes to the recruitment process that let candidates with disability compete fairly."
+    },
+    {
+      "term": "Affirmative action",
+      "definition": "Programs supporting disadvantaged groups to improve workforce diversity."
+    },
+    {
+      "term": "Unconscious bias",
+      "definition": "Automatic, unintended attitudes or stereotypes that affect judgements."
+    },
+    {
+      "term": "Employee value proposition (EVP)",
+      "definition": "The balance of rewards and benefits offered in return for performance: culture, salary, development, flexibility."
+    },
+    {
+      "term": "Passive candidate",
+      "definition": "Someone not actively looking for a job but who might move for the right offer."
+    },
+    {
+      "term": "Inbreeding (of ideas)",
+      "definition": "Lack of fresh ideas when only internal candidates are promoted."
+    },
+    {
+      "term": "Executive search (headhunters)",
+      "definition": "Specialists who discreetly target senior and C-suite executives, usually already employed."
+    },
+    {
+      "term": "Employee referral",
+      "definition": "Current staff recommend contacts for vacancies, often for a bonus."
+    },
+    {
+      "term": "Cost per hire",
+      "definition": "Total recruiting costs ÷ number of hires."
+    },
+    {
+      "term": "Time to fill",
+      "definition": "Number of days a position stays open."
+    },
+    {
+      "term": "Yield ratio",
+      "definition": "The percentage of applicants who progress from one stage to the next."
+    },
+    {
+      "term": "Quality of hire",
+      "definition": "How well new employees perform and how long they stay."
+    },
+    {
+      "term": "Hurdle process",
+      "definition": "Selection where candidates must pass each stage to continue."
+    },
+    {
+      "term": "Reliability",
+      "definition": "Consistency of a selection tool: the same person should score similarly each time."
+    },
+    {
+      "term": "Validity",
+      "definition": "Whether a tool measures what it claims to measure (and predicts job performance)."
+    },
+    {
+      "term": "Predictive validity",
+      "definition": "Test scores correlate with future job performance."
+    },
+    {
+      "term": "Content validity",
+      "definition": "The test represents real situations from the job."
+    },
+    {
+      "term": "ATS",
+      "definition": "Application tracking system: software that scans résumés for job-related keywords."
+    },
+    {
+      "term": "Structured interview",
+      "definition": "All candidates are asked the same questions: higher reliability, validity and legal defensibility."
+    },
+    {
+      "term": "Behavioural interview",
+      "definition": "Asks for past examples (“Tell me about a time…”); past behaviour predicts future behaviour."
+    },
+    {
+      "term": "STAR method",
+      "definition": "Situation, Task, Action, Result: how to answer behavioural questions."
+    },
+    {
+      "term": "Situational interview",
+      "definition": "Hypothetical scenario questions (“What would you do if…?”)."
+    },
+    {
+      "term": "Halo effect",
+      "definition": "One positive trait overshadows weaknesses, giving an overly favourable impression."
+    },
+    {
+      "term": "Contrast error",
+      "definition": "Judging a candidate against the previous applicant instead of an objective standard."
+    },
+    {
+      "term": "Similar-to-me bias",
+      "definition": "Preferring candidates who share the interviewer’s background or characteristics."
+    },
+    {
+      "term": "Stereotyping",
+      "definition": "Judging a candidate by assumptions about their group rather than individual merit."
+    },
+    {
+      "term": "Asynchronous video interview",
+      "definition": "Candidates record answers to pre-set questions in their own time; recruiters review later."
+    },
+    {
+      "term": "Psychometric tests",
+      "definition": "Aptitude (cognitive ability) and personality (e.g. Big Five) tests."
+    },
+    {
+      "term": "Work sample",
+      "definition": "A test where the candidate does part of the real job (e.g. coding test)."
+    },
+    {
+      "term": "Inherent requirements",
+      "definition": "The essential, core activities of a job; medical checks must relate only to these."
+    },
+    {
+      "term": "Compensatory strategy",
+      "definition": "Strengths in one area can offset weaknesses in another."
+    },
+    {
+      "term": "Successive hurdles",
+      "definition": "Candidates must pass each stage in order to proceed."
+    },
+    {
+      "term": "Candidate experience (CX)",
+      "definition": "How applicants perceive the organisation during the hiring journey."
+    },
+    {
+      "term": "Probationary period",
+      "definition": "A trial period (usually 3–6 months) to confirm suitability."
+    },
+    {
+      "term": "Blind recruitment",
+      "definition": "Removing names and photos from applications to reduce unconscious bias."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Recruitment vs selection",
+      "back": "Recruitment: identifying and attracting qualified candidates. Selection: the steps used to decide whom to hire."
+    },
+    {
+      "front": "What is an EVP?",
+      "back": "Employee value proposition: the balance of rewards and benefits (culture, salary, development, flexibility) offered in return for performance."
+    },
+    {
+      "front": "Pros of internal recruitment",
+      "back": "Morale boost, lower cost, faster induction, known performance history."
+    },
+    {
+      "front": "Cons of internal recruitment",
+      "back": "Inbreeding of ideas, internal politics, chain-reaction vacancies, limited diversity."
+    },
+    {
+      "front": "Executive search",
+      "back": "“Headhunters” discreetly targeting employed senior/C-suite candidates; high cost."
+    },
+    {
+      "front": "Four recruitment metrics",
+      "back": "Cost per hire, time to fill, yield ratio, quality of hire."
+    },
+    {
+      "front": "Reliability vs validity",
+      "back": "Reliability: consistent results. Validity: measures what it claims (predictive and content validity)."
+    },
+    {
+      "front": "STAR method",
+      "back": "Situation, Task, Action, Result: for behavioural interview answers."
+    },
+    {
+      "front": "Behavioural vs situational interview",
+      "back": "Behavioural: past examples (“Tell me about a time…”). Situational: hypothetical (“What would you do if…?”)."
+    },
+    {
+      "front": "Four interviewer biases",
+      "back": "Halo effect, contrast error, stereotyping, similar-to-me bias."
+    },
+    {
+      "front": "Compensatory vs successive hurdles",
+      "back": "Compensatory: strengths offset weaknesses. Hurdles: must pass every stage in order."
+    },
+    {
+      "front": "Probationary period",
+      "back": "Usually 3–6 months; the final step in selection; limited unfair dismissal protection."
+    },
+    {
+      "front": "Blind recruitment",
+      "back": "Removing names and photos from applications to reduce unconscious bias."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Cost per hire",
+      "formula": "Cost per hire = Total recruiting costs ÷ Number of hires",
+      "use": "Controlling and optimising the recruitment budget (slide 20).",
+      "example": "$48,000 ÷ 12 hires = $4,000."
+    },
+    {
+      "name": "Yield ratio",
+      "formula": "Yield ratio = Candidates moving to next stage ÷ Candidates at this stage × 100",
+      "use": "Checking how each stage or source performs.",
+      "example": "40 ÷ 400 × 100 = 10%."
+    },
+    {
+      "name": "Time to fill",
+      "formula": "Time to fill = Date offer accepted − Date job opened (days)",
+      "use": "Recruitment efficiency and bottlenecks.",
+      "example": "1 March → 5 April = 35 days."
+    },
+    {
+      "name": "New-hire turnover (extra)",
+      "formula": "Early turnover % = New hires who left within 6 months ÷ Total new hires × 100",
+      "use": "Evaluating the selection process (slide 43).",
+      "example": "3 ÷ 20 × 100 = 15%."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "hrm200.int-ext",
+      "title": "Internal vs External recruitment",
+      "a": "Internal",
+      "b": "External",
+      "rows": [
+        [
+          "Pros",
+          "Morale, lower cost, faster induction, known performance",
+          "New ideas, wider talent pool, drives change, fills missing skills"
+        ],
+        [
+          "Cons",
+          "Inbreeding of ideas, politics, chain vacancy, less diversity",
+          "Higher cost, longer adjustment, cultural mismatch risk"
+        ]
+      ],
+      "tip": "Most organisations mix both."
+    },
+    {
+      "key": "hrm200.rel-val",
+      "title": "Reliability vs Validity",
+      "a": "Reliability",
+      "b": "Validity",
+      "rows": [
+        [
+          "Question",
+          "Consistent results?",
+          "Measures what it claims?"
+        ],
+        [
+          "Example problem",
+          "Interviewers asking different questions",
+          "Handwriting analysis"
+        ],
+        [
+          "Improve by",
+          "Structured interviews, consistent testing",
+          "Predictive and content-valid tools such as work samples"
+        ]
+      ],
+      "tip": "Reliable is not enough: a broken scale can be consistently wrong."
+    },
+    {
+      "key": "hrm200.beh-sit",
+      "title": "Behavioural vs Situational interviewing",
+      "a": "Behavioural",
+      "b": "Situational",
+      "rows": [
+        [
+          "Time",
+          "Past",
+          "Hypothetical future"
+        ],
+        [
+          "Question",
+          "“Tell me about a time you…”",
+          "“What would you do if…?”"
+        ],
+        [
+          "Answer",
+          "STAR: Situation, Task, Action, Result",
+          "Intended approach and reasoning"
+        ],
+        [
+          "Good for",
+          "Candidates with experience; hard to fake",
+          "Graduates with limited experience"
+        ]
+      ],
+      "tip": "Past behaviour is the best predictor of future behaviour."
+    },
+    {
+      "key": "hrm200.comp-hurdle",
+      "title": "Compensatory vs Successive hurdles",
+      "a": "Compensatory",
+      "b": "Successive hurdles",
+      "rows": [
+        [
+          "Rule",
+          "Strength in one area offsets weakness in another",
+          "Must pass every stage in order"
+        ],
+        [
+          "Best when",
+          "Skills can trade off",
+          "Every criterion is essential"
+        ]
+      ],
+      "tip": "Hurdles: trip on one and you are out."
+    },
+    {
+      "key": "hrm200.aptitude-personality",
+      "title": "Aptitude tests vs Personality tests",
+      "a": "Aptitude",
+      "b": "Personality",
+      "rows": [
+        [
+          "Measures",
+          "Cognitive ability, reasoning, capacity to learn",
+          "Traits (Big Five), e.g. extroversion, emotional stability"
+        ],
+        [
+          "Predicts",
+          "Performance in mentally demanding roles",
+          "Cultural fit and work behaviour"
+        ],
+        [
+          "Rules",
+          "Must be job-relevant",
+          "Qualified administrators; only if job-relevant"
+        ]
+      ],
+      "tip": "Both are psychometric tests; neither is useful unless it relates to the job."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Topic 5 lecture, slides 1–4",
+      "covers": "Title, overview, learning resources",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 5 lecture, slides 5–7",
+      "covers": "Strategic recruitment; modern trends; recruitment policy",
+      "lessonKey": "hrm200.w5.strategic"
+    },
+    {
+      "material": "Topic 5 lecture, slides 8–10",
+      "covers": "Legal context; EEO; job analysis as foundation",
+      "lessonKey": "hrm200.w5.legal"
+    },
+    {
+      "material": "Topic 5 lecture, slide 11",
+      "covers": "Employee value proposition",
+      "lessonKey": "hrm200.w5.evp"
+    },
+    {
+      "material": "Topic 5 lecture, slides 12–13",
+      "covers": "Internal and external recruitment pros and cons",
+      "lessonKey": "hrm200.w5.internal-external"
+    },
+    {
+      "material": "Topic 5 lecture, slides 14–19",
+      "covers": "Digital, agencies, executive search, education, referrals, gig economy",
+      "lessonKey": "hrm200.w5.methods"
+    },
+    {
+      "material": "Topic 5 lecture, slide 20",
+      "covers": "Cost per hire, time to fill, yield ratio, quality of hire",
+      "lessonKey": "hrm200.w5.metrics"
+    },
+    {
+      "material": "Topic 5 lecture, slides 21–24",
+      "covers": "Selection process; reliability; validity; initial screening",
+      "lessonKey": "hrm200.w5.reliability-validity"
+    },
+    {
+      "material": "Topic 5 lecture, slides 25–31",
+      "covers": "Interviews: structured, behavioural, situational, biases, group, virtual",
+      "lessonKey": "hrm200.w5.interviews"
+    },
+    {
+      "material": "Topic 5 lecture, slides 32–38",
+      "covers": "Psychometric tests, work samples, cultural fit, medicals, reference, social media and police checks",
+      "lessonKey": "hrm200.w5.tests-checks"
+    },
+    {
+      "material": "Topic 5 lecture, slides 39–44",
+      "covers": "Selection decision, job offer, soft skills, candidate experience, evaluation, probation",
+      "lessonKey": "hrm200.w5.decision"
+    },
+    {
+      "material": "Topic 5 lecture, slides 45–47",
+      "covers": "AI in selection; diversity hiring; summary",
+      "lessonKey": "hrm200.w5.contemporary"
+    },
+    {
+      "material": "Topic 5 lecture, slides 48–52",
+      "covers": "Activity slide, wrap-up, after-class, next topic",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 5 in-class activity",
+      "covers": "Mock structured interview: part-time retail sales assistant",
+      "lessonKey": "hrm200.w5.interviews"
+    }
+  ]
+}

@@ -1,0 +1,2383 @@
+{
+  "unitId": "acc100",
+  "number": 5,
+  "title": "Accounting for Retail Business and Operations",
+  "shortTitle": "Retailing, GST & inventory",
+  "description": "Retail operations, GST, perpetual vs periodic inventory, recording purchases and sales (discounts, returns, freight), adjusting and closing a retailer, the functional income statement, gross profit %, inventory turnover, and the cash flow statement.",
+  "sources": "Week 5 lecture (47 slides) · Reading: Miller-Noble et al., Ch. 5 · Week 5 workshop (MCG Amusements, Geelong Publishers) · Week 5 tutorial (Ch. 6 MCQs)",
+  "topicTitle": "Accounting for Retail Business and Operations",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Until now every example has been a **service** business: a consulting firm, an app developer, a doctor. They sell time and skill. A **retailer**, such as JB Hi-Fi, a bookshop or a fridge store, buys goods and resells them. That adds a whole new asset (**inventory**), a new kind of revenue (**sales**), a new and usually the biggest expense (**cost of sales**), and a new tax to handle on almost every transaction (**GST**)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything you learned in Weeks 1–4 still applies: the accounting equation, debits and credits, adjusting and closing. This week adds the extra entries a retailer needs. Your Assessment 2 practice set is a retailer, so this topic matters beyond the quiz."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The one idea to hold on to",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a perpetual system every sale needs **two entries**: one at **selling price** (revenue: what the customer pays) and one at **cost** (cost of sales: what the goods cost us). The difference between them is the **gross profit**."
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Describe retailing operations and perpetual and periodic inventory systems, and understand how to account for GST",
+    "Account for the purchase of inventory using a perpetual system",
+    "Account for the sale of inventory using a perpetual system",
+    "Adjust and close the accounts of a retailing business",
+    "Prepare a retailer’s financial statements",
+    "Use gross profit percentage, inventory turnover and days in inventory to evaluate a business",
+    "Account for the sale of inventory using a periodic system (Appendix 5A)"
+  ],
+  "lessons": [
+    {
+      "key": "acc100.w5.retail",
+      "legacySectionId": "retail",
+      "title": "What makes a retailer different?",
+      "summary": "Retailers buy and sell goods. New items: inventory (asset), sales revenue, cost of sales (expense). Operating cycle: buy inventory → sell it → collect cash.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 4",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Retailing consists of buying and selling goods rather than services. Retailers have new balance sheet and income statement items: **Inventory** (an asset), **Sales revenue**, and **Cost of sales** (an expense). The operating cycle begins when the business purchases inventory from a vendor, then sells it to a customer, and finally collects cash from customers."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Sells",
+              "Services (time, skill)",
+              "Goods bought for resale"
+            ],
+            [
+              "Revenue account",
+              "Service revenue",
+              "Sales revenue"
+            ],
+            [
+              "Main new asset",
+              "–",
+              "Inventory (current asset)"
+            ],
+            [
+              "Main expense",
+              "Usually wages",
+              "Cost of sales (usually the largest)"
+            ],
+            [
+              "Income statement",
+              "Revenue − expenses = profit",
+              "Net sales − cost of sales = gross profit − operating expenses = profit"
+            ]
+          ],
+          "header": [
+            "",
+            "Service business",
+            "Retailer"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Week 5 tutorial MCQ 1: the operating cycle in order",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A retailer buys on 30 days’ credit and takes about 14 days to sell inventory. Order: **IV purchase goods → I sell goods (day 14) → III pay supplier (day 30) → II collect cash from the customer** (option c). Other quick ones: inventory is a **current** asset (MCQ 3); the statement that inventory is a non-current asset is **not correct** (MCQ 4); the largest expense is usually **cost of sales** (MCQ 5)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.gst",
+      "legacySectionId": "gst",
+      "title": "Goods and services tax (GST)",
+      "summary": "GST is 10% in Australia. Registered firms collect GST on sales and pay GST on purchases, and remit the difference to the ATO. Revenues and expenses are shown net of GST; GST goes to a GST clearing account.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 6–7",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "GST is a tax levied on the supply of goods and services, a flat **10% in Australia** (15% in New Zealand).",
+                "Each GST-registered firm **collects** tax on what it supplies and **pays** tax on what it buys. It deducts the GST paid from the GST charged and pays the balance to the **ATO** (IRD in New Zealand).",
+                "For registered firms, sales, purchases and expenses are shown **net of (excluding) GST** in the income statement. A **GST clearing** account is normally included in current liabilities on the balance sheet.",
+                "For non-registered firms, purchases and expenses are shown **gross** (including GST), and sales do not include a GST charge."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "GST maths: the two numbers you need",
+          "source": "Week 5, slides 10 and 18",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "If an amount **includes** GST: **net = amount ÷ 1.1** and **GST = amount ÷ 11**. If an amount **excludes** GST: GST = amount × 10%."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "A GST-inclusive price is 110% of the net price. Dividing by 1.1 takes you back to 100%. The GST is 10 of those 110 parts, i.e. 1/11 of the total."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for “including GST”, “GST-inclusive”, “plus GST” or “all amounts include GST”. In the lecture examples (invoice $770, sale $3,300), totals include GST."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A $11 lunch includes $1 GST (11 ÷ 11) and $10 for the café (11 ÷ 1.1)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Smart Touch receives an invoice for $770: inventory $700 (770 ÷ 1.1) and GST $70 (770 ÷ 11)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Goods are sold for $798 including GST. How much GST is collected? (Week 5 tutorial MCQ 10)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "798 ÷ 11 = **$72.55** (option d). A common wrong answer is $79.80 (10% of the GST-inclusive price)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Why does GST sit in a clearing account, not revenue or expense?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The business is just a tax **collector** for the government. GST collected on sales is money owed to the ATO (like a liability); GST paid on purchases can be claimed back (like an asset). Both go into one **GST clearing** account, and only the net amount is paid. That is why the slides label it “(A+/L−)” or “(A−/L+)”: it can end up either way. Some textbooks (and the tutorial sheet) use two separate accounts: **GST receivable** (an asset, MCQ 13) and **GST payable** (a liability)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tax invoices (tutorial MCQs 12, 14, 19)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A tax invoice is required for GST-inclusive sales over **$82.50**. A tax invoice must show the words “tax invoice”, the seller’s ABN and the GST amount; a **signature is not required**. Returns or price adjustments over $50 need an **adjustment note**. (These details come from the tutorial sheet, not the lecture slides.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.systems",
+      "legacySectionId": "systems",
+      "title": "Perpetual vs periodic inventory systems",
+      "summary": "Perpetual: a running record updated with every purchase and sale (units, cost, quantity on hand). Periodic: count goods periodically; normally for inexpensive goods.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 8",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The **periodic** system is normally used for relatively inexpensive goods. Goods are counted periodically to determine the quantity on hand."
+            },
+            {
+              "type": "paragraph",
+              "text": "The **perpetual** system keeps a running computerised record of inventory. The number of units and the dollar amounts are perpetually (constantly) updated. It records units purchased and their cost; units sold with the sales and cost amounts; and the quantity of inventory on hand and its cost."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.InventoryCard",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "collapsible",
+          "title": "Tutorial decision analysis: The Glistening Gold jewellery store",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The shop keeps a card for each type of jewellery and updates it every time an item is bought or sold, then counts once a year to correct differences. That is a **perpetual** system (kept manually). For expensive, limited-edition items, a **computerised perpetual** system is the sensible recommendation: it shows exactly what is on hand and what each sale cost at any moment, helps detect theft, and removes the manual card-keeping. A periodic system suits cheap, high-volume goods where tracking each item is not worth the effort."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.purchases",
+      "legacySectionId": "purchases",
+      "title": "Purchasing inventory (perpetual system)",
+      "summary": "Dr Inventory (net), Dr GST clearing, Cr Accounts payable. Discounts and returns reduce Inventory and GST. Freight in adds to the cost of inventory.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The supplier ships the goods and issues an **invoice** (Exhibit 3). The invoice shows the seller and buyer, the date (which starts the clock for any discount), the **credit terms**, what was bought, and the total including GST. The Inventory account is used **only** for goods bought for resale; other purchases (supplies, equipment) go to their own accounts."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Purchase on credit (slide 10): RCA invoice $770 incl GST",
+            "entries": [
+              {
+                "date": "Jul 3",
+                "lines": [
+                  {
+                    "acc": "Inventory (770/1.1)",
+                    "tag": "A+",
+                    "dr": 700
+                  },
+                  {
+                    "acc": "GST clearing (770/11)",
+                    "tag": "A+/L−",
+                    "dr": 70
+                  },
+                  {
+                    "acc": "Accounts payable",
+                    "tag": "L+",
+                    "cr": 770
+                  }
+                ],
+                "note": "Purchased inventory on credit."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Purchase returns and allowances (slide 12)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Goods that are defective, damaged or unsuitable can be returned (a **purchase return**), or the seller may reduce the amount owed (a **purchase allowance**). Either way the amount owed falls and so do Inventory and the GST claimed."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Returning $110 (incl GST) of goods",
+            "entries": [
+              {
+                "date": "Jul 4",
+                "lines": [
+                  {
+                    "acc": "Accounts payable",
+                    "tag": "L−",
+                    "dr": 110
+                  },
+                  {
+                    "acc": "Inventory (110/1.1)",
+                    "tag": "A−",
+                    "cr": 100
+                  },
+                  {
+                    "acc": "GST clearing (110/11)",
+                    "tag": "A−/L+",
+                    "cr": 10
+                  }
+                ],
+                "note": "Returned inventory to seller."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check (slide 12)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide tags the Inventory credit as “(A+)”. Crediting an asset **decreases** it, so the correct tag is **(A−)**: returning goods reduces inventory."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Settlement (purchase) discounts (slide 11)"
+        },
+        {
+          "type": "concept",
+          "title": "Credit terms like 3/15, n/30",
+          "source": "Week 5, slides 9 and 11",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "“3/15, n/30” means: you may deduct 3% if you pay within 15 days of the invoice date; otherwise the full (net) amount is due within 30 days. “n/eom” means the net amount is due by the end of the month."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Sellers want their cash sooner, so they reward quick payment. For the buyer, a 3% discount for paying 15 days early is a very good return."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Count days from the INVOICE date. Paid within the discount period → take the discount. Paid after → pay the full amount, no discount."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Smart Touch pays RCA’s $770 invoice 14 days after the invoice date, within the 15 days, so it pays $770 × 97% = $746.90."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "What does 5/7, n/30 mean? (Week 5 tutorial MCQ 23)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "A **5% discount** may be deducted if paid within **7 days**; otherwise the **full amount is due within 30 days** of the invoice date (option c)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Paying within the discount period (slide 11)",
+            "entries": [
+              {
+                "date": "Jul 15",
+                "lines": [
+                  {
+                    "acc": "Accounts payable",
+                    "tag": "L−",
+                    "dr": 770
+                  },
+                  {
+                    "acc": "Cash ($770 × 0.97)",
+                    "tag": "A−",
+                    "cr": 746.9
+                  },
+                  {
+                    "acc": "Inventory ($770 × 0.03 × 10/11)",
+                    "tag": "A−",
+                    "cr": 21
+                  },
+                  {
+                    "acc": "GST clearing ($770 × 0.03 × 1/11)",
+                    "tag": "A−/L+",
+                    "cr": 2.1
+                  }
+                ],
+                "note": "Paid within discount period."
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Why is Inventory credited? In a perpetual system the discount means the goods **cost less** than first recorded. The $23.10 discount is split into its GST-exclusive part ($21, reducing inventory cost) and its GST part ($2.10, reducing the GST we can claim). The discount is calculated on the total excluding any freight charges."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "FOB terms and freight (slides 13–14)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "FOB delivery point (also called FOB shipping point)",
+              "The buyer (from when the goods leave the seller)",
+              "The buyer"
+            ],
+            [
+              "FOB destination",
+              "The seller (until the goods arrive)",
+              "The seller"
+            ]
+          ],
+          "header": [
+            "Term",
+            "Who owns the goods in transit?",
+            "Who pays the freight?"
+          ]
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Freight in** = cost to ship goods *into* the purchaser’s warehouse. Under FOB delivery point (the most common), the buyer pays it, and it **increases the cost of inventory** (Dr Inventory).",
+            "**Freight out** = cost to ship sold goods *out* to customers. It is a **selling expense**, deducted from gross profit as an operating expense, **not** part of cost of sales."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQ 24",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When the seller pays freight outward, it is classified as a **selling** expense in the seller’s income statement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.sales",
+      "legacySectionId": "sales",
+      "title": "Selling inventory (perpetual system)",
+      "summary": "Two entries for every sale: (1) Dr Cash/AR, Cr Sales revenue, Cr GST clearing at selling price; (2) Dr Cost of sales, Cr Inventory at cost.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 15",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At the time of the sale, **two entries** are recorded in the perpetual system: one records the sale (credit the revenue) and the cash or receivable (debit the asset); the second records **cost of sales** (debit the expense) and reduces **inventory** (credit the asset). Cost of sales is the cost of inventory that has been sold to customers (also called cost of goods sold)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Cash sale (slides 17–18): invoice 582, 20 CPAA exam prep units at $150 + GST = $3,300; cost $1,900",
+            "entries": [
+              {
+                "date": "Jul 9",
+                "lines": [
+                  {
+                    "acc": "Cash",
+                    "tag": "A+",
+                    "dr": 3300
+                  },
+                  {
+                    "acc": "Sales revenue (3,300/1.1)",
+                    "tag": "R+",
+                    "cr": 3000
+                  },
+                  {
+                    "acc": "GST clearing (3,300/11)",
+                    "tag": "A−/L+",
+                    "cr": 300
+                  }
+                ],
+                "note": "Cash sale."
+              },
+              {
+                "date": "Jul 9",
+                "lines": [
+                  {
+                    "acc": "Cost of sales",
+                    "tag": "E+",
+                    "dr": 1900
+                  },
+                  {
+                    "acc": "Inventory",
+                    "tag": "A−",
+                    "cr": 1900
+                  }
+                ],
+                "note": "Recorded the cost of sales."
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Read those two entries together. The customer paid $3,000 (ex GST) for goods that cost us $1,900. So this sale made a **gross profit of $1,100**. The $300 GST is not ours: it belongs to the ATO."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Credit sale (slides 19–20): $5,500 incl GST, cost $2,900",
+            "entries": [
+              {
+                "date": "Jul 11",
+                "lines": [
+                  {
+                    "acc": "Accounts receivable",
+                    "tag": "A+",
+                    "dr": 5500
+                  },
+                  {
+                    "acc": "Sales revenue (5,500/1.1)",
+                    "tag": "R+",
+                    "cr": 5000
+                  },
+                  {
+                    "acc": "GST clearing (5,500/11)",
+                    "tag": "A−/L+",
+                    "cr": 500
+                  }
+                ],
+                "note": "Sale on credit."
+              },
+              {
+                "date": "Jul 11",
+                "lines": [
+                  {
+                    "acc": "Cost of sales",
+                    "tag": "E+",
+                    "dr": 2900
+                  },
+                  {
+                    "acc": "Inventory",
+                    "tag": "A−",
+                    "cr": 2900
+                  }
+                ],
+                "note": "Recorded the cost of sales."
+              },
+              {
+                "date": "Jul 19",
+                "lines": [
+                  {
+                    "acc": "Cash",
+                    "tag": "A+",
+                    "dr": 5500
+                  },
+                  {
+                    "acc": "Accounts receivable",
+                    "tag": "A−",
+                    "cr": 5500
+                  }
+                ],
+                "note": "Collection on account (no GST effect: GST was recorded at the sale)."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQs 16, 22, 25",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Credit sale of $1,100 including GST: **Dr Accounts receivable 1,100; Cr Sales 1,000; Cr GST payable 100**. Ignoring GST, a $2,500 credit sale is Dr Accounts receivable, Cr Sales; the later receipt is Dr Cash at bank, Cr Accounts receivable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.returns-discounts",
+      "legacySectionId": "returns-discounts",
+      "title": "Sales returns, allowances and discounts",
+      "summary": "All three reduce net revenue and use contra-revenue accounts (debit balances). Returns also put goods back into inventory at cost.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 21",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Sales returns and allowances and sales discounts (also called sales settlement discounts) **decrease the net amount of revenue** earned. They are **contra accounts** to Sales revenue, with the opposite (debit) normal balance."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why not just debit Sales revenue directly? Because managers want to **see** how much is being returned or discounted. A rising returns figure may signal a quality problem."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Sales return (slide 22): $660 incl GST returned; the goods cost $400",
+            "entries": [
+              {
+                "date": "Jul 12",
+                "lines": [
+                  {
+                    "acc": "Sales returns and allowances (660/1.1)",
+                    "tag": "CR+",
+                    "dr": 600
+                  },
+                  {
+                    "acc": "GST clearing (660/11)",
+                    "tag": "A+/L−",
+                    "dr": 60
+                  },
+                  {
+                    "acc": "Accounts receivable",
+                    "tag": "A−",
+                    "cr": 660
+                  }
+                ],
+                "note": "Received returned goods."
+              },
+              {
+                "date": "Jul 12",
+                "lines": [
+                  {
+                    "acc": "Inventory",
+                    "tag": "A+",
+                    "dr": 400
+                  },
+                  {
+                    "acc": "Cost of sales",
+                    "tag": "E−",
+                    "cr": 400
+                  }
+                ],
+                "note": "Placed goods back in inventory."
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Sales allowance (slide 23): $110 incl GST for goods damaged in transit",
+            "entries": [
+              {
+                "date": "Jul 15",
+                "lines": [
+                  {
+                    "acc": "Sales returns and allowances (110/1.1)",
+                    "tag": "CR+",
+                    "dr": 100
+                  },
+                  {
+                    "acc": "GST clearing (110/11)",
+                    "tag": "A+/L−",
+                    "dr": 10
+                  },
+                  {
+                    "acc": "Accounts receivable",
+                    "tag": "A−",
+                    "cr": 110
+                  }
+                ],
+                "note": "No inventory entry: no goods came back."
+              }
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A credit sale of $7,200 + GST $720 = $7,920 on 7 July, terms 2/10, n/30. $4,400 is collected on 17 July (within 10 days). After the returns ($660) and allowance ($110) above, the rest is collected on 28 July."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Discount = $4,400 × 2% = $88. Split: $80 (× 10/11) sales discount and $8 (× 1/11) GST. Cash = $4,400 − $88 = $4,312."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "entries": [
+                    {
+                      "date": "Jul 17",
+                      "lines": [
+                        {
+                          "acc": "Cash ($4,400 × 0.98)",
+                          "dr": 4312
+                        },
+                        {
+                          "acc": "Sales discounts",
+                          "tag": "CR+",
+                          "dr": 80
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "tag": "A+/L−",
+                          "dr": 8
+                        },
+                        {
+                          "acc": "Accounts receivable",
+                          "cr": 4400
+                        }
+                      ],
+                      "note": "Cash collection within the discount period."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Remaining receivable = 7,920 − 660 − 110 − 4,400 = $2,750. Paid after 10 days → no discount, no GST adjustment."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "entries": [
+                    {
+                      "date": "Jul 28",
+                      "lines": [
+                        {
+                          "acc": "Cash",
+                          "dr": 2750
+                        },
+                        {
+                          "acc": "Accounts receivable",
+                          "cr": 2750
+                        }
+                      ],
+                      "note": "Cash collection after the discount period."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Sales discount (slides 24–25)",
+          "source": "Week 5, slides 24–25",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Total collected $4,312 + $2,750 = $7,062."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check (slide 24)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide labels the sales discount as “$4,000 × 0.02 × 10/11”. The working that gives $80 is **$4,400 × 0.02 × 10/11** (= $88 × 10/11), or equivalently $4,000 × 2% using the GST-exclusive amount. The answer ($80) is right; just the label mixes the two methods."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQ 18 (gross method)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "$2,200 incl GST, 2% discount: discount $44 = $40 + $4 GST. Entry: **Dr Bank 2,156; Dr Discount allowed 40; Dr GST payable 4; Cr Accounts receivable 2,200** (option a). “Discount allowed” is the tutorial textbook’s name for Sales discounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.mcg",
+      "legacySectionId": "mcg",
+      "title": "Workshop: MCG Amusements, a full month of transactions",
+      "summary": "Purchases, returns, sales, discounts and freight with GST in a perpetual system, all in one worked example.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Try each date in your own notebook before revealing the next step. All amounts in the question include 10% GST."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Nov 1 bought supplies for cash $770 · 4 bought inventory on terms 3/10, n/eom, $10,560 · 8 returned half of the 4 Nov inventory · 10 cash sale $1,320 (cost $770) · 13 credit sale on 2/15, n/45, $10,890 (cost $5,830) · 14 paid for the 4 Nov purchase less the return and discount · 17 customer returned $660 of the 13 Nov goods (cost $495) · 18 bought inventory $4,510 on 2/10, net 30 · 26 paid for the 18 Nov purchase · 28 received full settlement of the 13 Nov sale less the return and discount · 29 bought inventory for cash $13,200 plus freight $220."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 1 (given on the template)",
+                  "entries": [
+                    {
+                      "date": "Nov 1",
+                      "lines": [
+                        {
+                          "acc": "Supplies",
+                          "dr": 700
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "dr": 70
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 770
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 4 and 8: purchase, then return half",
+                  "entries": [
+                    {
+                      "date": "Nov 4",
+                      "lines": [
+                        {
+                          "acc": "Inventory",
+                          "dr": 9600
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "dr": 960
+                        },
+                        {
+                          "acc": "Accounts payable",
+                          "cr": 10560
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Nov 8",
+                      "lines": [
+                        {
+                          "acc": "Accounts payable",
+                          "dr": 5280
+                        },
+                        {
+                          "acc": "Inventory",
+                          "cr": 4800
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "cr": 480
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 10: cash sale",
+                  "entries": [
+                    {
+                      "date": "Nov 10",
+                      "lines": [
+                        {
+                          "acc": "Cash",
+                          "dr": 1320
+                        },
+                        {
+                          "acc": "Sales revenue",
+                          "cr": 1200
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "cr": 120
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Nov 10",
+                      "lines": [
+                        {
+                          "acc": "Cost of sales",
+                          "dr": 700
+                        },
+                        {
+                          "acc": "Inventory",
+                          "cr": 700
+                        }
+                      ],
+                      "note": "Cost $770 incl GST → $700 (inventory is always held at GST-exclusive cost)."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 13: credit sale",
+                  "entries": [
+                    {
+                      "date": "Nov 13",
+                      "lines": [
+                        {
+                          "acc": "Accounts receivable",
+                          "dr": 10890
+                        },
+                        {
+                          "acc": "Sales revenue",
+                          "cr": 9900
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "cr": 990
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Nov 13",
+                      "lines": [
+                        {
+                          "acc": "Cost of sales",
+                          "dr": 5300
+                        },
+                        {
+                          "acc": "Inventory",
+                          "cr": 5300
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 14: pay within 10 days → 3% discount on $5,280 = $158.40",
+                  "entries": [
+                    {
+                      "date": "Nov 14",
+                      "lines": [
+                        {
+                          "acc": "Accounts payable",
+                          "dr": 5280
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 5121.6
+                        },
+                        {
+                          "acc": "Inventory (158.40 × 10/11)",
+                          "cr": 144
+                        },
+                        {
+                          "acc": "GST clearing (158.40 × 1/11)",
+                          "cr": 14.4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 17: sales return",
+                  "entries": [
+                    {
+                      "date": "Nov 17",
+                      "lines": [
+                        {
+                          "acc": "Sales returns and allowances",
+                          "dr": 600
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "dr": 60
+                        },
+                        {
+                          "acc": "Accounts receivable",
+                          "cr": 660
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Nov 17",
+                      "lines": [
+                        {
+                          "acc": "Inventory",
+                          "dr": 450
+                        },
+                        {
+                          "acc": "Cost of sales",
+                          "cr": 450
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 18 and 26: purchase, then pay within 10 days (2% of $4,510 = $90.20)",
+                  "entries": [
+                    {
+                      "date": "Nov 18",
+                      "lines": [
+                        {
+                          "acc": "Inventory",
+                          "dr": 4100
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "dr": 410
+                        },
+                        {
+                          "acc": "Accounts payable",
+                          "cr": 4510
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Nov 26",
+                      "lines": [
+                        {
+                          "acc": "Accounts payable",
+                          "dr": 4510
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 4419.8
+                        },
+                        {
+                          "acc": "Inventory",
+                          "cr": 82
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "cr": 8.2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 28: collect within 15 days; receivable 10,890 − 660 = 10,230; 2% = $204.60",
+                  "entries": [
+                    {
+                      "date": "Nov 28",
+                      "lines": [
+                        {
+                          "acc": "Cash",
+                          "dr": 10025.4
+                        },
+                        {
+                          "acc": "Sales discounts",
+                          "dr": 186
+                        },
+                        {
+                          "acc": "GST clearing",
+                          "dr": 18.6
+                        },
+                        {
+                          "acc": "Accounts receivable",
+                          "cr": 10230
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Nov 29: cash purchase plus freight in",
+                  "entries": [
+                    {
+                      "date": "Nov 29",
+                      "lines": [
+                        {
+                          "acc": "Inventory (12,000 + 200)",
+                          "dr": 12200
+                        },
+                        {
+                          "acc": "GST clearing (1,200 + 20)",
+                          "dr": 1220
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 13420
+                        }
+                      ],
+                      "note": "Freight in is part of the cost of inventory."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "MCG Amusements, November 2020",
+          "source": "Week 5 workshop, Question 1",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Answers worked out for this site (the sheet only gives the 1 November line). Assumption: because the question says all amounts include GST, the cost figures were divided by 1.1 too. If your tutor treats the costs as already GST-exclusive, the cost-of-sales entries use $770, $5,830 and $495 instead; every other step is the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.count-close",
+      "legacySectionId": "count-close",
+      "title": "Adjusting inventory and closing a retailer’s accounts",
+      "summary": "A physical count is taken at least yearly; shortfalls are adjusted (Dr Cost of sales or Dr Inventory losses, Cr Inventory). Closing adds the contra-revenue accounts and cost of sales to the usual four steps.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 27–28",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In a perpetual system the Inventory account should always be current, but the actual inventory may differ from the books due to **theft, damage and errors**. So businesses take a **physical count** at least once a year and adjust Inventory to match."
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Estimation or measurement error → **Dr Cost of sales, Cr Inventory**.",
+                "Theft or damage → **Dr Inventory losses, Cr Inventory**."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Under AASB 102 / NZ IAS 2, write-downs to net realisable value and all inventory losses must be recognised as expenses; material losses must be disclosed separately (AASB 101 / NZ IAS 1)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Extra example: books show $40,500, the count finds $40,200 (difference due to theft)",
+            "entries": [
+              {
+                "date": "31 Dec",
+                "lines": [
+                  {
+                    "acc": "Inventory losses",
+                    "tag": "E+",
+                    "dr": 300
+                  },
+                  {
+                    "acc": "Inventory",
+                    "tag": "A−",
+                    "cr": 300
+                  }
+                ],
+                "note": "To adjust inventory to the physical count."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Closing the accounts of a retailer (slide 29)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "number",
+              "items": [
+                "Make the **revenue and contra-revenue** accounts equal zero via Income summary (transfer the difference to the credit side of Income summary).",
+                "Make the **expense** accounts (including Cost of sales) equal zero via Income summary.",
+                "Make Income summary equal zero via Capital (transfer profit or loss).",
+                "Make Drawings equal zero via Capital."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.statements",
+      "legacySectionId": "statements",
+      "title": "A retailer’s financial statements",
+      "summary": "The functional format income statement: Net sales − Cost of sales = Gross profit − Operating expenses − Finance costs = Profit. Inventory appears under current assets.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 30: two formats allowed by AASB 101",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**By nature of expenses**: sales and other revenues, then expenses grouped by their nature (employee benefits/wages, depreciation, advertising…).",
+                "**By function of expenses**: sales − cost of sales = **gross profit**, plus other revenues, then remaining operating expenses by function (distribution, administration, marketing, finance)."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Under both, revenues and finance costs must be shown separately on the face of the income statement. The functional format is usually thought more relevant for a retailer or manufacturer (slide 31)."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Net sales revenue − Cost of sales = Gross profit",
+          "explanation": "Slide 26: gross profit must be high enough to cover operating costs for the business to survive"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "Greg’s Tunes",
+            "title": "Income statement (functional format)",
+            "period": "For the year ended 31 December 2021",
+            "lines": [
+              {
+                "label": "Sales revenue",
+                "amount": 169300
+              },
+              {
+                "label": "Less: Sales discounts",
+                "sub": 1400,
+                "indent": 1
+              },
+              {
+                "label": "Sales returns and allowances",
+                "sub": 2000,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "",
+                "amount": 3400,
+                "line": true
+              },
+              {
+                "label": "Net sales revenue",
+                "amount": 165900,
+                "total": true
+              },
+              {
+                "label": "Cost of sales",
+                "amount": 90800,
+                "line": true
+              },
+              {
+                "label": "Gross profit",
+                "amount": 75100,
+                "total": true
+              },
+              {
+                "label": "Operating expenses",
+                "head": true
+              },
+              {
+                "label": "Wage expense",
+                "sub": 10200,
+                "indent": 1
+              },
+              {
+                "label": "Rent expense",
+                "sub": 8400,
+                "indent": 1
+              },
+              {
+                "label": "Insurance expense",
+                "sub": 1000,
+                "indent": 1
+              },
+              {
+                "label": "Depreciation expense",
+                "sub": 600,
+                "indent": 1
+              },
+              {
+                "label": "Supplies expense",
+                "sub": 500,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total operating expenses",
+                "amount": 20700,
+                "indent": 1
+              },
+              {
+                "label": "Finance expenses",
+                "amount": 1300,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Net profit",
+                "amount": 53100,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "Greg’s Tunes",
+            "title": "Statement of changes in equity",
+            "period": "For the year ended 31 December 2021",
+            "lines": [
+              {
+                "label": "Moore, capital, 1 January 2021",
+                "amount": 25900
+              },
+              {
+                "label": "Add: Net profit",
+                "amount": 53100,
+                "line": true
+              },
+              {
+                "label": "",
+                "amount": 79000
+              },
+              {
+                "label": "Less: Drawings",
+                "amount": 54100,
+                "line": true
+              },
+              {
+                "label": "Moore, capital, 31 December 2021",
+                "amount": 24900,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 32: the statement of changes in equity of a retailer looks exactly the same as a service firm’s."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "Greg’s Tunes",
+            "title": "Balance sheet",
+            "period": "As at 31 December 2021",
+            "lines": [
+              {
+                "label": "Current assets",
+                "head": true
+              },
+              {
+                "label": "Cash",
+                "sub": 2800,
+                "indent": 1
+              },
+              {
+                "label": "Accounts receivable",
+                "sub": 4600,
+                "indent": 1
+              },
+              {
+                "label": "Inventory",
+                "sub": 40200,
+                "indent": 1
+              },
+              {
+                "label": "Prepaid insurance",
+                "sub": 200,
+                "indent": 1
+              },
+              {
+                "label": "Supplies",
+                "sub": 100,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total current assets",
+                "amount": 47900,
+                "indent": 1
+              },
+              {
+                "label": "Furniture and fixtures 33,200 less acc. depn 3,000",
+                "amount": 30200,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total assets",
+                "amount": 78100,
+                "total": true,
+                "double": true
+              },
+              {
+                "label": "Current liabilities",
+                "head": true
+              },
+              {
+                "label": "Accounts payable",
+                "sub": 39500,
+                "indent": 1
+              },
+              {
+                "label": "Unearned sales revenue",
+                "sub": 700,
+                "indent": 1
+              },
+              {
+                "label": "Wages payable",
+                "sub": 400,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total current liabilities",
+                "amount": 40600,
+                "indent": 1
+              },
+              {
+                "label": "Loan payable (non-current)",
+                "amount": 12600,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total liabilities",
+                "amount": 53200,
+                "total": true
+              },
+              {
+                "label": "Moore, capital",
+                "amount": 24900,
+                "line": true
+              },
+              {
+                "label": "Total liabilities and owners’ equity",
+                "amount": 78100,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The one big difference from a service firm’s balance sheet is **Inventory** under current assets (slide 33)."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Accounts at 30 November 2020 (first year): Selling expenses $18,100; Furniture 37,300; Sales returns and allowances 3,000; Salary payable 1,400; Alawa, capital 29,400; Sales revenue 114,200; Accounts payable 13,400; Inventory 44,000; Cash 36,100; Loan payable 21,700; Accumulated depreciation 23,100; Cost of sales 53,000; Sales discounts 2,400; General expenses 9,300."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Net sales = 114,200 − 3,000 − 2,400 = **$108,800**. Gross profit = 108,800 − 53,000 = **$55,800**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Operating expenses = selling 18,100 + general 9,300 = 27,400. Profit = 55,800 − 27,400 = **$28,400**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Capital: opening $0 + owner investment 29,400 + profit 28,400 − drawings 0 = **$57,800**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Current assets: cash 36,100 + inventory 44,000 = 80,100. Non-current: furniture 37,300 − 23,100 = 14,200. Total assets **$94,300**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Current liabilities: AP 13,400 + salary payable 1,400 = 14,800. Non-current: loan 21,700. Total liabilities 36,500 + capital 57,800 = **$94,300**. ✔"
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Closing entries",
+                  "entries": [
+                    {
+                      "date": "Nov 30",
+                      "lines": [
+                        {
+                          "acc": "Sales revenue",
+                          "dr": 114200
+                        },
+                        {
+                          "acc": "Sales returns and allowances",
+                          "cr": 3000
+                        },
+                        {
+                          "acc": "Sales discounts",
+                          "cr": 2400
+                        },
+                        {
+                          "acc": "Income summary",
+                          "cr": 108800
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Nov 30",
+                      "lines": [
+                        {
+                          "acc": "Income summary",
+                          "dr": 80400
+                        },
+                        {
+                          "acc": "Cost of sales",
+                          "cr": 53000
+                        },
+                        {
+                          "acc": "Selling expenses",
+                          "cr": 18100
+                        },
+                        {
+                          "acc": "General expenses",
+                          "cr": 9300
+                        }
+                      ]
+                    },
+                    {
+                      "date": "Nov 30",
+                      "lines": [
+                        {
+                          "acc": "Income summary",
+                          "dr": 28400
+                        },
+                        {
+                          "acc": "Alawa, capital",
+                          "cr": 28400
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Geelong Publishers: statements and closing entries",
+          "source": "Week 5 workshop, Question 2",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Profit $28,400; capital $57,800; total assets $94,300. No drawings, so there is no fourth closing entry. (Worked out for this site; the template names the capital account “Geelong, capital”, the list calls it “Alawa, capital”.)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQs 8, 9, 11",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Storage and advertising costs → **selling and distribution**. Sales salaries and commissions → selling and distribution. A retailer’s statement format: **Sales revenue − cost of sales = gross profit − expenses = profit**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.ratios",
+      "legacySectionId": "ratios",
+      "title": "Three ratios for decision making",
+      "summary": "Gross profit % = gross profit ÷ net sales (aim to increase). Inventory turnover = cost of sales ÷ average inventory (higher is better). Days in inventory = 365 ÷ turnover (lower is better).",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 34",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Gross profit percentage** is one of the most carefully watched measures of profitability. The general aim is to increase it.",
+                "**Inventory turnover** measures how rapidly inventory is sold. A high turnover is desirable; it usually means higher profits.",
+                "**Days in inventory** measures the average number of days inventory is held. Generally, the lower the better."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Gross profit percentage = Gross profit ÷ Net sales revenue"
+        },
+        {
+          "type": "formula",
+          "expression": "Inventory turnover = Cost of sales ÷ Average inventory",
+          "explanation": "Average inventory = (opening inventory + closing inventory) ÷ 2"
+        },
+        {
+          "type": "formula",
+          "expression": "Days in inventory = 365 ÷ Inventory turnover"
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Net sales $165,900; gross profit $75,100; cost of sales $90,800; closing inventory $40,200. Assume opening inventory was $35,000."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Gross profit % = 75,100 ÷ 165,900 = **45.3%**: 45 cents of every sales dollar is left after the cost of the goods."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Average inventory = (35,000 + 40,200) ÷ 2 = $37,600."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Inventory turnover = 90,800 ÷ 37,600 = **2.41 times** a year."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Days in inventory = 365 ÷ 2.41 = **151 days**."
+              }
+            ]
+          ],
+          "title": "Greg’s Tunes",
+          "source": "Extra example (slide 31 figures; opening inventory assumed)",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "A good gross margin, but stock sits on the shelf about five months on average."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.periodic",
+      "legacySectionId": "periodic",
+      "title": "The periodic inventory system (Appendix 5A)",
+      "summary": "Purchases go to a Purchases account; sales get only ONE entry (no cost of sales entry). Cost of sales is worked out at period end: opening inventory + net purchases − closing inventory (from the count).",
+      "displayOrder": 11,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Where this comes from",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Learning objective 7 lists the periodic system (Appendix 5A), and Assessment 2 is a “retailer practice set – periodic system (non-GST)” (slide 26 of Week 4). The slides themselves only describe the periodic system briefly (slide 8), so the detail below is supplementary and follows the standard textbook method."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Buy goods on credit",
+              "Dr Inventory, Cr Accounts payable",
+              "Dr Purchases, Cr Accounts payable"
+            ],
+            [
+              "Return goods to supplier",
+              "Dr Accounts payable, Cr Inventory",
+              "Dr Accounts payable, Cr Purchase returns and allowances"
+            ],
+            [
+              "Pay early (discount)",
+              "Cr Inventory for the discount",
+              "Cr Purchase discounts"
+            ],
+            [
+              "Freight in",
+              "Dr Inventory",
+              "Dr Freight in"
+            ],
+            [
+              "Sell goods",
+              "Two entries: revenue AND Dr Cost of sales, Cr Inventory",
+              "ONE entry: revenue only. No cost of sales entry"
+            ],
+            [
+              "Know cost of sales?",
+              "Yes, at all times",
+              "Only at period end, after counting"
+            ]
+          ],
+          "header": [
+            "Event",
+            "Perpetual system",
+            "Periodic system"
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Cost of sales = Opening inventory + Net purchases − Closing inventory (physical count)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Net purchases = Purchases − purchase returns and allowances − purchase discounts + freight in."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Opening inventory $32,570. Purchased goods on account $27,190; returned $1,590 of them; paid the rest within the discount period, receiving 2%. Assume closing inventory is counted at $35,000."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Balance owing after the return = 27,190 − 1,590 = $25,600. Discount = 2% × 25,600 = $512."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Net purchases = 27,190 − 1,590 − 512 = $25,088."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Cost of sales = 32,570 + 25,088 − 35,000 = **$22,658**."
+              }
+            ]
+          ],
+          "title": "Merryland’s Markets, ignoring GST",
+          "source": "Extra example adapted from tutorial Problem 6.16",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Under the periodic system this figure is only known after the count. (The original tutorial problem is a GST version with more transactions; the closing count here is assumed.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w5.cashflow",
+      "legacySectionId": "cashflow",
+      "title": "Building a cash flow statement",
+      "summary": "Classify each cash flow as operating (day-to-day trading), investing (buying/selling long-term assets and investments) or financing (owners and lenders). Net change + opening cash = closing cash.",
+      "displayOrder": 12,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Week 5 slides end with activities on the fourth financial statement: the **cash flow statement** (slides 36–44). It answers “where did our cash come from and where did it go?” and sorts every cash movement into three groups."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Operating",
+              "Day-to-day trading: the main business",
+              "Receipts from customers; royalties and commissions; interest received; tax refunds; accounts receivable collected",
+              "Payments to suppliers (accounts payable) and employees (salaries); interest paid; tax paid"
+            ],
+            [
+              "Investing",
+              "Buying and selling long-term assets and investments; loans made to others",
+              "Proceeds from sale of PPE; sale of shares/debt of other entities; repayment of a loan we made",
+              "Buying PPE (e.g. a warehouse); acquiring a business; lending to another entity; futures/options contracts"
+            ],
+            [
+              "Financing",
+              "Dealings with owners and lenders",
+              "Issuing shares; issuing notes and bonds; borrowing",
+              "Repaying loans; buying back shares; paying dividends"
+            ]
+          ],
+          "header": [
+            "Activity",
+            "What it covers",
+            "Inflow examples",
+            "Outflow examples"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Answers to the inflow/outflow activities (slides 37–39)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Operating:** (1) sale of goods: inflow; (2) payment to accounts payable: outflow; (3) royalties and commissions: inflow; (4) salaries: outflow; (5) tax refund: inflow; (6) accounts receivable received: inflow."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Investing:** (1) buying a warehouse: outflow; (2) selling equity/debt of other entities: inflow; (3) loan made to ABC Ltd: outflow; (4) ABC repays the loan: inflow; (5) sale of PPE: inflow; (6) futures, forwards, options, swaps payments: outflow."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Financing:** (1) issuing shares: inflow; (2) repaying a short-term loan: outflow; (3) issuing notes and bonds: inflow; (4) share buy-back: outflow; (5) dividends paid: outflow."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.CashFlowSorter",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "($ millions) Dividends paid (5,000); interest paid (14,000); interest received 7,000; new share issue 80,000; payments for PPE (150,000); payments to suppliers and employees (40,000); proceeds from borrowings 11,000; proceeds from sale of PPE 70,000; receipts from customers 250,000. Cash at beginning $108,000m."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Operating: 250,000 − 40,000 + 7,000 − 14,000 = **203,000** inflow."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Investing: −150,000 + 70,000 = **(80,000)** outflow."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Financing: 80,000 − 5,000 + 11,000 = **86,000** inflow."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Net increase in cash = 203,000 − 80,000 + 86,000 = **209,000**. Cash at end = 108,000 + 209,000 = **$317,000m**."
+              }
+            ]
+          ],
+          "title": "Perry Limited",
+          "source": "Week 5, slides 43–44 (template on slide 36)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Net increase $209,000m; closing cash $317,000m (classified as in the slide 36 template; worked out for this site)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Retailers add inventory (current asset), sales revenue and cost of sales (usually the largest expense).",
+    "GST is 10%: net = incl ÷ 1.1, GST = incl ÷ 11. GST goes to the GST clearing account.",
+    "Perpetual system: Dr Inventory on purchase; two entries on every sale (revenue + cost of sales).",
+    "Discounts, returns and allowances reduce Inventory (buyer) or use contra-revenue accounts (seller), with a GST adjustment.",
+    "Freight in → inventory cost. Freight out → selling expense.",
+    "Net sales − cost of sales = gross profit − operating expenses − finance costs = profit.",
+    "GP % up is good; inventory turnover up is good; days in inventory down is good.",
+    "Cash flows are operating, investing or financing."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Recording sales revenue at the GST-inclusive amount.",
+      "right": "Revenue is net of GST (÷ 1.1); the GST (÷ 11) goes to GST clearing."
+    },
+    {
+      "wrong": "GST = 10% of the GST-inclusive price.",
+      "right": "GST = inclusive price ÷ 11. 10% only applies to a GST-exclusive amount."
+    },
+    {
+      "wrong": "Making only one entry for a sale in a perpetual system.",
+      "right": "Two entries: the sale at selling price, and cost of sales at cost."
+    },
+    {
+      "wrong": "Freight out is part of the cost of inventory.",
+      "right": "Freight IN adds to inventory cost; freight OUT is a selling expense."
+    },
+    {
+      "wrong": "Sales returns are debited directly to Sales revenue.",
+      "right": "Use the contra account Sales returns and allowances (and put the goods back into inventory at cost)."
+    },
+    {
+      "wrong": "A sales allowance also returns goods to inventory.",
+      "right": "No goods come back with an allowance, so there is no inventory entry."
+    },
+    {
+      "wrong": "Taking the discount after the discount period ends.",
+      "right": "Count days from the invoice date; after the period, the full amount is paid."
+    },
+    {
+      "wrong": "Dividends paid are an operating cash flow.",
+      "right": "In your slide template, dividends paid are financing."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Retailing",
+      "definition": "Buying and selling goods (rather than services)."
+    },
+    {
+      "term": "Inventory",
+      "definition": "Goods held for resale in the normal course of business; a current asset. Also called stock or stock-in-trade (merchandise)."
+    },
+    {
+      "term": "Sales revenue (sales)",
+      "definition": "The amount a business earns from selling inventory, recorded at selling price excluding GST."
+    },
+    {
+      "term": "Cost of sales (COS)",
+      "definition": "The cost of the inventory that has been sold; also called cost of goods sold. Usually a retailer’s largest expense."
+    },
+    {
+      "term": "Gross profit (gross margin)",
+      "definition": "Net sales revenue − cost of sales."
+    },
+    {
+      "term": "Net sales revenue",
+      "definition": "Sales revenue − sales returns and allowances − sales discounts."
+    },
+    {
+      "term": "Operating cycle (retailer)",
+      "definition": "Buy inventory from a vendor → sell it to a customer → collect cash from the customer."
+    },
+    {
+      "term": "GST (goods and services tax)",
+      "definition": "A flat tax on the supply of goods and services: 10% in Australia (15% in New Zealand). Registered firms collect it on sales and claim it on purchases, paying the difference to the ATO."
+    },
+    {
+      "term": "GST clearing account",
+      "definition": "The account that collects GST charged on sales (credit) and GST paid on purchases (debit). Its balance is owed to (or by) the ATO; usually shown under current liabilities."
+    },
+    {
+      "term": "Perpetual inventory system",
+      "definition": "A running (usually computerised) record of inventory updated with every purchase and sale: units and dollar amounts."
+    },
+    {
+      "term": "Periodic inventory system",
+      "definition": "Inventory is not updated with each sale; goods are counted periodically to work out what is on hand and the cost of sales. Normally used for relatively inexpensive goods."
+    },
+    {
+      "term": "Credit terms",
+      "definition": "e.g. 3/15, n/30: deduct 3% if paid within 15 days of the invoice date; otherwise the full (net) amount is due within 30 days."
+    },
+    {
+      "term": "Settlement (purchase / sales) discount",
+      "definition": "A discount for paying early. For the buyer it reduces Inventory; for the seller it is Sales discounts (contra revenue)."
+    },
+    {
+      "term": "Purchase returns and allowances",
+      "definition": "Goods sent back to the supplier, or a price reduction from the supplier, for faulty or unsuitable goods."
+    },
+    {
+      "term": "Sales returns and allowances",
+      "definition": "Goods customers return, or price reductions given to customers. A contra-revenue account (debit balance)."
+    },
+    {
+      "term": "Contra account",
+      "definition": "An account with the opposite normal balance to its related account (e.g. Sales discounts and Sales returns against Sales revenue)."
+    },
+    {
+      "term": "FOB (free on board)",
+      "definition": "Terms that decide when ownership (title) passes and who pays freight. FOB delivery (shipping) point: buyer owns the goods in transit and pays freight. FOB destination: seller pays."
+    },
+    {
+      "term": "Freight in",
+      "definition": "Transport cost to bring purchased goods INTO the buyer’s warehouse. Added to the cost of inventory."
+    },
+    {
+      "term": "Freight out",
+      "definition": "Transport cost to deliver sold goods OUT to customers. A selling expense (not part of cost of sales)."
+    },
+    {
+      "term": "Inventory losses (shrinkage)",
+      "definition": "Inventory lost through theft or damage, found when the physical count is lower than the records."
+    },
+    {
+      "term": "Gross profit percentage",
+      "definition": "Gross profit ÷ net sales revenue."
+    },
+    {
+      "term": "Inventory turnover",
+      "definition": "Cost of sales ÷ average inventory: how many times inventory is sold and replaced in a period."
+    },
+    {
+      "term": "Days in inventory",
+      "definition": "365 ÷ inventory turnover: the average number of days inventory is held."
+    },
+    {
+      "term": "Cash flow statement",
+      "definition": "Reports cash inflows and outflows from operating, investing and financing activities."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Two entries for a perpetual sale",
+      "back": "1) Dr Cash/AR, Cr Sales revenue, Cr GST clearing (selling price). 2) Dr Cost of sales, Cr Inventory (cost)."
+    },
+    {
+      "front": "GST in $1,100 (incl)",
+      "back": "$1,100 ÷ 11 = $100 GST; net $1,000."
+    },
+    {
+      "front": "Meaning of 2/10, n/30",
+      "back": "2% discount if paid within 10 days of the invoice date; otherwise the full amount within 30 days."
+    },
+    {
+      "front": "Freight in vs freight out",
+      "back": "Freight in: added to inventory cost. Freight out: selling (operating) expense."
+    },
+    {
+      "front": "FOB delivery (shipping) point vs FOB destination",
+      "back": "Delivery point: buyer owns goods in transit and pays freight. Destination: seller pays freight."
+    },
+    {
+      "front": "Contra-revenue accounts",
+      "back": "Sales returns and allowances; Sales discounts (both debit balances)."
+    },
+    {
+      "front": "Inventory turnover and days in inventory",
+      "back": "Turnover = COS ÷ average inventory. Days = 365 ÷ turnover."
+    },
+    {
+      "front": "Perpetual vs periodic",
+      "back": "Perpetual: running record of every purchase/sale. Periodic: count goods periodically; cost of sales worked out at the end."
+    },
+    {
+      "front": "Three cash flow activities",
+      "back": "Operating (trading), investing (long-term assets), financing (owners and lenders)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "GST-exclusive amount",
+      "formula": "Net = GST-inclusive amount ÷ 1.1",
+      "use": "Recording sales, purchases and expenses net of GST.",
+      "example": "$770 ÷ 1.1 = $700."
+    },
+    {
+      "name": "GST in an inclusive amount",
+      "formula": "GST = GST-inclusive amount ÷ 11",
+      "use": "GST clearing entries.",
+      "example": "$3,300 ÷ 11 = $300."
+    },
+    {
+      "name": "Settlement discount",
+      "formula": "Discount = Amount owing × discount %; split × 10/11 (net) and × 1/11 (GST)",
+      "use": "Paying or collecting within the discount period.",
+      "example": "$770 × 3% = $23.10 → $21 + $2.10."
+    },
+    {
+      "name": "Net sales revenue",
+      "formula": "Net sales = Sales − Sales returns and allowances − Sales discounts",
+      "use": "Top of the retailer’s income statement.",
+      "example": "169,300 − 2,000 − 1,400 = $165,900."
+    },
+    {
+      "name": "Gross profit",
+      "formula": "Gross profit = Net sales − Cost of sales",
+      "use": "Functional income statement.",
+      "example": "165,900 − 90,800 = $75,100."
+    },
+    {
+      "name": "Gross profit percentage",
+      "formula": "GP % = Gross profit ÷ Net sales revenue",
+      "use": "Profitability of the goods sold. Aim to increase.",
+      "example": "75,100 ÷ 165,900 = 45.3%."
+    },
+    {
+      "name": "Inventory turnover",
+      "formula": "Turnover = Cost of sales ÷ Average inventory",
+      "use": "How fast inventory sells. Higher is better.",
+      "example": "90,800 ÷ 37,600 = 2.41 times."
+    },
+    {
+      "name": "Days in inventory",
+      "formula": "Days = 365 ÷ Inventory turnover",
+      "use": "Average days stock is held. Lower is better.",
+      "example": "365 ÷ 2.41 = 151 days."
+    },
+    {
+      "name": "Cost of sales (periodic)",
+      "formula": "COS = Opening inventory + Net purchases − Closing inventory",
+      "use": "Periodic system, at period end.",
+      "example": "32,570 + 25,088 − 35,000 = $22,658."
+    },
+    {
+      "name": "Cash flow statement",
+      "formula": "Closing cash = Opening cash + Operating + Investing + Financing",
+      "use": "Building a cash flow statement.",
+      "example": "Healy: 100 + 192 − 71 − 95 = $126m."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "acc100.perpetual-periodic",
+      "title": "Perpetual vs Periodic inventory",
+      "a": "Perpetual",
+      "b": "Periodic",
+      "rows": [
+        [
+          "Inventory updated",
+          "After EVERY purchase and sale",
+          "Only at period end after a count"
+        ],
+        [
+          "Purchases recorded in",
+          "Inventory",
+          "Purchases account"
+        ],
+        [
+          "Cost of sales",
+          "Recorded with each sale (2nd entry)",
+          "Opening inv + net purchases − closing inv"
+        ],
+        [
+          "Best for",
+          "Most modern businesses, high-value items",
+          "Small, low-value items without scanners"
+        ]
+      ],
+      "tip": "Perpetual = the system always knows. Periodic = you find out when you count."
+    },
+    {
+      "key": "acc100.freight",
+      "title": "Freight in vs Freight out",
+      "a": "Freight in",
+      "b": "Freight out",
+      "rows": [
+        [
+          "Paid by",
+          "The buyer, to get goods INTO its store",
+          "The seller, to deliver goods OUT to customers"
+        ],
+        [
+          "Recorded as (perpetual)",
+          "Part of the cost of Inventory",
+          "Delivery (selling) expense"
+        ]
+      ],
+      "tip": "In = part of what the stock cost you. Out = a cost of selling it."
+    },
+    {
+      "key": "acc100.cashflow-acts",
+      "title": "Operating vs Investing vs Financing cash flows",
+      "a": "Operating",
+      "b": "Investing / Financing",
+      "rows": [
+        [
+          "Covers",
+          "Day-to-day trading: customers, suppliers, wages, interest",
+          "Investing: buying/selling long-term assets. Financing: loans and owners"
+        ],
+        [
+          "Examples",
+          "Cash from customers, paying suppliers and staff",
+          "Buying equipment (investing); borrowing, repaying loans, drawings (financing)"
+        ]
+      ],
+      "tip": "Ask: is it trading (operating), long-term assets (investing) or where the money came from (financing)?"
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 5 lecture, slides 1–5",
+      "covers": "Objectives; what retailing is; operating cycle",
+      "lessonKey": "acc100.w5.retail"
+    },
+    {
+      "material": "Week 5 lecture, slides 6–7",
+      "covers": "Goods and services tax (GST)",
+      "lessonKey": "acc100.w5.gst"
+    },
+    {
+      "material": "Week 5 lecture, slide 8",
+      "covers": "Perpetual and periodic inventory systems",
+      "lessonKey": "acc100.w5.systems"
+    },
+    {
+      "material": "Week 5 lecture, slides 9–16",
+      "covers": "Purchases in the perpetual system: freight, returns, discounts",
+      "lessonKey": "acc100.w5.purchases"
+    },
+    {
+      "material": "Week 5 lecture, slides 17–20",
+      "covers": "Cash and credit sales",
+      "lessonKey": "acc100.w5.sales"
+    },
+    {
+      "material": "Week 5 lecture, slides 21–26",
+      "covers": "Sales returns, allowances, discounts; gross profit",
+      "lessonKey": "acc100.w5.returns-discounts"
+    },
+    {
+      "material": "Week 5 lecture, slides 27–29",
+      "covers": "Physical count adjustment and closing a retailer",
+      "lessonKey": "acc100.w5.count-close"
+    },
+    {
+      "material": "Week 5 lecture, slides 30–33",
+      "covers": "Retailer’s financial statements",
+      "lessonKey": "acc100.w5.statements"
+    },
+    {
+      "material": "Week 5 lecture, slide 34",
+      "covers": "Three ratios for decision making",
+      "lessonKey": "acc100.w5.ratios"
+    },
+    {
+      "material": "Week 5 lecture, slides 36–44",
+      "covers": "Building a cash flow statement (Healy, Perry)",
+      "lessonKey": "acc100.w5.cashflow"
+    },
+    {
+      "material": "Week 5 lecture, slides 35, 45–47",
+      "covers": "Summary and next week",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 5 workshop, Q1 (MCG Amusements)",
+      "covers": "Perpetual purchase and sale journal entries with GST",
+      "lessonKey": "acc100.w5.mcg"
+    },
+    {
+      "material": "Week 5 workshop, Q2 (Geelong Publishers)",
+      "covers": "Functional income statement, balance sheet, closing",
+      "lessonKey": "acc100.w5.statements"
+    },
+    {
+      "material": "Tutorial 5, MCQ 1–25",
+      "covers": "Retail operations, GST, discounts (Quiz practice)",
+      "lessonKey": "acc100.w5.gst"
+    },
+    {
+      "material": "Tutorial 5, Problem 6.16 (Merryland’s Markets)",
+      "covers": "Perpetual vs periodic entries",
+      "lessonKey": "acc100.w5.periodic"
+    },
+    {
+      "material": "Tutorial 5, Decision analysis (Glistening Gold)",
+      "covers": "Choosing an inventory system",
+      "lessonKey": "acc100.w5.systems"
+    },
+    {
+      "material": "Tutorial 5, Ex 6.4 (Watsonia Stores)",
+      "covers": "Buyer and seller entries",
+      "lessonKey": "acc100.w5.returns-discounts",
+      "note": "The transaction list could not be read from the file; the Discount calculator shows both sides"
+    }
+  ]
+}

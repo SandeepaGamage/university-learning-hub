@@ -1,0 +1,1221 @@
+{
+  "unitId": "eco100",
+  "number": 1,
+  "title": "Introduction to Economics & the PPF",
+  "shortTitle": "Economics & PPF",
+  "description": "Scarcity, opportunity cost, thinking at the margin, incentives, efficiency and the production possibility frontier.",
+  "sources": "Week 1 lecture (24 slides) · Reading: Principles of Microeconomics, Ch. 1 (pp 3–10) · Week 1 workshop",
+  "topicTitle": "Introduction to Economics & the PPF",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Every day you make choices: sleep in or go to class, buy lunch or save the money, study economics or accounting tonight. You can’t have everything, because your **time and money are limited**. Economics is simply the study of how people, businesses and whole countries make these choices."
+    },
+    {
+      "type": "paragraph",
+      "text": "This topic gives you the toolkit you will use for the rest of ECO100: the idea of **scarcity**, the **opportunity cost** of every choice, why sensible people make decisions **“at the margin”**, why people **respond to incentives**, and your first economic model, the **Production Possibility Frontier (PPF)**."
+    }
+  ],
+  "objectives": [
+    "Explain what economics is and why we study it",
+    "Describe the economic problem of scarcity (unlimited wants, limited resources)",
+    "Tell the difference between microeconomics and macroeconomics",
+    "Explain the first four “lessons” of economics: trade-offs, opportunity cost, thinking at the margin, incentives",
+    "Distinguish allocative efficiency from productive efficiency",
+    "Draw and read a PPF, and calculate opportunity cost from it"
+  ],
+  "lessons": [
+    {
+      "key": "eco100.w1.what",
+      "legacySectionId": "what",
+      "title": "What is economics, and why study it?",
+      "summary": "Economics is the study of how society manages scarce resources to satisfy unlimited wants. It is a social science about choices.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your lecture gives two definitions. They say the same thing in different words:"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "From the lecture (slide 7)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Economics is concerned with the **efficient use of limited productive resources** for the purpose of attaining the **maximum satisfaction of our unlimited material wants**.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "“Economics is the study of how society manages its scarce resources.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Let’s unpack the important words:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Limited / scarce resources** means there is only so much land, so many workers, so many machines and so much time.",
+            "**Unlimited wants**: people always want more (a better phone, a bigger house, more holidays).",
+            "**Efficient use** means getting the most satisfaction possible out of what we have, without waste."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because we can’t have everything, we must **choose**. So economics is really a **social science about making choices**, the choices made by “economic agents” (consumers, businesses and governments) to cope with scarcity. Your slides also describe it as the study of the **efficient allocation of resources and the distribution of income**."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why should a business student care?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every business decision is an economic decision: what price to charge, how many workers to hire, whether to open a second shop, how a competitor will react. ECO100 gives you the tools to think about these decisions clearly. That is why the unit is called *Economics for Business*."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.scarcity",
+      "legacySectionId": "scarcity",
+      "title": "The economic problem: scarcity",
+      "summary": "Unlimited wants + limited resources (land, labour, capital, entrepreneurship) = scarcity, so we must make choices and face opportunity costs.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Scarcity",
+          "source": "Week 1, slide 8",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Scarcity means there is not enough of something to give everyone everything they want. It does not mean something is rare; it means it is limited compared with how much people want."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "It exists because of two facts that never go away: our **wants are unlimited** (we always want more satisfaction, which economists call **utility**), and the **resources** to produce things are **limited**."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask: “Is there a limit (of money, time, materials, workers) that forces someone to choose?” If yes, scarcity is present. Even a billionaire faces scarcity of time."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "You have $20 and 3 free hours on Saturday. You want to see a movie, buy a new book, and catch up with friends. You can’t do all three, so you must choose."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A café owner has one oven and two staff on a Sunday morning. They can bake more muffins OR more croissants, but not unlimited amounts of both."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“The most fundamental economic problem is ______.” (Week 1 workshop, Q1)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "**Scarcity.** Explain it as: “unlimited wants but limited resources, so individuals and society must make choices.” If an MCQ says “in a world of scarcity…”, the correct answer will be about *people must make choices among alternatives*."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What are “economic resources”?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resources are everything that goes into producing goods and services. Your slides group them into two families:"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Type",
+            "Resource",
+            "Everyday example"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Property resources",
+                "rowSpan": 3
+              },
+              "Land",
+              "The block of land a factory sits on, a farm field"
+            ],
+            [
+              "Raw materials",
+              "Iron ore, wheat, coffee beans"
+            ],
+            [
+              "Capital",
+              "Machines, tools, buildings, delivery vans (things made to make other things)"
+            ],
+            [
+              {
+                "text": "Human resources",
+                "rowSpan": 2
+              },
+              "Labour",
+              "The time and effort of workers"
+            ],
+            [
+              "Entrepreneurship",
+              "The person who takes the risk, has the idea and organises the other resources"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In economics, “capital” usually means **physical tools and machines**, not money in the bank."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture then links scarcity to the rest of the topic: “Given limited resources and unlimited wants, society (and individuals) must make **choices or trade-offs**, which is the concept of **opportunity cost**.”"
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.micro-macro",
+      "legacySectionId": "micro-macro",
+      "title": "Microeconomics vs macroeconomics",
+      "summary": "Micro = individual households, firms and markets. Macro = the whole national economy (inflation, unemployment, growth).",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Economics has two branches. Think of a camera lens: micro zooms in, macro zooms out."
+        },
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Microeconomics",
+            "Macroeconomics"
+          ],
+          "rows": [
+            [
+              "Studies",
+              "How households and firms make decisions and how they interact in markets; how individuals manage resources",
+              "Economy-wide events: inflation, unemployment, economic growth; the economy on a national scale"
+            ],
+            [
+              "Example question",
+              "“Why did the price of bananas rise after the cyclone?”",
+              "“Why is Australia’s unemployment rate rising?”"
+            ],
+            [
+              "In ECO100",
+              "Topics 1–5 (PPF, supply & demand, elasticity, costs, market structures)",
+              "Later topics (macro performance, inflation, AD/AS, policy, exchange rates)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Quiz tip",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“The branch of economics that studies the choices of individuals and businesses is…” → **microeconomics**. Watch for distractors like *positive* or *normative economics*; those are different ideas (facts vs opinions) and are not branches by size."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.tradeoffs",
+      "legacySectionId": "tradeoffs",
+      "title": "Lesson 1: People face trade-offs (efficiency vs equity)",
+      "summary": "To get something we like, we give up something else. A key trade-off for society is efficiency (biggest pie) vs equity (fair slices).",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your lecture lists “Ten lessons from economics”: lessons 1–4 are about how people make decisions, 5–7 about how people interact, and 8–10 about how the whole economy works. ECO100 focuses on the **first four** because they are used throughout the course."
+        },
+        {
+          "type": "concept",
+          "title": "Trade-offs",
+          "source": "Week 1, slide 11",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A trade-off is a swap: to get more of one thing, you have to accept less of something else. “There’s no such thing as a free lunch.”"
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Resources are scarce, so using them for one purpose means they can’t be used for another."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for the word “or”, or for any situation where one goal is chosen over another (more study time OR more work hours; build roads OR hospitals)."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Spending Sunday studying means less time with friends. More of one goal (good grades) costs some of another (social time)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A company can use its profit to pay higher wages to staff or pay bigger dividends to shareholders. More of one means less of the other."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Society’s big trade-off: efficiency vs equity"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Efficiency**: society gets the **most** it can from its scarce resources, using them in the most productive way. It is *objective* (you can measure it).",
+            "**Equity**: the benefits are **distributed fairly** among members of society. It is *subjective* (people disagree about what is “fair”)."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Analogy (supplementary)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of the economy as baking a pie. **Efficiency** is about the *size of the pie*. **Equity** is about *how the slices are shared*. Policies that share the pie more equally (for example, high taxes to fund welfare) can sometimes reduce incentives and shrink the pie a little. That is the trade-off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.opportunity-cost",
+      "legacySectionId": "opportunity-cost",
+      "title": "Lesson 2: Opportunity cost",
+      "summary": "The opportunity cost of a choice is the value of the NEXT-BEST alternative given up, not all alternatives added together.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Opportunity cost",
+          "source": "Week 1, slide 12",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "The real cost of anything is **what you give up to get it**. More precisely, the lecture defines it as *“the value of the next-best alternative that you give up to obtain that item.”*"
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "It exists because of scarcity. If you had unlimited time and money, choosing one thing wouldn’t stop you having another, and there would be no opportunity cost. Since resources are limited, every choice closes a door."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "number",
+              "items": [
+                "List the options that were available.",
+                "Identify which option was chosen.",
+                "Of the options *not* chosen, find the one the person would have picked **next** (their second choice). That single option is the opportunity cost."
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "You choose to go to university instead of working full-time. The opportunity cost is the wage you would have earned (and anything else you would have done with that time if working was your next-best option)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "The Queensland government chooses to spend money on building more roads. The same resources can no longer be used for better healthcare facilities. That healthcare is the opportunity cost (Week 1 workshop, Q6)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“From 9 to 11 a.m., Candy can sleep in, go to her economics lecture, or go out with her boyfriend. She goes to the lecture but thinks that, if she hadn’t, she would have slept in. What is her opportunity cost?” (Week 1 workshop, Q8)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Options: sleep in, lecture, go out. Chosen: lecture. Her *next-best* option is stated: she “would otherwise have slept in”. So the opportunity cost is **sleeping in** only."
+            },
+            {
+              "type": "paragraph",
+              "text": "Going out with her boyfriend is NOT part of the opportunity cost. It was her third choice, and you can only do one thing with those two hours."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "The classic trap (Week 1 workshop, Q7)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“An opportunity cost is the total cost of *all* other alternatives foregone whenever a choice is made.” → **FALSE**. Opportunity cost is only the **next-best** alternative, because you could only have chosen one of the alternatives anyway."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Another trap (Week 1 workshop, Q5)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Sally chooses to study accounting instead of economics. Her opportunity cost is **studying economics** (the thing she gave up), not “something less than” or “equal to the value of” it."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Opportunity cost isn’t always money. Time, enjoyment and alternative uses of resources all count. Decisions, the lecture says, “require comparing the costs and benefits of alternatives.”"
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.margin",
+      "legacySectionId": "margin",
+      "title": "Lesson 3: Rational people think at the margin",
+      "summary": "Rational decision makers compare marginal benefit (MB) with marginal cost (MC) of one more unit. Keep going while MB > MC; the best quantity is where MB = MC.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Thinking at the margin",
+          "source": "Week 1, slides 13–14",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "“Marginal” means **“extra” or “one more”**. Thinking at the margin means asking: *“Is one more unit worth it?”* instead of “Is the whole thing worth it?”. Marginal changes are “small incremental adjustments to an existing plan of action.”"
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Most real decisions are not all-or-nothing. You don’t decide whether to eat food; you decide whether to have one more slice. Rational people (who act in their own best interest) compare the extra benefit with the extra cost of that one step."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for words like additional, extra, one more, another unit, the next hour. These signal a marginal decision."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "You’ve studied 3 hours for a quiz. Should you study a 4th hour? Compare the extra marks you expect (MB) with what that hour costs you, such as sleep or work (MC)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "An airline has a flight leaving with empty seats. Should it sell one more seat at a cheap last-minute price? The marginal cost of one extra passenger is tiny (a meal, a bit of fuel), so if the ticket price is above that, it’s worth selling."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Marginal benefit and marginal cost"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Marginal benefit (MB)**: the extra benefit of consuming one more unit. MB **decreases** as you consume more, because of **diminishing utility**. The first slice of pizza is amazing; the fifth, not so much.",
+            "**Marginal cost (MC)**: the extra cost of producing or consuming one more unit. MC **increases** as you produce more, because of rising **opportunity cost** (you use resources that are less suited to the job)."
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Optimal (best) quantity: MB = MC",
+          "explanation": "Week 1, slide 14"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rule of thumb: if MB > MC, do more (the next unit adds more than it costs). If MB < MC, do less. Stop where **MB = MC**. Try it with the workshop numbers:"
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.MarginalExplorer",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The table shows MB falling 6, 5, 4, 3, 2, 1 and MC rising 1.5, 2, 2.5, 3, 3.5, 4 for beers 1 to 6. Which quantity gives the highest satisfaction (uses resources efficiently)?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Calculate MB − MC for each unit: 4.5, 3, 1.5, 0, −1.5, −3."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "While MB − MC is positive (units 1–3), each beer adds more benefit than cost, so keep going."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "At unit 4, MB = MC = $3. There’s no extra gain left."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Units 5 and 6 have MC > MB, so they would reduce total satisfaction."
+              }
+            ]
+          ],
+          "title": "Workshop 1, Q9: how much beer?",
+          "source": "Week 1 workshop",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Consume **4 beers**, because that is where MB = MC (both $3). That is where the two curves cross on the graph."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.incentives",
+      "legacySectionId": "incentives",
+      "title": "Lesson 4: People respond to incentives",
+      "summary": "Incentives are rewards or punishments that change the costs and benefits of a choice, so they change behaviour. Governments use taxes to discourage and subsidies to encourage.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Incentives",
+          "source": "Week 1, slide 15",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "An incentive is a “reward” or “punishment” that pushes a person to act (or not act) in a certain way."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Because rational people compare costs and benefits (lesson 3), anything that changes a cost or a benefit changes the decision. Raise the cost of an action and people do less of it; raise the benefit and they do more."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for anything that adds a reward (bonus, discount, subsidy, prize) or a penalty (fine, tax, jail time) to a choice."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A $500 fine for using your phone while driving raises the cost of that behaviour, so fewer people do it. The lecture’s extreme example: if drink driving were punished with a life sentence, very few people would risk it."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A firm offers a bonus to an employee who exceeds performance expectations. The reward raises the benefit of working harder."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“Which of the following is an example of a government using an incentive to discourage behaviour?” Options might include a subsidy for vaccinations, a tax on cigarettes, free public transport, etc."
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "A **tax** raises the cost of a behaviour, so it **discourages** it (e.g. tax on alcohol or cigarettes). A **subsidy** lowers the cost, so it **encourages** it (e.g. subsidies for vaccination). The lecture says government policies largely consist of “a set of incentives to encourage or discourage certain behaviours”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.efficiency",
+      "legacySectionId": "efficiency",
+      "title": "Two kinds of efficiency",
+      "summary": "Productive efficiency = lowest cost, any point ON the PPF. Allocative efficiency = the mix society wants most, where MB = MC (market equilibrium).",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your lecture (slides 16 and 20) describes two types of economic efficiency. Students often mix them up, so let’s separate them carefully."
+        },
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Productive efficiency",
+            "Allocative efficiency"
+          ],
+          "rows": [
+            [
+              "Plain meaning",
+              "Making things the cheapest possible way, without waste",
+              "Making the RIGHT things: the mix of goods people value most"
+            ],
+            [
+              "Lecture wording",
+              "Involves using the lowest-cost production methods. The economy cannot produce more of one good without producing less of another.",
+              "Gives the production mix most wanted by society. We cannot produce more of a good without giving up some of another good we value more highly."
+            ],
+            [
+              "Where on the PPF / graph?",
+              "**Any point ON the PPF**",
+              "**One particular point on the PPF**, where MB = MC (achieved at market equilibrium)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Analogy (supplementary)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A bakery that makes 1,000 perfect fruitcakes at the lowest possible cost is **productively** efficient. But if customers really wanted bread, it isn’t **allocatively** efficient: it’s cheaply making the wrong thing."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So every allocatively efficient point is also productively efficient, but not the other way round."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.ppf",
+      "legacySectionId": "ppf",
+      "title": "The Production Possibility Frontier (PPF)",
+      "summary": "A PPF shows all combinations of two goods an economy can produce with its resources and technology. On = efficient; inside = inefficient; outside = unattainable; outward shift = growth.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The PPF is your first **economic model**. A model is a simplified picture of reality that helps us think clearly, like a map that leaves out every tree but still gets you where you need to go."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definition (slide 18)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The PPF is a graph that shows the various combinations of output that the economy can currently possibly produce given the available factors of production and the available production technology."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To keep it simple, the PPF model assumes:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Only two goods are produced (in the lecture: pizza and beer).",
+            "Resources can only be moved between those two goods.",
+            "Resources and technology are fixed at the moment we look."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Reading a PPF: four things it shows (slide 21)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Scarcity**: points **outside** the curve (like point B on the slide) are **unattainable**. We don’t have enough resources.",
+            "**Efficiency**: points **on** the curve are attainable and **efficient**. Points **inside** (like point D) are attainable but **inefficient**, meaning some resources are unemployed or wasted.",
+            "**Opportunity cost**: moving along the curve (A to C) means giving up some of one good to get more of the other.",
+            "**Economic growth**: the whole curve shifting **outwards** means the economy can now produce more of both (more resources or better technology)."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.PPFExplorer",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "concept",
+          "title": "Classifying points on a PPF",
+          "source": "Week 1 slide 21; Week 1 workshop Q10c",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Where a point sits relative to the curve tells you whether it can be produced and whether resources are being used fully."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The curve is the maximum the economy can produce. You can always produce less than the maximum (inside), you can produce exactly the maximum (on), but you can’t produce more than the maximum (outside)."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Inside → attainable, inefficient (idle or wasted resources, e.g. unemployment)",
+                "On → attainable, efficient",
+                "Outside → unattainable with current resources and technology"
+              ]
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "If you have 10 hours and can either study or work, any plan that uses all 10 hours is ‘on’ your PPF. Scrolling social media for 2 hours puts you ‘inside’. Planning 14 hours of study and work is ‘outside’, which is impossible."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A factory running at half capacity during a downturn is operating inside its PPF. It could make more of both products without giving anything up."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "In the workshop’s cheese/butter PPF, point F lies beyond the curve. Point F represents: inefficient / most efficient / unattainable?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Unattainable, because it is outside the PPF. (Point E, inside the curve, would be attainable but inefficient.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w1.ppf-oc",
+      "legacySectionId": "ppf-oc",
+      "title": "Calculating opportunity cost on a PPF",
+      "summary": "Opportunity cost = quantity of the good given up ÷ quantity of the good gained. On a bowed-out PPF it rises as you specialise (law of diminishing returns); a straight-line PPF means constant opportunity cost.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "formula",
+          "expression": "Opportunity cost (of 1 unit gained) = amount GIVEN UP ÷ amount GAINED",
+          "explanation": "Week 1, slide 22"
+        },
+        {
+          "type": "paragraph",
+          "text": "Say it in words: “To get one more of the thing I’m gaining, how many of the other thing must I give up?”"
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "At point A the economy makes 50 pizzas and 0 beer. At point C it makes 0 pizzas and 25 beer. What is the opportunity cost of beer when moving from A to C?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Gain in beer: 0 → 25, so 25 beer gained."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Pizza given up: 50 → 0, so 50 pizzas given up."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Opportunity cost = given up ÷ gained = 50 ÷ 25 = 2."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Interpret: every 1 beer costs 2 pizzas. In the other direction, 1 pizza costs 25 ÷ 50 = ½ a beer."
+              }
+            ]
+          ],
+          "title": "Pizza and beer, A to C",
+          "source": "Week 1 lecture, slide 23",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The opportunity cost of 1 beer is **2 pizzas** (and of 1 pizza is **0.5 beer**)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why opportunity cost usually rises: the bowed-out PPF"
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 24 gives a more detailed table. Each row gives up some pizza for more beer:"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Pizza",
+            "Beer",
+            "Opportunity cost of 1 beer (pizza given up ÷ beer gained)"
+          ],
+          "rows": [
+            [
+              "50",
+              "0",
+              "–"
+            ],
+            [
+              "45",
+              "10",
+              "(50 − 45) ÷ (10 − 0) = 0.50"
+            ],
+            [
+              "35",
+              "17",
+              "(45 − 35) ÷ (17 − 10) = 1.43"
+            ],
+            [
+              "20",
+              "22",
+              "(35 − 20) ÷ (22 − 17) = 3.00"
+            ],
+            [
+              "0",
+              "25",
+              "(20 − 0) ÷ (25 − 22) = 6.67"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The opportunity cost of beer **increases** as we move down the PPF. The lecture explains this with the **law of diminishing returns**: resources are not equally good at making both goods. The first workers moved into brewing are the ones best suited to it (they were mediocre pizza makers), so we give up little pizza. As we keep going, we have to move expert pizza chefs into brewing, and we lose lots of pizza for very little extra beer. That is why the PPF is **bowed outwards (concave to the origin)**."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Straight-line PPF = constant opportunity cost (Week 1 workshop, Q11–12)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In the workshop’s coffee/mango table (A: 0 coffee, 10 mango … F: 5 coffee, 0 mango), every extra coffee always costs exactly 2 mangos. When the opportunity cost is the **same** everywhere, the PPF is a **straight line**. Resources are equally good at producing both goods."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Straight line → constant opportunity cost. Concave (bowed out) → increasing opportunity cost.**"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Points: A (0 cheese, 50 butter), B (35, 40), C (55, 20), D (60, 0). If the economy is at point C, what is the opportunity cost of producing an additional 20 units of butter?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "More butter means moving from C back up to B: butter goes 20 → 40, so +20 butter gained."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Cheese goes 55 → 35, so 20 cheese given up."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Opportunity cost = cheese given up ÷ butter gained = 20 ÷ 20 = 1."
+              }
+            ]
+          ],
+          "title": "Cheese and butter from point C",
+          "source": "Week 1 workshop, Q10b",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Each extra unit of butter costs **1 unit of cheese** (20 butter cost 20 cheese)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dividing the wrong way round. Always put the good you **give up** on top and the good you **gain** underneath. Then say the answer as a sentence: “1 \\[gained good\\] costs ___ \\[given-up good\\].”"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Scarcity (unlimited wants, limited resources) forces every individual, firm and government to choose.",
+    "Every choice has an opportunity cost: the value of the next-best alternative given up.",
+    "Rational people think at the margin: keep doing more while MB > MC; the best amount is where MB = MC.",
+    "People respond to incentives: taxes discourage, subsidies encourage.",
+    "On the PPF = efficient; inside = inefficient; outside = unattainable; outward shift = economic growth.",
+    "A bowed-out PPF shows increasing opportunity cost; a straight-line PPF shows constant opportunity cost."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Opportunity cost is the total of ALL the alternatives given up.",
+      "right": "It is only the NEXT-BEST alternative."
+    },
+    {
+      "wrong": "Opportunity cost is always money.",
+      "right": "It can be time, enjoyment, or other goods (e.g. pizzas given up)."
+    },
+    {
+      "wrong": "A point inside the PPF is unattainable.",
+      "right": "Inside = attainable but inefficient. Outside = unattainable."
+    },
+    {
+      "wrong": "Capital means money.",
+      "right": "In economics, capital means man-made tools, machines and buildings used in production."
+    },
+    {
+      "wrong": "Productive and allocative efficiency are the same.",
+      "right": "Productive = lowest cost (any point on the PPF). Allocative = the mix society wants most (where MB = MC)."
+    },
+    {
+      "wrong": "Dividing gained ÷ given up when calculating opportunity cost.",
+      "right": "Opportunity cost = given up ÷ gained."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Economics",
+      "definition": "The study of how society manages its scarce resources; how people, firms and governments make choices to cope with scarcity."
+    },
+    {
+      "term": "Scarcity",
+      "definition": "The basic economic problem: our wants are unlimited but the resources to satisfy them are limited."
+    },
+    {
+      "term": "Utility",
+      "definition": "The satisfaction a person gets from consuming a good or service."
+    },
+    {
+      "term": "Economic resources (factors of production)",
+      "definition": "Everything used to produce goods and services: land, raw materials and capital (property resources) and labour and entrepreneurship (human resources)."
+    },
+    {
+      "term": "Microeconomics",
+      "definition": "Studies how households and firms make decisions and how they interact in particular markets."
+    },
+    {
+      "term": "Macroeconomics",
+      "definition": "Studies the economy as a whole (national scale): inflation, unemployment, economic growth."
+    },
+    {
+      "term": "Trade-off",
+      "definition": "Giving up one thing to get another. Because resources are scarce, every choice involves a trade-off."
+    },
+    {
+      "term": "Efficiency",
+      "definition": "Society getting the most it can from its scarce resources (objective)."
+    },
+    {
+      "term": "Equity",
+      "definition": "Distributing the benefits of resources fairly among members of society (subjective)."
+    },
+    {
+      "term": "Opportunity cost",
+      "definition": "The value of the next-best alternative you give up to get something."
+    },
+    {
+      "term": "Rational choice",
+      "definition": "Making the decision that is in your own best interest after comparing costs and benefits."
+    },
+    {
+      "term": "Marginal change",
+      "definition": "A small, incremental (one extra unit) adjustment to an existing plan."
+    },
+    {
+      "term": "Marginal benefit (MB)",
+      "definition": "The extra benefit from consuming one more unit. It usually falls as you consume more (diminishing utility)."
+    },
+    {
+      "term": "Marginal cost (MC)",
+      "definition": "The extra cost of producing or consuming one more unit. It usually rises as you produce more (rising opportunity cost)."
+    },
+    {
+      "term": "Incentive",
+      "definition": "A reward or punishment that encourages a person to act (or not act) in a certain way."
+    },
+    {
+      "term": "Allocative efficiency",
+      "definition": "Producing the mix of goods society wants most; achieved where MB = MC (at market equilibrium)."
+    },
+    {
+      "term": "Productive efficiency",
+      "definition": "Producing at the lowest possible cost, so you cannot make more of one good without making less of another; any point on the PPF."
+    },
+    {
+      "term": "Production Possibility Frontier (PPF)",
+      "definition": "A graph showing all the combinations of two goods an economy can produce with its available resources and technology."
+    },
+    {
+      "term": "Economic growth",
+      "definition": "An increase in the economy’s ability to produce, shown by the PPF shifting outwards."
+    },
+    {
+      "term": "Law of diminishing returns (on the PPF)",
+      "definition": "As you produce more of one good, each extra unit costs more and more of the other good, so opportunity cost rises and the PPF bows outwards."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What are the 4 things a PPF shows?",
+      "back": "Scarcity (unattainable points outside), efficiency (on vs inside), opportunity cost (moving along) and economic growth (outward shift)."
+    },
+    {
+      "front": "Why is a PPF usually bowed outwards?",
+      "back": "Increasing opportunity cost (law of diminishing returns): resources are not equally suited to producing both goods."
+    },
+    {
+      "front": "What does a straight-line PPF mean?",
+      "back": "Constant opportunity cost: resources are equally good at producing both goods."
+    },
+    {
+      "front": "Rule for the optimal quantity",
+      "back": "Produce/consume where marginal benefit = marginal cost (MB = MC)."
+    },
+    {
+      "front": "Tax vs subsidy as incentives",
+      "back": "A tax raises the cost of a behaviour and discourages it; a subsidy lowers the cost and encourages it."
+    },
+    {
+      "front": "Efficiency vs equity",
+      "back": "Efficiency = size of the economic pie (objective). Equity = fairness of how it is shared (subjective)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Opportunity cost on a PPF",
+      "formula": "OC of 1 unit gained = quantity given up ÷ quantity gained",
+      "use": "Moving between two points on a PPF.",
+      "example": "A (50 pizza, 0 beer) → C (0, 25): 50 ÷ 25 = 2 pizzas per beer."
+    },
+    {
+      "name": "Optimal quantity",
+      "formula": "MB = MC",
+      "use": "Finding the best (efficient) amount to consume or produce.",
+      "example": "Beer: MB = MC = $3 at 4 units."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "eco100.micro-macro",
+      "title": "Microeconomics vs Macroeconomics",
+      "a": "Microeconomics",
+      "b": "Macroeconomics",
+      "rows": [
+        [
+          "Looks at",
+          "Individual households, firms and particular markets",
+          "The whole economy (national scale)"
+        ],
+        [
+          "Typical questions",
+          "What price should a café charge? How many workers to hire?",
+          "Why is inflation rising? Why is unemployment up?"
+        ],
+        [
+          "Example",
+          "The market for coffee in Sydney",
+          "Australia’s GDP growth rate"
+        ]
+      ],
+      "tip": "“Micro” = small (one firm, one market). “Macro” = big (the whole country)."
+    },
+    {
+      "key": "eco100.efficiency",
+      "title": "Productive vs Allocative efficiency",
+      "a": "Productive efficiency",
+      "b": "Allocative efficiency",
+      "rows": [
+        [
+          "Meaning",
+          "Producing at the lowest possible cost: no waste",
+          "Producing the mix of goods society wants most"
+        ],
+        [
+          "On the PPF",
+          "ANY point on the PPF",
+          "ONE particular point on the PPF"
+        ],
+        [
+          "Rule",
+          "Cannot make more of one good without making less of another",
+          "MB = MC (market equilibrium)"
+        ]
+      ],
+      "tip": "Productive = making things the RIGHT WAY. Allocative = making the RIGHT THINGS."
+    },
+    {
+      "key": "eco100.efficiency-equity",
+      "title": "Efficiency vs Equity",
+      "a": "Efficiency",
+      "b": "Equity",
+      "rows": [
+        [
+          "Meaning",
+          "Getting the most from scarce resources",
+          "Sharing the benefits fairly"
+        ],
+        [
+          "Nature",
+          "Objective (can be measured)",
+          "Subjective (depends on values)"
+        ],
+        [
+          "Metaphor",
+          "The SIZE of the economic pie",
+          "How the pie is SLICED"
+        ]
+      ],
+      "tip": "There is often a trade-off: policies that share more fairly (e.g. higher taxes) can reduce efficiency."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 1 lecture, slides 1–6",
+      "covers": "Unit overview, topics covered, Moodle",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 1 lecture, slide 7",
+      "covers": "What is economics and why study it",
+      "lessonKey": "eco100.w1.what"
+    },
+    {
+      "material": "Week 1 lecture, slide 8",
+      "covers": "The economic problem: scarcity, resources, utility",
+      "lessonKey": "eco100.w1.scarcity"
+    },
+    {
+      "material": "Week 1 lecture, slide 9",
+      "covers": "Micro vs macroeconomics",
+      "lessonKey": "eco100.w1.micro-macro"
+    },
+    {
+      "material": "Week 1 lecture, slides 10–11",
+      "covers": "Ten lessons; Lesson 1: people face trade-offs (efficiency vs equity)",
+      "lessonKey": "eco100.w1.tradeoffs"
+    },
+    {
+      "material": "Week 1 lecture, slide 12",
+      "covers": "Lesson 2: opportunity cost",
+      "lessonKey": "eco100.w1.opportunity-cost"
+    },
+    {
+      "material": "Week 1 lecture, slides 13–14",
+      "covers": "Lesson 3: rational people think at the margin (MB, MC)",
+      "lessonKey": "eco100.w1.margin"
+    },
+    {
+      "material": "Week 1 lecture, slide 15",
+      "covers": "Lesson 4: people respond to incentives",
+      "lessonKey": "eco100.w1.incentives"
+    },
+    {
+      "material": "Week 1 lecture, slide 16",
+      "covers": "Forms of efficiency (allocative, productive)",
+      "lessonKey": "eco100.w1.efficiency"
+    },
+    {
+      "material": "Week 1 lecture, slides 17–21",
+      "covers": "The PPF: shape, efficiency, unattainable points, growth",
+      "lessonKey": "eco100.w1.ppf"
+    },
+    {
+      "material": "Week 1 lecture, slides 22–24",
+      "covers": "Opportunity cost on the PPF; pizza/beer exercise",
+      "lessonKey": "eco100.w1.ppf-oc"
+    },
+    {
+      "material": "Week 1 workshop, Q1–Q8",
+      "covers": "Scarcity, definitions, micro/macro, opportunity cost",
+      "lessonKey": "eco100.w1.opportunity-cost"
+    },
+    {
+      "material": "Week 1 workshop, Q9",
+      "covers": "MB/MC table for beer",
+      "lessonKey": "eco100.w1.margin"
+    },
+    {
+      "material": "Week 1 workshop, Q10–Q12",
+      "covers": "Cheese/butter and coffee/mango PPFs",
+      "lessonKey": "eco100.w1.ppf-oc"
+    }
+  ]
+}

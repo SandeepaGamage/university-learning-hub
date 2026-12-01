@@ -1,0 +1,1798 @@
+{
+  "unitId": "hrm200",
+  "number": 4,
+  "title": "Job Analysis, Job Design and Quality of Work Life",
+  "shortTitle": "Job analysis & design",
+  "description": "What job analysis is and when it is done, key terms, the six-step process, data collection methods (observation, interviews, questionnaires, PAQ, FJA, critical incidents, diaries), job descriptions and specifications, competency profiling, links to EEO, recruitment and appraisal, job design approaches, the Job Characteristics Model, socio-technical systems, QWL, ergonomics, flexible and remote work and the gig economy.",
+  "sources": "Topic 4 lecture (51 slides) · Reading: Stone et al. (2024), job analysis and design chapter · Topic 4 in-class activity (ConnectAU hybrid role profile)",
+  "topicTitle": "Job Analysis, Job Design and Quality of Work Life",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Before you can hire someone, train them, judge their performance or decide their pay, you need to know one thing: **what does this job actually involve?** Surprisingly often, organisations do not really know. The job ad was copied from five years ago, the role has quietly changed, and managers disagree about what matters."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Job analysis** is the investigation that answers that question with facts. **Job design** then uses those facts to decide how the work should be structured so it is efficient *and* motivating. The lecture calls job analysis the **cornerstone of strategic HRM**: without it, “selection is guesswork dressed up as rigour”."
+    }
+  ],
+  "objectives": [
+    "Define job analysis and explain its systematic process of determining skills, duties and knowledge",
+    "Understand the strategic importance of job analysis as the foundation for all HR functions",
+    "Explain how job analysis connects to recruitment, training, performance management and compensation",
+    "Identify the components of job descriptions and job specifications, including essential vs desirable criteria",
+    "Compare data collection methods and discuss job design approaches that improve quality of work life"
+  ],
+  "lessons": [
+    {
+      "key": "hrm200.w4.what",
+      "legacySectionId": "what",
+      "title": "What is job analysis, and when is it done?",
+      "summary": "Job analysis is a systematic process for finding out the skills, duties and knowledge a job requires; it is the factual foundation for all HR functions and is done when an organisation is founded, when new jobs emerge and after significant change.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture (slide 5)",
+            "items": [
+              {
+                "title": "Systematic process",
+                "body": "A structured approach to determining skills, duties and knowledge. Answers: “What does this person actually do?”"
+              },
+              {
+                "title": "Job vs position",
+                "body": "A job is a group of duties; a position is the duties performed by one individual.",
+                "more": "A hospital has one JOB called “Registered Nurse” but 300 POSITIONS (one for each nurse). Ten positions can share the same job."
+              },
+              {
+                "title": "Foundation for HR",
+                "body": "Underlies recruitment, training, performance management and compensation decisions."
+              },
+              {
+                "title": "Answering the core question",
+                "body": "Gives evidence-based answers so HR does not operate on assumptions."
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "The strategic view (slide 6)",
+            "numbered": false,
+            "steps": [
+              {
+                "label": "Inputs",
+                "title": "Mission, strategy & structure",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Where the organisation is going and how it is organised shape what jobs are needed."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Process",
+                "title": "Gather tasks, duties & responsibilities",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Collect data on what each job involves."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Outputs",
+                "title": "Job descriptions & specifications",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The written documents describing the job and the person needed."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Outcomes",
+                "title": "Recruitment, training & compensation decisions",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Every HR decision uses those documents."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "When is job analysis performed? (slide 7)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Organisation founding:** roles defined from scratch.",
+            "**New jobs emerge:** growth, new technology or expansion create roles needing fresh analysis.",
+            "**Significant change:** technology shifts, new legislation or restructuring make descriptions obsolete.",
+            "**Example, automation:** autonomous haulage trucks in mining turn drivers into remote system operators, a completely new job analysis."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Job analysis vs job design (slide 8)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Job analysis: investigative",
+            "b": "Job design: structuring work",
+            "rows": [
+              [
+                "Does what",
+                "Systematically gathers detailed information about EXISTING jobs",
+                "Uses job analysis data to structure and assign tasks"
+              ],
+              [
+                "Focus",
+                "Skills, duties and knowledge required",
+                "Clear responsibilities, efficiency and satisfaction"
+              ],
+              [
+                "Question",
+                "“What does this person actually do?”",
+                "“How SHOULD this work be organised?”"
+              ],
+              [
+                "Role",
+                "The data foundation for job design and other HR functions",
+                "Aligns the job with strategic goals"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Simple way to remember",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Job analysis is the **doctor’s diagnosis** (find out what is really happening). Job design is the **treatment plan** (decide how to structure it better)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.importance",
+      "legacySectionId": "importance",
+      "title": "Why job analysis matters: legal, performance, pay and safety",
+      "summary": "Job analysis validates selection criteria under EEO law, sets performance standards, determines job worth for pay equity, identifies health and safety risks, and replaces assumptions with facts.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Legal compliance",
+              "Validates selection criteria under EEO laws: defends against discrimination claims by proving requirements are job-related."
+            ],
+            [
+              "Performance management",
+              "Sets performance standards for objective, legally defensible decisions."
+            ],
+            [
+              "Compensation",
+              "Determines job worth through job evaluation: underpins Equal Pay for Equal Work and internal pay equity."
+            ],
+            [
+              "Health & safety",
+              "Identifies physical risks and safety protocols linked to tasks."
+            ]
+          ],
+          "header": [
+            "Area (slide 9)",
+            "How job analysis helps"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Facts, not assumptions (slide 10)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Without job analysis, HR operates on assumptions rather than facts.",
+            "Mismatched roles and expectations create **role ambiguity**, which increases stress.",
+            "Airlines use rigorous job analysis for pilots and engineers to meet **Civil Aviation Safety Authority (CASA)** requirements.",
+            "Accurate analysis gives clear role definitions, reducing turnover and ensuring compliance."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Key terminology (slide 11)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Task",
+              "A distinct activity for a distinct purpose; the smallest unit of work contributing to a duty.",
+              "Take a patient’s blood pressure."
+            ],
+            [
+              "Duty",
+              "A larger segment of work for a specific result, made up of related tasks.",
+              "Monitor patient health (BP, temperature, observations)."
+            ],
+            [
+              "Position",
+              "Duties and responsibilities performed by one person; unique to each employee.",
+              "Nurse Lee’s role on Ward 5 night shift."
+            ],
+            [
+              "Job family",
+              "Jobs involving similar work at different skill levels.",
+              "Nursing: assistant in nursing → enrolled nurse → registered nurse → nurse unit manager."
+            ]
+          ],
+          "header": [
+            "Term",
+            "Definition",
+            "Hospital example"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "From smallest to largest",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Task → Duty → Position (one person) → Job (many similar positions) → Job family (related jobs at different levels)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The changing nature of jobs (slide 12)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Job fluidity:** jobs are fluid and project-based, not static.",
+            "**De-jobbing:** broadening responsibilities beyond rigid job descriptions.",
+            "**Competency profiling:** shift from task lists to broader KSAs (knowledge, skills, attitudes) for flexible, flat structures.",
+            "**Gig economy impact:** online task platforms challenge traditional job analysis."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.process",
+      "legacySectionId": "process",
+      "title": "The six-step job analysis process",
+      "summary": "Review background, select jobs to analyse, collect data, verify data with incumbents and supervisors, develop job descriptions and specifications, then maintain and update them.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "Job analysis process (slides 13–15)",
+            "steps": [
+              {
+                "title": "Review background",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Examine organisation charts and existing job descriptions for context."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Select jobs to analyse",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Prioritise **critical or high-turnover** roles; use **representative sampling** (analyse a sample of the people in a job, not all 500 call-centre staff)."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Collect data",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Interviews, observation or questionnaires. Combine methods (**triangulation**) for reliable results. Document raw data: interview notes, observation records, completed questionnaires."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Verify data",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Review the data with **job incumbents and supervisors**; confirm accuracy and completeness. This creates **buy-in** and reduces resistance. Integrated multi-source data leads to validated job descriptions."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Develop job descriptions",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Draft formal documents of duties, responsibilities and qualifications. Outputs: job description, job specification, competency profiles. They guide recruitment, performance management and pay."
+                    }
+                  ]
+                }
+              },
+              {
+                "title": "Maintain & update",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Regularly review and revise, e.g. updating roles in an agile squad framework as teams evolve. Prevents role ambiguity and supports agility."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory aid: “Really Smart Cats Verify Daily Maintenance”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Review → Select → Collect → Verify → Develop → Maintain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.methods",
+      "legacySectionId": "methods",
+      "title": "Data collection methods",
+      "summary": "Observation suits manual, repetitive jobs; interviews capture judgement but depend on interviewer skill; questionnaires are cheap and wide-reaching; the PAQ, FJA, critical incidents and diaries are specialised tools; triangulation is best, and analytics is making it evidence-based.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Observation (slide 16)",
+              "Analyst watches and records tasks as they occur.",
+              "Manual, repetitive, short-cycle physical jobs.",
+              "Misses mental processes and infrequent critical tasks; Hawthorne effect."
+            ],
+            [
+              "Interviews (slide 17)",
+              "Individual (detailed, private) or group (efficient, many incumbents) interviews with job holders.",
+              "Capturing decision-making, judgement and informal knowledge.",
+              "Incumbents may exaggerate complexity; quality depends on interviewer skill and structure."
+            ],
+            [
+              "Questionnaires (slide 18)",
+              "Structured checklists or open-ended surveys.",
+              "Quick, cheap, reaching dispersed employees at once (e.g. a postal operator across states).",
+              "Low response rates; misunderstood questions (pilot test first)."
+            ],
+            [
+              "PAQ (slide 19)",
+              "Standardised quantitative questionnaire, 194 items, six divisions.",
+              "Statistically comparing very different jobs; objective and defensible.",
+              "Needs trained analysts."
+            ],
+            [
+              "Functional Job Analysis (slide 20)",
+              "Classifies jobs by interactions with Data, People and Things, with a complexity score for each.",
+              "Government/public-sector classification, performance standards, training needs, pay equity.",
+              "Less detail on specific tasks."
+            ],
+            [
+              "Critical Incident Technique (slide 21)",
+              "Records specific behaviours that led to very effective or ineffective performance.",
+              "Appraisal criteria and behavioural interview questions; complex roles (e.g. scientists).",
+              "Focuses on extremes, not everyday work."
+            ],
+            [
+              "Diary / log (slide 22)",
+              "Job holders log daily activities and time spent.",
+              "Managerial or administrative roles with high task variety.",
+              "Memory errors if not updated in real time; burdensome, compliance drops."
+            ]
+          ],
+          "header": [
+            "Method",
+            "How it works",
+            "Best for",
+            "Main limitations"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The PAQ’s six divisions (slide 19)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Information input · Mental processes · Work output · Relationships with others · Job context · Other characteristics. The lecture calls the PAQ the “gold standard for objective, defensible job analysis across diverse industries”."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Critical Incident Technique questions"
+        },
+        {
+          "type": "paragraph",
+          "text": "For each incident: **What happened? What did the employee do? What was the outcome?**"
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Note about the slides: “Heisenberg effect”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Slide 17 says incumbents may exaggerate their role’s complexity in interviews and calls it the “Heisenberg effect”. This label is unusual (in physics it refers to measurement disturbing what is measured). Learn the point (job holders may inflate their job’s importance or difficulty when interviewed) and recognise the term if it appears."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Selecting the right method (slide 23)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**No single perfect method:** triangulation compensates for individual weaknesses.",
+            "**Consider the job:** physical jobs suit observation; mental or complex roles need interviews or questionnaires.",
+            "**Evaluate resources:** cost, time and organisational capacity.",
+            "**Assess the workforce:** literacy level, geographic spread, willingness to cooperate."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Choose the best data collection method",
+            "categories": [
+              {
+                "id": "obs",
+                "label": "Observation"
+              },
+              {
+                "id": "int",
+                "label": "Interview"
+              },
+              {
+                "id": "q",
+                "label": "Questionnaire"
+              },
+              {
+                "id": "cit",
+                "label": "Critical incident"
+              },
+              {
+                "id": "diary",
+                "label": "Diary / log"
+              },
+              {
+                "id": "paq",
+                "label": "PAQ"
+              }
+            ],
+            "items": [
+              {
+                "text": "Analysing a supermarket shelf-stacker’s job (short, repetitive physical tasks).",
+                "answer": "obs",
+                "why": "Physical, repetitive, short-cycle work can be seen and recorded."
+              },
+              {
+                "text": "Understanding how a senior lawyer decides which cases to take on.",
+                "answer": "int",
+                "why": "Judgement and decision-making cannot be observed; interviews capture them."
+              },
+              {
+                "text": "Collecting data from 2,000 mail sorters spread across five states, cheaply and quickly.",
+                "answer": "q",
+                "why": "Questionnaires reach dispersed employees at once and at low cost."
+              },
+              {
+                "text": "Defining what separates excellent from poor customer complaint handling, to build appraisal criteria.",
+                "answer": "cit",
+                "why": "CIT records behaviours behind very effective or ineffective performance and is excellent for appraisal criteria."
+              },
+              {
+                "text": "An office manager whose tasks vary hugely from day to day.",
+                "answer": "diary",
+                "why": "A diary captures frequency and duration of varied, non-repetitive tasks."
+              },
+              {
+                "text": "HR wants to statistically compare a nurse, an accountant and a forklift driver for a pay review.",
+                "answer": "paq",
+                "why": "The PAQ is standardised and quantitative, allowing statistical comparison of completely different jobs."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "HR analytics in job analysis (slide 24)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Big data identifies skill gaps and predicts future role requirements; **Organisational Network Analysis** uses email and calendar data to reveal actual collaboration; analysis moves from opinion-based to evidence-based; e.g. banks map the digital skills needed for future roles. (This links back to Week 2.)"
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.documents",
+      "legacySectionId": "documents",
+      "title": "Job descriptions, job specifications and competency profiles",
+      "summary": "A job description states what the job holder does, how and in what conditions; a job specification lists essential (day-one, non-trainable) and desirable (trainable) criteria; competency profiles describe broader KSAs for flexible organisations.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Job description",
+            "b": "Job specification",
+            "rows": [
+              [
+                "Describes",
+                "The JOB: what is done, how, and under what conditions",
+                "The PERSON: qualifications, skills and qualities needed"
+              ],
+              [
+                "Key sections",
+                "Job title, summary, relationships, responsibilities, authority",
+                "Essential criteria and desirable criteria"
+              ],
+              [
+                "Question",
+                "What does the job involve?",
+                "Who can do it?"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The job description (slides 25–26)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Specific enough to guide performance expectations.",
+            "Include a **miscellaneous clause** (“other duties as assigned”) for flexibility.",
+            "Use **strong action verbs**: analyses, designs, supervises, coordinates, prepares.",
+            "**Avoid vague language**: never “handles”, “deals with” or “assists with” without specifics.",
+            "Use gender-neutral, inclusive language; have incumbents review it before finalising."
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Improve: “Handles customer stuff and assists with the office.”"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Replace vague verbs (“handles”, “assists with”) with strong action verbs."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Make it specific: what, how much, to what standard."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Rewrite: “**Resolves** customer enquiries by phone and email within 24 hours; **prepares** weekly sales reports for the office manager; **coordinates** courier bookings.”"
+              }
+            ]
+          ],
+          "title": "Fixing a vague job description line",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Clear duties make recruitment, appraisal and legal defence easier."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The job specification: essential vs desirable (slide 27)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Essential criteria",
+            "b": "Desirable criteria",
+            "rows": [
+              [
+                "Meaning",
+                "Must-have on DAY ONE; cannot be substituted or trained in; non-negotiable",
+                "Nice to have; adds value but is trainable"
+              ],
+              [
+                "Examples",
+                "Education, trade qualifications, specific technical skills",
+                "Certifications obtainable after hire"
+              ],
+              [
+                "Hardware retail example",
+                "Trade knowledge",
+                "Forklift licence (trainable on the job)"
+              ],
+              [
+                "Legal risk",
+                "—",
+                "Listing desirable items as ESSENTIAL risks INDIRECT discrimination under EEO law"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "concept",
+          "title": "Why listing a desirable item as essential can be discrimination",
+          "source": "Slide 27 and slide 29",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "If you say ‘forklift licence essential’ when it could be learned in a week on the job, you exclude people who never had the chance to get one."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "That neutral-looking requirement may disadvantage certain groups more (e.g. women, who historically hold fewer forklift licences). That is indirect discrimination (Week 3)."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask: does the person truly need this on day one, and can it be trained? If it can be trained, it is desirable."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A mining company requires ‘ability to lift 40 kg’ for an office job. It is not genuinely essential, so it may indirectly discriminate. For a role that really involves heavy lifting, based on safety evidence, it is legitimate."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Competency profiling (slide 28)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A **competency** is a cluster of related knowledge, skills and attitudes (KSAs). Competency profiles describe the broader characteristics needed for high performance; they suit fluid, flat organisations better than rigid task lists, support cultural fit, flexibility and development, and are used for recruitment, performance management, learning and development and succession planning. Tech companies often use competency frameworks over task inventories."
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.links",
+      "legacySectionId": "links",
+      "title": "How job analysis links to EEO, recruitment and performance appraisal",
+      "summary": "Selection criteria must be genuine job-related BFOQs; job analysis provides defensible ads, CV screening against essential criteria, realistic job previews and interview questions; appraisal must use criteria from the job description, not manager preference.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Job analysis and EEO (slide 29)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "All selection criteria must be **Bona Fide Occupational Qualifications (BFOQs)**: genuine and job-related.",
+            "Avoid indirect discrimination: height or strength requirements must be genuinely essential.",
+            "Accurate job analysis supports legal defence against discrimination claims.",
+            "**Mining case:** employers base physical requirements on safety evidence, not gender stereotypes."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Job analysis and recruitment (slide 30)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Content for accurate, legally defensible job ads.",
+            "Screening CVs against validated **essential criteria**.",
+            "Supports the **realistic job preview**, reducing early turnover.",
+            "Informs selection tools: interview questions, tests, assessment centres."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 30",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Without job analysis, selection is guesswork dressed up as rigour.”"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Job analysis and performance appraisal (slide 31)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Evaluate employees against the duties in their job description.",
+            "Criteria must come from job analysis, not manager preference.",
+            "Appraisals based on personality rather than performance are legally vulnerable.",
+            "Provides a legal defence for performance-based decisions, including termination (links to Week 3)."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Principle (slide 31)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "What gets measured gets managed, but only if you have clearly defined the role first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.design",
+      "legacySectionId": "design",
+      "title": "Job design approaches: specialisation, rotation, enlargement and enrichment",
+      "summary": "Job design can be top-down (industrial engineering, efficiency) or bottom-up (behavioural, wellbeing); specialisation is efficient but boring, rotation moves people between jobs, enlargement adds same-level tasks (horizontal), and enrichment adds responsibility and autonomy (vertical, based on Herzberg).",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Top-down: industrial engineering",
+            "b": "Bottom-up: behavioural approach",
+            "rows": [
+              [
+                "Focus",
+                "Structuring work for organisational efficiency",
+                "Human factors and employee wellbeing"
+              ],
+              [
+                "Perspective",
+                "Managerial analysis and design",
+                "Physical comfort and psychological needs; employee feedback"
+              ],
+              [
+                "Aim",
+                "Optimise tasks and workflows for maximum productivity",
+                "Reduce strain, increase satisfaction"
+              ],
+              [
+                "Typical setting",
+                "Manufacturing and production",
+                "Knowledge work, service roles"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Four job design techniques (slides 33–36)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture",
+            "items": [
+              {
+                "title": "Job specialisation (simplification)",
+                "tag": "Taylorism",
+                "body": "Break work into small, highly repetitive tasks for maximum efficiency (manufacturing, data entry, logistics).",
+                "more": "PROS: high efficiency through repetition; low training costs. CONS: boredom, low satisfaction, disengagement, high absenteeism, no autonomy; a poor fit for knowledge work."
+              },
+              {
+                "title": "Job rotation",
+                "tag": "Move between jobs",
+                "body": "Moves employees systematically between different jobs to vary experience.",
+                "more": "Reduces boredom and repetitive strain injuries (RSI), cross-trains for flexibility, signals investment in development. Example: retail managers rotating between store brands."
+              },
+              {
+                "title": "Job enlargement",
+                "tag": "Horizontal loading",
+                "body": "Adds MORE tasks at the SAME level of difficulty: breadth, not depth.",
+                "more": "Reduces boredom through variety, but does NOT on its own increase autonomy or responsibility. Simply “adding more work” creates cynicism; effective enlargement adds genuine interest."
+              },
+              {
+                "title": "Job enrichment",
+                "tag": "Vertical loading",
+                "body": "Adds responsibility, autonomy and control, not just more tasks. Based on Herzberg’s Two-Factor Theory.",
+                "more": "Employees plan their own work, make decisions and get direct feedback. Example: engineers choose their own tools and methods, fostering innovation and ownership. Drives higher motivation, satisfaction and quality."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Horizontal vs vertical: picture a job as a box",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Enlargement** makes the box *wider* (more tasks of the same kind). **Enrichment** makes it *taller* (planning, deciding, checking: the work a supervisor used to do)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Herzberg’s Two-Factor Theory",
+          "source": "Slide 36 (named); explanation is supplementary",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Herzberg found two separate sets of factors. Hygiene factors (pay, working conditions, company policy, supervision) only stop people being dissatisfied. Motivators (achievement, recognition, responsibility, the work itself, growth) actually create satisfaction and motivation."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "It explains why enrichment works: adding responsibility and autonomy adds motivators. Simply paying more or adding more tasks does not create lasting motivation."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A clean, comfortable classroom does not make you love a subject (hygiene), but being trusted to lead a project might (motivator)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A bank gives tellers authority to resolve customer complaints up to $200 without asking a manager. That is a motivator (responsibility), so it is job enrichment."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Rotation, enlargement or enrichment?",
+            "categories": [
+              {
+                "id": "spec",
+                "label": "Specialisation"
+              },
+              {
+                "id": "rot",
+                "label": "Rotation"
+              },
+              {
+                "id": "enl",
+                "label": "Enlargement"
+              },
+              {
+                "id": "enr",
+                "label": "Enrichment"
+              }
+            ],
+            "items": [
+              {
+                "text": "A factory worker who tightens bolts now also fits the wheels and checks tyre pressure (similar-level tasks).",
+                "answer": "enl",
+                "why": "More tasks at the same level = horizontal loading."
+              },
+              {
+                "text": "Nurses move between emergency, surgery and outpatients every three months.",
+                "answer": "rot",
+                "why": "Moving systematically between different jobs."
+              },
+              {
+                "text": "A sales team is given its own budget and decides how to run its campaigns, then gets weekly results.",
+                "answer": "enr",
+                "why": "Added autonomy, responsibility and feedback = vertical loading."
+              },
+              {
+                "text": "A sandwich chain splits work so one person only spreads butter, another only adds fillings.",
+                "answer": "spec",
+                "why": "Small, highly repetitive tasks = specialisation (Taylorism)."
+              },
+              {
+                "text": "A data-entry clerk is also asked to type three extra kinds of forms, with no new decision-making.",
+                "answer": "enl",
+                "why": "More variety at the same level, no added autonomy."
+              },
+              {
+                "text": "A software engineer can choose her own tools and methods and is responsible for the feature from start to finish.",
+                "answer": "enr",
+                "why": "Autonomy and control: the lecture’s own enrichment example."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.jcm",
+      "legacySectionId": "jcm",
+      "title": "The Job Characteristics Model and socio-technical systems",
+      "summary": "Five core job characteristics (skill variety, task identity, task significance, autonomy, feedback) create three psychological states (meaningfulness, responsibility, knowledge of results) that lead to high motivation, quality, satisfaction and low absenteeism and turnover; socio-technical systems balance technical and social needs through autonomous teams.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "1. Skill variety",
+              "Using different skills and abilities avoids monotony and builds engagement.",
+              "Meaningfulness of work"
+            ],
+            [
+              "2. Task identity",
+              "Completing a whole piece of work from start to finish creates ownership.",
+              "Meaningfulness of work"
+            ],
+            [
+              "3. Task significance",
+              "Work impacts others (customers, colleagues, society), so it feels meaningful.",
+              "Meaningfulness of work"
+            ],
+            [
+              "4. Autonomy",
+              "Freedom in scheduling and decision-making empowers control of one’s work.",
+              "Responsibility for outcomes"
+            ],
+            [
+              "5. Feedback",
+              "Direct information about performance helps employees know how well they are doing.",
+              "Knowledge of results"
+            ]
+          ],
+          "header": [
+            "Core characteristic (slide 37)",
+            "Meaning",
+            "Psychological state (slide 38)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Outcomes (slide 38)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "High internal motivation → high-quality performance → low absenteeism and turnover → high job satisfaction."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory aid: “Some Tigers Sleep All Fridays”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**S**kill variety · **T**ask identity · task **S**ignificance · **A**utonomy · **F**eedback. The first three → meaningfulness; autonomy → responsibility; feedback → knowledge of results."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "hrm200.JCMExplorer",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Socio-technical systems (slide 39)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Design jobs to balance **technical efficiency** with **social needs**; neither alone is sufficient.",
+            "Use **autonomous work teams** that manage their own tasks, breaks and quality control.",
+            "Empowered teams are more accountable and responsive.",
+            "Need a supportive culture and **flat management structures** (e.g. flat-structure tech firms)."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.qwl",
+      "legacySectionId": "qwl",
+      "title": "Quality of work life, ergonomics and flexible work",
+      "summary": "QWL is how far employees satisfy personal needs through work (fair pay, safety, social integration, work-life balance) and is a strategic differentiator; ergonomics fits the environment to the body; flexible arrangements include flextime, compressed workweeks, job sharing and telecommuting.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Quality of work life (QWL)",
+          "source": "Slide 40",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "QWL is the extent to which employees satisfy personal needs through their work: fair pay, safe conditions, social integration and work-life balance."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "High QWL improves retention, productivity and employer brand. In a competitive labour market it is a genuine strategic differentiator, more than a perk."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Leading employers known for on-site chefs, wellness programs and flexible working regularly feature on Best Employer lists, which helps them attract scarce talent."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Ergonomics and safety (slide 41)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Principles",
+            "b": "Key elements",
+            "rows": [
+              [
+                "1",
+                "Design the physical environment to fit the human body and movements",
+                "Lighting: proper illumination reduces eye strain and fatigue"
+              ],
+              [
+                "2",
+                "Reduce strain and injury through posture support",
+                "Noise control: fewer distractions, less stress"
+              ],
+              [
+                "3",
+                "Minimise errors via comfort, accessibility and layout",
+                "Equipment design: tools and furniture for different body types"
+              ],
+              [
+                "4",
+                "Fewer workers’ compensation claims",
+                "Crucial in offices (screen fatigue) and industry (manual handling)"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Flexible work arrangements (slide 42)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Flextime",
+              "Choose start/finish times around core hours",
+              "Keeps team collaboration during core hours plus personal flexibility"
+            ],
+            [
+              "Compressed workweek",
+              "Full weekly hours in 4 days instead of 5",
+              "Longer weekends, less commuting stress"
+            ],
+            [
+              "Job sharing",
+              "Two employees share one full-time role",
+              "Work-life balance; retains part-time talent"
+            ],
+            [
+              "Telecommuting",
+              "Working from home or remotely",
+              "Wider talent pool, less commuting; standard post-COVID"
+            ]
+          ],
+          "header": [
+            "Arrangement",
+            "How it works",
+            "Benefit"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Note about the slides",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Slide 42 describes the compressed workweek as “standard 40 hours in 4 days”. That is the US standard week; in Australia the NES full-time standard is **38** ordinary hours (Week 3). The idea is the same: the usual weekly hours squeezed into fewer, longer days."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Name the flexible arrangement",
+            "categories": [
+              {
+                "id": "flex",
+                "label": "Flextime"
+              },
+              {
+                "id": "comp",
+                "label": "Compressed workweek"
+              },
+              {
+                "id": "share",
+                "label": "Job sharing"
+              },
+              {
+                "id": "tele",
+                "label": "Telecommuting"
+              }
+            ],
+            "items": [
+              {
+                "text": "Two part-time accountants split one full-time role: one works Mon–Wed, the other Wed–Fri.",
+                "answer": "share",
+                "why": "Two people, one full-time job."
+              },
+              {
+                "text": "Staff must be in between 10 am and 3 pm but can start anywhere from 7 to 10 am.",
+                "answer": "flex",
+                "why": "Flexible start/finish around core hours."
+              },
+              {
+                "text": "An engineer works four 9.5-hour days and has Fridays off.",
+                "answer": "comp",
+                "why": "Full-time hours compressed into fewer days."
+              },
+              {
+                "text": "A designer works from home in Ballarat for a Melbourne firm.",
+                "answer": "tele",
+                "why": "Working remotely."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w4.remote-gig",
+      "legacySectionId": "remote-gig",
+      "title": "Designing for remote work and the gig economy; challenges",
+      "summary": "COVID shifted job design from time-based to output-based; remote work brings isolation, blurred boundaries and digital fatigue solved by clear output KPIs and deliberate connection; gig work is flexible but insecure; job analysis faces employee fear, manager resistance, rapid change and bias.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Designing for remote work (slide 43)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "The COVID shift",
+            "b": "Challenges and solutions",
+            "rows": [
+              [
+                "1",
+                "Job design moved from time-based to OUTPUT-based",
+                "Challenge: isolation and blurred work-life boundaries"
+              ],
+              [
+                "2",
+                "Presence is no longer a proxy for productivity: deliverables are",
+                "Challenge: digital fatigue from too many video calls"
+              ],
+              [
+                "3",
+                "Some organisations pioneered activity-based working before the pandemic",
+                "Solution: clear role expectations and explicit output-based KPIs"
+              ],
+              [
+                "4",
+                "Remote work permanently changed knowledge workers’ expectations",
+                "Solution: deliberate social connection and regular team check-ins"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Job design in the gig economy (slide 44)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Roles broken into **micro-tasks** for flexibility.",
+            "High flexibility but **low job security** and limited benefits.",
+            "HR challenges: engaging non-permanent workers and maintaining quality.",
+            "The Fair Work Commission is actively examining gig workers’ employment status."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Challenges in job analysis and design (slide 45)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Employee fear: analysis signals job cuts or more work",
+              "Proactive communication and transparency"
+            ],
+            [
+              "Managerial resistance: perceived loss of control (especially with enrichment)",
+              "Change management skills"
+            ],
+            [
+              "Rapid change: jobs evolve faster than analysis",
+              "Agile, continuous approaches replace periodic reviews"
+            ],
+            [
+              "Bias in analysis: stereotypes instead of data",
+              "Structured methods and diverse analysis teams"
+            ]
+          ],
+          "header": [
+            "Challenge",
+            "Response"
+          ]
+        },
+        {
+          "type": "collapsible",
+          "title": "In-class activity: ConnectAU hybrid Client Relationship Manager (model answer)",
+          "tone": "answer",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Step 1, five key duties:** (1) builds and maintains relationships with key clients through regular virtual and in-person meetings; (2) identifies client needs and coordinates consulting teams to deliver solutions; (3) prepares proposals and reports on client outcomes; (4) resolves client issues within agreed timeframes; (5) grows revenue through renewals and new work. **Hybrid changes:** stronger digital communication and self-management, planning in-office days for client meetings and team collaboration, output-based KPIs (client satisfaction, revenue, response times) instead of hours seen in the office."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Steps 2–3, prompt and critique:** a good prompt names the industry (consulting, Melbourne), the hybrid model (3 remote, 2 office), and key competencies. Check the AI output for: generic duties not fitted to hybrid reality; gendered or culturally loaded wording (“rockstar”, “native English speaker”, “young and energetic”) that risks EEO breaches; desirable items wrongly listed as essential. Apply the KSAO framework to sort knowledge, skills, abilities and other characteristics."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Step 4, debrief:** GenAI speeds up drafting, but human expertise is still needed to verify duties with incumbents and supervisors (step 4 of the process), check legal compliance (EEO, Fair Work) and fit the role to the company’s strategy and culture."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Summary (slide 46)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Job analysis is the cornerstone of strategic HRM. Accurate job descriptions and specifications protect organisations and guide employees. Good job design (enrichment, flexible arrangements) drives motivation and QWL. Australian organisations must comply with EEO, WHS and Fair Work legislation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Job analysis = systematic process to determine the skills, duties and knowledge a job requires; foundation for recruitment, training, performance and pay.",
+    "Task → duty → position → job → job family.",
+    "Process: review background → select jobs → collect data → verify → develop descriptions/specifications → maintain and update.",
+    "Methods: observation, interviews, questionnaires, PAQ (194 items, 6 divisions), FJA (data, people, things), critical incidents, diaries. Triangulate.",
+    "Job description = the job; job specification = the person (essential vs desirable). Wrongly essential criteria risk indirect discrimination.",
+    "Selection criteria must be BFOQs; appraisals must use job-related criteria.",
+    "Job design: specialisation, rotation, enlargement (horizontal), enrichment (vertical, Herzberg).",
+    "JCM: skill variety, task identity, task significance → meaningfulness; autonomy → responsibility; feedback → knowledge of results.",
+    "QWL, ergonomics, flexible work (flextime, compressed week, job sharing, telecommuting), output-based remote design, gig economy."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Job analysis and job design are the same thing.",
+      "right": "Analysis investigates what a job involves (facts). Design uses those facts to structure how the work should be done."
+    },
+    {
+      "wrong": "A job and a position are the same.",
+      "right": "A position is one person’s set of duties. A job is a group of positions with the same main duties."
+    },
+    {
+      "wrong": "A duty is smaller than a task.",
+      "right": "A task is the smallest unit; a duty is made up of several related tasks."
+    },
+    {
+      "wrong": "Job enlargement gives employees more autonomy.",
+      "right": "Enlargement adds same-level tasks (horizontal). Enrichment adds autonomy and responsibility (vertical)."
+    },
+    {
+      "wrong": "Observation is the best method for every job.",
+      "right": "Observation misses mental processes and rare tasks. Combine methods (triangulation)."
+    },
+    {
+      "wrong": "A job description lists the qualifications of the ideal candidate.",
+      "right": "That is the job specification. The job description describes the job (title, summary, relationships, responsibilities, authority)."
+    },
+    {
+      "wrong": "It is safe to make every nice-to-have criterion essential.",
+      "right": "Listing trainable, desirable items as essential risks indirect discrimination."
+    },
+    {
+      "wrong": "Appraisals can be based on whether the manager likes the employee’s personality.",
+      "right": "Appraisal criteria must come from job analysis; personality-based appraisals are legally vulnerable."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Job analysis",
+      "definition": "A systematic process for determining the skills, duties and knowledge required for a job. Answers: “What does this person actually do?”"
+    },
+    {
+      "term": "Job design",
+      "definition": "Using job analysis data to structure tasks and responsibilities, aiming for efficiency, satisfaction and alignment with strategy."
+    },
+    {
+      "term": "Task",
+      "definition": "A distinct work activity carried out for a distinct purpose; the smallest unit of work."
+    },
+    {
+      "term": "Duty",
+      "definition": "A larger segment of work made up of several related tasks, aimed at a specific result."
+    },
+    {
+      "term": "Position",
+      "definition": "The collection of duties and responsibilities performed by ONE person."
+    },
+    {
+      "term": "Job",
+      "definition": "A group of positions with the same main duties (a job is a group of duties; a position is one person’s duties)."
+    },
+    {
+      "term": "Job family",
+      "definition": "A group of jobs involving similar work at different skill levels."
+    },
+    {
+      "term": "Incumbent",
+      "definition": "The person currently doing the job."
+    },
+    {
+      "term": "De-jobbing",
+      "definition": "Broadening responsibilities away from rigid job descriptions so employees take on varied tasks."
+    },
+    {
+      "term": "KSAs / KSAOs",
+      "definition": "Knowledge, skills and attitudes (lecture). The activity uses KSAO: knowledge, skills, abilities and other characteristics."
+    },
+    {
+      "term": "Triangulation",
+      "definition": "Combining several data collection methods so each one’s weaknesses are covered by the others."
+    },
+    {
+      "term": "Hawthorne effect",
+      "definition": "People change their behaviour when they know they are being watched."
+    },
+    {
+      "term": "Position Analysis Questionnaire (PAQ)",
+      "definition": "A standardised, quantitative questionnaire with 194 items in six divisions, allowing statistical comparison of different jobs."
+    },
+    {
+      "term": "Functional Job Analysis (FJA)",
+      "definition": "Classifies jobs by their interactions with Data, People and Things, scoring each for complexity."
+    },
+    {
+      "term": "Critical Incident Technique (CIT)",
+      "definition": "Records specific behaviours that led to highly effective or ineffective performance."
+    },
+    {
+      "term": "Diary / log method",
+      "definition": "Job holders record their daily activities and time spent on each task."
+    },
+    {
+      "term": "Organisational Network Analysis (ONA)",
+      "definition": "Uses email traffic and calendar data to reveal real collaboration patterns."
+    },
+    {
+      "term": "Job description",
+      "definition": "A written statement of what the job holder does, how they do it and under what conditions."
+    },
+    {
+      "term": "Job specification",
+      "definition": "The human qualifications needed for the job, split into essential and desirable criteria."
+    },
+    {
+      "term": "Essential criteria",
+      "definition": "Must-have qualifications needed on day one that cannot be trained into the person."
+    },
+    {
+      "term": "Desirable criteria",
+      "definition": "Nice-to-have, trainable qualities or certifications that add value."
+    },
+    {
+      "term": "Miscellaneous clause",
+      "definition": "A line such as “other duties as assigned” that keeps flexibility in a job description."
+    },
+    {
+      "term": "Competency",
+      "definition": "A cluster of related knowledge, skills and attitudes needed for high performance."
+    },
+    {
+      "term": "BFOQ",
+      "definition": "Bona fide occupational qualification: a genuine, job-related requirement that can lawfully be used in selection."
+    },
+    {
+      "term": "Realistic job preview",
+      "definition": "Giving candidates an honest picture of the job (good and bad) to reduce early turnover."
+    },
+    {
+      "term": "Role ambiguity",
+      "definition": "Uncertainty about what is expected in a role; increases stress."
+    },
+    {
+      "term": "Job specialisation (simplification)",
+      "definition": "Breaking work into small, repetitive tasks (Taylorism) for efficiency."
+    },
+    {
+      "term": "Job rotation",
+      "definition": "Moving employees systematically between different jobs."
+    },
+    {
+      "term": "Job enlargement",
+      "definition": "Horizontal loading: adding more tasks at the same level of difficulty."
+    },
+    {
+      "term": "Job enrichment",
+      "definition": "Vertical loading: adding responsibility, autonomy and control."
+    },
+    {
+      "term": "Herzberg’s Two-Factor Theory",
+      "definition": "Motivators (achievement, responsibility, growth) create satisfaction; hygiene factors (pay, conditions) only prevent dissatisfaction."
+    },
+    {
+      "term": "Job Characteristics Model (JCM)",
+      "definition": "Five core characteristics (skill variety, task identity, task significance, autonomy, feedback) → three psychological states → outcomes."
+    },
+    {
+      "term": "Socio-technical systems (STS)",
+      "definition": "Designing jobs to balance technical efficiency with social needs, often using autonomous work teams."
+    },
+    {
+      "term": "Quality of work life (QWL)",
+      "definition": "The extent to which employees satisfy personal needs through their work."
+    },
+    {
+      "term": "Ergonomics",
+      "definition": "Designing the physical environment to fit the human body and its movements."
+    },
+    {
+      "term": "Flextime / compressed workweek / job sharing / telecommuting",
+      "definition": "Flexible arrangements: choose start/finish around core hours; full hours in fewer days; two people share one role; working remotely."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Define job analysis",
+      "back": "A systematic process for determining the skills, duties and knowledge required for a job (“What does this person actually do?”)."
+    },
+    {
+      "front": "Job analysis vs job design",
+      "back": "Analysis gathers facts about existing jobs. Design uses that data to structure tasks and responsibilities."
+    },
+    {
+      "front": "Task, duty, position, job family",
+      "back": "Task: smallest unit. Duty: related tasks for a result. Position: one person’s duties. Job family: similar jobs at different skill levels."
+    },
+    {
+      "front": "Six steps of job analysis",
+      "back": "Review background → select jobs → collect data → verify data → develop job descriptions → maintain & update."
+    },
+    {
+      "front": "Hawthorne effect",
+      "back": "Employees change their behaviour when they know they are being watched (a limitation of observation)."
+    },
+    {
+      "front": "PAQ",
+      "back": "Position Analysis Questionnaire: 194 items, six divisions, standardised and quantitative; compares different jobs statistically."
+    },
+    {
+      "front": "Functional Job Analysis",
+      "back": "Classifies jobs by interactions with Data, People and Things, each with a complexity score."
+    },
+    {
+      "front": "Critical Incident Technique",
+      "back": "Records behaviours behind highly effective or ineffective performance: what happened, what the employee did, the outcome."
+    },
+    {
+      "front": "Essential vs desirable criteria",
+      "back": "Essential: must-have on day one, not trainable. Desirable: nice to have, trainable."
+    },
+    {
+      "front": "Job enlargement vs enrichment",
+      "back": "Enlargement: horizontal, more same-level tasks. Enrichment: vertical, more responsibility, autonomy and control."
+    },
+    {
+      "front": "Five core job characteristics (JCM)",
+      "back": "Skill variety, task identity, task significance, autonomy, feedback."
+    },
+    {
+      "front": "Three psychological states (JCM)",
+      "back": "Meaningfulness of work, responsibility for outcomes, knowledge of results."
+    },
+    {
+      "front": "Quality of work life",
+      "back": "The extent to which employees satisfy personal needs through work: fair pay, safety, social integration, work-life balance."
+    },
+    {
+      "front": "Four flexible work arrangements",
+      "back": "Flextime, compressed workweek, job sharing, telecommuting."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Motivating potential score (extra)",
+      "formula": "MPS = ((Skill variety + Task identity + Task significance) ÷ 3) × Autonomy × Feedback",
+      "use": "Shows why autonomy and feedback matter so much in the JCM (Hackman & Oldham; not in the slides).",
+      "example": "Enriched job: ((4+4+4) ÷ 3) × 5 × 4 = 80."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "hrm200.analysis-design",
+      "title": "Job analysis vs Job design",
+      "a": "Job analysis",
+      "b": "Job design",
+      "rows": [
+        [
+          "Nature",
+          "Investigative: gathers facts about existing jobs",
+          "Structuring work using those facts"
+        ],
+        [
+          "Question",
+          "What does this person actually do?",
+          "How should this work be organised?"
+        ],
+        [
+          "Output",
+          "Job descriptions, specifications, competency profiles",
+          "Specialised, rotated, enlarged or enriched jobs; flexible arrangements"
+        ]
+      ],
+      "tip": "Diagnosis (analysis) before treatment (design)."
+    },
+    {
+      "key": "hrm200.jd-js",
+      "title": "Job description vs Job specification",
+      "a": "Job description",
+      "b": "Job specification",
+      "rows": [
+        [
+          "Describes",
+          "The job: what, how, conditions",
+          "The person: qualifications and qualities"
+        ],
+        [
+          "Contents",
+          "Title, summary, relationships, responsibilities, authority",
+          "Essential and desirable criteria"
+        ]
+      ],
+      "tip": "Description = the task list. Specification = the ideal candidate."
+    },
+    {
+      "key": "hrm200.ess-des",
+      "title": "Essential vs Desirable criteria",
+      "a": "Essential",
+      "b": "Desirable",
+      "rows": [
+        [
+          "Meaning",
+          "Must have on day one; cannot be trained in",
+          "Nice to have; trainable"
+        ],
+        [
+          "Hardware retail example",
+          "Trade knowledge",
+          "Forklift licence"
+        ],
+        [
+          "Risk if mislabelled",
+          "—",
+          "Calling it essential risks indirect discrimination"
+        ]
+      ],
+      "tip": "Ask: can we train it after hiring? If yes, it is desirable."
+    },
+    {
+      "key": "hrm200.enlarge-enrich",
+      "title": "Job enlargement vs Job enrichment",
+      "a": "Enlargement",
+      "b": "Enrichment",
+      "rows": [
+        [
+          "Direction",
+          "Horizontal loading",
+          "Vertical loading"
+        ],
+        [
+          "Adds",
+          "More tasks at the same level of difficulty",
+          "Responsibility, autonomy and control"
+        ],
+        [
+          "Autonomy?",
+          "Does not increase it on its own",
+          "Yes"
+        ],
+        [
+          "Theory",
+          "Reduces boredom through variety",
+          "Herzberg’s Two-Factor Theory (motivators)"
+        ]
+      ],
+      "tip": "Wider box vs taller box."
+    },
+    {
+      "key": "hrm200.methods-obs-int",
+      "title": "Observation vs Interviews vs Questionnaires",
+      "a": "Observation",
+      "b": "Interviews / Questionnaires",
+      "rows": [
+        [
+          "Best for",
+          "Manual, repetitive, short-cycle jobs",
+          "Interviews: judgement and decisions. Questionnaires: many dispersed staff, cheaply"
+        ],
+        [
+          "Weakness",
+          "Misses mental and rare tasks; Hawthorne effect",
+          "Interviews: exaggeration, interviewer skill. Questionnaires: low response, misunderstanding"
+        ]
+      ],
+      "tip": "No single perfect method: triangulate."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Topic 4 lecture, slides 1–4",
+      "covers": "Title, overview, learning resources",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 4 lecture, slides 5–8",
+      "covers": "What is job analysis; strategic view; when performed; analysis vs design",
+      "lessonKey": "hrm200.w4.what"
+    },
+    {
+      "material": "Topic 4 lecture, slides 9–12",
+      "covers": "Importance; facts not assumptions; key terminology; changing nature of jobs",
+      "lessonKey": "hrm200.w4.importance"
+    },
+    {
+      "material": "Topic 4 lecture, slides 13–15",
+      "covers": "Six-step job analysis process",
+      "lessonKey": "hrm200.w4.process"
+    },
+    {
+      "material": "Topic 4 lecture, slides 16–24",
+      "covers": "Observation, interviews, questionnaires, PAQ, FJA, CIT, diary; selecting a method; analytics",
+      "lessonKey": "hrm200.w4.methods"
+    },
+    {
+      "material": "Topic 4 lecture, slides 25–28",
+      "covers": "Job description; writing it; job specification (essential vs desirable); competency profiling",
+      "lessonKey": "hrm200.w4.documents"
+    },
+    {
+      "material": "Topic 4 lecture, slides 29–31",
+      "covers": "Job analysis and EEO, recruitment, performance appraisal",
+      "lessonKey": "hrm200.w4.links"
+    },
+    {
+      "material": "Topic 4 lecture, slides 32–36",
+      "covers": "Job design approaches; specialisation; rotation; enlargement; enrichment (Herzberg)",
+      "lessonKey": "hrm200.w4.design"
+    },
+    {
+      "material": "Topic 4 lecture, slides 37–39",
+      "covers": "Job Characteristics Model; psychological states; socio-technical systems",
+      "lessonKey": "hrm200.w4.jcm"
+    },
+    {
+      "material": "Topic 4 lecture, slides 40–42",
+      "covers": "Quality of work life; ergonomics; flexible work arrangements",
+      "lessonKey": "hrm200.w4.qwl"
+    },
+    {
+      "material": "Topic 4 lecture, slides 43–46",
+      "covers": "Remote work design; gig economy; challenges; summary",
+      "lessonKey": "hrm200.w4.remote-gig"
+    },
+    {
+      "material": "Topic 4 lecture, slides 47–51",
+      "covers": "Activity slide, wrap-up, after-class, next topic",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 4 in-class activity (ConnectAU)",
+      "covers": "Hybrid Client Relationship Manager role profile using GenAI",
+      "lessonKey": "hrm200.w4.remote-gig"
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "unitId": "gbu100",
+  "week": 1,
+  "questions": [
+    {
+      "key": "gbu100.t1-1",
+      "legacyId": "t1-1",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "According to the University of Minnesota (2016) definition used in the lecture, communication is best described as:",
+      "explanation": "The lecture definition stresses a PROCESS of GENERATING MEANING, both SENDING and RECEIVING, both VERBAL and NONVERBAL, and the influence of MULTIPLE CONTEXTS.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The transfer of data through networks such as the internet",
+        "The process of generating meaning by sending and receiving verbal and nonverbal symbols and signs that are influenced by multiple contexts",
+        "A one-way process where a sender gives information to a receiver",
+        "Any written message sent in a business setting"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That describes “communications” (with an s), the study of data transfer.",
+        null,
+        "That is only the transmission model; the definition includes sending AND receiving.",
+        "Communication includes spoken and nonverbal messages, not only written ones."
+      ]
+    },
+    {
+      "key": "gbu100.t1-2",
+      "legacyId": "t1-2",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is NOT one of the four descriptions of communication given by Archee, Gurney and Mohan (2013)?",
+      "explanation": "Archee et al. describe communication as transmission of messages, social interaction through messages, reciprocal creation of meaning in a context, and sharing of meaning through information, ideas and feelings. Satellites and phone networks belong to “communications”.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The transmission of messages",
+        "Social interaction through messages",
+        "The study of satellites and telephone networks",
+        "Sharing of meaning through information, ideas and feelings"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "This is one of the four descriptions.",
+        "This is one of the four descriptions.",
+        null,
+        "This is one of the four descriptions."
+      ]
+    },
+    {
+      "key": "gbu100.t1-3",
+      "legacyId": "t1-3",
+      "week": 1,
+      "type": "tf",
+      "prompt": "“Communication” is the study of the transfer of meaning, while “communications” is the study of the transfer of data.",
+      "explanation": "True. Eunson (2017): communications (with an s) relates to the physics and mechanics of telecommunication systems such as satellites, telephone networks and the internet, which belong to engineering and the sciences.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t1-4",
+      "legacyId": "t1-4",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Priestley’s paradox states that:",
+      "explanation": "In theory more technology should mean better communication, but in practice Priestley argued that the more we elaborate our means of communication, the less we actually communicate.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "The more people elaborate their means of communication, the less they actually communicate",
+        "Better communications technology always leads to better communication",
+        "Nonverbal communication is more important than verbal communication",
+        "Communication is irreversible"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "This is the “theory” line on the graph, which the paradox says does NOT happen in practice.",
+        "This is not what the paradox is about.",
+        "Irreversibility is one of Barnlund’s principles, not Priestley’s paradox."
+      ]
+    },
+    {
+      "key": "gbu100.t1-5",
+      "legacyId": "t1-5",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Before a job interview, Leo silently rehearses his answers and tells himself to stay calm. Which type of communication is this?",
+      "explanation": "Intrapersonal communication is communication with yourself (“intra” = within).",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Interpersonal",
+        "Intrapersonal",
+        "Group",
+        "Organisational"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Interpersonal communication happens BETWEEN people.",
+        null,
+        "Group communication needs a group.",
+        "Organisational communication happens within and by an organisation."
+      ]
+    },
+    {
+      "key": "gbu100.t1-6",
+      "legacyId": "t1-6",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which list contains ONLY types of communication named by Eunson (2017) in the lecture?",
+      "explanation": "Eunson’s six types go from the smallest scale (yourself) to the largest (mass audiences and different cultures).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Intrapersonal, interpersonal, group, organisational, public/mass, intercultural",
+        "Verbal, nonverbal, written, digital, visual, formal",
+        "Transmission, interaction, transaction",
+        "Instrumental, relational, self-presentation"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These are forms/channels, not Eunson’s six types.",
+        "These are the three MODELS of communication.",
+        "These are the three goals of interpersonal communication (Topic 2)."
+      ]
+    },
+    {
+      "key": "gbu100.t1-7",
+      "legacyId": "t1-7",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "In the Shannon-Weaver model, “noise” refers to:",
+      "explanation": "Shannon-Weaver (1949): messages are encoded and decoded, and noise interrupts the message from being sent clearly.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Feedback from the receiver",
+        "Anything that interrupts the message from being sent clearly",
+        "The channel that carries the message",
+        "The meaning that both people co-create"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Feedback is the receiver’s response; it was added to the model later.",
+        null,
+        "The channel carries the message; noise interferes with it.",
+        "Co-creation of meaning belongs to the transaction model."
+      ]
+    },
+    {
+      "key": "gbu100.t1-8",
+      "legacyId": "t1-8",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Berlo’s model is known as the S-M-C-R model. What do the letters stand for?",
+      "explanation": "Berlo’s SMCR = Source, Message, Channel, Receiver. It is a transmission (linear) model.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Sender, Meaning, Context, Response",
+        "Source, Message, Channel, Receiver",
+        "Signal, Medium, Code, Reply",
+        "Speaker, Message, Culture, Receiver"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not Berlo’s elements.",
+        null,
+        "Not Berlo’s elements.",
+        "Culture is a factor affecting source and receiver, not one of the four letters."
+      ]
+    },
+    {
+      "key": "gbu100.t1-9",
+      "legacyId": "t1-9",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which feature belongs to the INTERACTION model but NOT the transmission model?",
+      "explanation": "The interaction (Osgood-Schramm) model makes both people senders and receivers, adds feedback, physical and psychological context, and fields of experience.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "A channel carries the message",
+        "Messages are encoded and decoded",
+        "Participants are both senders and receivers, and each has a field of experience",
+        "There is a sender and a receiver"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Both models have a channel.",
+        "Encoding and decoding appear in both.",
+        null,
+        "Both models have senders and receivers."
+      ]
+    },
+    {
+      "key": "gbu100.t1-10",
+      "legacyId": "t1-10",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "During a negotiation, Ana notices the client frowning while she is still speaking, so she immediately softens her offer. Which model best explains this?",
+      "explanation": "In the transaction model, messages are sent and received at the same time (concurrently) and meaning is co-created. Ana is receiving the client’s nonverbal message while she sends hers.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Transmission model",
+        "Berlo’s SMCR model",
+        "Interaction model",
+        "Transaction model"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Transmission is one-way; the client could not respond.",
+        "SMCR is a linear transmission model.",
+        "Interaction involves taking turns, not simultaneous sending and receiving.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t1-11",
+      "legacyId": "t1-11",
+      "week": 1,
+      "type": "tf",
+      "prompt": "According to Barnlund, communication is reversible: you can always take back what has been said.",
+      "explanation": "False. Barnlund says communication is IRREVERSIBLE: you can’t “take back” what has been said. His other principles: a process not a thing, circular not linear, complex, involves the total personality.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t1-12",
+      "legacyId": "t1-12",
+      "week": 1,
+      "type": "short",
+      "prompt": "Name the three models of communication covered in the lecture and explain the main difference between them.",
+      "explanation": "The key progression is one-way → two-way taking turns → simultaneous co-creation.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Transmission (linear) model: a one-way process where a sender sends a message through a channel to a receiver (e.g. Shannon-Weaver, Berlo). Interaction model: both people are senders and receivers who take turns, with feedback, context and fields of experience (Osgood-Schramm). Transaction model: communicators send and receive at the same time and co-create meaning within social, relational and cultural contexts (Barnlund).",
+      "keyPoints": [
+        "Names all three: transmission, interaction, transaction",
+        "Transmission = one-way",
+        "Interaction = two-way, turn-taking with feedback",
+        "Transaction = simultaneous, meaning co-created in context",
+        "Bonus: links a theorist to each model"
+      ]
+    },
+    {
+      "key": "gbu100.t1-13",
+      "legacyId": "t1-13",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which is a principle of purposeful communication from the lecture?",
+      "explanation": "Purposeful communication: be clear about your reason, take responsibility, be clear about your meaning, organise the message, frame it for receivers and context, use media to best advantage, and enable receivers to respond.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Use as many channels as possible for every message",
+        "Frame the message to suit receivers and the context",
+        "Avoid letting receivers respond so the message stays clear",
+        "Always use technical language to sound professional"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Use media to the best advantage, which means choosing well, not using everything.",
+        null,
+        "The opposite: enable receivers to respond.",
+        "Framing for the receiver often means AVOIDING jargon."
+      ]
+    },
+    {
+      "key": "gbu100.t1-14",
+      "legacyId": "t1-14",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "TEQSA (2022) defines academic integrity as acting with:",
+      "explanation": "Academic integrity is the expectation that all members of the academic community act with honesty, trust, fairness, respect and responsibility.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Honesty, trust, fairness, respect and responsibility",
+        "Intelligence, effort, punctuality and accuracy",
+        "Confidence, credibility and expertise",
+        "Clarity, accuracy, conciseness and coherence"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These are not the TEQSA values.",
+        "These relate to persuasion (Topic 5).",
+        "These are the four Cs of effective writing (Topic 4)."
+      ]
+    },
+    {
+      "key": "gbu100.t1-15",
+      "legacyId": "t1-15",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Jess and Omar each have to submit an individual report. They write it together and submit almost identical work. This is an example of:",
+      "explanation": "Collusion is when two or more people act together to engage in academic misconduct, such as working together on individual work.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Self-plagiarism",
+        "Collusion",
+        "Fabrication",
+        "Contract cheating"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Self-plagiarism is resubmitting your own previous work.",
+        null,
+        "Fabrication is making up information or data.",
+        "Contract cheating is getting someone else (often paid) to do your work."
+      ]
+    },
+    {
+      "key": "gbu100.t1-16",
+      "legacyId": "t1-16",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Resubmitting an assignment you wrote for a different unit is acceptable, because it is your own work.",
+      "explanation": "False. Recycling or resubmitting your own work is self-plagiarism, a behaviour that undermines academic integrity.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t1-17",
+      "legacyId": "t1-17",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which of the following is listed in the lecture as a possible penalty for breaching academic integrity?",
+      "explanation": "Penalties include repeating the task or unit, a 0 mark, suspension or expulsion (which may affect your student visa), and even criminal charges.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "A written warning only, never a mark penalty",
+        "Being suspended or expelled, which may affect your student visa",
+        "Automatically passing the unit with a lower grade",
+        "Having to buy the textbook"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Mark penalties (including 0) are possible.",
+        null,
+        "Not a listed penalty.",
+        "Not a listed penalty."
+      ]
+    },
+    {
+      "key": "gbu100.t1-18",
+      "legacyId": "t1-18",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "In a SMART goal, the “T” stands for:",
+      "explanation": "SMART = Specific, Measurable, Attainable, Relevant, Time-bound.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Targeted",
+        "Time-bound",
+        "Tested",
+        "Thoughtful"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not the lecture’s term.",
+        null,
+        "Not the lecture’s term.",
+        "Not the lecture’s term."
+      ]
+    },
+    {
+      "key": "gbu100.t1-19",
+      "legacyId": "t1-19",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Using the Urgent/Important matrix, where does “planning your revision timetable three weeks before the exam” belong?",
+      "explanation": "It is important but not urgent: Q2. The lecture says to increase time here to prevent tasks becoming urgent.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Q1: Do first",
+        "Q2: Make time for",
+        "Q3: Manage or delegate",
+        "Q4: Avoid"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Q1 is urgent AND important (emergencies, last-minute tasks).",
+        null,
+        "Q3 is urgent but not important (often other people’s priorities).",
+        "Q4 is neither urgent nor important (time wasters)."
+      ]
+    },
+    {
+      "key": "gbu100.t1-20",
+      "legacyId": "t1-20",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "According to the lecture, what is the FIRST step in scheduling?",
+      "explanation": "Scheduling steps: 1 identify time available, 2 lock in essential tasks, 3 schedule high-priority urgent tasks, 4 lock in contingency time, 5 schedule other activities, 6 identify tasks to delegate, outsource or cut.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Schedule high-priority urgent tasks",
+        "Identify the time available",
+        "Identify tasks that can be delegated",
+        "Lock in contingency time"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "This is step 3.",
+        null,
+        "This is the last step (6).",
+        "This is step 4."
+      ]
+    },
+    {
+      "key": "gbu100.t1-21",
+      "legacyId": "t1-21",
+      "week": 1,
+      "type": "short",
+      "prompt": "A friend keeps putting off starting their assignment. Using the lecture, explain how they could avoid this delay.",
+      "explanation": "The lecture gives a three-step approach: recognise → understand why → use strategies.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "First they should recognise that they are procrastinating, then work out why. Then they can use anti-procrastination strategies: make their own rewards, ask someone to check up on them, identify the unpleasant consequences of not doing the task, start with the most unpleasant work, and get organised.",
+      "keyPoints": [
+        "Recognise you are procrastinating",
+        "Work out why",
+        "At least two anti-procrastination strategies (rewards, someone checks up, consequences, unpleasant work first, get organised)"
+      ]
+    },
+    {
+      "key": "gbu100.t1-22",
+      "legacyId": "t1-22",
+      "week": 1,
+      "type": "tf",
+      "prompt": "The lecture says lack of time management can result in a stalled career.",
+      "explanation": "True. Poor time management can lead to more stress, missed deadlines, inefficient work, poor reputation, poor quality work and a stalled career.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    }
+  ]
+}

@@ -18,6 +18,12 @@ const base = {
   kind: z.enum(['concept', 'application', 'scenario', 'calculation']),
   difficulty: z.enum(['easy', 'medium', 'hard']).default('medium'),
   reviseLessonKey: z.string().optional(),
+  /** Week this question belongs to (questions are stored per week). */
+  week: z.number().int().positive().optional(),
+  /** The id the question had on the original study site, kept so old references can be traced. */
+  legacyId: z.string().optional(),
+  /** A caution shown with the question, e.g. "the slide's own answer key differs; see explanation". */
+  note: Inline.optional(),
 }
 
 const options = z.array(Inline).min(2).max(8)
@@ -51,7 +57,16 @@ export const QuestionSchema = z.discriminatedUnion('type', [
       steps: z.array(Inline).optional(),
     })
     .strict(),
-  z.object({ ...base, type: z.literal('short'), modelAnswer: Inline }).strict(),
+  z
+    .object({
+      ...base,
+      type: z.literal('short'),
+      /** A model answer. Line breaks are kept when shown. */
+      modelAnswer: Inline,
+      /** The points a marker would look for, used as a self-marking checklist. */
+      keyPoints: z.array(Inline).optional(),
+    })
+    .strict(),
   z
     .object({ ...base, type: z.literal('match'), pairs: z.array(z.object({ left: Inline, right: Inline }).strict()).min(2) })
     .strict(),
