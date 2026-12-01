@@ -12,7 +12,7 @@ import { useInstall } from '@/lib/install'
 import { useDates, usePreferences } from '@/features/preferences/preferences'
 import { useStudyCards } from '@/features/review/useStudyCards'
 import { dueSummary, remaining } from '@/features/review/deck'
-import { addDays } from '@/lib/dates'
+import { addDays, daysBetween } from '@/lib/dates'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -44,6 +44,13 @@ export function HubDashboard() {
     .filter((x): x is Found => !!x)
   const attempts = state.attempts.slice(0, 6)
   const unitById = new Map(list.map((u) => [u.id, u]))
+  const comingUp = Object.entries(state.assessments)
+    .map(([id, a]) => ({ id, a, days: daysBetween(today, dates.dayKey(a.due)) }))
+    .filter((x) => !x.a.completed && x.days >= 0)
+    .sort((x, y) => x.a.due - y.a.due)
+    .slice(0, 3)
+  const planToday = Object.values(state.plan).filter((p) => p.day === today)
+  const planLeft = planToday.filter((p) => p.status === 'todo')
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:py-10">
@@ -72,6 +79,38 @@ export function HubDashboard() {
             ? 'All your units in one place. Your progress is saved on this device. Sign in to keep it on every device.'
             : 'All your units in one place. Your progress is saved on this device.'}
       </PageHeader>
+
+      {(comingUp.length > 0 || planToday.length > 0) && (
+        <section aria-label="Coming up" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {comingUp.map(({ id, a, days }) => {
+            const u = unitById.get(a.unit)
+            return (
+              <Link key={id} to="/planner" style={u ? accentVars(u.accent) : undefined} className="card flex items-center gap-3 p-4 transition hover:shadow-md">
+                <div className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl text-center ${days <= 3 ? 'bg-rose-50 text-rose-700 dark:bg-rose-950/50 dark:text-rose-300' : 'bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200'}`}>
+                  <div>
+                    <div className="text-lg font-extrabold leading-none tabular-nums">{days}</div>
+                    <div className="text-[10px] font-semibold">{days === 1 ? 'day' : 'days'}</div>
+                  </div>
+                </div>
+                <div className="min-w-0">
+                  <div className="text-xs font-bold text-accent-700 dark:text-accent-300">{u?.code ?? a.unit}</div>
+                  <div className="truncate font-bold">{a.title}</div>
+                  <div className="text-xs text-slate-500">{days === 0 ? 'Today' : days === 1 ? 'Tomorrow' : dates.date(a.due)}</div>
+                </div>
+              </Link>
+            )
+          })}
+          {planToday.length > 0 && (
+            <Link to="/planner" className="card flex items-center gap-3 p-4 transition hover:shadow-md">
+              <Icon name="target" className="h-8 w-8 shrink-0 text-accent-600 dark:text-accent-400" />
+              <div>
+                <div className="font-bold">{planLeft.length ? `${planLeft.length} study ${planLeft.length === 1 ? 'task' : 'tasks'} today` : 'Today\'s plan is done'}</div>
+                <div className="text-xs text-slate-500">{planLeft.length ? `About ${planLeft.reduce((n, p) => n + p.minutes, 0)} minutes` : 'Nice work'}</div>
+              </div>
+            </Link>
+          )}
+        </section>
+      )}
 
       <section aria-labelledby="units-heading">
         <h2 id="units-heading" className="mb-4 text-lg font-bold">

@@ -25,6 +25,10 @@ export const PreferencesSchema = z.object({
   timeFormat: z.enum(['auto', '12h', '24h']).catch('auto'),
   /** How many never-seen flashcards Due Today introduces each day. */
   newCardsPerDay: z.number().int().min(0).max(200).catch(20),
+  /** Days the study planner may use, as bits: Sunday = 1, Monday = 2 … Saturday = 64. All days by default. */
+  studyDays: z.number().int().min(1).max(127).catch(127),
+  /** Minutes of study the planner aims for on each study day. */
+  planMinutes: z.number().int().min(15).max(600).catch(60),
 })
 export type Preferences = z.infer<typeof PreferencesSchema>
 const KNOWN = Object.keys(PreferencesSchema.shape) as (keyof Preferences)[]
