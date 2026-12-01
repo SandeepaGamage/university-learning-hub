@@ -14,7 +14,9 @@ export function AppShell() {
   const [dark, toggle] = useTheme()
   const auth = useAuth()
   useSyncEngine(auth.client, !!auth.session)
-  const { data: units } = useUnits()
+  const { data } = useUnits()
+  // Where accounts are on, unit names are only shown to signed-in students.
+  const units = !auth.configured || auth.session ? data : undefined
   return (
     <div className="flex min-h-screen flex-col">
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:shadow">

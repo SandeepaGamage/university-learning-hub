@@ -1,7 +1,12 @@
 # Accounts, progress sync, focus timer and offline mode
 
+## Who can see the site
+Wherever accounts are switched on (the live site), every page needs a signed-in account; only the account page is open (`src/features/auth/RequireSignIn.tsx`). This was Sandeepa's choice on 2026-12-01. The database matches it: visitors who are not signed in cannot read any content. A copy of the site without accounts configured (local development) stays open.
+
+Note that the sign-in screen controls the site, not the source files: anyone who can see the GitHub repository can read the content files in it.
+
 ## How progress is saved
-1. Every study action (opening or completing a lesson, a bookmark, a flashcard mark, a quiz answer, a finished practice run, a focus session) is saved on the device first (`src/features/progress/store.ts`). The site works fully without an account or a connection.
+1. Every study action (opening or completing a lesson, a bookmark, a flashcard mark, a quiz answer, a finished practice run, a focus session) is saved on the device first (`src/features/progress/store.ts`). The site works fully without a connection once the student has signed in on that device.
 2. Each action is also added to an outbox. Repeated actions on the same lesson, bookmark or card replace earlier unsent ones.
 3. When the student is signed in and online, `src/features/sync/sync.ts` sends the outbox to the database function `apply_progress_ops`, then reads everything back with `my_progress` and merges it in. It runs on sign-in, on reconnect, two seconds after any change, when the tab becomes visible and every five minutes.
 4. Actions about content that is not published in Supabase yet come back as `pending` and stay in the outbox until it is.
