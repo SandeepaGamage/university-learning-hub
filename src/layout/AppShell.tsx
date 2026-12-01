@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { Link, NavLink, Outlet } from 'react-router-dom'
+import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { Icon } from '@/components/Icon'
 import { useTheme } from '@/lib/theme'
 import { contentFromDatabase, contentRepo, useUnits } from '@/data/hooks'
@@ -10,6 +10,7 @@ import { useDailyOfflineSave } from '@/features/offline/offline'
 import { chime, focus, formatClock, remainingSeconds, useFocusTimer, useNow } from '@/features/focus/timer'
 import { useOnline } from '@/lib/online'
 import { UpdatePrompt } from '@/lib/pwa'
+import { promptInstall, useInstall } from '@/lib/install'
 
 export function AppShell() {
   const [dark, toggle] = useTheme()
@@ -49,6 +50,7 @@ export function AppShell() {
             <button type="button" onClick={toggle} className="btn-ghost !px-2.5" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
               <Icon name={dark ? 'sun' : 'moon'} />
             </button>
+            <InstallButton />
             <AdminLink />
             <FocusChip />
             <AccountButton />
@@ -86,6 +88,27 @@ function FocusChip() {
       <Icon name="clock" />
       {t && <span>{formatClock(left)}</span>}
     </Link>
+  )
+}
+
+/** "Install app": one click where the browser allows it, otherwise the step-by-step guide. Hidden once installed. */
+function InstallButton() {
+  const { canPrompt, installed } = useInstall()
+  const navigate = useNavigate()
+  if (installed) return null
+  return (
+    <button
+      type="button"
+      className="btn-ghost !px-2.5"
+      aria-label="Install the app on this device"
+      title="Install the app on this device"
+      onClick={async () => {
+        if (!canPrompt || !(await promptInstall())) navigate('/install')
+      }}
+    >
+      <Icon name="download" />
+      <span className="hidden text-sm font-semibold lg:inline">Install app</span>
+    </button>
   )
 }
 

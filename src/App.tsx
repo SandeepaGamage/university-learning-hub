@@ -7,6 +7,7 @@ import { WeekPage } from '@/pages/WeekPage'
 import { LessonPage } from '@/pages/LessonPage'
 import { NotFound } from '@/pages/NotFound'
 import { Account } from '@/pages/Account'
+import { Install } from '@/pages/Install'
 import { Focus } from '@/pages/Focus'
 import { AdminGate, AdminHome, AdminRelease } from '@/pages/admin/Admin'
 import { AuthProvider } from '@/features/auth/auth'
@@ -23,6 +24,7 @@ export default function App() {
       <Routes>
         <Route element={<AppShell />}>
           <Route path="account" element={<Account />} />
+          <Route path="install" element={<Install />} />
           <Route element={<RequireSignIn />}>
             <Route index element={<HubDashboard />} />
             <Route path="focus" element={<Focus />} />

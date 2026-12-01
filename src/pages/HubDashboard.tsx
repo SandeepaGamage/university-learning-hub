@@ -8,6 +8,7 @@ import { Badge, EmptyState, ErrorState, LoadingState, PageHeader, ProgressRing }
 import { Icon } from '@/components/Icon'
 import { useProgress } from '@/features/progress/store'
 import { useAuth } from '@/features/auth/auth'
+import { useInstall } from '@/lib/install'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -17,6 +18,7 @@ export function HubDashboard() {
   const lessonQs = useQueries({ queries: list.map((u) => ({ queryKey: ['lessons', u.id], queryFn: () => contentRepo.listLessons(u.id) })) })
   const state = useProgress()
   const { configured, session, profile } = useAuth()
+  const { installed } = useInstall()
   const dayStart = new Date().setHours(0, 0, 0, 0)
   const focusToday = Math.round(state.focus.filter((f) => f.startedAt >= dayStart).reduce((n, f) => n + f.focusedSeconds, 0) / 60)
 
@@ -40,9 +42,16 @@ export function HubDashboard() {
         eyebrow="Dashboard"
         title={profile?.display_name ? `Welcome back, ${profile.display_name}` : 'Welcome to your Learning Hub'}
         actions={
-          <Link to="/focus" className="btn-soft">
-            <Icon name="clock" className="h-4 w-4" /> Focus timer · {focusToday} min today
-          </Link>
+          <>
+            {!installed && (
+              <Link to="/install" className="btn-soft">
+                <Icon name="download" className="h-4 w-4" /> Download to your device
+              </Link>
+            )}
+            <Link to="/focus" className="btn-soft">
+              <Icon name="clock" className="h-4 w-4" /> Focus timer · {focusToday} min today
+            </Link>
+          </>
         }
       >
         {session
