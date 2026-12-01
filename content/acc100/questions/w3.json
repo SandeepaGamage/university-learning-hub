@@ -1,0 +1,923 @@
+{
+  "unitId": "acc100",
+  "week": 3,
+  "questions": [
+    {
+      "key": "acc100.t3-m1",
+      "legacyId": "t3-m1",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Hannah Ltd uses gardening supplies daily. Under the accrual method, these supplies are an expense of the period in which they are:",
+      "explanation": "Under accrual accounting an expense is recognised when the resource is used up (consumed) to earn revenue, regardless of when it was paid for.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "paid for.",
+        "ordered.",
+        "received.",
+        "used."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "That is the cash basis.",
+        "Ordering is not even a transaction.",
+        "When received, unused supplies are an ASSET.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t3-m2",
+      "legacyId": "t3-m2",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Profit for a financial period is measured as:",
+      "explanation": "Profit = income (revenue) − expenses.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 2",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Current assets less current liabilities.",
+        "DRs less CRs.",
+        "Income less expenses.",
+        "Assets less liabilities."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That is working capital.",
+        "Debits always equal credits, so this would be zero.",
+        null,
+        "That is owner’s equity."
+      ]
+    },
+    {
+      "key": "acc100.t3-m3",
+      "legacyId": "t3-m3",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The accrual approach to profit measurement is underpinned by which two main accounting assumptions?",
+      "explanation": "The accounting period assumption splits the life of the business into periods (so we need to match income and expenses to each period). Going concern assumes the business continues, so prepaid amounts and depreciation make sense.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 3",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "historical cost and accounting period",
+        "going concern and historical cost",
+        "accounting period and going concern",
+        "accounting period and entity"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Historical cost is a measurement principle, not the basis of accrual accounting.",
+        "Historical cost is not one of the two.",
+        null,
+        "The entity concept is about separating owner and business."
+      ]
+    },
+    {
+      "key": "acc100.t3-m4",
+      "legacyId": "t3-m4",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which statement concerning accrual accounting is correct?",
+      "explanation": "Accrual accounting recognises expenses when the resources are consumed and that consumption can be reliably measured.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Profit is the excess of cash inflows over cash outflows.",
+        "For most businesses the cash approach measures performance better.",
+        "Income from sales is recognised when the cash is received.",
+        "Expenses are recognised in the period in which the consumption of costs can be measured in a faithful, verifiable manner."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "That describes cash accounting.",
+        "Accrual is the better measure for most businesses.",
+        "That describes cash accounting; accrual recognises income when earned.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t3-m5",
+      "legacyId": "t3-m5",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Accountants prefer to calculate profitability using the ___ basis rather than the ___ basis.",
+      "explanation": "The accrual basis matches income and expenses to the period they relate to, giving a truer profit figure.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 5",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "current; non-current",
+        "permanent; temporary",
+        "adjusted; unadjusted",
+        "accrual; cash"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "These are balance sheet classifications.",
+        "These are account types used in closing.",
+        "Tempting, but the question is about the accounting BASIS.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t3-m6",
+      "legacyId": "t3-m6",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The cash approach will not give a reliable profit for an entity that conducts much of its business:",
+      "explanation": "If sales and purchases are on credit, the cash arrives in a different period from when the work is done, so cash-based profit is distorted.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 6",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "on credit.",
+        "with an overdraft.",
+        "with subsidiaries.",
+        "overseas."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "An overdraft is just a form of financing.",
+        "Not relevant to the timing of income and expenses.",
+        "Not relevant to the timing of income and expenses."
+      ]
+    },
+    {
+      "key": "acc100.t3-m7",
+      "legacyId": "t3-m7",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Sampson Ltd’s employees do $6,500 of work. They are paid $3,500 now and the rest next period. Under the CASH approach, wages expense this period is:",
+      "explanation": "Cash approach: only what is paid counts, so $3,500. (Under accrual it would be $6,500.)",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 7",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "$6,500",
+        "Nil",
+        "$3,500",
+        "$3,000"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "That is the accrual figure.",
+        "Some cash was paid.",
+        null,
+        "That is the unpaid part."
+      ]
+    },
+    {
+      "key": "acc100.t3-m8",
+      "legacyId": "t3-m8",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which statement about the cash basis of accounting is INCORRECT?",
+      "explanation": "Australian governments use accrual accounting, so saying cash is “suitable for governments” is incorrect.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 8",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "It is considered a suitable method of accounting for governments.",
+        "It is used by small businesses and professionals who mostly deal in cash.",
+        "Costs consumed this period but not paid are recognised as expenses later when cash is paid.",
+        "Income is recorded in the period in which the cash is received."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "This is true of the cash basis.",
+        "This is how the cash basis works.",
+        "This is how the cash basis works."
+      ]
+    },
+    {
+      "key": "acc100.t3-m9",
+      "legacyId": "t3-m9",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which statement about balance day (adjusting) adjustments is correct?",
+      "explanation": "Every adjusting entry has an income statement account (revenue or expense) and a balance sheet account (asset or liability).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 9",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "They only affect the statement of financial performance.",
+        "They have at least one effect on the statement of financial performance and one on the statement of financial position.",
+        "They affect either one statement or the other.",
+        "They always affect the cash/bank account."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They also affect the balance sheet.",
+        null,
+        "They always affect BOTH.",
+        "Adjusting entries never touch cash."
+      ]
+    },
+    {
+      "key": "acc100.t3-m10",
+      "legacyId": "t3-m10",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The correct order of steps in the manual recording process is: i Post to the ledger; ii Record in the journal; iii Prepare financial statements; iv Record adjusting entries.",
+      "explanation": "Journal → ledger → adjusting entries → financial statements.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 10",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "i, iv, iii, ii",
+        "iv, ii, i, iii",
+        "ii, i, iv, iii",
+        "i, ii, iii, iv"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "You must journalise before posting.",
+        "Adjustments come at the end of the period.",
+        null,
+        "Journal comes before ledger; adjustments come before statements."
+      ]
+    },
+    {
+      "key": "acc100.t3-m11",
+      "legacyId": "t3-m11",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The last step in the manual accounting cycle before preparing financial statements is:",
+      "explanation": "The statements are prepared straight from the adjusted trial balance.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 11",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Prepare an adjusted trial balance.",
+        "Determine adjusting entries.",
+        "Post adjusting entries to the general journal.",
+        "Record journal entries and post to the ledger."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That comes before the adjusted trial balance.",
+        "Adjusting entries are journalised then POSTED to the ledger, before the adjusted trial balance.",
+        "That happens during the period."
+      ]
+    },
+    {
+      "key": "acc100.t3-m12",
+      "legacyId": "t3-m12",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Preparing adjusting entries at the end of the year is necessary:",
+      "explanation": "Adjustments make sure all revenue earned and expenses incurred in the period are recorded, so profit is accurate.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 12",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "to correct any errors made during the period.",
+        "to calculate the profit or loss as accurately as possible.",
+        "to prepare the ledger for the next period.",
+        "to close the accounts."
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Error corrections are a separate process.",
+        null,
+        "That is what closing entries do.",
+        "Closing entries close the accounts."
+      ]
+    },
+    {
+      "key": "acc100.t3-m13",
+      "legacyId": "t3-m13",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Benjie Maintenance’s capital account was CREDITED with $15,000. Which would NOT cause this credit?",
+      "explanation": "Using business funds for a holiday is drawings, which DECREASES capital (a debit), not a credit.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 13",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "The owner introduced $15,000 new capital.",
+        "The business earned a profit of $15,000.",
+        "The owner bought a family holiday worth $15,000 using business funds.",
+        "The owner brought in a personal ride-on mower worth $15,000 for business use."
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "A cash investment increases capital: credit.",
+        "Profit is closed to capital: credit.",
+        null,
+        "Contributing an asset increases capital: credit."
+      ]
+    },
+    {
+      "key": "acc100.t3-m14",
+      "legacyId": "t3-m14",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Adjustments needed because cash for expenses is paid in advance, or cash from income is received before goods/services are provided, are called:",
+      "explanation": "Cash first, then expense/revenue later = deferral (prepaid expenses and unearned revenue).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 14",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "accruals.",
+        "temporary adjustments.",
+        "recorded adjustments.",
+        "deferrals/prepayments."
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Accruals are the opposite: the expense or revenue happens BEFORE the cash.",
+        "Not a standard term.",
+        "Not a standard term.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t3-m15",
+      "legacyId": "t3-m15",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "On 1 October 2022 Tanya’s Pools paid $2,400 for 12 months’ insurance, recorded in Insurance EXPENSE. What adjusting entry is needed at 31 December 2022 (year end)?",
+      "explanation": "Monthly cost = 2,400 ÷ 12 = 200. Used Oct–Dec = 3 × 200 = 600. Still prepaid = 9 × 200 = 1,800. Because the whole $2,400 went to expense, move the unused $1,800 back to the asset.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 15",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "note": "Watch the starting point: the payment was recorded as an EXPENSE, so the adjustment moves the unused part out to the asset.",
+      "options": [
+        "Dr Prepaid insurance 600; Cr Insurance expense 600",
+        "Dr Insurance expense 200; Cr Prepaid insurance 200",
+        "Dr Prepaid insurance 1,200; Cr Insurance expense 1,200",
+        "Dr Prepaid insurance 1,800; Cr Insurance expense 1,800"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "600 is the amount USED, which should stay in expense.",
+        "Wrong direction, and only one month.",
+        "That would be 6 months.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t3-m16",
+      "legacyId": "t3-m16",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Merv’s Boats bought a truck for $16,000 on the first day of the year, depreciated at 25% a year with zero residual value. The year-end adjusting entry is:",
+      "explanation": "16,000 × 25% = 4,000. Debit the expense; credit the contra-asset Accumulated depreciation (the truck stays at cost).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 16",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "options": [
+        "Dr Depreciation 12,000; Cr Accumulated depreciation 12,000",
+        "Dr Depreciation 4,000; Cr Truck 4,000",
+        "Dr Depreciation 4,000; Cr Accumulated depreciation 4,000",
+        "Dr Accumulated depreciation 4,000; Cr Depreciation 4,000"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "12,000 is the carrying amount left.",
+        "Never credit the asset account directly.",
+        null,
+        "Reversed."
+      ]
+    },
+    {
+      "key": "acc100.t3-m17",
+      "legacyId": "t3-m17",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "What type of account is Unearned Income?",
+      "explanation": "The business has been paid but still owes the goods or service: a liability.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 17",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Liability",
+        "Asset",
+        "Income",
+        "Expense"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The cash received is the asset; unearned income is the obligation.",
+        "It is not income until earned.",
+        "Not an expense."
+      ]
+    },
+    {
+      "key": "acc100.t3-m18",
+      "legacyId": "t3-m18",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "The office supplies stock account is a/an:",
+      "explanation": "Supplies on hand will benefit future periods: an asset. The part used becomes supplies expense.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 18",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "asset.",
+        "income.",
+        "expense.",
+        "liability."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not income.",
+        "Only the USED supplies are an expense.",
+        "Not owed to anyone."
+      ]
+    },
+    {
+      "key": "acc100.t3-m19",
+      "legacyId": "t3-m19",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Accrued salaries is a/an:",
+      "explanation": "Salaries earned by staff but not yet paid are owed: a liability (salaries payable).",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 19",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "liability account.",
+        "contra asset account.",
+        "equity account.",
+        "asset account."
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Accumulated depreciation is the contra-asset.",
+        "Not equity.",
+        "The business owes it; it does not own it."
+      ]
+    },
+    {
+      "key": "acc100.t3-m20",
+      "legacyId": "t3-m20",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which is NOT a name for the cost of an asset less accumulated depreciation?",
+      "explanation": "The depreciable amount is cost less RESIDUAL value: the total amount to be depreciated over the asset’s life.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), MCQ 20",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Written down value",
+        "Carrying amount",
+        "Book value",
+        "Depreciable amount"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "This is another name for carrying amount.",
+        "This is the official term.",
+        "This is another name for carrying amount.",
+        null
+      ]
+    },
+    {
+      "key": "acc100.t3-s1",
+      "legacyId": "t3-s1",
+      "week": 3,
+      "type": "short",
+      "prompt": "How is profit determined under (a) the cash basis and (b) the accrual basis of accounting?",
+      "explanation": "The key word for cash is “received/paid”; for accrual it is “earned/incurred”.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q1",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "(a) Cash basis: profit = cash received from customers − cash paid for expenses in the period. Revenue is recorded when cash comes in; expenses when cash goes out.\n(b) Accrual basis: profit = revenue EARNED in the period − expenses INCURRED in the period, regardless of when cash moves. This needs adjusting entries for prepaid expenses, unearned revenue, accrued expenses, accrued revenue and depreciation."
+    },
+    {
+      "key": "acc100.t3-s2",
+      "legacyId": "t3-s2",
+      "week": 3,
+      "type": "short",
+      "prompt": "Why is the purchase of supplies usually recorded in an asset account? If supplies were expensed when bought, what end-of-period entry shows the supplies on hand?",
+      "explanation": "This is the same logic as Tanya’s Pools insurance in MCQ 15.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q2",
+      "kind": "application",
+      "difficulty": "medium",
+      "modelAnswer": "Supplies are bought to be used in the future, so when bought they are a future benefit: an asset. Only the part used up becomes an expense (via an adjusting entry).\nIf they were expensed when bought, at period end: Dr Supplies (asset) with the amount ON HAND; Cr Supplies expense with the same amount. This removes the unused part from expense."
+    },
+    {
+      "key": "acc100.t3-s3",
+      "legacyId": "t3-s3",
+      "week": 3,
+      "type": "short",
+      "prompt": "A magazine publisher receives cash for a 3-year subscription and credits Unearned Subscriptions Revenue. (a) Is the year-end adjustment an accrual or a deferral? (b) What types of accounts are affected? (c) What happens if the adjustment is left out?",
+      "explanation": "Deferral = cash first. Missing a revenue adjustment makes profit too low.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q3 (Family Road Trip)",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "modelAnswer": "(a) A deferral: cash was received before the revenue was earned.\n(b) A liability (Unearned subscriptions revenue, debited) and a revenue account (Subscriptions revenue, credited) for the magazines delivered this year.\n(c) Profit is UNDERSTATED (revenue too low) and liabilities are OVERSTATED (and so equity is understated) on the balance sheet."
+    },
+    {
+      "key": "acc100.t3-s4",
+      "legacyId": "t3-s4",
+      "week": 3,
+      "type": "short",
+      "prompt": "“Adjusting entries cause too much delay and their effect is immaterial in the long run.” Respond to this criticism.",
+      "explanation": "Argue: accuracy for each period, comparability, standards require it, materiality, and the delay is minor.",
+      "source": "workshop",
+      "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q4",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Users make decisions each period, not “in the long run”. Without adjustments, revenue and expenses land in the wrong period, so profit, assets and liabilities are misstated, and comparisons between years are misleading. Accounting standards (accrual basis, accounting period assumption) require it. Many adjustments are material, e.g. depreciation on large assets or wages crossing year end. Modern systems make adjustments quick, and some immaterial items can be simplified, so the delay is small compared with the benefit of faithful, relevant information."
+    },
+    {
+      "key": "acc100.t3-w-a",
+      "legacyId": "t3-w-a",
+      "week": 3,
+      "type": "num",
+      "prompt": "Laroche pays its employees $7,500 every Friday for a 5-day week. 30 June (year end) falls on a Wednesday. What is the accrued salaries adjustment at 30 June?",
+      "explanation": "Dr Salaries expense 4,500; Cr Salaries payable 4,500.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 (a) Laroche",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 4500,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Daily pay = 7,500 ÷ 5 = 1,500.",
+        "Days worked but unpaid (Mon–Wed) = 3.",
+        "3 × 1,500 = $4,500."
+      ]
+    },
+    {
+      "key": "acc100.t3-w-a2",
+      "legacyId": "t3-w-a2",
+      "week": 3,
+      "type": "num",
+      "prompt": "On Friday 2 July Laroche pays the full $7,500 payroll. $4,500 was accrued on 30 June. How much SALARIES EXPENSE is debited on 2 July?",
+      "explanation": "The $4,500 was already expensed last year, so only the new year’s part is expensed now.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 Req 2 (a)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 3000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Thursday and Friday belong to the new year: 2 × 1,500 = 3,000.",
+        "Entry: Dr Salaries expense 3,000; Dr Salaries payable 4,500; Cr Cash 7,500."
+      ]
+    },
+    {
+      "key": "acc100.t3-w-b",
+      "legacyId": "t3-w-b",
+      "week": 3,
+      "type": "num",
+      "prompt": "On 1 July last year Laroche paid $2,500 for a two-year insurance policy. What is insurance expense for this year?",
+      "explanation": "Dr Insurance expense 1,250; Cr Prepaid insurance 1,250.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 (b) Laroche",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 1250,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "2,500 ÷ 2 years = $1,250 per year."
+      ]
+    },
+    {
+      "key": "acc100.t3-w-c",
+      "legacyId": "t3-w-c",
+      "week": 3,
+      "type": "num",
+      "prompt": "Laroche’s office supplies: opening $3,900, purchases $5,400, on hand at 30 June $2,600. What is supplies expense?",
+      "explanation": "Dr Supplies expense 6,700; Cr Office supplies 6,700.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 (c) Laroche",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 6700,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Available = 3,900 + 5,400 = 9,300.",
+        "Used = 9,300 − 2,600 = $6,700."
+      ]
+    },
+    {
+      "key": "acc100.t3-w-d",
+      "legacyId": "t3-w-d",
+      "week": 3,
+      "type": "num",
+      "prompt": "A client prepaid $5,000 in June (recorded as unearned revenue). Laroche has earned 60% by 30 June. How much revenue is recognised in the adjustment?",
+      "explanation": "Dr Unearned revenue 3,000; Cr Service revenue 3,000. The other $2,000 stays a liability.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 (d) Laroche",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 3000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "5,000 × 60% = $3,000."
+      ]
+    },
+    {
+      "key": "acc100.t3-w-f",
+      "legacyId": "t3-w-f",
+      "week": 3,
+      "type": "num",
+      "prompt": "Depreciation for the year is Equipment $3,300 and Trucks $2,100. What is total depreciation expense?",
+      "explanation": "Each is credited to its own Accumulated depreciation account.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 (f) Laroche",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 5400,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "3,300 + 2,100 = $5,400."
+      ]
+    },
+    {
+      "key": "acc100.t3-w-g",
+      "legacyId": "t3-w-g",
+      "week": 3,
+      "type": "num",
+      "prompt": "Laroche accrued $400 interest at 30 June on a $900 payment due 15 July. When the $900 is paid, how much INTEREST EXPENSE is debited?",
+      "explanation": "Only 1–15 July interest belongs to the new year.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 Req 2 (g)",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 500,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "900 − 400 already accrued = $500.",
+        "Entry: Dr Interest expense 500; Dr Interest payable 400; Cr Cash 900."
+      ]
+    },
+    {
+      "key": "acc100.t3-w-e",
+      "legacyId": "t3-w-e",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "At 30 June, Laroche has earned $4,500 for work for Turnkey Appliances, who will pay on 10 July. The adjusting entry is:",
+      "explanation": "Accrued revenue: the work is done, so revenue is earned; the customer owes it, so accounts receivable increases.",
+      "source": "workshop",
+      "sourceRef": "Week 3 workshop, Q1 (e) Laroche",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Cash 4,500; Cr Service revenue 4,500",
+        "Dr Accounts receivable 4,500; Cr Service revenue 4,500",
+        "Dr Accounts receivable 4,500; Cr Unearned revenue 4,500",
+        "No entry until 10 July"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "No cash yet.",
+        null,
+        "Unearned revenue is for cash received BEFORE the work.",
+        "Accrual accounting records revenue when earned."
+      ]
+    },
+    {
+      "key": "acc100.t3-l1",
+      "legacyId": "t3-l1",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Smart Touch paid $3,000 for 3 months’ rent in advance on 1 June. What adjusting entry is needed at 30 June?",
+      "explanation": "One month is used up: 3,000 ÷ 3 = 1,000. Move it from the asset (prepaid rent) to the expense.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture, Smart Touch",
+      "kind": "application",
+      "difficulty": "medium",
+      "options": [
+        "Dr Rent expense 1,000; Cr Prepaid rent 1,000",
+        "Dr Prepaid rent 1,000; Cr Rent expense 1,000",
+        "Dr Rent expense 3,000; Cr Cash 3,000",
+        "Dr Rent expense 1,000; Cr Cash 1,000"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Reversed.",
+        "The payment was already recorded on 1 June; adjustments never touch cash.",
+        "Adjusting entries never touch cash."
+      ]
+    },
+    {
+      "key": "acc100.t3-l2",
+      "legacyId": "t3-l2",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Adjusting entries never involve the Cash account.",
+      "explanation": "Adjustments update revenue and expenses to the right period; cash moves in the original or later entries.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture, adjusting entries",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "acc100.t3-l3",
+      "legacyId": "t3-l3",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which pair are both ACCRUALS?",
+      "explanation": "Accruals: the expense/revenue happens before any cash moves (salaries owed, revenue earned but not billed).",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture, categories",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Prepaid rent and unearned revenue",
+        "Accrued salaries and accrued service revenue",
+        "Depreciation and prepaid insurance",
+        "Supplies and unearned revenue"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Both are deferrals.",
+        null,
+        "Depreciation and prepaid insurance are deferrals.",
+        "Both are deferrals."
+      ]
+    },
+    {
+      "key": "acc100.t3-l4",
+      "legacyId": "t3-l4",
+      "week": 3,
+      "type": "num",
+      "prompt": "Furniture cost $18,000 and accumulated depreciation is $300. What is its carrying amount?",
+      "explanation": "Carrying amount = cost − accumulated depreciation.",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture, Smart Touch depreciation",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 17700,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "18,000 − 300 = $17,700."
+      ]
+    },
+    {
+      "key": "acc100.t3-l5",
+      "legacyId": "t3-l5",
+      "week": 3,
+      "type": "tf",
+      "prompt": "If a business forgets to record accrued wages at year end, its profit will be overstated and its liabilities understated.",
+      "explanation": "Wages expense is missing (profit too high) and wages payable is missing (liabilities too low).",
+      "source": "lecture",
+      "sourceRef": "Week 3 lecture, effects of omitting adjustments",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "acc100.t3-x1",
+      "legacyId": "t3-x1",
+      "week": 3,
+      "type": "num",
+      "prompt": "A business paid $4,800 for 12 months’ insurance on 1 March, recorded as Prepaid insurance. What is the balance of Prepaid insurance at 30 June (year end)?",
+      "explanation": "Adjustment: Dr Insurance expense 1,600; Cr Prepaid insurance 1,600.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 3200,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Monthly cost = 4,800 ÷ 12 = 400.",
+        "Used Mar–Jun = 4 months × 400 = 1,600.",
+        "Remaining = 4,800 − 1,600 = $3,200."
+      ]
+    },
+    {
+      "key": "acc100.t3-x2",
+      "legacyId": "t3-x2",
+      "week": 3,
+      "type": "num",
+      "prompt": "Equipment cost $30,000, has a residual value of $6,000 and a useful life of 4 years. What is annual straight-line depreciation?",
+      "explanation": "Depreciable amount ÷ useful life.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 6000,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "(30,000 − 6,000) ÷ 4 = 24,000 ÷ 4 = $6,000."
+      ]
+    },
+    {
+      "key": "acc100.t3-x3",
+      "legacyId": "t3-x3",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A gym received $1,200 in March for a 12-month membership starting 1 April, and credited Unearned revenue. At 30 June (year end), the adjusting entry is:",
+      "explanation": "April–June = 3 months earned: 1,200 ÷ 12 × 3 = 300. Reduce the liability and recognise revenue.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Dr Unearned revenue 300; Cr Membership revenue 300",
+        "Dr Membership revenue 300; Cr Unearned revenue 300",
+        "Dr Unearned revenue 900; Cr Membership revenue 900",
+        "Dr Cash 300; Cr Membership revenue 300"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Reversed.",
+        "900 is the part NOT yet earned.",
+        "Adjustments do not touch cash."
+      ]
+    },
+    {
+      "key": "acc100.t3-x4",
+      "legacyId": "t3-x4",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Accumulated depreciation has a normal debit balance because it relates to an asset.",
+      "explanation": "It is a CONTRA-asset: it reduces an asset, so its normal balance is a credit.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "acc100.t3-x5",
+      "legacyId": "t3-x5",
+      "week": 3,
+      "type": "num",
+      "prompt": "A business has a $60,000 loan at 8% interest a year, paid each 31 December. Year end is 30 June. What interest should be accrued at 30 June?",
+      "explanation": "Dr Interest expense 2,400; Cr Interest payable 2,400.",
+      "source": "extra",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "answer": 2400,
+      "tolerance": 0,
+      "unit": "$",
+      "steps": [
+        "Annual interest = 60,000 × 8% = 4,800.",
+        "6 months (Jan–Jun) = 4,800 × 6/12 = $2,400."
+      ]
+    },
+    {
+      "key": "acc100.t3-x6",
+      "legacyId": "t3-x6",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "A consultant has done $2,000 of work by 30 June that will not be billed until July. If no adjustment is made, what is the effect?",
+      "explanation": "Accrued revenue is missing: revenue (profit) is too low and accounts receivable (assets) too low.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Profit understated, assets understated",
+        "Profit overstated, liabilities understated",
+        "Profit understated, liabilities overstated",
+        "No effect"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is the effect of a missing accrued expense.",
+        "That is the effect of a missed unearned-revenue adjustment.",
+        "Revenue earned in June belongs in June."
+      ]
+    }
+  ]
+}

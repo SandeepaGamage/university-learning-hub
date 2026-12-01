@@ -1,0 +1,1935 @@
+{
+  "unitId": "hrm200",
+  "number": 2,
+  "title": "HR Planning and Analytics",
+  "shortTitle": "HR planning & analytics",
+  "description": "Human resource planning (HRP), environmental influences, qualitative and quantitative forecasting, internal and external supply, reconciling supply and demand, the four levels of HR analytics, the Four S framework and HR information systems (HRIS).",
+  "sources": "Topic 2 lecture (53 slides) · Reading: Stone et al. (2024), HR planning and analytics chapters · Topic 2 tutorial (BrightMart, TechNova) · Topic 2 in-class activity (TalentAU workforce plan)",
+  "topicTitle": "HR Planning and Analytics",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Imagine a fast-growing online shop that suddenly needs 150 more warehouse staff for Christmas. If it starts looking in December, it is too late: the good candidates are gone, the new staff are untrained, and orders are late. If it hires too many, it pays wages for people with nothing to do. **Human resource planning** is how organisations avoid both problems by thinking ahead."
+    },
+    {
+      "type": "paragraph",
+      "text": "This topic has three connected parts, summed up on the lecture’s summary slide: **HRP** ensures the right workforce, **HR analytics (HRA)** provides the evidence, and the **HRIS** (the HR computer system) is the foundation that holds the data. The lecture’s closing message: planning and analytics move HR from *“guessing” to “knowing”*."
+    },
+    {
+      "type": "callout",
+      "variant": "quiz",
+      "title": "Assessed twice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Week 2 is in **Quiz 1** and again in the cumulative **Quiz 2**."
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Define human resource planning (HRP) and explain its importance in aligning the workforce with strategy",
+    "Apply forecasting techniques to predict HR demand and supply",
+    "Understand the maturity levels of HR analytics, from descriptive to prescriptive",
+    "Link HR planning and analytics with HR information systems (HRIS) for data-driven decisions",
+    "Recognise how these elements together support strategic workforce management and business goals"
+  ],
+  "lessons": [
+    {
+      "key": "hrm200.w2.hrp",
+      "legacySectionId": "hrp",
+      "title": "What is human resource planning (HRP)?",
+      "summary": "HRP means having the right people in the right place at the right time; it can be strategic (long-term) or operational (short-term) and must match the organisation’s growth, stability or retrenchment strategy.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Definition (slide 5)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Strategic HRP: having the right people in the right place at the right time to meet organisational needs.**"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Break that into three “rights”:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Right people** (numbers and skills): not just “10 staff” but “10 staff who can drive forklifts and use the warehouse software”.",
+            "**Right place**: in the store, city or team where they are needed.",
+            "**Right time**: hired and trained *before* they are needed, not after."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 5 says HRP: reduces workforce **shortages and surpluses** by anticipating future staffing needs; aligns staffing levels and skills with long-term strategic objectives; and supports sustainable growth and efficiency through **proactive** planning."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Shortage vs surplus",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A **shortage** means too few people (overtime, burnout, lost sales). A **surplus** means too many (wasted wages, possible redundancies). HRP tries to avoid both."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Strategic vs operational HRP (slide 6)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Strategic HRP (long-term)",
+            "b": "Operational HRP (short-term)",
+            "rows": [
+              [
+                "Focus",
+                "Long-term capability needs",
+                "Immediate and short-term staffing"
+              ],
+              [
+                "Typical question",
+                "What skills will we need in 3–5 years?",
+                "Who is covering Saturday’s shift?"
+              ],
+              [
+                "Purpose",
+                "Right people in place for future business goals; reduce shortages and surpluses",
+                "Manage day-to-day demands and scheduling; respond to urgent hiring or temporary changes"
+              ],
+              [
+                "Links to",
+                "Long-term strategic objectives",
+                "Operational efficiency and business continuity"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "HRP and organisational strategy (slide 7)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Workforce plans must follow the business direction. Slide 7 names three phases:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Growth",
+              "Expand workforce capacity and acquire new skills to support business development.",
+              "BrightMart opening three distribution centres."
+            ],
+            [
+              "Stability",
+              "Maintain current workforce levels; focus on skill retention and optimising existing talent.",
+              "A mature insurer keeps headcount steady and invests in retaining experts."
+            ],
+            [
+              "Retrenchment",
+              "Workforce reduction, realignment or redeployment to meet changing needs.",
+              "A retailer closing stores redeploys staff online or makes roles redundant."
+            ]
+          ],
+          "header": [
+            "Strategy phase",
+            "What HR plans for",
+            "Example"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why HRP matters: key drivers (slide 8)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Supports business objectives by aligning workforce capacity with goals.",
+            "Manages talent scarcity in Australia’s competitive labour market and skill shortages.",
+            "Ensures long-term workforce needs are met through proactive planning.",
+            "Addresses demographic shifts, technological change and economic fluctuations.",
+            "Facilitates sustainable growth and efficiency by balancing staffing levels and skill sets."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.environment",
+      "legacySectionId": "environment",
+      "title": "Environmental influences on HR planning",
+      "summary": "Technology, the economy, regulation, globalisation and mobility, demographics (multigenerational, women, ageing) and the changing labour mix (licensing, casualisation, gig work) all shape workforce plans.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "HR plans are made in the real world, so outside forces push them around. Slide 9 summarises: organisations must stay **adaptable** because:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Technological innovation** changes skill requirements and how the workforce is deployed.",
+            "**Economic shifts** affect talent availability and HR budgets.",
+            "**Regulatory frameworks** set compliance standards for workforce policies."
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "cols": 3,
+            "source": "Lecture (slides 10–12)",
+            "items": [
+              {
+                "title": "Globalisation & mobility",
+                "body": "Competition for global talent; outsourcing for specialised skills and lower cost; labour mobility (internal transfers and movement between companies and countries); needs adaptive policies and HRIS.",
+                "more": "Labour mobility has two directions: INTERNAL (transfers inside the organisation) and EXTERNAL (people moving between employers or countries). Global mobility helps organisations respond to market demands and shortages."
+              },
+              {
+                "title": "Demographic influences",
+                "body": "Multigenerational workforce (different values and work styles); women in the workforce (demand for flexibility); ageing population (retirements and skill loss).",
+                "more": "An ageing population means many experienced workers retire at once, so organisations need succession planning and knowledge transfer (e.g. pairing retiring engineers with juniors before they leave)."
+              },
+              {
+                "title": "Academic standards & labour mix",
+                "body": "Licensing requirements in regulated professions; growth of casualisation; gig work (flexible but less stable); balancing flexibility with job security.",
+                "more": "Licensing (e.g. nurses, electricians) limits who can be hired, so supply is smaller. Casual and gig work give flexibility but reduce stability and traditional benefits."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.approaches",
+      "legacySectionId": "approaches",
+      "title": "Forecasting approaches: qualitative and quantitative",
+      "summary": "Qualitative methods (expert opinion, Delphi, nominal group) rely on judgement; quantitative methods (trend projection, regression) use historical data and statistics; combining them improves accuracy.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To plan, you must **forecast** (predict) the future. Slide 13 says HRP uses two families of methods, and the choice depends on whether you have reliable data. **Combining methods improves accuracy.**"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Qualitative",
+            "b": "Quantitative",
+            "rows": [
+              [
+                "Based on",
+                "Expert judgement and consensus",
+                "Historical data and statistical models"
+              ],
+              [
+                "Best when",
+                "Little data, new situations, big change (e.g. a new technology)",
+                "Good, stable historical data"
+              ],
+              [
+                "Methods",
+                "Expert opinion, Delphi technique, nominal group technique",
+                "Trend projection, regression modelling"
+              ],
+              [
+                "Weakness",
+                "Can be biased or subjective",
+                "Assumes the past predicts the future"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Qualitative methods (slide 14)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "cols": 3,
+            "source": "Lecture (slide 14)",
+            "items": [
+              {
+                "title": "Expert opinion (judgement)",
+                "body": "Experience and intuition of individuals or small groups predicts needs from knowledge of the organisation and market.",
+                "more": "Example: the operations director estimates that the new warehouse will need about 40 pickers. Quick and cheap, but depends on one person’s judgement."
+              },
+              {
+                "title": "Delphi technique",
+                "body": "ANONYMOUS consensus: experts forecast independently, receive feedback and revise over multiple rounds until they agree.",
+                "more": "Key features: anonymity (no one is pressured by a senior voice), feedback, and several rounds. Experts often never meet. Useful for long-range forecasts."
+              },
+              {
+                "title": "Nominal group technique",
+                "body": "Individuals generate ideas, share them with the group, discuss, then PRIVATELY rank or vote on the most important forecasts.",
+                "more": "Unlike Delphi, people meet face to face. The private ranking at the end stops dominant people controlling the result."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Delphi vs nominal group: the exam trap",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Delphi** = anonymous, separate, multiple rounds of feedback. **Nominal group** = together in a group, discussion, then a private vote/rank. Both try to reduce the influence of dominant people."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Quantitative methods (slide 15)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Trend projection** uses historical staffing patterns to forecast future needs (consistent growth or decline).",
+            "**Regression modelling** links staffing levels to key business drivers such as **sales volume**, enabling predictions from statistical relationships."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both give objective, numerical forecasts and help anticipate demand fluctuations."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A delivery company had 100, 110, 120 and 130 drivers over the last four years. Each driver handles about 2,000 parcels a month. Next year the company expects 300,000 parcels a month. Forecast drivers needed."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Trend projection:** headcount grows by about 10 a year, so next year ≈ 130 + 10 = **140**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Business-driver (regression-style) method:** staffing depends on parcel volume. 300,000 ÷ 2,000 per driver = **150** drivers."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Compare:** the trend says 140, the driver-based model says 150. The driver-based model reflects the expected jump in volume, which the trend ignores."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Combine with judgement:** managers check whether new routing software will raise each driver’s capacity (qualitative input)."
+              }
+            ]
+          ],
+          "title": "Trend projection and a simple ratio (regression idea)",
+          "source": "Extra example",
+          "extra": true,
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Combining methods gives a better forecast than either alone, exactly as slide 13 says."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Qualitative or quantitative? Which method?",
+            "categories": [
+              {
+                "id": "exp",
+                "label": "Expert opinion"
+              },
+              {
+                "id": "del",
+                "label": "Delphi"
+              },
+              {
+                "id": "ngt",
+                "label": "Nominal group"
+              },
+              {
+                "id": "trend",
+                "label": "Trend projection"
+              },
+              {
+                "id": "reg",
+                "label": "Regression"
+              }
+            ],
+            "items": [
+              {
+                "text": "Ten industry experts email forecasts to a facilitator, who sends back an anonymous summary; they revise over three rounds.",
+                "answer": "del",
+                "why": "Anonymous, independent forecasts with feedback over multiple rounds = Delphi."
+              },
+              {
+                "text": "Managers meet, each writes down ideas alone, they share and discuss them, then each privately ranks the top five.",
+                "answer": "ngt",
+                "why": "Individual idea generation, group discussion and private ranking = nominal group technique."
+              },
+              {
+                "text": "HR plots nurse numbers over the past eight years and extends the line forward.",
+                "answer": "trend",
+                "why": "Using historical staffing patterns = trend projection."
+              },
+              {
+                "text": "An analyst builds a statistical model showing that every extra $1 million in sales needs 4 more sales staff.",
+                "answer": "reg",
+                "why": "A statistical relationship between staffing and a business driver (sales) = regression modelling."
+              },
+              {
+                "text": "The store manager uses her experience to estimate she will need six extra casuals in December.",
+                "answer": "exp",
+                "why": "One person’s experience and intuition = expert opinion (judgement)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.demand",
+      "legacySectionId": "demand",
+      "title": "Forecasting HR demand",
+      "summary": "Demand forecasting predicts the number and types of employees needed, considering turnover, business growth and new skills, to avoid under- or over-staffing.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 17",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Forecasting HR demand predicts the **number and types** of employees required to meet organisational goals. It considers **employee turnover, business growth and the need for new or emerging skills**. Accurate forecasting reduces the risk of understaffing or overstaffing and enables better planning and budgeting."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice “number *and types*”. A demand forecast for a fintech is not just “200 people”, it is “90 software engineers, 30 compliance staff, 40 customer support…”."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "TalentAU, a fast-growing Sydney fintech, must scale from 50 to 200 employees in 18 months. Frame the key workforce-planning questions before using GenAI (activity step 1)."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Roles:** which roles grow most (engineering, customer support, compliance, sales)? Which new roles appear (data scientists, security)?"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Skills:** which skills are scarce in Sydney (e.g. cyber security, regulatory compliance)? Can we train some internally?"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Timeline:** hire in phases matched to product launches; leaders and senior engineers first so they can hire and mentor others."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Supply:** expected turnover among current staff; internal promotions; external labour market; overseas visas."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Risks of getting it wrong:** under-hiring delays launches and burns out staff; over-hiring wastes cash a startup cannot afford; rushed hiring damages culture."
+              }
+            ]
+          ],
+          "title": "TalentAU: from 50 to 200 staff (in-class activity)",
+          "source": "Topic 2 activity",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Then write a specific GenAI prompt (industry, size, growth target, timeframe), critically check the output for missing assumptions, and keep human judgement and real data central."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Using GenAI responsibly in HR planning (activity debrief)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "GenAI is good at producing a first-draft structure and listing roles quickly. It can miss local labour-market facts, invent numbers, and make hidden assumptions (e.g. typical US ratios). Humans must check data, apply local knowledge (Australian awards, visas, salary rates), and protect confidential company data (do not paste private employee data into public tools)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.internal-supply",
+      "legacySectionId": "internal-supply",
+      "title": "Forecasting internal supply: skills inventories, replacement charts, succession and flow analysis",
+      "summary": "Internal supply is forecast with skills inventories (who has what skills), replacement charts and succession planning (who can step into key roles), and flow analysis (turnover analysis and Markov analysis).",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Internal supply** = the people you already employ who could fill future needs. Four tools:"
+        },
+        {
+          "type": "concept",
+          "title": "Skills inventory",
+          "source": "Slide 18",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A detailed database of employees’ qualifications and competencies: who has which degrees, licences, languages, software skills and experience."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "You cannot use your people’s skills if you do not know they exist. It gives a clear picture of internal capability."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for a searchable record of employee skills used for redeployment, capability mapping (finding skill gaps and training needs) or succession."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A sports coach’s notebook listing which players can play which positions."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "BrightMart searches its skills inventory to find current store staff with logistics or forklift experience who could transfer to the new distribution centres."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "What internal supply analysis method can BrightMart use to identify existing employee skills? (Tutorial 2, Case 1, Q2)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "A skills inventory: a database of employees’ qualifications and competencies. BrightMart can search it to find staff who could be promoted or transferred, map skill gaps, and decide who needs training for the new distribution centres."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture (slides 19–20)",
+            "items": [
+              {
+                "title": "Replacement charts",
+                "body": "Identify potential successors for key leadership and critical roles and show their READINESS levels visually.",
+                "more": "They highlight gaps where no ready successor exists, so development can be targeted, minimising disruption and ensuring leadership continuity. Example: under “Store Manager, Parramatta”, list “Priya: ready now; Tom: ready in 1–2 years”."
+              },
+              {
+                "title": "Succession planning",
+                "body": "Identifies high-potential employees for key roles and develops them with structured programs (training, mentoring).",
+                "more": "Builds leadership depth, reduces risk from unexpected gaps, and boosts engagement and retention through career development. Replacement charts are a TOOL; succession planning is the wider PROCESS of developing successors."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Flow analysis (slide 21)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Turnover analysis** predicts resignations by examining historical turnover patterns and causes.",
+            "**Markov analysis** tracks employee movements between job categories to understand internal career flows."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Markov analysis sounds scary but it is just “based on the past, what share of people in each job usually stay, move up, move across or leave each year?”. Try it:"
+        },
+        {
+          "type": "interactive",
+          "component": "hrm200.MarkovDemo",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "interactive",
+          "component": "hrm200.TurnoverCalc",
+          "frame": "card",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.external-supply",
+      "legacySectionId": "external-supply",
+      "title": "Forecasting external supply",
+      "summary": "External supply depends on the labour market: an ageing population causes shortages, distributed (remote/hybrid) work widens talent pools, and organisations use overseas visas, outsourcing, skilled migration and FIFO.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**External supply** = people available outside the organisation in the labour market."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Key factors (slide 22)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Ageing population** causes skill shortages and more competition for experienced workers.",
+            "**Distributed workforce** (remote and hybrid) expands talent pools beyond geographic limits.",
+            "Organisations must adapt recruitment and retention; flexible models help attract talent."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Global talent (slide 23)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Overseas workers on visa subclasses",
+              "Access to international skills."
+            ],
+            [
+              "Outsourcing",
+              "Use external expertise and reduce costs."
+            ],
+            [
+              "Skilled migration",
+              "Fills local shortages with qualified professionals from abroad."
+            ],
+            [
+              "FIFO (fly-in fly-out)",
+              "Supports remote or project-based operations, especially resources (mining)."
+            ]
+          ],
+          "header": [
+            "Strategy",
+            "How it helps"
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Why consider external labour market conditions?",
+          "source": "Tutorial 2, Case 1, Q3",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "The external labour market tells you whether the people you need actually exist and can be hired, how long it will take, and what they will cost."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "If there is a shortage (as with skilled logistics professionals in Australia), a plan that relies only on hiring from outside will fail. You must also train and promote internally, start early, or look overseas."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "BrightMart finds logistics professionals are scarce, so it combines training existing employees (internal) with external recruitment, and starts early because the centres open within two years."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Activity: ABS and Jobs and Skills Australia",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The resources on Moodle (Jobs and Skills Australia, Australian Bureau of Statistics labour market data) are where Australian HR planners check external supply: skill shortage lists, unemployment rates and wage trends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.reconcile",
+      "legacySectionId": "reconcile",
+      "title": "Reconciling supply and demand",
+      "summary": "Compare demand with supply: a surplus is handled by reducing numbers or hours, a shortage by recruiting or training, and transition strategies (redeployment, retraining, phased retirement) manage the change.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After forecasting demand and supply, you compare them (slide 25):"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gap = Demand forecast − Supply forecast"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Surplus (supply > demand)",
+              "Reduce staff numbers or decrease working hours to balance excess workforce.",
+              "Hiring freeze, reduced hours, natural attrition, voluntary redundancy."
+            ],
+            [
+              "Shortage (demand > supply)",
+              "Recruit new employees or train existing staff to fill gaps.",
+              "External recruitment, upskilling, promotion, overtime, contractors."
+            ],
+            [
+              "Transition strategies",
+              "Specific plans to manage the change.",
+              "Redeployment, retraining, phased retirements."
+            ]
+          ],
+          "header": [
+            "Result",
+            "Lecture strategy",
+            "Examples"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Whatever the result, stay aligned with business objectives and use HR analytics to minimise the negative impact of imbalances. Try the reconciliation tool, starting with TalentAU’s numbers:"
+        },
+        {
+          "type": "interactive",
+          "component": "hrm200.WorkforceGap",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "collapsible",
+          "title": "Tutorial 2, Case 1, Q1: Why is HRP important for BrightMart?",
+          "tone": "answer",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "BrightMart is in a **growth** phase: three new distribution centres within two years, and it already lacks trained logistics and warehouse management staff. HRP lets it (1) forecast how many and what types of employees it will need (using historical data and sales trends), (2) forecast internal supply with a skills inventory to find staff who can be promoted or transferred, (3) check the external market, where skilled logistics professionals are scarce, and (4) close the gap early by combining training and external recruitment. Without HRP it would face shortages, delays opening the centres, overtime and burnout, and lost sales. With HRP it has the right people, in the right place, at the right time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.analytics",
+      "legacySectionId": "analytics",
+      "title": "HR analytics: the four maturity levels and the Four S framework",
+      "summary": "HR analytics uses data for evidence-based decisions; it matures from descriptive (what happened) to diagnostic (why) to predictive (what will happen) to prescriptive (what should we do), supported by Strategy, Science, Systems and Statistics.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**HR analytics (HRA)** uses data to improve the quality of HR decisions (slide 26). It spots trends in workforce behaviour early, detects risks so they can be managed proactively, and turns traditional HR into data-driven strategy."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Role and value (slide 28)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Links people metrics to organisational outcomes; enables predictive forecasting (turnover, skill shortages); makes decisions transparent; supports evidence-based decision making; aligns HR initiatives with business goals."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The four maturity levels (slides 29–30)"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Maturity” means how advanced the analytics is. Each level asks a harder question:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "1. Descriptive",
+              "What happened?",
+              "Turnover rate: how many employees left over a period",
+              "The past (summary)"
+            ],
+            [
+              "2. Diagnostic",
+              "Why did it happen?",
+              "Turnover drivers found with correlation analysis",
+              "The past (causes)"
+            ],
+            [
+              "3. Predictive",
+              "What will happen?",
+              "Predicting employees’ flight risk",
+              "The future"
+            ],
+            [
+              "4. Prescriptive",
+              "What should we do?",
+              "Suggesting specific interventions to retain high-risk employees",
+              "Actions"
+            ]
+          ],
+          "header": [
+            "Level",
+            "Question",
+            "Lecture example",
+            "Looks at"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Memory trick: What → Why → Will → Should",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Descriptive = What happened. Diagnostic = Why. Predictive = What Will happen. Prescriptive = what Should we do (a doctor writes a *prescription* telling you what to do)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Descriptive vs predictive analytics",
+          "source": "Tutorial 2, Case 2 (TechNova)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Descriptive analytics summarises historical data to show what has happened. Predictive analytics uses statistical models (and machine learning) to forecast what is likely to happen next."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Describing the past tells you there is a problem; predicting the future lets you act before people leave."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Past tense, counts, rates, summaries → descriptive. Probabilities, risk scores, forecasts → predictive."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "TechNova’s descriptive analysis showed most leavers had worked regular overtime and reported low work-life balance. Its predictive analysis then identified current developers at risk of leaving."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "What is the difference between descriptive and predictive HR analytics? (Tutorial 2, Case 2, Q2)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Descriptive analytics answers ‘What happened?’ by summarising historical data (e.g. turnover rate, who left and their overtime levels). It describes but does not explain or forecast. Predictive analytics answers ‘What will happen?’ by using statistical models to forecast outcomes, such as which employees are a flight risk, so HR can act proactively."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Which level of HR analytics?",
+            "categories": [
+              {
+                "id": "d1",
+                "label": "Descriptive"
+              },
+              {
+                "id": "d2",
+                "label": "Diagnostic"
+              },
+              {
+                "id": "d3",
+                "label": "Predictive"
+              },
+              {
+                "id": "d4",
+                "label": "Prescriptive"
+              }
+            ],
+            "items": [
+              {
+                "text": "A dashboard shows absenteeism was 4.2% last quarter.",
+                "answer": "d1",
+                "why": "It summarises what happened."
+              },
+              {
+                "text": "Analysis finds absenteeism is strongly correlated with night-shift rosters.",
+                "answer": "d2",
+                "why": "It investigates why (root causes and correlations)."
+              },
+              {
+                "text": "A model gives each nurse a probability of resigning in the next six months.",
+                "answer": "d3",
+                "why": "It forecasts a future outcome (flight risk)."
+              },
+              {
+                "text": "The system recommends offering a flexible roster and a mentor to the five nurses most at risk.",
+                "answer": "d4",
+                "why": "It recommends specific actions to achieve an outcome."
+              },
+              {
+                "text": "TechNova finds that limited career development and high project pressure are the main reasons developers leave.",
+                "answer": "d2",
+                "why": "Finding root causes is diagnostic analytics (the case says so)."
+              },
+              {
+                "text": "A report lists the number of hires per department last year.",
+                "answer": "d1",
+                "why": "A summary of historical data."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "People analytics: the Four S framework (slide 31)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture (slide 31)",
+            "items": [
+              {
+                "title": "Strategy",
+                "body": "Aligns HR analytics with organisational goals and priorities for impactful decisions.",
+                "more": "Start with a business question (“Why are we losing developers?”), not with random data."
+              },
+              {
+                "title": "Science",
+                "body": "Applies rigorous methodologies and evidence-based approaches to analyse HR data.",
+                "more": "Use sound research methods so conclusions are trustworthy (e.g. not confusing correlation with causation)."
+              },
+              {
+                "title": "Systems",
+                "body": "Uses integrated HRIS and technology platforms to collect, manage and analyse data efficiently.",
+                "more": "Without good systems, data is missing or stuck in silos."
+              },
+              {
+                "title": "Statistics",
+                "body": "Employs advanced statistical techniques to uncover patterns and insights.",
+                "more": "Correlation, regression, segmentation and predictive models."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Using analytics for people decisions (slides 32–34)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Predicts turnover so retention can be managed proactively; identifies training needs; improves recruitment screening; supports objective, less biased decisions.",
+            "**Analysing workforce trends:** *segmentation* (groups by demographics, role or performance), *correlation analysis* (e.g. training hours vs productivity), *regression analysis* (predicting outcomes from business drivers). These reveal patterns basic reporting cannot.",
+            "**Across HR functions:** recruitment (candidate quality, predicting hiring success), learning (training effectiveness and uptake), performance (productivity and goal attainment), retention (turnover risk, engagement)."
+          ]
+        },
+        {
+          "type": "collapsible",
+          "title": "Tutorial 2, Case 2, Q1 and Q3: role of HR analytics at TechNova; how it supports better decisions",
+          "tone": "answer",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Q1.** HR analytics turned TechNova’s turnover problem from guesswork into evidence. Descriptive analytics showed who left (developers with regular overtime and low work-life balance); diagnostic analytics found why (limited career development, high project pressure); predictive analytics identified who is at risk now. This let HR target solutions (flexible work, training, career plans) at the real causes, improving satisfaction and reducing turnover, project delays and recruitment costs."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Q3.** Analytics supports better workforce decisions by: linking people data to business outcomes (e.g. turnover → project delays); predicting risks such as turnover and skill shortages so HR acts early; identifying training needs; improving recruitment screening; making decisions objective and transparent, which reduces bias; and allowing HR to measure whether its interventions worked."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Requirements for successful analytics (slide 36)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Accurate and timely data; integration with business strategy; strong senior leadership support; a comprehensive HRIS as the foundation; and change management to transition to data-driven HR."
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.hris",
+      "legacySectionId": "hris",
+      "title": "HR information systems (HRIS)",
+      "summary": "An HRIS is the digital backbone that stores and manages HR data (payroll, recruitment, learning), automates processes, reduces errors, enables self-service, produces four report types and must protect confidential data.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Defining the HRIS (slide 39)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "HRIS is a **digital system** designed to manage HR data including **payroll, recruitment and learning**. It is the backbone of modern HR, centralising and automating essential functions and streamlining processes across the organisation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Analytics and HRIS work together (slide 37): the HRIS **collects and manages** the data; analytics **turns it into insights**. Integrated, they give real-time visibility of turnover, engagement and performance."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "HRIS and strategic HRM (slide 40)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Provides accurate, timely data for strategy; aligns HR activities with business objectives; supports **workforce scenario planning and modelling** (simulating hiring, layoffs or restructuring to see their effects before deciding)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Core uses (slide 41)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Automating processes",
+              "Routine tasks done automatically: efficiency, less manual work."
+            ],
+            [
+              "Reducing errors and compliance risk",
+              "Less manual entry → fewer mistakes, better compliance, fewer penalties."
+            ],
+            [
+              "Supporting self-service",
+              "Employees and managers access HR information themselves (e.g. view payslips, apply for leave), reducing HR’s admin burden."
+            ]
+          ],
+          "header": [
+            "Use",
+            "Benefit"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Four types of HRIS reports (slide 42)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Routine",
+              "Standard, regularly scheduled metrics for ongoing monitoring",
+              "Monthly headcount report"
+            ],
+            [
+              "Exception",
+              "Highlights anomalies needing immediate attention",
+              "Employees whose overtime exceeds 20 hours a week"
+            ],
+            [
+              "On-demand",
+              "Customised views whenever needed for a specific question",
+              "The CEO asks today: how many engineers speak Mandarin?"
+            ],
+            [
+              "Forecasting",
+              "Uses past and current data to predict future trends",
+              "Projected retirements over the next five years"
+            ]
+          ],
+          "header": [
+            "Report",
+            "Purpose",
+            "Example"
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Which HRIS report type?",
+            "categories": [
+              {
+                "id": "r",
+                "label": "Routine"
+              },
+              {
+                "id": "e",
+                "label": "Exception"
+              },
+              {
+                "id": "o",
+                "label": "On-demand"
+              },
+              {
+                "id": "f",
+                "label": "Forecasting"
+              }
+            ],
+            "items": [
+              {
+                "text": "An automatic alert lists staff whose WHS licence expires in the next 7 days.",
+                "answer": "e",
+                "why": "It flags anomalies that need immediate attention."
+              },
+              {
+                "text": "A fortnightly payroll summary sent to Finance.",
+                "answer": "r",
+                "why": "Regularly scheduled, standard report."
+              },
+              {
+                "text": "Predicted headcount needs for 2028 based on current growth.",
+                "answer": "f",
+                "why": "Predicts future trends."
+              },
+              {
+                "text": "A manager builds a one-off report of training hours by team for a board question.",
+                "answer": "o",
+                "why": "Customised, created when needed for a specific enquiry."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Data sources and big data (slide 43)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "HRIS data sources",
+            "b": "Big data and predictive modelling",
+            "rows": [
+              [
+                "What",
+                "HRIS and payroll databases; employee surveys; external market data (benchmarking)",
+                "Large, diverse datasets beyond traditional HRIS"
+              ],
+              [
+                "Why",
+                "Combining sources makes data more complete and relevant",
+                "Enables predictive analytics, scenario planning and risk management"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Confidentiality and ethics (slide 44)"
+        },
+        {
+          "type": "paragraph",
+          "text": "An HRIS stores sensitive personal and employment data. It needs strong security controls, compliance with privacy laws, and ethical data management to keep employee trust and organisational integrity. (Week 3 covers the Privacy Act 1988.)"
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.implement",
+      "legacySectionId": "implement",
+      "title": "Implementing and running an HRIS",
+      "summary": "Implement an HRIS in five steps (identify needs, select, integrate, train users, manage change), choose cloud (SaaS) or outsourcing, collaborate with IT, and share insights with Finance, Operations and Strategy.",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "Implementing an HRIS (slide 45)",
+            "steps": [
+              {
+                "title": "Identify needs",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Define HR requirements so the HRIS aligns with business goals."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "Needs assessment report",
+                  "Business requirements document"
+                ]
+              },
+              {
+                "title": "System selection",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Choose the system that best fits: features, scalability and vendor reliability."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "System evaluation matrix",
+                  "Vendor selection report"
+                ]
+              },
+              {
+                "title": "Integration",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Connect the HRIS with existing IT systems for seamless data flow."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "Integration plan",
+                  "Connected systems architecture"
+                ]
+              },
+              {
+                "title": "User training",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Train users to build skills and promote adoption."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "Training materials",
+                  "User manuals",
+                  "Training session records"
+                ]
+              },
+              {
+                "title": "Change management",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Address concerns, communicate benefits and foster acceptance."
+                    }
+                  ]
+                },
+                "outputs": [
+                  "Change management plan",
+                  "Communication strategy",
+                  "Feedback mechanisms"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Deployment: cloud (SaaS) vs outsourcing (slide 46)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Cloud computing (SaaS) benefits",
+            "b": "Outsourcing advantages",
+            "rows": [
+              [
+                "1",
+                "Flexibility in access and usage",
+                "Reduces internal technical overhead"
+              ],
+              [
+                "2",
+                "Regular updates with the latest features",
+                "Allows focus on core HR functions"
+              ],
+              [
+                "3",
+                "Scales easily with growth",
+                "Expert external support for system management"
+              ],
+              [
+                "4",
+                "Less need for internal IT infrastructure",
+                "Reliability through professional providers"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "HR and IT collaboration (slide 47)"
+        },
+        {
+          "type": "paragraph",
+          "text": "IT supports integration with other business systems, maintains security of sensitive HR data, and manages updates jointly with HR. Strong HR–IT collaboration is essential for reliability."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Relationship with other departments (slide 48)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Finance",
+              "Workforce cost and productivity data for accurate budgeting and cost management."
+            ],
+            [
+              "Operations",
+              "Insights to optimise workforce allocation and daily efficiency."
+            ],
+            [
+              "Strategic planning",
+              "Workforce insights to align human capital with business goals and growth."
+            ]
+          ],
+          "header": [
+            "Department",
+            "What HR analytics gives them"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hrm200.w2.challenges",
+      "legacySectionId": "challenges",
+      "title": "Challenges in HR analytics and how to improve adoption",
+      "summary": "Analytics is held back by legacy systems and silos, skills and insight gaps, and poor data quality; organisations respond by investing in technology and data literacy and by building cross-functional teams and a data-driven culture.",
+      "displayOrder": 11,
+      "blocks": [
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "cols": 3,
+            "source": "Lecture (slides 49, 50, 53)",
+            "items": [
+              {
+                "title": "Systems and integration",
+                "body": "Legacy systems restrict analytics; connecting many HR systems is hard; disparate systems create data silos; poor integration means inaccurate or late insights; replacing legacy systems needs careful planning."
+              },
+              {
+                "title": "Skills and insights gaps",
+                "body": "HR teams may lack technical and analytical skills; insights must connect data to business objectives, not present data for its own sake; training in data literacy closes the gap."
+              },
+              {
+                "title": "Data quality issues",
+                "body": "Incomplete and inaccurate data reduces reliability; consistent collection procedures and regular data cleaning are needed; quality data builds trust in analytics."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "“Garbage in, garbage out”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If half the employee records have the wrong department, any turnover-by-department analysis will be wrong, however clever the statistics. Data quality comes first."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Improving HR analytics adoption (slide 51)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Investing in technology and skills",
+            "b": "Building teams and culture",
+            "rows": [
+              [
+                "1",
+                "Modern HRIS for advanced analytics",
+                "Cross-functional teams of HR, IT and business experts"
+              ],
+              [
+                "2",
+                "Data literacy programs for HR teams",
+                "A data-driven culture for informed decisions"
+              ],
+              [
+                "3",
+                "Continuous learning to close skill gaps",
+                "Collaboration aligning analytics with business objectives"
+              ],
+              [
+                "4",
+                "Better technical capability for actionable insight",
+                "Change management to increase acceptance"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Summary (slide 52)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**HRP ensures the right workforce. HRA provides the evidence. HRIS is the foundation.**"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "HRP = right people, right place, right time; strategic (long-term) vs operational (short-term); follows growth, stability or retrenchment strategy.",
+    "Environment: technology, economy, regulation, globalisation and mobility, demographics, licensing, casualisation and gig work.",
+    "Qualitative forecasting: expert opinion, Delphi (anonymous rounds), nominal group (discuss then private rank). Quantitative: trend projection, regression.",
+    "Internal supply: skills inventory, replacement charts, succession planning, turnover analysis, Markov analysis.",
+    "External supply: ageing population, distributed workforce, visas, outsourcing, skilled migration, FIFO.",
+    "Shortage → recruit or train; surplus → reduce numbers or hours; transition → redeploy, retrain, phased retirement.",
+    "Analytics maturity: descriptive (what) → diagnostic (why) → predictive (what will) → prescriptive (what should we do).",
+    "Four S: Strategy, Science, Systems, Statistics. HRIS reports: routine, exception, on-demand, forecasting.",
+    "HRIS implementation: needs → selection → integration → training → change management."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "HRP is only about how many people to hire.",
+      "right": "HRP covers number AND types (skills), place and timing, and also surpluses (too many people)."
+    },
+    {
+      "wrong": "The Delphi technique is a face-to-face group discussion.",
+      "right": "Delphi is anonymous with feedback over several rounds. The face-to-face method with private ranking is the nominal group technique."
+    },
+    {
+      "wrong": "Turnover rate tells you why people leave.",
+      "right": "Turnover rate is descriptive (what happened). Finding why is diagnostic analytics."
+    },
+    {
+      "wrong": "Predictive and prescriptive analytics are the same.",
+      "right": "Predictive forecasts what will happen (flight risk). Prescriptive recommends what to do (specific retention interventions)."
+    },
+    {
+      "wrong": "A replacement chart and a skills inventory are the same.",
+      "right": "A skills inventory lists everyone’s skills. A replacement chart maps successors (and their readiness) for KEY roles."
+    },
+    {
+      "wrong": "An exception report is any report produced on request.",
+      "right": "Exception reports flag anomalies. Reports produced on request are on-demand reports."
+    },
+    {
+      "wrong": "Buying an HRIS automatically creates good analytics.",
+      "right": "You also need data quality, skills (data literacy), integration, leadership support and change management."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Human resource planning (HRP)",
+      "definition": "Having the right people in the right place at the right time to meet organisational needs."
+    },
+    {
+      "term": "Strategic HRP",
+      "definition": "Long-term workforce planning focused on future capability needs and the organisation’s strategic objectives."
+    },
+    {
+      "term": "Operational HRP",
+      "definition": "Short-term planning for immediate staffing needs, day-to-day scheduling and urgent hiring."
+    },
+    {
+      "term": "Growth / stability / retrenchment",
+      "definition": "Three strategic phases: expand the workforce; maintain it; reduce, realign or redeploy it."
+    },
+    {
+      "term": "Demand forecast",
+      "definition": "A prediction of the number and types of employees the organisation will NEED to meet its goals."
+    },
+    {
+      "term": "Supply forecast",
+      "definition": "A prediction of the employees that will be AVAILABLE, from inside (internal supply) and outside (external supply)."
+    },
+    {
+      "term": "Qualitative forecasting",
+      "definition": "Forecasting based on expert judgement and consensus techniques (expert opinion, Delphi, nominal group)."
+    },
+    {
+      "term": "Quantitative forecasting",
+      "definition": "Forecasting using historical data and statistical models (trend projection, regression)."
+    },
+    {
+      "term": "Delphi technique",
+      "definition": "Anonymous experts give forecasts, receive feedback and revise them over several rounds until they agree."
+    },
+    {
+      "term": "Nominal group technique",
+      "definition": "Participants generate ideas individually, share and discuss them, then privately rank or vote on the most important forecasts."
+    },
+    {
+      "term": "Trend projection",
+      "definition": "Using past staffing patterns to forecast future HR needs."
+    },
+    {
+      "term": "Regression modelling",
+      "definition": "A statistical method linking staffing levels to business drivers such as sales volume."
+    },
+    {
+      "term": "Skills inventory",
+      "definition": "A detailed database of employees’ qualifications and competencies."
+    },
+    {
+      "term": "Replacement chart",
+      "definition": "A visual map of potential successors for key roles and how ready each one is."
+    },
+    {
+      "term": "Succession planning",
+      "definition": "Identifying and developing high-potential employees to fill key leadership roles in future."
+    },
+    {
+      "term": "Turnover analysis",
+      "definition": "Examining historical turnover patterns and causes to predict resignations."
+    },
+    {
+      "term": "Markov analysis",
+      "definition": "Tracks employee movements between job categories over time (stay, promoted, transferred, leave) to forecast internal supply."
+    },
+    {
+      "term": "FIFO workforce",
+      "definition": "Fly-in fly-out: workers flown to remote or project sites (common in mining) and home again."
+    },
+    {
+      "term": "Casualisation",
+      "definition": "The growth of casual, flexible employment instead of permanent jobs."
+    },
+    {
+      "term": "Gig work",
+      "definition": "Short-term, task-based work (often via apps): flexible but with less stability and fewer benefits."
+    },
+    {
+      "term": "HR analytics (HRA)",
+      "definition": "Using data to improve HR decision quality through evidence-based insights."
+    },
+    {
+      "term": "Descriptive analytics",
+      "definition": "Level 1: What happened? Summarises historical data (e.g. turnover rate)."
+    },
+    {
+      "term": "Diagnostic analytics",
+      "definition": "Level 2: Why did it happen? Investigates root causes and correlations."
+    },
+    {
+      "term": "Predictive analytics",
+      "definition": "Level 3: What will happen? Forecasts future outcomes (e.g. flight risk)."
+    },
+    {
+      "term": "Prescriptive analytics",
+      "definition": "Level 4: What should we do? Recommends actions (e.g. specific retention interventions)."
+    },
+    {
+      "term": "Flight risk",
+      "definition": "The likelihood that a particular employee will leave soon."
+    },
+    {
+      "term": "Four S framework",
+      "definition": "People analytics framework: Strategy, Science, Systems, Statistics."
+    },
+    {
+      "term": "Segmentation",
+      "definition": "Breaking the workforce into meaningful groups (demographics, role, performance) for analysis."
+    },
+    {
+      "term": "Correlation analysis",
+      "definition": "Finding relationships between variables, e.g. training hours and productivity."
+    },
+    {
+      "term": "HRIS",
+      "definition": "Human resource information system: a digital system that manages HR data such as payroll, recruitment and learning."
+    },
+    {
+      "term": "Self-service portal",
+      "definition": "Part of an HRIS where employees and managers access and update HR information themselves."
+    },
+    {
+      "term": "Routine / exception / on-demand / forecasting reports",
+      "definition": "The four HRIS report types: scheduled; anomalies; customised when needed; predictions of future trends."
+    },
+    {
+      "term": "Big data",
+      "definition": "Large, diverse datasets beyond traditional HRIS that enable predictive analytics."
+    },
+    {
+      "term": "SaaS (cloud HRIS)",
+      "definition": "Software as a service: an HRIS hosted online by a vendor and accessed over the internet."
+    },
+    {
+      "term": "Legacy system",
+      "definition": "Old technology that limits analytics capability and is hard to integrate."
+    },
+    {
+      "term": "Data silo",
+      "definition": "Data trapped in one system that does not connect to others, preventing a complete picture."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Define strategic HRP",
+      "back": "Having the right people in the right place at the right time to meet organisational needs."
+    },
+    {
+      "front": "Strategic vs operational HRP",
+      "back": "Strategic: long-term capability, aligned with strategic objectives. Operational: short-term staffing, scheduling and urgent hiring."
+    },
+    {
+      "front": "Three strategy phases HRP must match",
+      "back": "Growth (expand), stability (maintain, retain), retrenchment (reduce, realign, redeploy)."
+    },
+    {
+      "front": "Delphi technique",
+      "back": "Anonymous experts forecast independently, get feedback, and revise over multiple rounds until consensus."
+    },
+    {
+      "front": "Nominal group technique",
+      "back": "Individuals generate ideas, share and discuss them, then privately rank or vote."
+    },
+    {
+      "front": "Two quantitative forecasting methods",
+      "back": "Trend projection (past staffing patterns) and regression modelling (staffing linked to business drivers like sales)."
+    },
+    {
+      "front": "Four internal supply tools",
+      "back": "Skills inventory, replacement charts, succession planning, flow analysis (turnover and Markov analysis)."
+    },
+    {
+      "front": "Markov analysis",
+      "back": "Tracks employee movements between job categories (stay, promote, transfer, leave) to forecast internal supply."
+    },
+    {
+      "front": "Four levels of HR analytics",
+      "back": "Descriptive (what happened?), diagnostic (why?), predictive (what will happen?), prescriptive (what should we do?)."
+    },
+    {
+      "front": "Four S framework",
+      "back": "Strategy, Science, Systems, Statistics."
+    },
+    {
+      "front": "Four HRIS report types",
+      "back": "Routine, exception, on-demand, forecasting."
+    },
+    {
+      "front": "Five steps to implement an HRIS",
+      "back": "Identify needs → system selection → integration → user training → change management."
+    },
+    {
+      "front": "Three analytics challenges",
+      "back": "Systems & integration (legacy, silos), skills & insights gaps, data quality issues."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Supply–demand gap",
+      "formula": "Gap = Demand forecast − Supply forecast",
+      "use": "Positive = shortage (recruit/train). Negative = surplus (reduce hours/numbers, redeploy).",
+      "example": "Need 200, will have 50 − 8 leavers = 42 → shortage of 158."
+    },
+    {
+      "name": "Internal supply forecast (extra)",
+      "formula": "Internal supply = Current staff − Expected leavers ± Internal moves",
+      "use": "Turnover and Markov (flow) analysis.",
+      "example": "50 − (50 × 15%) = 42.5 ≈ 42."
+    },
+    {
+      "name": "Turnover rate (extra)",
+      "formula": "Turnover % = Leavers ÷ Average headcount × 100",
+      "use": "Descriptive analytics (“what happened?”).",
+      "example": "18 ÷ 120 × 100 = 15%."
+    },
+    {
+      "name": "Driver-based demand (extra)",
+      "formula": "Staff needed = Expected workload ÷ Workload per employee",
+      "use": "Regression-style forecast linking staffing to a business driver.",
+      "example": "300,000 parcels ÷ 2,000 per driver = 150 drivers."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "hrm200.strat-op-hrp",
+      "title": "Strategic HRP vs Operational HRP",
+      "a": "Strategic (long-term)",
+      "b": "Operational (short-term)",
+      "rows": [
+        [
+          "Focus",
+          "Long-term capability needs",
+          "Immediate staffing and scheduling"
+        ],
+        [
+          "Purpose",
+          "Right people for future goals; reduce shortages and surpluses",
+          "Day-to-day demands; urgent or temporary hiring"
+        ],
+        [
+          "Example",
+          "Skills needed for a new market in 5 years",
+          "Covering a sick barista on Saturday"
+        ]
+      ],
+      "tip": "Strategic looks years ahead; operational looks at this week."
+    },
+    {
+      "key": "hrm200.delphi-ngt",
+      "title": "Delphi technique vs Nominal group technique",
+      "a": "Delphi",
+      "b": "Nominal group",
+      "rows": [
+        [
+          "Meet face to face?",
+          "No: experts work separately and anonymously",
+          "Yes: participants meet as a group"
+        ],
+        [
+          "Process",
+          "Forecast → feedback → revise, over multiple rounds",
+          "Generate ideas alone → share → discuss → private rank or vote"
+        ],
+        [
+          "Reduces",
+          "Pressure from dominant voices (anonymity)",
+          "Dominance (private ranking at the end)"
+        ]
+      ],
+      "tip": "Delphi = distance and rounds. Nominal = together, then a private vote."
+    },
+    {
+      "key": "hrm200.qual-quant",
+      "title": "Qualitative vs Quantitative forecasting",
+      "a": "Qualitative",
+      "b": "Quantitative",
+      "rows": [
+        [
+          "Based on",
+          "Expert judgement and consensus",
+          "Historical data and statistics"
+        ],
+        [
+          "Methods",
+          "Expert opinion, Delphi, nominal group",
+          "Trend projection, regression modelling"
+        ],
+        [
+          "Best when",
+          "Little data or a new situation",
+          "Reliable historical data"
+        ]
+      ],
+      "tip": "Combining both improves accuracy (slide 13)."
+    },
+    {
+      "key": "hrm200.analytics-levels",
+      "title": "The four levels of HR analytics",
+      "a": "Descriptive & Diagnostic",
+      "b": "Predictive & Prescriptive",
+      "rows": [
+        [
+          "Questions",
+          "What happened? / Why did it happen?",
+          "What will happen? / What should we do?"
+        ],
+        [
+          "Time focus",
+          "The past",
+          "The future and actions"
+        ],
+        [
+          "Examples",
+          "Turnover rate / turnover drivers via correlation",
+          "Flight risk prediction / specific retention interventions"
+        ]
+      ],
+      "tip": "What → Why → Will → Should."
+    },
+    {
+      "key": "hrm200.skills-replace",
+      "title": "Skills inventory vs Replacement chart",
+      "a": "Skills inventory",
+      "b": "Replacement chart",
+      "rows": [
+        [
+          "What",
+          "Database of ALL employees’ qualifications and competencies",
+          "Visual map of successors for KEY roles"
+        ],
+        [
+          "Shows",
+          "Who has which skills",
+          "Who could step in, and how ready they are"
+        ],
+        [
+          "Used for",
+          "Redeployment, capability mapping, training needs, succession",
+          "Succession planning, spotting roles with no ready successor"
+        ]
+      ],
+      "tip": "Inventory = everyone’s skills. Replacement chart = successors for critical roles."
+    },
+    {
+      "key": "hrm200.saas-outsource",
+      "title": "Cloud (SaaS) HRIS vs Outsourcing",
+      "a": "Cloud (SaaS)",
+      "b": "Outsourcing",
+      "rows": [
+        [
+          "Benefits",
+          "Flexible access, regular updates, easy scaling, less IT infrastructure",
+          "Less technical overhead, focus on core HR, expert support, reliability"
+        ]
+      ],
+      "tip": "SaaS = renting the software online. Outsourcing = paying experts to run the system (or HR processes) for you."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Topic 2 lecture, slides 1–4",
+      "covers": "Title, copyright, overview, learning resources",
+      "lessonKey": null
+    },
+    {
+      "material": "Topic 2 lecture, slides 5–8",
+      "covers": "Strategic HRP; strategic vs operational; growth/stability/retrenchment; key drivers",
+      "lessonKey": "hrm200.w2.hrp"
+    },
+    {
+      "material": "Topic 2 lecture, slides 9–12",
+      "covers": "Environmental influences; globalisation & mobility; demographics; academic standards & labour mix",
+      "lessonKey": "hrm200.w2.environment"
+    },
+    {
+      "material": "Topic 2 lecture, slides 13–15",
+      "covers": "Qualitative (expert, Delphi, nominal group) and quantitative (trend, regression) methods",
+      "lessonKey": "hrm200.w2.approaches"
+    },
+    {
+      "material": "Topic 2 lecture, slides 16–17",
+      "covers": "Forecasting HR demand",
+      "lessonKey": "hrm200.w2.demand"
+    },
+    {
+      "material": "Topic 2 lecture, slides 18–21",
+      "covers": "Skills inventory, replacement charts, succession planning, flow analysis (turnover, Markov)",
+      "lessonKey": "hrm200.w2.internal-supply"
+    },
+    {
+      "material": "Topic 2 lecture, slides 22–23",
+      "covers": "External supply: key factors and global talent",
+      "lessonKey": "hrm200.w2.external-supply"
+    },
+    {
+      "material": "Topic 2 lecture, slides 24–25",
+      "covers": "Supply–demand reconciliation",
+      "lessonKey": "hrm200.w2.reconcile"
+    },
+    {
+      "material": "Topic 2 lecture, slides 26–36",
+      "covers": "HR analytics: value, four maturity levels, Four S, people decisions, workforce trends, across functions, requirements",
+      "lessonKey": "hrm200.w2.analytics"
+    },
+    {
+      "material": "Topic 2 lecture, slides 37–44",
+      "covers": "HRIS: definition, strategic HRM, core uses, reports, data sources & big data, confidentiality & ethics",
+      "lessonKey": "hrm200.w2.hris"
+    },
+    {
+      "material": "Topic 2 lecture, slides 45–48",
+      "covers": "Implementing HRIS; SaaS and outsourcing; HR–IT collaboration; other departments",
+      "lessonKey": "hrm200.w2.implement"
+    },
+    {
+      "material": "Topic 2 lecture, slides 49–53",
+      "covers": "Challenges (systems, skills, data quality); improving adoption; summary",
+      "lessonKey": "hrm200.w2.challenges"
+    },
+    {
+      "material": "Topic 2 in-class activity (TalentAU)",
+      "covers": "Create a workforce plan using GenAI",
+      "lessonKey": "hrm200.w2.demand"
+    },
+    {
+      "material": "Topic 2 tutorial, Case 1 (BrightMart)",
+      "covers": "Q1 importance of HRP; Q2 skills inventory; Q3 external labour market",
+      "lessonKey": "hrm200.w2.reconcile"
+    },
+    {
+      "material": "Topic 2 tutorial, Case 2 (TechNova)",
+      "covers": "Q1 role of HR analytics; Q2 descriptive vs predictive; Q3 better decisions",
+      "lessonKey": "hrm200.w2.analytics"
+    }
+  ]
+}

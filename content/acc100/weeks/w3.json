@@ -1,0 +1,1803 @@
+{
+  "unitId": "acc100",
+  "number": 3,
+  "title": "The Adjusting Process and Preparing Financial Statements",
+  "shortTitle": "Adjusting entries",
+  "description": "Accrual vs cash basis, why adjustments are needed, the five types of adjusting entry, the adjusted trial balance, preparing the statements in order, and ethics.",
+  "sources": "Week 3 lecture (30 slides) · Reading: Miller-Noble et al., Ch. 3 · Week 3 workshop (Laroche Landscaping, Frank Investment Advisers) · Week 3 tutorial (Ch. 4 MCQs and discussion questions)",
+  "topicTitle": "The Adjusting Process and Preparing Financial Statements",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Imagine you pay a whole year’s insurance, $1,200, on 1 June. On 30 June, is it fair to say June cost you $1,200 of insurance? No: you have only *used* one month ($100). The other $1,100 is still a benefit you own. And what about staff who worked the last week of June but won’t be paid until July? That work was a June cost, even though no cash has left yet."
+    },
+    {
+      "type": "paragraph",
+      "text": "The trial balance from Week 2 records transactions when they happen, but at the end of a period some accounts are **out of date**. **Adjusting entries** fix this, so that the income statement shows the right profit and the balance sheet shows the right assets and liabilities. This is accounting cycle steps 5, 6 and 7. It is also the topic students find hardest, so take it slowly and use the interactive tools."
+    }
+  ],
+  "objectives": [
+    "Differentiate between accrual and cash-basis accounting",
+    "Explain why adjusting entries are needed",
+    "Journalise and post adjusting entries",
+    "Explain the purpose of, and prepare, an adjusted trial balance",
+    "Prepare the financial statements from the adjusted trial balance",
+    "Describe ethical challenges in accrual accounting"
+  ],
+  "lessons": [
+    {
+      "key": "acc100.w3.accrual-cash",
+      "legacySectionId": "accrual-cash",
+      "title": "Accrual basis vs cash basis",
+      "summary": "Accrual accounting records revenues when earned and expenses when incurred. Cash basis records only cash in and out. Most businesses (and this unit) use accrual.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 4",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Accrual accounting** records the effect of each transaction as it occurs.",
+                "**Cash-basis accounting** records only cash receipts and cash payments; it ignores receivables, payables and other items.",
+                "In accrual accounting, revenues are recorded when earned, which is not necessarily in the same period as the cash is received.",
+                "Most businesses use the accrual basis."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Accrual vs cash",
+          "source": "Week 3, slides 4–5 (Exhibit 1: the florist)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "**Accrual**: “When did we *earn* it / *use* it?” **Cash**: “When did the money move?” The florist example: under accrual, revenue is recorded when the flowers are *delivered*, and the expense when it is *incurred*. Under cash basis, revenue is recorded only when the cash is *received*, and expenses only when cash is *paid*."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Cash timing can be very different from the timing of the actual business activity. A business that sells mostly on credit could show a terrible cash-basis profit in a month of huge sales, simply because customers have not paid yet. Accrual accounting gives a truer measure of performance for the period."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look for timing words: “will pay next month”, “in advance”, “earned but not yet billed”, “owed”. Any gap between the activity and the cash is where the two methods give different answers."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "You tutor a friend in June and they pay you in July. Accrual: June income. Cash: July income."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Sampson Ltd’s employees do $6,500 of work; $3,500 is paid now and $3,000 next period. Cash basis records $3,500 of wages this period; accrual records $6,500 (with a $3,000 liability)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "The cash approach to profit will NOT give a reliable profit for an entity that conducts a significant portion of its business: (a) on credit (b) with an overdraft (c) with subsidiaries (d) overseas. (Week 3 tutorial MCQ 6)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "**(a) on credit.** Credit sales and purchases create gaps between earning/incurring and the cash moving, which is exactly what cash accounting ignores."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.CashVsAccrual",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Week 3 tutorial MCQs 1–5 and 8",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Supplies used daily are an expense in the period in which they are **used** (not paid, ordered or received).",
+                "Profit is measured as **income less expenses**.",
+                "The accrual approach rests on two assumptions: **accounting period and going concern**.",
+                "Accountants prefer the **accrual** basis to the **cash** basis.",
+                "The *incorrect* statement about cash basis: that it is suitable for governments (Australian governments use accrual accounting)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.why-adjust",
+      "legacySectionId": "why-adjust",
+      "title": "Why we adjust the accounts",
+      "summary": "At period end some balances are out of date. Adjusting entries assign revenues and expenses to the right period and update assets and liabilities, so profit and the balance sheet are correct.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 6",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Accrual accounting requires **adjusting entries at the end of the period**, to give correct balances for the financial statements. Adjusting entries assign revenues to the period when they are earned and expenses to the period when they are incurred. They also update the asset and liability accounts. Adjustments are needed to properly measure two things: **profit (loss) in the income statement** and **assets and liabilities in the balance sheet**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why don’t we just record these during the month? Because some things change continuously, every single day:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Every day a little of the prepaid rent is used up.",
+            "Every day the furniture gets a little older (depreciation).",
+            "Every day staff earn a bit more wages, and interest builds up on a loan."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Recording these every day would be absurd. So we wait until the end of the period and bring everything up to date in one go. That is the adjusting process."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Three facts about every adjusting entry (supplementary)"
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Rules that let you check your own work",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "number",
+              "items": [
+                "Every adjusting entry affects **one income statement account** (revenue or expense) and **one balance sheet account** (asset or liability).",
+                "An adjusting entry **never involves Cash**. (Cash only moves in the original or subsequent entry.)",
+                "They are made at the **end of the period**, dated the last day."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Tutorial MCQ 9 tests rule 1: adjustments have at least one effect on the statement of financial performance *and* one on the statement of financial position. MCQ 12: they are necessary **to calculate profit or loss as accurately as possible** (not to correct errors and not to close the accounts)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.categories",
+      "legacySectionId": "categories",
+      "title": "Two categories, five types of adjusting entry",
+      "summary": "Prepayments (cash first): prepaid expenses, depreciation, unearned revenues. Accruals (cash later): accrued expenses, accrued revenues.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 7–8",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The two basic categories are **prepayments** and **accruals**. In a **prepaid** adjustment, the cash payment occurs before an expense is recorded, or the cash receipt occurs before the revenue is earned. An **accrual** adjustment records an expense before the cash payment, or records revenue before the cash is received."
+            },
+            {
+              "type": "paragraph",
+              "text": "Five types: (1) prepaid expenses, (2) depreciation of non-current assets, (3) accrued expenses, (4) accrued revenues, (5) unearned revenues."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "**PREPAYMENTS (deferrals): cash moves first**",
+              "Prepaid expenses (rent, insurance, supplies) and Depreciation. Asset first → expense later.",
+              "Unearned revenue. Liability first → revenue later."
+            ],
+            [
+              "**ACCRUALS: cash moves later**",
+              "Accrued expenses (salaries, interest). Expense + liability now → pay later.",
+              "Accrued revenues. Revenue + receivable now → collect later."
+            ]
+          ],
+          "header": [
+            "",
+            "Expense side",
+            "Revenue side"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "A quick way to decide",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ask: **“Has the cash already moved?”** Yes → it is a **prepayment**; the adjustment moves the earned/used part out of a balance sheet account. No → it is an **accrual**; the adjustment creates a new receivable or payable."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.AdjustmentExplorer",
+          "frame": "card",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.prepaid",
+      "legacySectionId": "prepaid",
+      "title": "Prepaid expenses (rent, insurance, supplies)",
+      "summary": "Advance payments are assets. At period end, the used-up part becomes an expense: Dr Expense, Cr Prepaid asset.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 9–10",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Prepaid expenses** are advance payments of expenses, for example prepaid rent, insurance and supplies. They are considered **assets** rather than expenses. When the prepayment is used up, the used portion becomes an expense via an adjusting entry."
+            },
+            {
+              "type": "paragraph",
+              "text": "General process: record the prepayment in the asset account (debit balance); each period, work out how much has been used (the expense); record the adjusting entry: **debit the expense, credit the asset**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Prepaid rent shows $3,000 (paid in advance for 3 months). One month has passed. Supplies show $700, and a count finds $600 on hand."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Rent used = $3,000 ÷ 3 months = $1,000 per month."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "(a)",
+                  "entries": [
+                    {
+                      "date": "30 Jun",
+                      "lines": [
+                        {
+                          "acc": "Rent expense (E+)",
+                          "dr": 1000
+                        },
+                        {
+                          "acc": "Prepaid rent (A−)",
+                          "cr": 1000
+                        }
+                      ],
+                      "note": "To record rent expense."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Supplies used = what we had − what is left = $700 − $600 = $100."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "(b)",
+                  "entries": [
+                    {
+                      "date": "30 Jun",
+                      "lines": [
+                        {
+                          "acc": "Supplies expense (E+)",
+                          "dr": 100
+                        },
+                        {
+                          "acc": "Supplies (A−)",
+                          "cr": 100
+                        }
+                      ],
+                      "note": "To record supplies used."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Prepaid rent and supplies (Smart Touch Learning)",
+          "source": "Week 3, Exhibit 6 (adjustments a and b)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Prepaid rent falls to $2,000 and Supplies to $600 (still assets); $1,100 of expenses appear in June’s income statement."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Beginning office supplies $3,900; purchased during the year $5,400; on hand at 30 June $2,600."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Available = 3,900 + 5,400 = $9,300."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Used = available − on hand = 9,300 − 2,600 = **$6,700**."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "entries": [
+                    {
+                      "date": "30 Jun",
+                      "lines": [
+                        {
+                          "acc": "Supplies expense",
+                          "dr": 6700
+                        },
+                        {
+                          "acc": "Office supplies",
+                          "cr": 6700
+                        }
+                      ],
+                      "note": "To record office supplies used."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Office supplies used (Laroche Landscaping)",
+          "source": "Week 3 workshop, Q1(c)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Supplies expense $6,700."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "On 1 July of the previous year, Laroche bought a two-year insurance policy for $2,500. Adjust at 30 June."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "One year has passed out of two: $2,500 ÷ 2 = $1,250."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "entries": [
+                    {
+                      "date": "30 Jun",
+                      "lines": [
+                        {
+                          "acc": "Insurance expense",
+                          "dr": 1250
+                        },
+                        {
+                          "acc": "Prepaid insurance",
+                          "cr": 1250
+                        }
+                      ],
+                      "note": "To record insurance expense."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Insurance for two years (Laroche Landscaping)",
+          "source": "Week 3 workshop, Q1(b)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Insurance expense $1,250; Prepaid insurance remaining $1,250 (the second year)."
+            }
+          ]
+        },
+        {
+          "type": "collapsible",
+          "title": "Tricky version: the prepayment was recorded as an EXPENSE (tutorial MCQ 15)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Tanya’s Pools paid $2,400 for 12 months’ insurance on 1 October 2022 and recorded the whole amount in **Insurance expense**. At 31 December (year end), only 3 months (Oct–Dec) have expired. So the expense should be $600, and $1,800 is still prepaid. The adjustment moves the unexpired part OUT of the expense into the asset:"
+            },
+            {
+              "type": "interactive",
+              "component": "core.Journal",
+              "frame": "plain",
+              "props": {
+                "entries": [
+                  {
+                    "date": "31 Dec",
+                    "lines": [
+                      {
+                        "acc": "Prepaid insurance (A+)",
+                        "dr": 1800
+                      },
+                      {
+                        "acc": "Insurance expense (E−)",
+                        "cr": 1800
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "Answer **(d)**. Always ask: “Where is the amount now, and where should it be?”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.depreciation",
+      "legacySectionId": "depreciation",
+      "title": "Depreciation",
+      "summary": "The cost of a non-current asset is spread over its useful life: Dr Depreciation expense, Cr Accumulated depreciation (a contra asset). Carrying amount = cost − accumulated depreciation.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 11–13",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Property, plant and equipment** are long-lived, non-current, tangible assets used in operations: land, buildings, equipment, furniture and vehicles.",
+                "As a business uses them, their value and usefulness decline. **Land is an exception**, as its value typically does not decline with use.",
+                "The decline in usefulness is an expense, and accountants systematically spread the asset’s cost over its useful life. This allocation is called **depreciation**.",
+                "**Accumulated depreciation** is the sum of all depreciation recorded for the asset; it increases (accumulates) over time. It is a **contra account**: paired with its related account and with the opposite normal balance."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Why a separate “Accumulated depreciation” account?",
+          "source": "Week 3, slides 12–13",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Instead of crediting the Furniture account directly, we credit a separate account that collects all the depreciation so far. Furniture keeps showing its original cost."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Users can see both the original cost (how much was invested) and how much of it has been used up. That tells them how old the assets are and when they might need replacing."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Accumulated depreciation is an ASSET-type account but with a CREDIT balance (contra asset). It sits under the asset on the balance sheet as a deduction."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Furniture $18,000 less accumulated depreciation $300 = carrying amount $17,700. The carrying amount represents the value invested in the asset that the business hasn’t yet expensed."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "Merv’s Boats bought a truck for $16,000 on the first day of the year, depreciated at 25% per year with zero residual value. The year-end adjusting entry is? (Week 3 tutorial MCQ 16)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Depreciation = 25% × $16,000 = $4,000. **Dr Depreciation – Truck $4,000; Cr Accumulated depreciation – Truck $4,000** (option c). Option (b) wrongly credits the Truck account itself."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Carrying amount (book value) = Cost − Accumulated depreciation"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Smart Touch Learning, adjustments (c) and (d)",
+            "entries": [
+              {
+                "date": "30 Jun",
+                "lines": [
+                  {
+                    "acc": "Depreciation expense—furniture (E+)",
+                    "dr": 300
+                  },
+                  {
+                    "acc": "Accumulated depreciation—furniture (CA+)",
+                    "cr": 300
+                  }
+                ],
+                "note": "To record depreciation on furniture."
+              },
+              {
+                "date": "30 Jun",
+                "lines": [
+                  {
+                    "acc": "Depreciation expense—building (E+)",
+                    "dr": 200
+                  },
+                  {
+                    "acc": "Accumulated depreciation—building (CA+)",
+                    "cr": 200
+                  }
+                ],
+                "note": "To record depreciation on building."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Tutorial MCQ 20",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Which is **not** a name for cost less accumulated depreciation? Written-down value, carrying amount and book value all mean the same thing. **Depreciable amount** is different: it is cost minus residual value (the total amount to be depreciated over the asset’s life)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Straight-line depreciation (supplementary, from tutorial exercise 4.12)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slides give depreciation amounts directly. The tutorial asks you to calculate them, usually as: **(Cost − Residual value) ÷ Useful life** per year, then pro-rated for months owned. E.g. shelving costing $12,000 with a $2,000 residual value and a 10-year life → $1,000 per year; bought 1 January, at 30 June → 6/12 × $1,000 = $500."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.accrued-exp",
+      "legacySectionId": "accrued-exp",
+      "title": "Accrued expenses",
+      "summary": "Expenses incurred but not yet paid (salaries, interest). Dr Expense, Cr … Payable. Next period, pay: Dr Payable (and any new expense), Cr Cash.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 14",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "An **accrued expense** is an expense incurred *before* paying for it, so it **always creates a liability**. Companies usually wait until the end of the period and then make adjusting entries to bring each expense up to date: **debit the expense, credit the related liability**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Smart Touch Learning, adjustments (e) and (f)",
+            "entries": [
+              {
+                "date": "30 Jun",
+                "lines": [
+                  {
+                    "acc": "Salary expense (E+)",
+                    "dr": 900
+                  },
+                  {
+                    "acc": "Salary payable (L+)",
+                    "cr": 900
+                  }
+                ],
+                "note": "To accrue salary expense."
+              },
+              {
+                "date": "30 Jun",
+                "lines": [
+                  {
+                    "acc": "Interest expense (E+)",
+                    "dr": 100
+                  },
+                  {
+                    "acc": "Interest payable (L+)",
+                    "cr": 100
+                  }
+                ],
+                "note": "To accrue interest expense."
+              }
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Laroche pays $7,500 each Friday for a five-day week (Mon–Fri). 30 June (year end) is a Wednesday. Employees will be paid on 2 July. Record the adjustment and the payment."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Per day: $7,500 ÷ 5 = $1,500."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Days worked but unpaid by 30 June: Monday, Tuesday, Wednesday = 3 × $1,500 = **$4,500**."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "entries": [
+                    {
+                      "date": "30 Jun",
+                      "lines": [
+                        {
+                          "acc": "Salaries expense",
+                          "dr": 4500
+                        },
+                        {
+                          "acc": "Salaries payable",
+                          "cr": 4500
+                        }
+                      ],
+                      "note": "To accrue salaries expense."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "On payday, $7,500 is paid. $4,500 settles the liability; the other $3,000 (Thursday and Friday) is the NEW year’s expense."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Subsequent entry",
+                  "entries": [
+                    {
+                      "date": "Jul 2",
+                      "lines": [
+                        {
+                          "acc": "Salaries expense",
+                          "dr": 3000
+                        },
+                        {
+                          "acc": "Salaries payable",
+                          "dr": 4500
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 7500
+                        }
+                      ],
+                      "note": "To record payment of salaries."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Weekly payroll that crosses the year end",
+          "source": "Week 3 workshop, Q1(a) and Requirement 2",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Old year expense $4,500 (accrued); new year expense $3,000; cash $7,500."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Laroche has incurred $400 of interest by 30 June on a $900 interest payment due 15 July."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "entries": [
+                    {
+                      "date": "30 Jun",
+                      "lines": [
+                        {
+                          "acc": "Interest expense",
+                          "dr": 400
+                        },
+                        {
+                          "acc": "Interest payable",
+                          "cr": 400
+                        }
+                      ],
+                      "note": "To accrue interest expense."
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "title": "Subsequent entry",
+                  "entries": [
+                    {
+                      "date": "Jul 15",
+                      "lines": [
+                        {
+                          "acc": "Interest expense",
+                          "dr": 500
+                        },
+                        {
+                          "acc": "Interest payable",
+                          "dr": 400
+                        },
+                        {
+                          "acc": "Cash",
+                          "cr": 900
+                        }
+                      ],
+                      "note": "To record payment of interest ($900 − $400 accrued = $500 for 1–15 July)."
+                    }
+                  ]
+                }
+              }
+            ]
+          ],
+          "title": "Accrued interest",
+          "source": "Week 3 workshop, Q1(g)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "$400 expense this year, $500 next year, $900 cash on 15 July."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.accrued-rev",
+      "legacySectionId": "accrued-rev",
+      "title": "Accrued revenues",
+      "summary": "Revenue earned but not yet received or billed. Dr Accounts receivable, Cr Revenue. Next period: Dr Cash, Cr Accounts receivable.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **accrued revenue** is the mirror image of an accrued expense: the business has **done the work** (earned the revenue) but has **not yet received the cash**, and often not even sent the bill. Accrual accounting says the revenue belongs to the period in which it was earned."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Smart Touch Learning, adjustment (g) (Exhibit 4)",
+            "entries": [
+              {
+                "date": "30 Jun",
+                "lines": [
+                  {
+                    "acc": "Accounts receivable (A+)",
+                    "dr": 400
+                  },
+                  {
+                    "acc": "Service revenue (R+)",
+                    "cr": 400
+                  }
+                ],
+                "note": "To accrue service revenue."
+              },
+              {
+                "date": "Later",
+                "lines": [
+                  {
+                    "acc": "Cash (A+)",
+                    "dr": 400
+                  },
+                  {
+                    "acc": "Accounts receivable (A−)",
+                    "cr": 400
+                  }
+                ],
+                "note": "Receive cash later (subsequent entry)."
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Laroche Landscaping, Q1(e): $4,500 earned for Turnkey Appliances, to be paid 10 July",
+            "entries": [
+              {
+                "date": "30 Jun",
+                "lines": [
+                  {
+                    "acc": "Accounts receivable",
+                    "dr": 4500
+                  },
+                  {
+                    "acc": "Service revenue",
+                    "cr": 4500
+                  }
+                ],
+                "note": "To accrue service revenue."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.unearned",
+      "legacySectionId": "unearned",
+      "title": "Unearned revenues",
+      "summary": "Cash received before the work is done is a liability (Unearned revenue). As the work is done: Dr Unearned revenue, Cr Revenue.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 15",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some businesses collect cash from customers before performing work. Receiving cash before earning it creates a **liability** to perform work in the future, called **unearned revenue**. The business owes a product or service to the customer, or owes the customer their money back. Only after completing the job does the business earn the revenue. Because of this delay, unearned revenue is also called **deferred revenue**."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Remember: unearned revenue is a liability account, not a revenue account.**"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Journal",
+          "frame": "plain",
+          "props": {
+            "title": "Smart Touch Learning, adjustment (h)",
+            "entries": [
+              {
+                "date": "30 Jun",
+                "lines": [
+                  {
+                    "acc": "Unearned service revenue (L−)",
+                    "dr": 200
+                  },
+                  {
+                    "acc": "Service revenue (R+)",
+                    "cr": 200
+                  }
+                ],
+                "note": "To record service revenue earned that was collected in advance."
+              }
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "In June a client prepaid $5,000, recorded as Unearned revenue. Laroche estimates 60% of the job is done by 30 June."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Earned = 60% × $5,000 = $3,000."
+              }
+            ],
+            [
+              {
+                "type": "interactive",
+                "component": "core.Journal",
+                "frame": "plain",
+                "props": {
+                  "entries": [
+                    {
+                      "date": "30 Jun",
+                      "lines": [
+                        {
+                          "acc": "Unearned revenue",
+                          "dr": 3000
+                        },
+                        {
+                          "acc": "Service revenue",
+                          "cr": 3000
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "The other $2,000 stays as a liability and is earned next year (subsequent entry: Dr Unearned revenue 2,000, Cr Service revenue 2,000 when the work is finished)."
+              }
+            ]
+          ],
+          "title": "A landscape plan paid in advance",
+          "source": "Week 3 workshop, Q1(d)",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Revenue this year $3,000; liability remaining $2,000."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Tutorial discussion: the 3-year magazine subscription",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "*Family Road Trip* receives cash for a 3-year subscription and credits Unearned subscriptions revenue. The year-end adjustment is a **deferral** (prepayment), affecting a **liability** (Unearned subscriptions revenue) and a **revenue** account. If omitted, **profit is understated** and **liabilities are overstated**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.atb",
+      "legacySectionId": "atb",
+      "title": "The adjusted trial balance",
+      "summary": "After posting the adjustments, list every account with its adjusted balance. Totals must still agree. It is the source for the financial statements.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 18",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The **adjusted trial balance** is prepared after adjusting entries are posted, by listing the accounts with their adjusted balances. It is a useful step in preparing the financial statements, and often appears as part of a worksheet (Week 4). Note that more than one adjusting entry may affect a single account: Service revenue is affected by both (g) and (h)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "acc100.AdjustedTBBuilder",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Order of steps (tutorial MCQs 10–11)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Manual recording order: **record in the journal → post to the ledger → record adjusting entries → prepare financial statements**. The last step before preparing the financial statements is to **prepare an adjusted trial balance**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.statements",
+      "legacySectionId": "statements",
+      "title": "Preparing the financial statements from the adjusted trial balance",
+      "summary": "Order: income statement (profit) → statement of changes in equity (ending capital) → balance sheet (balances using ending capital).",
+      "displayOrder": 10,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slides 20–21",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The financial statements are prepared in this order: (1) **income statement** to determine profit or loss; (2) **statement of changes in equity**, which needs profit or loss to calculate ending capital; (3) **balance sheet**, which needs ending capital to balance. (The cash flow statement is covered later.)"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "Smart Touch Learning",
+            "title": "Income statement (Exhibit 7)",
+            "period": "For the month ended 30 June 2021",
+            "lines": [
+              {
+                "label": "Revenue",
+                "head": true
+              },
+              {
+                "label": "Service revenue",
+                "amount": 7600,
+                "indent": 1
+              },
+              {
+                "label": "Expenses",
+                "head": true
+              },
+              {
+                "label": "Salary expense",
+                "sub": 1800,
+                "indent": 1
+              },
+              {
+                "label": "Rent expense",
+                "sub": 1000,
+                "indent": 1
+              },
+              {
+                "label": "Electricity and gas expense",
+                "sub": 400,
+                "indent": 1
+              },
+              {
+                "label": "Depreciation expense—furniture",
+                "sub": 300,
+                "indent": 1
+              },
+              {
+                "label": "Depreciation expense—building",
+                "sub": 200,
+                "indent": 1
+              },
+              {
+                "label": "Interest expense",
+                "sub": 100,
+                "indent": 1
+              },
+              {
+                "label": "Supplies expense",
+                "sub": 100,
+                "indent": 1,
+                "subLine": true
+              },
+              {
+                "label": "Total expenses",
+                "amount": 3900,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Profit",
+                "amount": 3700,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "Smart Touch Learning",
+            "title": "Statement of changes in equity (Exhibit 8)",
+            "period": "For the month ended 30 June 2021",
+            "lines": [
+              {
+                "label": "Sheena Bright, capital, 1 June 2021",
+                "amount": 33200
+              },
+              {
+                "label": "Add: Profit",
+                "amount": 3700,
+                "line": true
+              },
+              {
+                "label": "",
+                "amount": 36900
+              },
+              {
+                "label": "Less: Drawings",
+                "amount": 1000,
+                "line": true
+              },
+              {
+                "label": "Sheena Bright, capital, 30 June 2021",
+                "amount": 35900,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.Statement",
+          "frame": "plain",
+          "props": {
+            "name": "Smart Touch Learning",
+            "title": "Balance sheet (Exhibit 3-9)",
+            "period": "As at 30 June 2021",
+            "lines": [
+              {
+                "label": "Assets",
+                "head": true
+              },
+              {
+                "label": "Cash",
+                "amount": 4800,
+                "indent": 1
+              },
+              {
+                "label": "Accounts receivable",
+                "amount": 2600,
+                "indent": 1
+              },
+              {
+                "label": "Supplies",
+                "amount": 600,
+                "indent": 1
+              },
+              {
+                "label": "Prepaid rent",
+                "amount": 2000,
+                "indent": 1
+              },
+              {
+                "label": "Furniture",
+                "sub": 18000,
+                "indent": 1
+              },
+              {
+                "label": "Less: Accumulated depreciation",
+                "sub": 300,
+                "indent": 2,
+                "subLine": true
+              },
+              {
+                "label": "",
+                "amount": 17700
+              },
+              {
+                "label": "Building",
+                "sub": 48000,
+                "indent": 1
+              },
+              {
+                "label": "Less: Accumulated depreciation",
+                "sub": 200,
+                "indent": 2,
+                "subLine": true
+              },
+              {
+                "label": "",
+                "amount": 47800,
+                "line": true
+              },
+              {
+                "label": "Total assets",
+                "amount": 75500,
+                "total": true,
+                "double": true
+              },
+              {
+                "label": "Liabilities",
+                "head": true
+              },
+              {
+                "label": "Accounts payable",
+                "amount": 18200,
+                "indent": 1
+              },
+              {
+                "label": "Salary payable",
+                "amount": 900,
+                "indent": 1
+              },
+              {
+                "label": "Interest payable",
+                "amount": 100,
+                "indent": 1
+              },
+              {
+                "label": "Unearned service revenue",
+                "amount": 400,
+                "indent": 1
+              },
+              {
+                "label": "Loans payable",
+                "amount": 20000,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total liabilities",
+                "amount": 39600,
+                "total": true
+              },
+              {
+                "label": "Owners’ equity",
+                "head": true
+              },
+              {
+                "label": "Sheena Bright, capital",
+                "amount": 35900,
+                "indent": 1,
+                "line": true
+              },
+              {
+                "label": "Total liabilities and owners’ equity",
+                "amount": 75500,
+                "total": true,
+                "double": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check (slide 24 notes)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The long-description text calls the $35,900 “Sheena Bright, beginning capital”. It is the **ending** capital at 30 June, carried from the statement of changes in equity."
+            }
+          ]
+        },
+        {
+          "type": "collapsible",
+          "title": "Workshop: Frank Investment Advisers, statements (Week 3–4 workshop, Requirement 2)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Adjustments: unearned revenue earned $100; supplies used $1,000; depreciation $7,000; accrued salaries $2,000; accrued service revenue $6,000."
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Service revenue = 96,000 + 100 + 6,000 = **$102,100**.",
+                "Expenses: salaries 35,000 + 2,000 = 37,000; rent 8,000; depreciation 7,000; interest 4,000; insurance 3,000; supplies 1,000 → **$60,000**.",
+                "Profit = **$42,100**. Capital: 31,000 + 0 + 42,100 = 73,100 − withdrawals 27,000 = **$46,100**.",
+                "Current assets: cash 29,000 + AR 53,000 + supplies 4,000 = **$86,000**. Equipment 21,000 − accumulated depreciation 18,000 = $3,000. Total assets **$89,000**.",
+                "Current liabilities: AP 16,000 + salaries payable 2,000 + unearned revenue 1,900 = **$19,900**. Loans payable (non-current) 23,000. Total liabilities $42,900 + capital $46,100 = **$89,000**. ✔"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "These match the totals printed on the workshop answer template."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acc100.w3.ethics",
+      "legacySectionId": "ethics",
+      "title": "Ethical issues in accrual accounting",
+      "summary": "Adjustments involve judgement, so they can be abused, e.g. leaving out depreciation to overstate profit. Accountants must be honest.",
+      "displayOrder": 11,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 25",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Accrual accounting provides opportunities for unethical behaviour. For example, a dishonest businessperson could **omit depreciation expense** at the end of the year. Failing to record depreciation would **overstate profit** and present a more favourable picture of the business than actually existed. Accountants must be honest in their work: complete and accurate information helps people make wise decisions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this table to answer any “what happens if the adjustment is omitted?” question:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Prepaid expense used",
+              "Expenses understated",
+              "Overstated",
+              "Assets overstated"
+            ],
+            [
+              "Depreciation",
+              "Expenses understated",
+              "Overstated",
+              "Assets (carrying amount) overstated"
+            ],
+            [
+              "Accrued expense",
+              "Expenses understated",
+              "Overstated",
+              "Liabilities understated"
+            ],
+            [
+              "Accrued revenue",
+              "Revenue understated",
+              "Understated",
+              "Assets understated"
+            ],
+            [
+              "Unearned revenue earned",
+              "Revenue understated",
+              "Understated",
+              "Liabilities overstated"
+            ]
+          ],
+          "header": [
+            "Adjustment omitted",
+            "Expenses / revenue",
+            "Profit",
+            "Balance sheet"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Tutorial discussion question: “Adjusting entries just cause delay”",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Respond: without adjustments, profit and the balance sheet are wrong, sometimes by large amounts (missing wages, depreciation, unearned revenue). Users would make decisions on misleading figures. Also, errors don’t just “wash out”: they distort each period’s comparisons and ratios. Accounting systems now make adjustments quick, so the small delay is worth the reliability."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Accrual: record revenue when earned and expenses when incurred. Cash: only when cash moves.",
+    "Adjusting entries correct profit and the balance sheet at the end of the period.",
+    "Prepayments (cash first): prepaid expenses, depreciation, unearned revenue.",
+    "Accruals (cash later): accrued expenses (→ liability) and accrued revenues (→ receivable).",
+    "Every adjustment hits one income statement account and one balance sheet account, never Cash.",
+    "Accumulated depreciation is a contra asset; carrying amount = cost − accumulated depreciation.",
+    "Adjusted trial balance → income statement → statement of changes in equity → balance sheet."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Unearned revenue is revenue.",
+      "right": "It is a LIABILITY until the work is done."
+    },
+    {
+      "wrong": "Prepaid expenses are expenses.",
+      "right": "They are ASSETS until used up."
+    },
+    {
+      "wrong": "Crediting the asset account (e.g. Truck) for depreciation.",
+      "right": "Credit Accumulated depreciation, a contra-asset account; the asset stays at cost."
+    },
+    {
+      "wrong": "Adjusting entries involve cash.",
+      "right": "Adjusting entries never touch Cash. Cash moves in the original or subsequent entries."
+    },
+    {
+      "wrong": "Depreciating land.",
+      "right": "Land is not depreciated: its value does not typically decline with use."
+    },
+    {
+      "wrong": "Recording the whole payroll as next year’s expense.",
+      "right": "Split it: days worked before year end are accrued this year; the rest is next year’s expense."
+    },
+    {
+      "wrong": "Preparing the balance sheet before the income statement.",
+      "right": "Income statement → changes in equity → balance sheet."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Accrual (accrual-basis) accounting",
+      "definition": "Records the effect of each transaction as it occurs: revenue when earned and expenses when incurred, regardless of when cash moves."
+    },
+    {
+      "term": "Cash-basis accounting",
+      "definition": "Records only cash receipts and cash payments; ignores receivables, payables and other items."
+    },
+    {
+      "term": "Adjusting entry",
+      "definition": "An entry made at the end of the period to assign revenues to the period they are earned and expenses to the period they are incurred, and to update asset and liability accounts."
+    },
+    {
+      "term": "Prepayment (deferral)",
+      "definition": "Adjustment where the cash moves FIRST: cash paid before the expense is recorded, or cash received before the revenue is earned."
+    },
+    {
+      "term": "Accrual",
+      "definition": "Adjustment where the cash moves LATER: the expense or revenue is recorded before the cash is paid or received."
+    },
+    {
+      "term": "Prepaid expense",
+      "definition": "An advance payment of an expense (rent, insurance, supplies). It is an ASSET until used up."
+    },
+    {
+      "term": "Depreciation",
+      "definition": "Allocating (spreading) the cost of a non-current asset to expense over its useful life. Land is not depreciated."
+    },
+    {
+      "term": "Property, plant and equipment",
+      "definition": "Long-lived, non-current, tangible assets used in operations: land, buildings, equipment, furniture, vehicles."
+    },
+    {
+      "term": "Accumulated depreciation",
+      "definition": "The total of all depreciation recorded on an asset so far. A contra-asset account with a credit balance."
+    },
+    {
+      "term": "Contra account",
+      "definition": "An account paired with a related account that has the opposite normal balance (e.g. Accumulated depreciation against Furniture)."
+    },
+    {
+      "term": "Carrying amount (book value)",
+      "definition": "Cost of a non-current asset minus its accumulated depreciation. Also called written-down value."
+    },
+    {
+      "term": "Accrued expense",
+      "definition": "An expense incurred before it is paid (e.g. salaries, interest). Always creates a liability."
+    },
+    {
+      "term": "Accrued revenue",
+      "definition": "Revenue earned before the cash is received or billed. Creates an asset (accounts receivable)."
+    },
+    {
+      "term": "Unearned (deferred) revenue",
+      "definition": "Cash received from customers before the work is done. A LIABILITY, not revenue."
+    },
+    {
+      "term": "Adjusted trial balance",
+      "definition": "A list of all accounts with their balances after the adjusting entries have been posted. Used to prepare the financial statements."
+    },
+    {
+      "term": "Subsequent entry",
+      "definition": "The entry in the next period when the cash for an accrual is actually paid or received."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Five types of adjusting entry",
+      "back": "Prepaid expenses, depreciation, accrued expenses, accrued revenues, unearned revenues."
+    },
+    {
+      "front": "Prepayment vs accrual",
+      "back": "Prepayment: cash moves first, then the expense/revenue is recognised. Accrual: expense/revenue recognised first, cash moves later."
+    },
+    {
+      "front": "Adjusting entry for supplies used",
+      "back": "Dr Supplies expense, Cr Supplies."
+    },
+    {
+      "front": "Adjusting entry for depreciation",
+      "back": "Dr Depreciation expense, Cr Accumulated depreciation."
+    },
+    {
+      "front": "Adjusting entry for accrued salaries",
+      "back": "Dr Salary expense, Cr Salary payable."
+    },
+    {
+      "front": "Adjusting entry for accrued revenue",
+      "back": "Dr Accounts receivable, Cr Service revenue."
+    },
+    {
+      "front": "Adjusting entry when unearned revenue is earned",
+      "back": "Dr Unearned revenue, Cr Service revenue."
+    },
+    {
+      "front": "What happens if depreciation is omitted?",
+      "back": "Expenses understated, profit overstated, assets overstated."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Supplies used",
+      "formula": "Supplies expense = Opening supplies + Purchases − Supplies on hand",
+      "use": "Adjusting the supplies account.",
+      "example": "Laroche: 3,900 + 5,400 − 2,600 = $6,700."
+    },
+    {
+      "name": "Prepaid expense used",
+      "formula": "Expense = Total prepaid × (months used ÷ months covered)",
+      "use": "Prepaid rent and insurance.",
+      "example": "$2,500 for 2 years → $1,250 per year."
+    },
+    {
+      "name": "Carrying amount",
+      "formula": "Carrying amount = Cost − Accumulated depreciation",
+      "use": "Balance sheet value of a non-current asset.",
+      "example": "$18,000 − $300 = $17,700."
+    },
+    {
+      "name": "Straight-line depreciation (tutorial)",
+      "formula": "Annual depreciation = (Cost − Residual value) ÷ Useful life",
+      "use": "When the depreciation amount must be calculated.",
+      "example": "($16,000 − 0) × 25% = $4,000 per year."
+    },
+    {
+      "name": "Accrued salaries",
+      "formula": "Accrued = Daily pay × days worked but unpaid at period end",
+      "use": "Payroll crossing the year end.",
+      "example": "$7,500 ÷ 5 × 3 days = $4,500."
+    },
+    {
+      "name": "Unearned revenue earned",
+      "formula": "Revenue earned = Advance received × % of work completed",
+      "use": "Adjusting unearned revenue.",
+      "example": "$5,000 × 60% = $3,000."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "acc100.cash-accrual",
+      "title": "Cash basis vs Accrual basis",
+      "a": "Cash basis",
+      "b": "Accrual basis",
+      "rows": [
+        [
+          "Revenue recorded when",
+          "Cash is RECEIVED",
+          "It is EARNED (work done)"
+        ],
+        [
+          "Expense recorded when",
+          "Cash is PAID",
+          "It is INCURRED (resource used)"
+        ],
+        [
+          "Needs adjusting entries?",
+          "No",
+          "Yes"
+        ],
+        [
+          "Allowed under standards?",
+          "No (small entities only, informally)",
+          "Yes: required by GAAP"
+        ]
+      ],
+      "tip": "Accrual follows the work, cash follows the money."
+    },
+    {
+      "key": "acc100.deferral-accrual",
+      "title": "Deferrals vs Accruals",
+      "a": "Deferrals (cash first)",
+      "b": "Accruals (cash later)",
+      "rows": [
+        [
+          "Timing",
+          "Cash moves BEFORE the expense/revenue",
+          "Expense/revenue happens BEFORE cash moves"
+        ],
+        [
+          "Expense example",
+          "Prepaid rent → Dr Rent expense, Cr Prepaid rent",
+          "Salaries owed → Dr Salaries expense, Cr Salaries payable"
+        ],
+        [
+          "Revenue example",
+          "Unearned revenue → Dr Unearned revenue, Cr Revenue",
+          "Work done, not billed → Dr AR, Cr Revenue"
+        ],
+        [
+          "Also includes",
+          "Depreciation (cost paid up front, used over years)",
+          "Accrued interest"
+        ]
+      ],
+      "tip": "Ask: “Has the cash already moved?” Yes = deferral. No = accrual."
+    },
+    {
+      "key": "acc100.prepaid-unearned",
+      "title": "Prepaid expense vs Unearned revenue",
+      "a": "Prepaid expense",
+      "b": "Unearned revenue",
+      "rows": [
+        [
+          "Who paid in advance?",
+          "THE BUSINESS paid someone else",
+          "A CUSTOMER paid the business"
+        ],
+        [
+          "Type of account",
+          "Asset",
+          "Liability"
+        ],
+        [
+          "Adjustment",
+          "Dr Expense, Cr Prepaid",
+          "Dr Unearned revenue, Cr Revenue"
+        ],
+        [
+          "If not adjusted",
+          "Assets too high, expenses too low, profit too high",
+          "Liabilities too high, revenue too low, profit too low"
+        ]
+      ],
+      "tip": "They are mirror images: your prepaid rent is your landlord’s unearned revenue."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 3 lecture, slides 1–3",
+      "covers": "Accounting cycle and objectives",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 3 lecture, slides 4–5",
+      "covers": "Accrual versus cash-basis accounting",
+      "lessonKey": "acc100.w3.accrual-cash"
+    },
+    {
+      "material": "Week 3 lecture, slide 6",
+      "covers": "Why we adjust the accounts",
+      "lessonKey": "acc100.w3.why-adjust"
+    },
+    {
+      "material": "Week 3 lecture, slides 7–8",
+      "covers": "Two categories of adjusting entry",
+      "lessonKey": "acc100.w3.categories"
+    },
+    {
+      "material": "Week 3 lecture, slides 9–10",
+      "covers": "Prepaid expenses",
+      "lessonKey": "acc100.w3.prepaid"
+    },
+    {
+      "material": "Week 3 lecture, slides 11–13",
+      "covers": "Depreciation",
+      "lessonKey": "acc100.w3.depreciation"
+    },
+    {
+      "material": "Week 3 lecture, slide 14",
+      "covers": "Accrued expenses",
+      "lessonKey": "acc100.w3.accrued-exp"
+    },
+    {
+      "material": "Week 3 lecture, slide 15",
+      "covers": "Unearned revenues",
+      "lessonKey": "acc100.w3.unearned"
+    },
+    {
+      "material": "Week 3 lecture, slides 16–17",
+      "covers": "Debit/credit rules; summary of adjustments",
+      "lessonKey": "acc100.w3.accrued-rev"
+    },
+    {
+      "material": "Week 3 lecture, slides 18–19",
+      "covers": "The adjusted trial balance",
+      "lessonKey": "acc100.w3.atb"
+    },
+    {
+      "material": "Week 3 lecture, slides 20–24",
+      "covers": "Preparing the financial statements",
+      "lessonKey": "acc100.w3.statements"
+    },
+    {
+      "material": "Week 3 lecture, slide 25",
+      "covers": "Ethical issues in accrual accounting",
+      "lessonKey": "acc100.w3.ethics"
+    },
+    {
+      "material": "Week 3 lecture, slides 26–30",
+      "covers": "Summary and next week",
+      "lessonKey": null
+    },
+    {
+      "material": "Week 3 workshop, Q1 (Laroche Landscaping)",
+      "covers": "Adjusting entries a–g and subsequent entries",
+      "lessonKey": "acc100.w3.accrued-exp"
+    },
+    {
+      "material": "Week 3 workshop, Q2 (Frank Investment Advisers)",
+      "covers": "Worksheet and statements (continued in Week 4)",
+      "lessonKey": "acc100.w3.statements"
+    },
+    {
+      "material": "Tutorial 3, MCQ 1–20",
+      "covers": "Accrual vs cash, adjustments, depreciation (Quiz practice)",
+      "lessonKey": "acc100.w3.prepaid"
+    },
+    {
+      "material": "Tutorial 3, discussion questions",
+      "covers": "Cash vs accrual profit, supplies, unearned subscriptions",
+      "lessonKey": "acc100.w3.unearned"
+    },
+    {
+      "material": "Tutorial 3, Ex 4.12 (Amanda’s Art Supplies) and Problem 4.27 (Antonio’s)",
+      "covers": "Adjusting entries and GST statements",
+      "lessonKey": "acc100.w3.categories",
+      "note": "Part of the data tables could not be read from the file; the same skills are taught with Laroche and Smart Touch"
+    }
+  ]
+}

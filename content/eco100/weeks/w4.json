@@ -1,0 +1,1298 @@
+{
+  "unitId": "eco100",
+  "number": 4,
+  "title": "Production and Cost Analysis",
+  "shortTitle": "Production & Costs",
+  "description": "How firms turn inputs into output, why costs behave the way they do, and economies of scale.",
+  "sources": "Week 4 lecture (32 slides) · Week 4 workshop",
+  "topicTitle": "Production and Cost Analysis",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "So far we’ve looked at markets from the outside. Now we step **inside the firm**. Every business faces the same questions: how much can we produce with the workers and machines we have, what does each extra unit cost, and does getting bigger make us cheaper or more expensive per unit?"
+    },
+    {
+      "type": "paragraph",
+      "text": "This topic builds the cost toolkit that Topic 5 relies on. You’ll meet economic profit, the production function, the **law of diminishing returns**, the family of short-run cost curves (TC, ATC, AVC, AFC, MC) and **economies of scale**. There are lots of abbreviations, but they all follow from two simple ideas: *total* and *per unit*."
+    }
+  ],
+  "objectives": [
+    "Explain the firm’s goal and the difference between accounting and economic profit",
+    "Define production and the production function",
+    "Calculate and interpret total, average and marginal product",
+    "Explain the law of diminishing returns",
+    "Distinguish the short run from the long run",
+    "Calculate TFC, TVC, TC, AFC, AVC, ATC and MC, and explain how the cost curves interact",
+    "Explain economies of scale, constant returns to scale and diseconomies of scale"
+  ],
+  "lessons": [
+    {
+      "key": "eco100.w4.firm-profit",
+      "legacySectionId": "firm-profit",
+      "title": "The firm and its goal: profit",
+      "summary": "A firm hires inputs to produce outputs. Its goal is to maximise profit; firms that don’t are eliminated or bought out.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 3",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A **firm** is an institution that hires **factors of production (inputs)** and organises them to produce and sell goods and services (**outputs**)."
+            },
+            {
+              "type": "paragraph",
+              "text": "The firm’s goal is to **maximise profit**. If it fails to, the firm is either eliminated or bought out by other firms seeking to maximise profit."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Profit = what comes in (revenue) minus what goes out (cost). But economists and accountants disagree about what counts as a “cost”. That disagreement is the next section, and it’s a favourite exam question."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.econ-profit",
+      "legacySectionId": "econ-profit",
+      "title": "Accounting profit vs economic profit",
+      "summary": "Accounting profit = TR − explicit costs. Economic profit = TR − (explicit + implicit costs). Implicit costs are opportunity costs such as the owner’s forgone salary. Economic profit ≤ accounting profit.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Explicit vs implicit costs",
+          "source": "Week 4, slides 4–6",
+          "meaning": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Explicit cost**: money you actually *pay out* to others (rent, wages, ingredients). It shows up on a receipt.",
+                "**Implicit cost**: the *opportunity cost* of using things you already own, especially **your own time** (the salary you gave up) and **your own capital and money** (the interest it could have earned). No cash changes hands, so it doesn’t show up on a receipt."
+              ]
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Remember Topic 1: the true cost of anything is what you give up. Economists count ALL opportunity costs, not just cash, to see whether the business is really the best use of the owner’s resources."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask “Did money leave the business to pay someone?” → explicit. “Did the owner give up an alternative without paying anyone?” → implicit."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "If you spend Saturday working at your own market stall, you don’t pay yourself, but you gave up the $200 you could have earned in a Saturday job. That $200 is an implicit cost."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A business owner who invests $100,000 of savings gives up the interest that money could have earned in a bank. That forgone interest is an implicit cost."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expression": "Accounting profit = TR − explicit costs",
+          "explanation": "Week 4, slides 4 and 6"
+        },
+        {
+          "type": "formula",
+          "expression": "Economic profit = TR − total opportunity cost = TR − (explicit costs + implicit costs)"
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Rent, staff and other expenses cost $400,000 a year. The café brings in $450,000 in revenue. To run it, I give up my teaching job paying $60,000. Find the accounting and economic cost and profit."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Accounting cost = explicit costs = $400,000"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Accounting profit = $450,000 − $400,000 = $50,000"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Economic cost = explicit + implicit = $400,000 + $60,000 = $460,000"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Economic profit = $450,000 − $460,000 = −$10,000 (an economic loss)"
+              }
+            ]
+          ],
+          "title": "Opening a café",
+          "source": "Week 4 lecture, slide 7",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The café makes an accounting profit of **$50,000** but an economic **loss of $10,000**. I’d be $10,000 better off keeping my teaching job."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Peter spent $650,000 on rent, wages and other expenses; revenue was $750,000; he gave up a $120,000-a-year job. Is the business profitable from an economic point of view?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Accounting cost = $650,000; accounting profit = $750,000 − $650,000 = $100,000"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Economic cost = $650,000 + $120,000 = $770,000"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Economic profit = $750,000 − $770,000 = −$20,000"
+              }
+            ]
+          ],
+          "title": "Peter’s restaurant",
+          "source": "Week 4 workshop, Q1",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "No. Peter makes an **economic loss of $20,000**, even though his accountant reports a $100,000 profit."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Normal profit = zero economic profit (Workshop 4, Q5)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When TR − (explicit cost + implicit cost) = 0, the firm earns **normal profit**. It covers every cost, including the owner’s opportunity cost, so the owner is doing exactly as well as in their next-best option. That is enough to stay in business. Economic profits are **never higher** than accounting profits, because they subtract extra (implicit) costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.production",
+      "legacySectionId": "production",
+      "title": "Production and the production function",
+      "summary": "Production function Q = f(x1, x2, …, xn): output depends on inputs. Output usually increases at a decreasing rate as inputs are added.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Production** is the act of manufacturing goods or services. The **production function** describes the relationship between the quantity of **inputs** used and the quantity of **output** produced."
+        },
+        {
+          "type": "formula",
+          "expression": "Q (output) = f (x1, x2, …, xn)",
+          "explanation": "Week 4, slide 9"
+        },
+        {
+          "type": "paragraph",
+          "text": "Read it as: “output Q is a function of (depends on) the inputs x1, x2 … xn”, where each x is a factor of production such as labour, machines or land. It’s a recipe: put in these ingredients, get out this much product."
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 10’s graph shows that output **increases at a decreasing rate** as more inputs are added. Each extra input still adds output, but less than the one before. The next section explains why."
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.tp-ap-mp",
+      "legacySectionId": "tp-ap-mp",
+      "title": "Total, average and marginal product",
+      "summary": "TP = total output. AP = TP ÷ input. MP = ΔTP ÷ Δinput. When MP > AP, AP rises; when MP < AP, AP falls.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "formula",
+          "expression": "Average product AP = Total output (Q) ÷ Variable input"
+        },
+        {
+          "type": "formula",
+          "expression": "Marginal product MP = Change in total output ÷ Change in variable input"
+        },
+        {
+          "type": "paragraph",
+          "text": "Slide 12 uses a T-shirt factory. Drag the slider to see how each new worker adds output:"
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.ProductCurves",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "concept",
+          "title": "Marginal product and average product",
+          "source": "Week 4, slides 11–12, 24",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "MP is what the LAST worker added. AP is what the AVERAGE worker produces."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Think of your grade average. If your next assignment mark (the marginal mark) is **above** your current average, your average goes up. If it’s **below**, your average goes down. Exactly the same with workers: when MP > AP, AP rises; when MP < AP, AP falls. This is why MP crosses AP at AP’s highest point."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "On a diagram with three product curves: TP is the tall hill; MP is the curve that rises, peaks first and falls fastest (it can go below zero); AP is the gentler hump that MP crosses at its peak."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Two friends cooking dinner together get far more done than one (MP rises). A tenth friend in the same kitchen just gets in the way (MP falls, maybe even negative)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "T-shirt factory: worker 2 adds 6 shirts (MP rising), worker 3 adds 3, worker 4 adds 2, worker 5 adds just 1."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "In the lecture diagram (slide 24), curves 1, 2 and 3 represent which product curves? And which statement is true: (A) when MP is zero, TP is at a minimum; (B) when MP lies above AP, AP is rising; (C) when MP lies below AP, AP is rising; (D) when TP is at a maximum, so are MP and AP?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "Curve 3 (the tallest hump) is total product, curve 2 is average product and curve 1 (which falls fastest and goes below the axis) is marginal product, so the answer is **C: total, average and marginal**. For the second question, the answer is **B**: when MP is above AP, AP is rising. (A is wrong: when MP = 0, TP is at its *maximum*.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.diminishing",
+      "legacySectionId": "diminishing",
+      "title": "The law of diminishing returns",
+      "summary": "With at least one input fixed, adding more of a variable input eventually makes MP fall. It is a SHORT-RUN idea, and it is why MC eventually rises.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Slide 13",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ceteris paribus, beyond some point of increasing the quantity of a variable input (e.g. labour) with a given fixed factor (e.g. plant and equipment), the **marginal product (MP)** of the variable input decreases as additional units are added. After a certain number of additional inputs, output per additional input decreases."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Diminishing returns",
+          "source": "Week 4, slide 13",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "If you keep adding workers but NOT machines or space, each new worker eventually adds less than the previous one."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The fixed input (machines, kitchen, shop floor) has to be shared among more and more workers. Eventually people wait for equipment, get in each other’s way, and the extra output from each new worker shrinks."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "You need two things: (1) at least one fixed input, so it’s the SHORT RUN, and (2) a falling marginal product as a variable input is added."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A small café with one coffee machine. The second barista speeds things up a lot; the fifth barista mostly stands around waiting for the machine."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A farm with fixed land: adding fertiliser raises the crop, but each extra bag adds less yield than the last."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“The law of diminishing returns results in: (A) an eventually rising marginal product curve, (B) a total product curve that eventually increases at a decreasing rate, (C) an eventually falling marginal cost curve, (D) a total product curve that rises indefinitely.” (slide 31)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "B. Diminishing returns means each extra input adds less, so TP keeps rising but more slowly (increasing at a decreasing rate). It makes MP eventually FALL and MC eventually RISE, the opposite of A and C."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "The big link: diminishing returns → rising marginal cost (supplementary explanation)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If each extra worker adds fewer units, but you pay every worker the same wage, then each extra *unit of output* costs more. So **falling MP causes rising MC**. That is why the MC curve eventually slopes upward and the short-run ATC curve is U-shaped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.sr-lr",
+      "legacySectionId": "sr-lr",
+      "title": "Short run vs long run",
+      "summary": "Short run: at least one input fixed (diminishing returns apply). Long run: all inputs variable (returns to scale / economies of scale apply).",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Short run",
+            "Long run"
+          ],
+          "rows": [
+            [
+              "Inputs",
+              "At least one factor is **fixed** (e.g. the factory), others are variable",
+              "**All** factors are variable: build a bigger factory, expand onto new land"
+            ],
+            [
+              "Key idea",
+              "Law of diminishing returns",
+              "Returns to scale: economies / diseconomies of scale"
+            ],
+            [
+              "Costs considered",
+              "TC, AC (ATC, AVC, AFC), MC",
+              "Long-run average cost (LRAC)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "It’s not about a number of months",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The short run and long run are defined by **whether any input is fixed**, not by calendar time. A food truck can change everything in a few weeks; a steel plant might need ten years."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Workshop 4, Q4: diminishing returns vs diseconomies of scale",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Diminishing returns are used in the **short run** (some inputs fixed). Diseconomies of scale are used in the **long run** (all inputs variable, and the firm has grown too big)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.sr-costs",
+      "legacySectionId": "sr-costs",
+      "title": "Short-run costs: total, average and marginal",
+      "summary": "TC = TFC + TVC. ATC = AFC + AVC = TC ÷ Q. AFC = TFC ÷ Q. AVC = TVC ÷ Q. MC = ΔTC ÷ ΔQ.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Total costs (slides 16–17)"
+        },
+        {
+          "type": "formula",
+          "expression": "TC = TFC + TVC"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Total fixed costs** do not vary with output and must be paid **even if output is zero** (rent, insurance, loan repayments). On a graph, TFC is a horizontal line.",
+            "**Total variable costs** are **zero when output is zero** and rise as output rises (ingredients, electricity for machines, casual wages).",
+            "TC has the same shape as TVC, just lifted up by the amount of TFC."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Average (per-unit) costs (slides 18–19)"
+        },
+        {
+          "type": "formula",
+          "expression": "AFC = TFC ÷ Q AVC = TVC ÷ Q ATC = TC ÷ Q = AFC + AVC"
+        },
+        {
+          "type": "paragraph",
+          "text": "Average costs matter because they are on a **per-unit** basis and are a measure of productivity. A firm compares ATC with the price it can charge per unit."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Marginal cost (slide 20)"
+        },
+        {
+          "type": "formula",
+          "expression": "MC = ΔTC ÷ ΔQ = ΔTVC ÷ ΔQ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Marginal cost is “how much costs rise when **one additional unit** of output is produced”. Because fixed cost doesn’t change, you can use either the change in TC or the change in TVC: you get the same answer."
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Output 0–6 has total cost $50, $80, $105, $125, $155, $195, $250. Find (a) AVC at 3 units and (b) MC of the 6th unit."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "TFC = TC at zero output = $50 (you pay it even when producing nothing)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "TVC at 3 units = TC − TFC = $125 − $50 = $75."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "AVC at 3 = TVC ÷ Q = $75 ÷ 3 = $25."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "MC of the 6th unit = TC(6) − TC(5) = $250 − $195 = $55."
+              }
+            ]
+          ],
+          "title": "Average variable cost and marginal cost",
+          "source": "Week 4 workshop, Q3",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "(a) AVC = **$25**; (b) MC = **$55**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "TFC = $50. Output 8, 20, 28, 35, 41 has TVC $40, $80, $120, $160, $200 (TC 90, 130, 170, 210, 250). (3) What is ATC at 20 units? (4) What is MC when output rises from 28 to 35?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "TC at 20 units = 50 + 80 = $130. ATC = 130 ÷ 20 = $6.50 → option C."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "From 28 to 35 units: ΔTC = 210 − 170 = $40 and ΔQ = 35 − 28 = 7."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "MC = 40 ÷ 7 = $5.71 → option B. (Careful: output rose by 7 units, not 1, so divide by 7.)"
+              }
+            ]
+          ],
+          "title": "Lecture cost table",
+          "source": "Week 4 lecture, slide 25",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "ATC = **$6.50**; MC = **$5.71**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Explore any cost table. Edit the numbers and the curves redraw:"
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.CostExplorer",
+          "frame": "card",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.curves",
+      "legacySectionId": "curves",
+      "title": "How the cost curves fit together (the marginal–average rule)",
+      "summary": "MC < AC → AC falls; MC > AC → AC rises; MC = AC at the minimum of AC. MC cuts AVC and ATC at their lowest points. AFC always falls. ATC is U-shaped because of increasing then diminishing returns.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Marginal–average rule (slide 23)",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "When MC < AC, AC is decreasing.",
+                "When MC > AC, AC is increasing.",
+                "When MC = AC, AC is at its minimum."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "So **MC intersects AVC and ATC at their minimums** (slide 22)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: slide 22",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The second bullet says AVC and ATC are increasing for “output < 10”. It should say **output > 10**: in the slide’s T-shirt diagram the costs fall up to 10 units and rise after 10."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Why is short-run ATC U-shaped?",
+          "source": "Week 4, slides 21–23, 30",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "ATC first falls, reaches a lowest point, then rises, making a U."
+            }
+          ],
+          "why": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Falling part**: fixed costs are spread over more units (AFC keeps falling), and early workers have *increasing* returns (MP rising, MC falling).",
+                "**Rising part**: *diminishing returns* set in, MC rises above ATC and pulls it up."
+              ]
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "On a cost diagram: AFC is the only curve that keeps falling (it never turns up). MC is the steepest curve and cuts both AVC and ATC at their lowest points. ATC lies above AVC, and the gap between them (= AFC) shrinks as output rises."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Your study average: if each new study session is more productive than your average so far, your average rises; once you’re tired, each new session drags the average down."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A bakery’s cost per loaf falls as it spreads its oven rental over more loaves, then rises when the oven is overcrowded and staff need overtime."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“The short-run average total cost curve is U-shaped because: (A) AFC declines continuously, (B) of increasing and diminishing returns, (C) of economies and diseconomies of scale, (D) minimum efficient scale is encountered.” (slide 30)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "B. In the short run the U-shape comes from increasing then diminishing returns. C is the trap: economies/diseconomies of scale explain the LONG-run (LRAC) U-shape, not the short run."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "title": "Identify the curves (slide 26)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In the lecture diagram: **A = marginal cost** (steepest, rises sharply), **B = average total cost** (highest U), **C = average variable cost** (lower U), **D = average fixed cost** (keeps falling). And slide 30’s Q7 answer: **marginal cost intersects average total cost at the latter’s minimum point** (B)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "FC = $50. Variable cost for output 0–6 is $0, 15, 22, 33, 56, 90, 130. Fill in TC, MC, AVC, AFC and ATC."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "TC = 50 + VC: 50, 65, 72, 83, 106, 140, 180."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "MC = change in TC: 15, 7, 11, 23, 34, 40."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "AVC = VC ÷ Q: 15, 11, 11, 14, 18, 21.67."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "AFC = 50 ÷ Q: 50, 25, 16.67, 12.5, 10, 8.33."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "ATC = TC ÷ Q (= AFC + AVC): 65, 36, 27.67, 26.5, 28, 30."
+              }
+            ]
+          ],
+          "title": "Complete the cost table",
+          "source": "Week 4 workshop, Q6a",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "ATC is lowest at **4 units ($26.50)**. MC (23 for the 4th unit, 34 for the 5th) crosses ATC around there, as the marginal–average rule predicts. Load “Workshop 4, Q6” in the explorer above to see the curves."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Price falls from $9 to $1 as quantity rises from 0 to 400 (in steps of 50). TFC = $300 and TVC = $2 per unit. Which output maximises profit?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "TR = P × Q: 0, 400, 700, 900, 1000, 1000, 900, 700, 400."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "TC = 300 + TVC: 300, 400, 500, 600, 700, 800, 900, 1000, 1100."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Profit = TR − TC: −300, 0, 200, 300, 300, 200, 0, −300, −700."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "MR per unit = ΔTR ÷ 50: 8, 6, 4, 2, 0, −2, −4, −6. MC per unit = $2 throughout."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Profit peaks at $300 between 150 and 200 units, exactly where MR = MC = $2."
+              }
+            ]
+          ],
+          "title": "Revenue, cost and profit table",
+          "source": "Week 4 workshop, Q7",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Maximum profit **$300** at **150–200 units** (P = $6 or $5). This previews Topic 5’s rule: produce where **MR = MC**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eco100.w4.long-run",
+      "legacySectionId": "long-run",
+      "title": "Long-run costs and economies of scale",
+      "summary": "In the long run all inputs vary. Economies of scale: LRAC falls with output. Constant returns: LRAC flat. Diseconomies: LRAC rises. LRAC is the lowest-cost envelope of the short-run ATC curves.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **long run** allows greater planning: a firm can build a larger factory or expand onto new land. Each possible factory size has its own short-run ATC curve. In the long run the firm chooses the plant that gives the lowest average cost for the output it expects, and that set of lowest points forms the **long-run average cost (LRAC)** curve."
+        },
+        {
+          "type": "interactive",
+          "component": "eco100.LRACDiagram",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "concept",
+          "title": "Economies and diseconomies of scale",
+          "source": "Week 4, slides 27–29",
+          "meaning": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Economies of scale**: large-scale production leads to **decreasing** LRAC as output increases.",
+                "**Constant returns to scale**: LRAC stays **constant** as output increases.",
+                "**Diseconomies of scale**: large-scale production leads to **increasing** LRAC as output increases."
+              ]
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Economies of scale: as you produce more units, **fixed costs are spread over more units** (lecture), plus big firms can use specialised machinery and buy in bulk (supplementary). Diseconomies: when a firm gets very large it may need **additional layers of management**, so communication and coordination get slower and more expensive."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Look at what happens to LONG-run average cost as the firm grows: falling = economies, flat = constant returns, rising = diseconomies."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Cooking for 10 people costs less per person than cooking for 1 (bulk ingredients, same oven). Organising a dinner for 500 needs a whole event team, so cost per person may rise again."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "Woolworths gets lower prices than a corner shop by buying in huge volumes (economies). A giant company with many management layers can become slow and costly (diseconomies)."
+            }
+          ],
+          "quiz": [
+            {
+              "type": "paragraph",
+              "text": "“When diseconomies of scale occur: (A) the LRATC curve falls, (B) MC intersects ATC, (C) the LRATC curve rises, (D) AFC will rise.” (slide 31)"
+            }
+          ],
+          "answer": [
+            {
+              "type": "paragraph",
+              "text": "C: the long-run average total cost curve rises."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "ATC1 (small factory) is lowest at 4,000 sweaters per month; ATC2 (large factory) is lowest at 6,500. The curves cross at 4,700. Which factory for 3,600 sweaters? For 5,000? Why isn’t the large factory cheaper at 4,000?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "At 3,600 (left of the 4,700 crossing), ATC1 is below ATC2 → build the SMALL factory."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "At 5,000 (right of 4,700), ATC2 is below ATC1 → build the LARGE factory."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "At 4,000 the large factory would be badly under-used: its big fixed costs are spread over too few sweaters. Its economies of scale only show up at higher output (around 6,500)."
+              }
+            ]
+          ],
+          "title": "Ahmed’s sweater factory",
+          "source": "Week 4 workshop, Q9",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Small factory for **3,600**; large factory for **5,000**. The large plant’s lower costs depend on producing enough output to spread its higher fixed costs."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "Common mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Mixing up the two U-shapes. Short-run ATC: U-shaped because of **increasing then diminishing returns**. Long-run LRAC: U-shaped because of **economies then diseconomies of scale**."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Firms aim to maximise profit. Economic profit counts implicit (opportunity) costs; accounting profit doesn’t.",
+    "Zero economic profit = normal profit: the owner is doing as well as in their next-best option.",
+    "MP rises then falls (diminishing returns) when a variable input is added to a fixed one. This is a short-run idea.",
+    "TC = TFC + TVC; ATC = AFC + AVC; MC = ΔTC ÷ ΔQ.",
+    "MC below an average pulls it down; MC above pulls it up; MC cuts AVC and ATC at their minimum points.",
+    "Long run: all inputs variable. LRAC falls (economies of scale), stays flat (constant returns), then rises (diseconomies)."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Economic profit is bigger than accounting profit.",
+      "right": "Economic profit subtracts implicit costs too, so it is less than or equal to accounting profit."
+    },
+    {
+      "wrong": "Fixed costs are zero when output is zero.",
+      "right": "FIXED costs must be paid even at zero output. It is VARIABLE costs that are zero."
+    },
+    {
+      "wrong": "MC = ΔTC when output rises by several units at once.",
+      "right": "Divide by ΔQ: MC = ΔTC ÷ ΔQ (e.g. 40 ÷ 7)."
+    },
+    {
+      "wrong": "Diminishing returns explain the long-run cost curve.",
+      "right": "Diminishing returns = short run. Economies/diseconomies of scale = long run."
+    },
+    {
+      "wrong": "MC cuts ATC at MC’s minimum.",
+      "right": "MC cuts ATC (and AVC) at ATC’s (and AVC’s) minimum."
+    },
+    {
+      "wrong": "AFC is U-shaped.",
+      "right": "AFC falls continuously as output rises: the same fixed cost is spread more thinly."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Firm",
+      "definition": "An institution that hires factors of production (inputs) and organises them to produce and sell goods and services (outputs)."
+    },
+    {
+      "term": "Accounting profit",
+      "definition": "Total revenue minus explicit costs (the money actually paid out)."
+    },
+    {
+      "term": "Economic profit",
+      "definition": "Total revenue minus total opportunity cost (explicit + implicit costs)."
+    },
+    {
+      "term": "Explicit cost",
+      "definition": "Money actually spent buying resources in the market (rent, wages, materials)."
+    },
+    {
+      "term": "Implicit cost",
+      "definition": "The opportunity cost of using resources the firm already owns: its own capital, and the owner’s own time and money (e.g. the salary given up)."
+    },
+    {
+      "term": "Normal profit",
+      "definition": "Zero economic profit: TR exactly covers explicit + implicit costs, so the owner earns just enough to stay in business."
+    },
+    {
+      "term": "Production",
+      "definition": "The act of manufacturing goods or services."
+    },
+    {
+      "term": "Production function",
+      "definition": "The relationship between the quantity of inputs used and the quantity of output produced: Q = f(x1, x2, …, xn)."
+    },
+    {
+      "term": "Total product (TP)",
+      "definition": "Total quantity of output produced from the given inputs in a period of time."
+    },
+    {
+      "term": "Average product (AP)",
+      "definition": "Output per unit of the variable input: AP = TP ÷ quantity of input."
+    },
+    {
+      "term": "Marginal product (MP)",
+      "definition": "The extra output from one more unit of input: MP = ΔTP ÷ Δinput."
+    },
+    {
+      "term": "Law of diminishing returns",
+      "definition": "Ceteris paribus, beyond some point, adding more of a variable input to a fixed input makes the marginal product of the variable input fall."
+    },
+    {
+      "term": "Short run",
+      "definition": "A period in which at least one factor of production is fixed."
+    },
+    {
+      "term": "Long run",
+      "definition": "A planning period long enough for the firm to vary ALL its inputs."
+    },
+    {
+      "term": "Total fixed cost (TFC)",
+      "definition": "Costs that don’t change with output and must be paid even at zero output (rent, insurance)."
+    },
+    {
+      "term": "Total variable cost (TVC)",
+      "definition": "Costs that change with output and are zero when output is zero (materials, hourly wages)."
+    },
+    {
+      "term": "Total cost (TC)",
+      "definition": "TC = TFC + TVC."
+    },
+    {
+      "term": "Average fixed cost (AFC)",
+      "definition": "TFC ÷ Q. Always falls as output rises."
+    },
+    {
+      "term": "Average variable cost (AVC)",
+      "definition": "TVC ÷ Q."
+    },
+    {
+      "term": "Average total cost (ATC)",
+      "definition": "TC ÷ Q = AFC + AVC."
+    },
+    {
+      "term": "Marginal cost (MC)",
+      "definition": "The change in total cost from producing one more unit: MC = ΔTC ÷ ΔQ = ΔTVC ÷ ΔQ."
+    },
+    {
+      "term": "Economies of scale",
+      "definition": "Long-run average cost FALLS as output increases."
+    },
+    {
+      "term": "Constant returns to scale",
+      "definition": "Long-run average cost stays CONSTANT as output increases."
+    },
+    {
+      "term": "Diseconomies of scale",
+      "definition": "Long-run average cost RISES as output increases (e.g. extra layers of management)."
+    },
+    {
+      "term": "Long-run average cost (LRAC)",
+      "definition": "The lowest average cost of producing each output when all inputs can be varied."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Economic profit formula",
+      "back": "TR − (explicit costs + implicit costs)."
+    },
+    {
+      "front": "Example of an implicit cost",
+      "back": "The salary an owner gives up to run their own business; interest forgone on the owner’s own money."
+    },
+    {
+      "front": "Normal profit",
+      "back": "Zero economic profit: TR exactly equals explicit + implicit costs."
+    },
+    {
+      "front": "Marginal–average rule",
+      "back": "MC < AC → AC falls; MC > AC → AC rises; MC = AC → AC at its minimum."
+    },
+    {
+      "front": "Why is short-run ATC U-shaped?",
+      "back": "Increasing returns then diminishing returns (plus AFC falling)."
+    },
+    {
+      "front": "Why is LRAC U-shaped?",
+      "back": "Economies of scale then diseconomies of scale."
+    },
+    {
+      "front": "Which cost curve always falls?",
+      "back": "Average fixed cost (AFC = TFC ÷ Q)."
+    },
+    {
+      "front": "Short run vs long run",
+      "back": "Short run: at least one input fixed. Long run: all inputs variable."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Accounting profit",
+      "formula": "TR − explicit costs",
+      "use": "What the accountant reports.",
+      "example": "Café: 450,000 − 400,000 = $50,000."
+    },
+    {
+      "name": "Economic profit",
+      "formula": "TR − (explicit + implicit costs)",
+      "use": "True profit after all opportunity costs.",
+      "example": "Café: 450,000 − 460,000 = −$10,000."
+    },
+    {
+      "name": "Average product",
+      "formula": "AP = TP ÷ variable input",
+      "use": "Output per worker.",
+      "example": "13 shirts ÷ 3 workers = 4.33."
+    },
+    {
+      "name": "Marginal product",
+      "formula": "MP = ΔTP ÷ Δinput",
+      "use": "Extra output from one more worker.",
+      "example": "Worker 3: 13 − 10 = 3."
+    },
+    {
+      "name": "Total cost",
+      "formula": "TC = TFC + TVC",
+      "use": "All costs at a given output.",
+      "example": "50 + 75 = $125."
+    },
+    {
+      "name": "Average fixed cost",
+      "formula": "AFC = TFC ÷ Q",
+      "use": "Fixed cost per unit (always falls).",
+      "example": "50 ÷ 4 = $12.50."
+    },
+    {
+      "name": "Average variable cost",
+      "formula": "AVC = TVC ÷ Q",
+      "use": "Variable cost per unit.",
+      "example": "75 ÷ 3 = $25."
+    },
+    {
+      "name": "Average total cost",
+      "formula": "ATC = TC ÷ Q = AFC + AVC",
+      "use": "Cost per unit; compare with price.",
+      "example": "130 ÷ 20 = $6.50."
+    },
+    {
+      "name": "Marginal cost",
+      "formula": "MC = ΔTC ÷ ΔQ = ΔTVC ÷ ΔQ",
+      "use": "Cost of one more unit.",
+      "example": "(210 − 170) ÷ 7 = $5.71."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "eco100.acc-econ",
+      "title": "Accounting vs Economic profit",
+      "a": "Accounting profit",
+      "b": "Economic profit",
+      "rows": [
+        [
+          "Costs counted",
+          "Explicit costs only (cash paid out)",
+          "Explicit + implicit (opportunity) costs"
+        ],
+        [
+          "Formula",
+          "TR − explicit costs",
+          "TR − explicit costs − implicit costs"
+        ],
+        [
+          "Peter’s restaurant (Week 4)",
+          "750k − 650k = $100,000",
+          "750k − 650k − 120k = −$20,000"
+        ]
+      ],
+      "tip": "Economic profit is usually LOWER than accounting profit. Zero economic profit = normal profit."
+    },
+    {
+      "key": "eco100.sr-lr",
+      "title": "Short run vs Long run",
+      "a": "Short run",
+      "b": "Long run",
+      "rows": [
+        [
+          "Inputs",
+          "At least one input is FIXED (e.g. factory size)",
+          "ALL inputs are variable"
+        ],
+        [
+          "Key idea",
+          "Law of diminishing marginal returns",
+          "Economies / diseconomies of scale"
+        ],
+        [
+          "Costs",
+          "Fixed + variable costs",
+          "All costs are variable"
+        ],
+        [
+          "Firm decision",
+          "Keep operating if P ≥ AVC",
+          "Stay in the industry only if P ≥ ATC"
+        ]
+      ],
+      "tip": "The short run is not a fixed number of months: it is any period where something can’t be changed."
+    },
+    {
+      "key": "eco100.dr-dos",
+      "title": "Diminishing returns vs Diseconomies of scale",
+      "a": "Diminishing marginal returns",
+      "b": "Diseconomies of scale",
+      "rows": [
+        [
+          "Time period",
+          "Short run",
+          "Long run"
+        ],
+        [
+          "Cause",
+          "Adding more of a variable input (workers) to a FIXED input (machines, space)",
+          "The whole firm grows too big: hard to manage and coordinate"
+        ],
+        [
+          "Shows up as",
+          "Rising MC and the U-shape of short-run cost curves",
+          "The rising part of the LRAC curve"
+        ]
+      ],
+      "tip": "Week 4 workshop Q4 asks exactly this. Link “diminishing returns” with SHORT run and “scale” with LONG run."
+    },
+    {
+      "key": "eco100.fixed-variable",
+      "title": "Fixed vs Variable costs",
+      "a": "Fixed costs (FC)",
+      "b": "Variable costs (VC)",
+      "rows": [
+        [
+          "Meaning",
+          "Do NOT change with output",
+          "Change as output changes"
+        ],
+        [
+          "At zero output",
+          "Still paid",
+          "Zero"
+        ],
+        [
+          "Examples",
+          "Rent, insurance, loan repayments, salaried managers",
+          "Raw materials, hourly wages, packaging, electricity for machines"
+        ],
+        [
+          "Average version",
+          "AFC = FC ÷ Q (always falls)",
+          "AVC = VC ÷ Q (U-shaped)"
+        ]
+      ],
+      "tip": "TC = FC + VC. Marginal cost only depends on variable cost."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 4 lecture, slides 1–5",
+      "covers": "The firm, profit, explicit and implicit costs",
+      "lessonKey": "eco100.w4.firm-profit"
+    },
+    {
+      "material": "Week 4 lecture, slides 6–7",
+      "covers": "Accounting vs economic profit; exercise",
+      "lessonKey": "eco100.w4.econ-profit"
+    },
+    {
+      "material": "Week 4 lecture, slides 8–10",
+      "covers": "Production and the production function",
+      "lessonKey": "eco100.w4.production"
+    },
+    {
+      "material": "Week 4 lecture, slides 11–12",
+      "covers": "Total, average and marginal product",
+      "lessonKey": "eco100.w4.tp-ap-mp"
+    },
+    {
+      "material": "Week 4 lecture, slide 13",
+      "covers": "Law of diminishing returns",
+      "lessonKey": "eco100.w4.diminishing"
+    },
+    {
+      "material": "Week 4 lecture, slides 14–15",
+      "covers": "Short run vs long run",
+      "lessonKey": "eco100.w4.sr-lr"
+    },
+    {
+      "material": "Week 4 lecture, slides 16–20",
+      "covers": "Short-run total, average and marginal cost",
+      "lessonKey": "eco100.w4.sr-costs"
+    },
+    {
+      "material": "Week 4 lecture, slides 21–26",
+      "covers": "Short-run cost curves, marginal–average rule, exercises",
+      "lessonKey": "eco100.w4.curves"
+    },
+    {
+      "material": "Week 4 lecture, slides 27–31",
+      "covers": "Long-run costs, LRAC, economies/diseconomies of scale, exercises",
+      "lessonKey": "eco100.w4.long-run"
+    },
+    {
+      "material": "Week 4 workshop, Q1–Q2, Q5",
+      "covers": "Peter’s restaurant, profit maximisation, normal profit",
+      "lessonKey": "eco100.w4.econ-profit"
+    },
+    {
+      "material": "Week 4 workshop, Q3, Q6–Q7",
+      "covers": "Cost tables (AVC, MC, ATC) and profit table",
+      "lessonKey": "eco100.w4.curves"
+    },
+    {
+      "material": "Week 4 workshop, Q4, Q8–Q9",
+      "covers": "Diminishing returns vs diseconomies; LRAC; sweater factory",
+      "lessonKey": "eco100.w4.long-run"
+    }
+  ]
+}

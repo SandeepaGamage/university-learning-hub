@@ -1,0 +1,1531 @@
+{
+  "unitId": "gbu100",
+  "number": 3,
+  "title": "Intercultural Communication, Note-taking, Paraphrasing & Referencing",
+  "shortTitle": "Intercultural & referencing",
+  "description": "Culture and acculturation (Bennett), the three models of culture (Hofstede, House’s GLOBE, Hall’s context model), taking notes, paraphrasing, summarising and APA 7th referencing.",
+  "sources": "Week 3 slides: Video 1 (Intercultural Communication), Video 2 (Taking notes), Video 3 (Paraphrase & Summary), Video 4 (Referencing)",
+  "topicTitle": "Intercultural Communication, Note-taking, Paraphrasing & Referencing",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Australian workplaces and universities are among the most culturally diverse in the world. When people from different cultures communicate, the same words, gestures or silences can mean very different things. Topic 3 gives you **three famous models of culture** (Hofstede, House and Hall) that help explain these differences, plus a model of how people **adjust** to other cultures (Bennett)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The second half continues the research skills from Topic 2: **Step 4, writing**. You will learn how to take notes, how to **paraphrase** and **summarise** other people’s ideas in your own words, and how to **reference** them in APA 7th style, the skills that keep you on the right side of academic integrity."
+    }
+  ],
+  "objectives": [
+    "Define macro-culture, micro-culture and intercultural communication",
+    "Explain acculturation and the six stages of Bennett’s developmental model of intercultural sensitivity",
+    "Describe Hofstede’s six cultural dimensions, their implications and limitations",
+    "Describe House’s GLOBE model: its clusters, dimensions and limitations",
+    "Explain Hall’s iceberg and high- vs low-context cultures",
+    "Take organised notes from sources",
+    "Paraphrase and summarise correctly, and explain the difference",
+    "Reference in APA 7th style: in-text citations and a reference list"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w3.culture",
+      "legacySectionId": "culture",
+      "title": "What is culture, and what is intercultural communication?",
+      "summary": "Macro-culture is the culture of a whole community or nationality; micro-culture is the culture of a group or organisation; intercultural communication is people from different cultures negotiating shared meaning.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Definition (lecture)",
+            "Example (extra)"
+          ],
+          "rows": [
+            [
+              "**Macro-culture**",
+              "All the arts, beliefs, social institutions and other activities characteristic of a community, race or nationality",
+              "Japanese culture; Brazilian culture"
+            ],
+            [
+              "**Micro-culture**",
+              "Predominating attitudes and behaviour that characterise the functioning of a group or organisation",
+              "The relaxed culture at a tech start-up vs the formal culture at a law firm"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Intercultural communication",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“A symbolic exchange process where people from different cultural communities **negotiate shared meaning**” (Ting-Toomey & Chung, 2012, cited in Usera et al., n.d.)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Culture is based on four things:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Beliefs**: what people think is true (e.g. “hard work leads to success”).",
+            "**Values**: what people think is important or good (e.g. family, honesty, respect for elders).",
+            "**Attitudes**: feelings and opinions towards things (e.g. towards authority or punctuality).",
+            "**Norms**: unwritten rules of behaviour (e.g. whether you call your manager by their first name)."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.bennett",
+      "legacySectionId": "bennett",
+      "title": "Acculturation and Bennett’s model of intercultural sensitivity",
+      "summary": "Acculturation is the meeting of cultures and the changes it causes; Bennett’s model describes six stages: denial, defense/reversal, minimisation, acceptance, adaptation and integration.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Acculturation** is “the process of the meeting of cultures and the changes which result from such meetings.” Think of an international student arriving in Melbourne: over time they change how they greet people, what they eat, how they speak in class. **Bennett’s developmental model of intercultural sensitivity** describes how people’s attitudes towards cultural difference develop, step by step."
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.BennettStairs",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "table",
+          "header": [
+            "Stage",
+            "Slide description"
+          ],
+          "rows": [
+            [
+              "1. Denial",
+              "Have little experience → aggressive to “the other”"
+            ],
+            [
+              "2. Defense / reversal",
+              "Perceive another culture as superior, consider as “going native”; “us vs them”"
+            ],
+            [
+              "3. Minimisation",
+              "Get over denial, start to perceive universals at a superficial level; “us and them”"
+            ],
+            [
+              "4. Acceptance",
+              "Accept the differences from another culture as equally human"
+            ],
+            [
+              "5. Adaptation",
+              "Share empathy with another culture; understand perception and behaviour of that culture"
+            ],
+            [
+              "6. Integration",
+              "Begin to define themselves in combination of two or more cultures"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: Defense and reversal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In Bennett’s original model, **Defense** means seeing your *own* culture as superior (“us vs them”), and **Reversal** is a variation where you see *another* culture as superior and reject your own (“going native”). The slide combines both into one box and only mentions the reversal side. Also, in Bennett’s original model, denial is mainly about *not noticing or avoiding* cultural difference; open hostility is more typical of defense. For the quiz, learn the slide’s wording; for understanding, remember the extra detail."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "The big picture (extra)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bennett calls stages 1–3 **ethnocentric** (your own culture is the centre of reality) and stages 4–6 **ethnorelative** (your culture is one of many equally valid ways). Notice the change from “us *vs* them” (defense) to “us *and* them” (minimisation) to accepting differences as equally human (acceptance)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: order Bennett’s six stages",
+            "source": "Lecture: Week 3 Video 1",
+            "extra": false,
+            "steps": [
+              "Denial",
+              "Defense / reversal",
+              "Minimisation",
+              "Acceptance",
+              "Adaptation",
+              "Integration"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.hofstede",
+      "legacySectionId": "hofstede",
+      "title": "Hofstede’s model of culture",
+      "summary": "Hofstede defines culture as “the collective programming of the mind”; his six dimensions are power distance, uncertainty avoidance, individualism–collectivism, masculinity–femininity, long/short-term orientation and restraint–indulgence.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your lecture covers three models of culture: **Hofstede**, **House** and **Hall**. Geert Hofstede defines culture as “the **collective programming of the mind** which distinguishes the members of one group or category of people from another.” “Programming” means culture is *learned*, like software installed while we grow up, not something we are born with."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The six dimensions"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Dimension",
+            "What it measures (slide)"
+          ],
+          "rows": [
+            [
+              "Power distance (PDI)",
+              "How people from different cultures react differently to status and social power"
+            ],
+            [
+              "Uncertainty avoidance (UAI)",
+              "How comfortable cultures are with ambiguity"
+            ],
+            [
+              "Individualism – collectivism (IDV)",
+              "Whether cultures prefer individual or collective teamwork"
+            ],
+            [
+              "Masculinity – femininity (MAS)",
+              "Whether cultures demonstrate winning/achievement or nurturance/supporting"
+            ],
+            [
+              "Long-term – short-term orientation (LTO)",
+              "Whether people prefer long-term goals or short-term goals"
+            ],
+            [
+              "Restraint – indulgence (IND)",
+              "Whether cultures value the individual’s right to happiness or strict social customs"
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.HofstedeScales",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "concept",
+          "title": "Using a dimension in a business scenario",
+          "source": "Extra example",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Quiz questions often describe a behaviour and ask which dimension explains it."
+            }
+          ],
+          "identify": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Staff never question the boss; titles matter → high power distance",
+                "People want detailed rules, contracts and plans → high uncertainty avoidance",
+                "Decisions are made by the group; harmony matters → collectivism",
+                "Competition and “being the best” are celebrated → masculinity",
+                "A company invests for results in 20 years → long-term orientation"
+              ]
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "An Australian manager (low power distance) asks Filipino staff (high power distance) to “just call me Jack and challenge my ideas”. Staff may feel uncomfortable doing this, not because they have no ideas, but because their cultural programming says to defer to authority."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Limitations of Hofstede’s model"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "The data was collected between 1967 and 1973 (and 1985), so it is old.",
+            "It used self-report surveys (people describing themselves).",
+            "The data came from one large organisation, which may be too narrow. (Extra: that organisation was IBM.)",
+            "Still, it is a major accomplishment."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Implications (from the slides)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "In negotiations, people from high power-distance cultures work with high-status negotiators or principals.",
+            "People from high uncertainty-avoidance cultures want the reassurance of structure and ritual.",
+            "People from collectivist cultures like to build relationships over a long period of time.",
+            "People from high masculine cultures resolve conflicts by force; people from feminine cultures resolve conflicts through compromise and consensus.",
+            "People from long-term orientation cultures persevere to achieve desired ends.",
+            "Language and communication skills help guarantee that messages are understood; tourism may raise intercultural awareness and boost business.",
+            "People can feel threatened by the idea of cultural variation, but peaceful coexistence can prevail between people with different values.",
+            "Conflicts can occur between individuals and among family and group members, and even between people with similar values.",
+            "The slogan “think globally, act locally” is naive and arrogant, because no-one can think globally. It should be **“think locally, act globally”**: recognise that you think differently, but resolve common problems anyway."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warn",
+          "title": "Careful with generalisations",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dimensions describe **national averages**, not individuals. Not every Australian is individualist, and not every Japanese person is long-term oriented. Use the dimensions to anticipate differences, not to stereotype people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.globe",
+      "legacySectionId": "globe",
+      "title": "House’s GLOBE model",
+      "summary": "Developed by House and associates, GLOBE is a larger and more complex study than Hofstede’s, drawing on management and leadership studies; it groups cultures into 10 clusters and uses 9 dimensions.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **GLOBE** model was developed by Robert House and his associates. Compared with Hofstede, it is a **larger and more complex** study. Like Hofstede, it draws mainly on **management and leadership** studies."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "House’s 10 groups (clusters) of cultures"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Cluster",
+            "Examples from the slide"
+          ],
+          "rows": [
+            [
+              "Anglo",
+              "England, Australia, South Africa (white sample), Canada, New Zealand, Ireland, United States"
+            ],
+            [
+              "Latin Europe",
+              "Israel, Italy, Portugal, Spain, France, Switzerland (French speaking)"
+            ],
+            [
+              "Nordic Europe",
+              "Finland, Sweden, Denmark"
+            ],
+            [
+              "Germanic Europe",
+              "Austria, Switzerland, The Netherlands, Germany (formerly East and West)"
+            ],
+            [
+              "Eastern Europe",
+              "Hungary, Russia, Kazakhstan, Albania, Poland, Greece, Slovenia, Georgia"
+            ],
+            [
+              "Latin America",
+              "Costa Rica, Venezuela, Ecuador, Mexico, El Salvador, Colombia, Guatemala, Bolivia, Brazil, Argentina"
+            ],
+            [
+              "Sub-Saharan Africa",
+              "Namibia, Zambia, Zimbabwe, South Africa (black sample), Nigeria"
+            ],
+            [
+              "Arab",
+              "Qatar, Morocco, Turkey, Egypt, Kuwait"
+            ],
+            [
+              "Southern Asia",
+              "India, Indonesia, Philippines, Malaysia, Thailand, Iran"
+            ],
+            [
+              "Confucian Asia",
+              "Taiwan, Singapore, Hong Kong, South Korea, China, Japan"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "House’s nine cultural dimensions"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Assertiveness",
+            "Future orientation",
+            "Gender differentiation",
+            "Uncertainty avoidance",
+            "Power distance",
+            "Institutional emphasis on collectivism compared to individualism",
+            "In-group collectivism",
+            "Performance orientation",
+            "Humane orientation"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Compare with Hofstede",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some GLOBE dimensions overlap with Hofstede (power distance, uncertainty avoidance, collectivism; future orientation is similar to long-term orientation; gender differentiation is similar to masculinity–femininity). GLOBE splits collectivism into **two** (institutional and in-group) and adds new ones such as **performance orientation** and **humane orientation**."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Limitations: questions the slide raises about the clusters"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Do North America and Britain really belong in the same cluster?",
+            "Does Israel really belong in the Latin Europe cluster?",
+            "Does Turkey fit comfortably into the Arab cluster?",
+            "How valid is it to split South Africa on racial lines, or Switzerland on language lines?",
+            "How “Confucian” is Japan?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**In short (extra):** grouping whole countries into clusters can hide big differences within and between them."
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.hall",
+      "legacySectionId": "hall",
+      "title": "Hall’s context model and the cultural iceberg",
+      "summary": "Hall shows that most of culture is hidden below the surface (the iceberg) and that cultures range from low context (explicit words, written agreements) to high context (meaning in relationships, nonverbal cues, spoken agreements).",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Edward Hall",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Culture hides more than it reveals and strangely enough what it hides, it hides most effectively from its own participants. Years of study have convinced me that the real job is not to understand foreign culture but to understand our own.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In other words: we don’t notice our own culture because it feels “normal”. Hall’s **iceberg** shows this: only a small part of culture is visible."
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.Iceberg",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "High-context vs low-context cultures"
+        },
+        {
+          "type": "paragraph",
+          "text": "Communication and culture are about not only **words**, but also the **context** in which they occur. Hall says cultures can be understood in terms of two extreme types of context: **low** and **high**."
+        },
+        {
+          "type": "table",
+          "header": [
+            "High-context culture",
+            "Low-context culture"
+          ],
+          "rows": [
+            [
+              "Messages are put in a context to be able to understand them",
+              "Messages are exchanged without having to be placed in a context"
+            ],
+            [
+              "Things get done depending on people and their attention (relationships)",
+              "Things get done by procedures and focus on a goal"
+            ],
+            [
+              "High use of nonverbal language",
+              "Low use of nonverbal language"
+            ],
+            [
+              "Space is shared",
+              "Space is privately owned"
+            ],
+            [
+              "Spoken agreements",
+              "Written agreements"
+            ],
+            [
+              "Ambiguity of words is explained by the context",
+              "Clear, explicit language is preferred; avoid ambiguity"
+            ]
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.HallContinuum",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Business example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "An Australian (low context) emails a Japanese partner (high context): “Can you deliver by Friday?” The reply is “That may be difficult.” The Australian reads this as “difficult but possible”. The partner meant “no”, politely. Same words, different context."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Using the “context” idea carefully"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "There are many exceptions to the rules: it depends on which generation, and the genders of the people involved.",
+            "But it helps explain the unspoken rules of cultures, and communication breakdowns between people from different cultures."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Intercultural communication: solution or problem?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Intercultural communication does not always solve problems. Better intercultural communication is probably a **necessary**, but **not sufficient**, condition for reducing conflict between cultures. (“Necessary but not sufficient” means you need it, but it is not enough on its own.)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: high-context or low-context?",
+            "items": [
+              {
+                "text": "A detailed written contract is signed before any work starts.",
+                "cat": "low"
+              },
+              {
+                "text": "A handshake and a spoken promise seal the deal.",
+                "cat": "high"
+              },
+              {
+                "text": "“Please send the report by 5 pm Thursday in PDF format.”",
+                "cat": "low"
+              },
+              {
+                "text": "A long silence in a meeting tells you the proposal isn’t welcome.",
+                "cat": "high"
+              },
+              {
+                "text": "Business is done only after a personal relationship is built.",
+                "cat": "high"
+              },
+              {
+                "text": "Everyone has their own private office with the door closed.",
+                "cat": "low"
+              }
+            ],
+            "cats": [
+              {
+                "id": "high",
+                "label": "High-context"
+              },
+              {
+                "id": "low",
+                "label": "Low-context"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.notes",
+      "legacySectionId": "notes",
+      "title": "Research Step 4: taking notes",
+      "summary": "Good notes help you organise, focus, record and think critically; capture information as summaries, paraphrases and quotations, always keeping full bibliographic details, notes and your own comments.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Note-taking can help you:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "organise your ideas and keep focused while reading",
+            "keep a record of what you read (so you can locate it again) and of what you thought while reading",
+            "think critically, analyse a text and engage more effectively with it",
+            "draw links to other research, draw conclusions, and highlight areas to develop further"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How to capture information"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Three forms: **summarise**, **paraphrase**, **quotations**.",
+            "Always keep track of the **bibliographic information** (author, title, website, publisher, journal name, page number, etc.). Citation management tools such as Zotero, EasyBib or RefWorks can help.",
+            "Don’t worry about whether you will use the information or not."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "A simple note layout (from the slide)"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              {
+                "text": "**Bibliographic information**: author’s name, title, website, publisher, journal name, page number…",
+                "colSpan": 2
+              }
+            ],
+            [
+              "**Notes**: paraphrased notes, summaries of important information, quotations",
+              "**Comments**: any response you have about the reading"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Questions to think about while reading"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "How is the information relevant? How does it relate to my assignment? How/where will I use it?",
+            "Does the author say anything new or of particular interest? Do I have questions?",
+            "Is the author saying anything I disagree with, or that contradicts other authors?",
+            "What conclusions can I make from the points being made?"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.paraphrase",
+      "legacySectionId": "paraphrase",
+      "title": "Paraphrasing",
+      "summary": "Paraphrasing is using your own words to express another author’s idea while keeping the same meaning; use several strategies (synonyms, new structure, new order…) and always add a citation.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Why paraphrase or summarise?** To use outside sources to build your argument, avoid plagiarism, understand the text better, and improve your English writing and speaking."
+        },
+        {
+          "type": "concept",
+          "title": "Paraphrasing",
+          "source": "Week 3 Video 3",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Using your own words to express the ideas of another author or source while keeping the same meaning as the original. It is usually a short section: 1–2 sentences or a short paragraph."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "It shows you understood the idea, lets your writing flow in your own voice, and avoids plagiarism (as long as you cite)."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "A paraphrase is about the same length as the original, uses different words AND a different structure, keeps the SAME meaning, and has a citation."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The process of paraphrasing"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Read, highlight key words and take notes: make sure you understand the meaning.",
+            {
+              "text": "Find ways to explain the idea in your own words, using **multiple strategies**:",
+              "items": [
+                "use synonyms or similar expressions (or antonyms)",
+                "change the sentence structure",
+                "change the length of sentences",
+                "change the order of information",
+                "take out words/phrases you don’t need",
+                "change abstract ideas to concrete ideas",
+                "use reporting verbs to highlight the author’s view"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The slides summarise this as **four steps**:"
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the four steps to paraphrase",
+            "source": "Lecture: Week 3 Video 3",
+            "extra": false,
+            "steps": [
+              "Read the text and make notes",
+              "Explain the information in your own words",
+              "Compare your paraphrase with the original text",
+              "Add in the reference"
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The slide example: which paraphrase is best?"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Original (American Speech Language Hearing Association, 2012)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“The stages that children pass through in the development of language are very consistent. However, the exact age when they hit these milestones varies a lot.”"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "Version",
+            "Verdict"
+          ],
+          "rows": [
+            [
+              "1) As children develop language skills, they usually go through the same stages, but they may reach the stages at different ages (American Speech Language Hearing Association, 2012).",
+              "**Best.** Different wording, same meaning, cited."
+            ],
+            [
+              "2) The stages that are passed through by children in language development are very consistent. However, the exact time when they hit these milestones can be different (…, 2012).",
+              "**Too similar.** Chunks of phrases were copied. This is still plagiarism even with a citation."
+            ],
+            [
+              "3) Language development is very different for different children, and there can be variation in the stages they go through (…, 2012).",
+              "**Meaning changed.** The original says the stages are the SAME; only the ages differ. This is inaccurate."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "title": "The two classic paraphrasing errors",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "(1) Changing a few words but keeping the original structure (“patchwriting”, like #2). (2) Changing the meaning (like #3). A good paraphrase avoids both."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.ParaphraseChecker",
+          "frame": "card",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.summary",
+      "legacySectionId": "summary",
+      "title": "Summarising",
+      "summary": "A summary identifies only the most important points of a text, is much shorter than the original, uses your own words (but keeps technical terms), uses reporting verbs and includes an in-text citation.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How is a summary different from a paraphrase?"
+        },
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Paraphrase",
+            "Summary"
+          ],
+          "rows": [
+            [
+              "Length",
+              "About the same as the original (a short section)",
+              "Much shorter than the original"
+            ],
+            [
+              "Content",
+              "All the ideas of that short section",
+              "Only the most important points, chosen according to your purpose"
+            ],
+            [
+              "Both",
+              {
+                "text": "Own words, same meaning, in-text citation, full reference at the end",
+                "colSpan": 2
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Tips on writing summaries (from the slides)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Include only main points; shorten the text without losing its essence.",
+            "Use your own words, but do not change technical terms.",
+            "Use reporting verbs (suggests, contends, argues).",
+            "Have an in-text citation, and include a full reference list at the end of your work."
+          ]
+        },
+        {
+          "type": "example",
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Original (Stiglitz, 2013): “…there are two ways to become wealthy: to create wealth or to take wealth away from others. The former adds to society. The latter typically subtracts from it, for in the process of taking it away, wealth gets destroyed. A monopolist who overcharges for his product takes away money from those whom he is overcharging and at the same time destroys value. To get his monopoly price, he has to restrict production.”"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Main idea 1: creating wealth adds to society; taking wealth subtracts from it."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Main idea 2: the example of a monopolist who overcharges, causing customers to lose money and value to be destroyed."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Leave out detail that isn’t essential (e.g. restricting production)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Write it in your own words with a reporting verb (“suggests”) and a citation."
+              }
+            ]
+          ],
+          "title": "The slide’s Stiglitz example",
+          "source": "Lecture example",
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "“Stiglitz (2013) suggests that creating wealth adds value to society, but that taking away the wealth of others detracts from it. He uses the example of a monopolist who overcharges for his product resulting in the customer’s loss of wealth, but also the loss in value.”"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Practice text from the slides (Kispert, 2002) and model summary",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Model summary from the slide: “People communicate through language; however, having different languages creates communication barriers. A universal language could bring countries together culturally and economically as well as increase good feelings among them (Kispert, 2002).”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Need help?** Resources are in the Study Skills tab on the Student Hub page in Moodle, or contact the Academic Support Officer (acsupport@pia.edu.au). Use a dictionary and thesaurus, and remember that paraphrasing and summarising take practice."
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w3.referencing",
+      "legacySectionId": "referencing",
+      "title": "Referencing in APA 7th style",
+      "summary": "Referencing credits sources, lets readers find them, strengthens your argument and avoids plagiarism; APA 7th uses author–date in-text citations plus an alphabetical, double-spaced reference list with hanging indents.",
+      "displayOrder": 9,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What is referencing?"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Citing the source(s) of information you used; it tells the reader where your information came from.",
+            "There are different styles for different disciplines (e.g. APA 7th, Harvard), and each style has rules you must follow.",
+            "At PIA, the most common style is **APA 7th**."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why reference?"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Give proper credit to the source used.",
+            "Readers can find the information if needed.",
+            "It provides strength to your argument.",
+            "It helps you avoid plagiarism."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Two parts: in-text references and the reference list"
+        },
+        {
+          "type": "table",
+          "header": [
+            "In-text reference",
+            "Reference list"
+          ],
+          "rows": [
+            [
+              "In the text (body) of your work",
+              "At the end of the assignment"
+            ],
+            [
+              "Brief information (author, year, page for quotes)",
+              "Complete information"
+            ],
+            [
+              "May appear more than once",
+              "Each source appears only once"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "In-text citations"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Paraphrased text:** author’s surname and year of publication.",
+            "**Direct quotation:** author’s surname, year, and page or paragraph number, e.g. (Orchiston & Espiner, 2018, p. 251)."
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "Placement",
+            "Emphasises",
+            "Example"
+          ],
+          "rows": [
+            [
+              "At the end of the sentence (parenthetical)",
+              "The information",
+              "Long-term unemployment can have significant effects on a young person (Youssef, 2013)."
+            ],
+            [
+              "As part of the sentence (narrative)",
+              "The author",
+              "Youssef (2013) argued that… · Gido and Clements (2015) discussed… · Baldino et al. (2011, pp. 137–138) defined leadership as “…”."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "Number of authors",
+            "Format"
+          ],
+          "rows": [
+            [
+              "1 author",
+              "(Jackson, 2015)"
+            ],
+            [
+              "2 authors",
+              "(Mason & Missingham, 2019)"
+            ],
+            [
+              "3 or more authors",
+              "(Iaonnias et al., 2016)"
+            ],
+            [
+              "No author",
+              "(Oxford Dictionary, 2004): use the title or organisation"
+            ],
+            [
+              "More than one source",
+              "(Jackson, 2015; Mason & Missingham, 2019): separate with a semicolon"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "title": "Slide check: three authors",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide groups “2 or 3 authors” together and uses “et al.” only for more than 3. That was the rule in the **older APA 6th** edition for first citations. In **APA 7th** (the style PIA uses), works with **three or more authors use “et al.” from the first citation**, e.g. (Smith et al., 2020). Only 2-author works list both names. If a quiz question uses the slide’s wording, answer with the slide; in your assignments, use the APA 7th rule and check the UTS APA 7th guide."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "gbu100.CitationBuilder",
+          "frame": "card",
+          "props": {}
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How to create a reference list"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Start the reference list on a new page at the end of your paper.",
+            "Create a centre-aligned title: “References”.",
+            "List all resources used in alphabetical order (by the first author’s surname), in correct APA 7th format.",
+            "Format the list with double-spacing and a hanging indent of about 1.25 cm.",
+            "Double-check that every in-text citation has a full reference, and vice versa, and check for mistakes or missing parts."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "title": "Reference list examples (from the slide)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Colclough, B., & Colclough, J. (1999). *A challenge to change*. Thorsons. (book)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Department of Health and Aged Care. (2000). *National youth suicide prevention strategy*. Australian Government. http://www.health.gov.au/hsdd/mentalhe/sp/nysps/about.htm (webpage)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Parker, G., & Roy, K. (2001). Adolescent depression: A review. *Australian and New Zealand Journal of Psychiatry, 35*, 572–580. (journal article)"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Reference tools and tips"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Reference management tools: Zotero, ZoteroBib (zbib.org), Mendeley, EndNote. Always check the formatting they produce!",
+            "Use a reference guide, such as the UTS APA 7th Referencing Guide.",
+            "Be consistent; record the details of every source; know exactly which ideas come from which source.",
+            "Make notes as bullet points rather than complete sentences, and write from your notes rather than directly from the source (this helps you paraphrase).",
+            "Check you cited everything you used, and double-check the reference list against your in-text citations."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Macro-culture = a nationality/community; micro-culture = a group/organisation. Culture rests on beliefs, values, attitudes and norms.",
+    "Bennett: denial, defense/reversal, minimisation (ethnocentric) → acceptance, adaptation, integration (ethnorelative).",
+    "Hofstede: six dimensions, based on old self-report data from one organisation; “think locally, act globally”.",
+    "GLOBE (House): larger and more complex; 10 clusters and 9 dimensions; clusters can be questioned.",
+    "Hall: culture is mostly hidden (iceberg); high-context vs low-context communication.",
+    "Notes: record bibliographic details, notes (summary/paraphrase/quote) and your comments.",
+    "Paraphrase = own words, same meaning, similar length; summary = main points only, much shorter; both need citations.",
+    "APA 7th: (Author, year), add page for quotes; reference list alphabetical, double-spaced, hanging indent."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Culture is something you are born with.",
+      "right": "Hofstede calls culture the collective PROGRAMMING of the mind: it is learned."
+    },
+    {
+      "wrong": "Minimisation means accepting cultural differences.",
+      "right": "Minimisation sees only superficial “universals” (“we’re all the same”). Acceptance is the stage that accepts differences as equally human."
+    },
+    {
+      "wrong": "Low-context cultures use a lot of nonverbal communication.",
+      "right": "High-context cultures rely heavily on nonverbal cues; low-context cultures prefer clear, explicit words."
+    },
+    {
+      "wrong": "Changing a few words is enough to paraphrase.",
+      "right": "Keeping the original structure with a few synonyms is still plagiarism. Use multiple strategies and keep the meaning."
+    },
+    {
+      "wrong": "A summary is the same length as the original.",
+      "right": "A summary is much shorter and includes only the main points."
+    },
+    {
+      "wrong": "Paraphrases don’t need a citation because they are in my own words.",
+      "right": "Paraphrases and summaries always need an in-text citation; the idea still belongs to the author."
+    },
+    {
+      "wrong": "Direct quotes only need the author and year.",
+      "right": "Direct quotes need author, year AND page (or paragraph) number."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Macro-culture",
+      "definition": "All the arts, beliefs, social institutions and other activities characteristic of a community, race or nationality."
+    },
+    {
+      "term": "Micro-culture",
+      "definition": "The predominating attitudes and behaviour that characterise the functioning of a group or organisation."
+    },
+    {
+      "term": "Intercultural communication",
+      "definition": "“A symbolic exchange process where people from different cultural communities negotiate shared meaning” (Ting-Toomey & Chung, 2012)."
+    },
+    {
+      "term": "Norms",
+      "definition": "The unwritten rules of acceptable behaviour in a group or culture."
+    },
+    {
+      "term": "Acculturation",
+      "definition": "The process of the meeting of cultures and the changes which result from such meetings."
+    },
+    {
+      "term": "Bennett’s model (DMIS)",
+      "definition": "Developmental model of intercultural sensitivity: Denial → Defense/reversal → Minimisation → Acceptance → Adaptation → Integration."
+    },
+    {
+      "term": "Culture (Hofstede)",
+      "definition": "“The collective programming of the mind which distinguishes the members of one group or category of people from another.”"
+    },
+    {
+      "term": "Power distance",
+      "definition": "How people react to differences in status and social power (Hofstede)."
+    },
+    {
+      "term": "Uncertainty avoidance",
+      "definition": "How comfortable people are with ambiguity (Hofstede)."
+    },
+    {
+      "term": "Individualism vs collectivism",
+      "definition": "Whether people prefer individual or collective (group) teamwork and identity (Hofstede)."
+    },
+    {
+      "term": "Masculinity vs femininity",
+      "definition": "Whether a culture values winning and achievement or nurturance and support (Hofstede)."
+    },
+    {
+      "term": "Long-term vs short-term orientation",
+      "definition": "Whether people prefer long-term goals or short-term goals (Hofstede)."
+    },
+    {
+      "term": "Restraint vs indulgence",
+      "definition": "Whether a culture values the individual’s right to happiness or strict social customs (Hofstede)."
+    },
+    {
+      "term": "GLOBE model",
+      "definition": "House and associates’ larger, more complex study of culture, drawing on management and leadership studies; groups countries into 10 clusters across 9 dimensions."
+    },
+    {
+      "term": "High-context culture",
+      "definition": "A culture where messages need their context to be understood: high use of nonverbal language, spoken agreements, relationships matter."
+    },
+    {
+      "term": "Low-context culture",
+      "definition": "A culture where messages are explicit without needing context: clear language, written agreements, procedures and goals."
+    },
+    {
+      "term": "Paraphrasing",
+      "definition": "Expressing another author’s idea in your own words while keeping the same meaning; usually a short section (1–2 sentences or a short paragraph)."
+    },
+    {
+      "term": "Summarising",
+      "definition": "Identifying only the most important points of a text, in your own words; much shorter than the original."
+    },
+    {
+      "term": "Direct quotation",
+      "definition": "An author’s exact words in quotation marks, with a page or paragraph number."
+    },
+    {
+      "term": "Reporting verb",
+      "definition": "A verb used to introduce a source’s idea, e.g. suggests, argues, contends, states."
+    },
+    {
+      "term": "Referencing",
+      "definition": "Citing the sources of information you used, so readers know where it came from."
+    },
+    {
+      "term": "In-text citation",
+      "definition": "A brief reference in the body of your work (author and year, plus page for quotes)."
+    },
+    {
+      "term": "Reference list",
+      "definition": "The complete list of sources at the end of your work, in alphabetical order, double-spaced with a hanging indent."
+    },
+    {
+      "term": "APA 7th",
+      "definition": "The 7th edition of the American Psychological Association referencing style, the most common style at PIA."
+    },
+    {
+      "term": "Hanging indent",
+      "definition": "Formatting where the first line of a reference starts at the margin and the following lines are indented (about 1.25 cm)."
+    },
+    {
+      "term": "et al.",
+      "definition": "Latin for “and others”; used in APA in-text citations for works with three or more authors."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Who said culture is “the collective programming of the mind”?",
+      "back": "Hofstede."
+    },
+    {
+      "front": "Three limitations of Hofstede’s model",
+      "back": "Old data (1967–1973, 1985); self-report surveys; data from one large organisation (too narrow)."
+    },
+    {
+      "front": "Hofstede’s preferred slogan",
+      "back": "“Think locally, act globally” (not “think globally, act locally”, which he calls naive and arrogant)."
+    },
+    {
+      "front": "Two GLOBE dimensions not in Hofstede",
+      "back": "Performance orientation and humane orientation (also in-group collectivism split from institutional collectivism)."
+    },
+    {
+      "front": "Six differences: high vs low context",
+      "back": "Context needed vs not; people vs procedures; high vs low nonverbal; shared vs private space; spoken vs written agreements; ambiguity explained by context vs explicit language."
+    },
+    {
+      "front": "Is intercultural communication enough to end conflict?",
+      "back": "No: it is necessary but not sufficient for reducing conflict between cultures."
+    },
+    {
+      "front": "Three forms of capturing information in notes",
+      "back": "Summarise, paraphrase, quotations."
+    },
+    {
+      "front": "Four reasons to reference",
+      "back": "Give credit; let readers find sources; strengthen your argument; avoid plagiarism."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Culture is based on",
+      "formula": "Beliefs · Values · Attitudes · Norms",
+      "use": "Defining culture.",
+      "example": "Calling a manager by first name = a norm."
+    },
+    {
+      "name": "Bennett’s six stages",
+      "formula": "Denial → Defense/reversal → Minimisation → Acceptance → Adaptation → Integration",
+      "use": "Identify someone’s intercultural sensitivity.",
+      "example": "“Us vs them” = defense."
+    },
+    {
+      "name": "Hofstede’s six dimensions",
+      "formula": "Power distance · Uncertainty avoidance · Individualism–collectivism · Masculinity–femininity · Long/short-term · Restraint–indulgence",
+      "use": "Explain a cultural behaviour.",
+      "example": "Wanting rules = high uncertainty avoidance."
+    },
+    {
+      "name": "GLOBE (House)",
+      "formula": "10 clusters · 9 dimensions (incl. performance & humane orientation, in-group & institutional collectivism)",
+      "use": "GLOBE questions.",
+      "example": "Australia = Anglo cluster."
+    },
+    {
+      "name": "Hall’s context",
+      "formula": "Low context = explicit words, written agreements · High context = context, nonverbal, spoken agreements",
+      "use": "Explain misunderstandings.",
+      "example": "Germans/Swiss = low; Asians/Arabs = high."
+    },
+    {
+      "name": "Four steps to paraphrase",
+      "formula": "Read & note → Own words → Compare with original → Add reference",
+      "use": "Every paraphrase.",
+      "example": "See the slide’s children/language example."
+    },
+    {
+      "name": "APA 7th in-text",
+      "formula": "1 author (Surname, year) · 2 authors (A & B, year) · 3+ (A et al., year) · quotes add p.",
+      "use": "Citing sources.",
+      "example": "(Orchiston & Espiner, 2018, p. 251)"
+    },
+    {
+      "name": "Reference list format",
+      "formula": "New page · centred “References” · alphabetical · double-spaced · 1.25 cm hanging indent",
+      "use": "End of every assignment.",
+      "example": "Check every citation has an entry."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.macro-micro",
+      "title": "Macro-culture vs Micro-culture",
+      "a": "Macro-culture",
+      "b": "Micro-culture",
+      "rows": [
+        [
+          "Scale",
+          "A community, race or nationality",
+          "A group or organisation"
+        ],
+        [
+          "Includes",
+          "Arts, beliefs, social institutions, activities",
+          "Predominating attitudes and behaviour"
+        ],
+        [
+          "Example",
+          "Japanese culture",
+          "The culture of a particular start-up"
+        ]
+      ],
+      "tip": "Macro = big (a nation). Micro = small (a company or team)."
+    },
+    {
+      "key": "gbu100.hofstede-globe",
+      "title": "Hofstede vs House (GLOBE)",
+      "a": "Hofstede",
+      "b": "House’s GLOBE",
+      "rows": [
+        [
+          "Size",
+          "Large, but one organisation’s staff",
+          "Larger and more complex"
+        ],
+        [
+          "Dimensions",
+          "6 (PDI, UAI, IDV, MAS, LTO, IND)",
+          "9 (incl. assertiveness, performance and humane orientation, two kinds of collectivism)"
+        ],
+        [
+          "Groups countries",
+          "On scales for each dimension",
+          "Into 10 clusters (Anglo, Confucian Asia, etc.)"
+        ],
+        [
+          "Main criticism",
+          "Old data, self-report, one organisation",
+          "Questionable clusters (e.g. Israel in Latin Europe)"
+        ]
+      ],
+      "tip": "Both draw on management and leadership studies."
+    },
+    {
+      "key": "gbu100.high-low-context",
+      "title": "High-context vs Low-context cultures (Hall)",
+      "a": "High context",
+      "b": "Low context",
+      "rows": [
+        [
+          "Messages",
+          "Need context to be understood",
+          "Understood without context"
+        ],
+        [
+          "Getting things done",
+          "Depends on people and their attention",
+          "Procedures and focus on a goal"
+        ],
+        [
+          "Nonverbal language",
+          "High use",
+          "Low use"
+        ],
+        [
+          "Space",
+          "Shared",
+          "Privately owned"
+        ],
+        [
+          "Agreements",
+          "Spoken",
+          "Written"
+        ],
+        [
+          "Words",
+          "Ambiguity explained by context",
+          "Clear, explicit language; avoid ambiguity"
+        ],
+        [
+          "Examples (slide)",
+          "Asians, Arabs, Africans, Latin Americans",
+          "Scandinavians, Germans, Swiss"
+        ]
+      ],
+      "tip": "Low context: “say what you mean.” High context: “read between the lines.”"
+    },
+    {
+      "key": "gbu100.paraphrase-summary",
+      "title": "Paraphrase vs Summary vs Quotation",
+      "a": "Paraphrase",
+      "b": "Summary / Quotation",
+      "rows": [
+        [
+          "Words",
+          "Your own words, same meaning",
+          "Summary: own words. Quotation: author’s exact words in quotation marks"
+        ],
+        [
+          "Length",
+          "About the same as the short original",
+          "Summary: much shorter. Quotation: same as original"
+        ],
+        [
+          "Content",
+          "All ideas from a short section",
+          "Summary: only the main points"
+        ],
+        [
+          "Citation",
+          "(Author, year)",
+          "Summary: (Author, year). Quotation: (Author, year, p. x)"
+        ]
+      ],
+      "tip": "All three need a citation. Only quotations need a page number."
+    },
+    {
+      "key": "gbu100.intext-reflist",
+      "title": "In-text citation vs Reference list",
+      "a": "In-text citation",
+      "b": "Reference list",
+      "rows": [
+        [
+          "Where",
+          "In the body of your work",
+          "At the end, on a new page"
+        ],
+        [
+          "Information",
+          "Brief (author, year, page for quotes)",
+          "Complete details"
+        ],
+        [
+          "How often",
+          "Can appear many times",
+          "Each source appears once"
+        ],
+        [
+          "Order",
+          "Where you use the idea",
+          "Alphabetical by first author"
+        ]
+      ],
+      "tip": "Every in-text citation must match one reference list entry, and vice versa."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 3 Video 1, slides 3–6",
+      "covers": "Objectives; macro/micro-culture; intercultural communication; beliefs, values, attitudes, norms",
+      "lessonKey": "gbu100.w3.culture"
+    },
+    {
+      "material": "Week 3 Video 1, slides 7–8",
+      "covers": "Acculturation; Bennett’s developmental model",
+      "lessonKey": "gbu100.w3.bennett"
+    },
+    {
+      "material": "Week 3 Video 1, slides 9–17",
+      "covers": "Models of culture; Hofstede’s definition, dimensions, limitations, implications",
+      "lessonKey": "gbu100.w3.hofstede"
+    },
+    {
+      "material": "Week 3 Video 1, slides 18–21",
+      "covers": "House’s GLOBE: clusters, dimensions, limitations",
+      "lessonKey": "gbu100.w3.globe"
+    },
+    {
+      "material": "Week 3 Video 1, slides 22–30",
+      "covers": "Hall’s context model, iceberg, high vs low context; solution or problem?",
+      "lessonKey": "gbu100.w3.hall"
+    },
+    {
+      "material": "Week 3 Video 2",
+      "covers": "Step 4: taking notes (why, forms, layout, questions)",
+      "lessonKey": "gbu100.w3.notes"
+    },
+    {
+      "material": "Week 3 Video 3, slides 3–15",
+      "covers": "Why paraphrase; process; slide example and practice",
+      "lessonKey": "gbu100.w3.paraphrase"
+    },
+    {
+      "material": "Week 3 Video 3, slides 16–23",
+      "covers": "Summary vs paraphrase; Stiglitz and Kispert examples; tips",
+      "lessonKey": "gbu100.w3.summary"
+    },
+    {
+      "material": "Week 3 Video 4",
+      "covers": "Referencing: what, why, in-text, reference list, tools, tips",
+      "lessonKey": "gbu100.w3.referencing"
+    }
+  ]
+}

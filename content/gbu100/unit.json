@@ -1,0 +1,32 @@
+{
+  "id": "gbu100",
+  "code": "GBU100",
+  "slug": "gbu100",
+  "name": "Business Communications",
+  "provider": "Polytechnic Institute Australia",
+  "description": "Communication models, teamwork, intercultural communication, referencing, professional writing, presentations and persuasion.",
+  "accent": "teal",
+  "periodLabel": "Topic",
+  "displayOrder": 2,
+  "quizzes": [
+    {
+      "id": "gbu100.q1",
+      "title": "Quiz 1",
+      "description": "Topic 1 (Introduction to communication & study skills) and Topic 2 (Interpersonal communication, teamwork & research).",
+      "weekNumbers": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gbu100.q2",
+      "title": "Quiz 2",
+      "description": "Topic 3 (Intercultural communication, paraphrasing & referencing), Topic 4 (Writing, reports vs essays & peer feedback) and Topic 5 (Presentations, debate & persuasion).",
+      "weekNumbers": [
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

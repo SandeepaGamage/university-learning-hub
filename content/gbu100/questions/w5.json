@@ -1,0 +1,532 @@
+{
+  "unitId": "gbu100",
+  "week": 5,
+  "questions": [
+    {
+      "key": "gbu100.t5-1",
+      "legacyId": "t5-1",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "According to the lecture, what is the FIRST step in preparing a presentation?",
+      "explanation": "The six steps: define objectives, understand the audience, decide what to say, get organised, develop effective visuals, rehearse. The objective drives the development of the whole presentation.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Develop effective visuals",
+        "Rehearse",
+        "Define your objectives",
+        "Get organised"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Visuals are step 5.",
+        "Rehearsing is step 6.",
+        null,
+        "Getting organised is step 4."
+      ]
+    },
+    {
+      "key": "gbu100.t5-2",
+      "legacyId": "t5-2",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "The lecture names three possible presentation objectives. Which list is correct?",
+      "explanation": "The slide shows: inform, persuade, sell.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Inform, persuade, sell",
+        "Entertain, amuse, inspire",
+        "Introduce, explain, conclude",
+        "Ask, answer, argue"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not the slide’s list.",
+        "These are parts of a structure, not objectives.",
+        "Not the slide’s list."
+      ]
+    },
+    {
+      "key": "gbu100.t5-3",
+      "legacyId": "t5-3",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is NOT one of the questions for understanding your audience (Step 2)?",
+      "explanation": "Step 2 asks who the audience is and their relationship to the topic, how informed they are / what they need to know, and what they expect.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Who are your audience members, and what is their relationship to the topic?",
+        "How well informed are they about the subject?",
+        "What do they expect from the presentation?",
+        "How many slides should I make?"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "This is a Step 2 question.",
+        "This is a Step 2 question.",
+        "This is a Step 2 question.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t5-4",
+      "legacyId": "t5-4",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "What is the structure of a PROFESSIONAL presentation, according to the lecture?",
+      "explanation": "Professional: introduction, problem or need, solution, action step. Academic: introduction, body (main points and evidence), conclusion/recommendations.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Introduction → Body → Conclusion",
+        "Introduction → Problem/need → Solution → Action step",
+        "Problem → Introduction → Action → Solution",
+        "Title → Method → Results → Discussion"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is the academic structure.",
+        null,
+        "Wrong order.",
+        "That is closer to a research report."
+      ]
+    },
+    {
+      "key": "gbu100.t5-5",
+      "legacyId": "t5-5",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "At the end of her pitch, Zara says: “So, can we agree to start the trial on Monday?” Which part of the professional structure is this?",
+      "explanation": "The call to action reiterates the key message, recommends action, suggests agreement and obtains commitment or buy-in, then provides closure.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Introduction",
+        "Need/problem",
+        "Solution",
+        "Call to action"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "The introduction states purpose, credibility, importance and preview.",
+        "The need/problem explains why the audience should care.",
+        "The solution explains how the problem should be solved.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t5-6",
+      "legacyId": "t5-6",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "In a professional presentation, which job belongs to the INTRODUCTION?",
+      "explanation": "The introduction: state the purpose, establish your credibility, describe the importance of the topic, preview the main points.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Obtain commitment or buy-in",
+        "Establish your credibility",
+        "Help the audience visualise the benefits of the solution",
+        "Develop a clear need or problem"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is the call to action.",
+        null,
+        "That is the solution.",
+        "That is the need/problem part."
+      ]
+    },
+    {
+      "key": "gbu100.t5-7",
+      "legacyId": "t5-7",
+      "week": 5,
+      "type": "tf",
+      "prompt": "The lecture says words and pictures combined are 6 times more effective than words alone.",
+      "explanation": "True (as stated in the slide’s source). The slide also says 75% of what people know is acquired through visuals and a picture is 3 times more effective.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t5-8",
+      "legacyId": "t5-8",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which advice about visuals is from the lecture?",
+      "explanation": "Keep visuals to a minimum and clear and simple: use keywords, limit the number of ideas in one visual, and limit colours, highlights and graphics.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Use as many colours and graphics as possible",
+        "Put full paragraphs on each slide",
+        "Keep visuals to a minimum, clear and simple, using keywords",
+        "Avoid visuals because they distract"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Limit colours, highlights and graphics.",
+        "Use keywords instead.",
+        null,
+        "Visuals are encouraged, but kept simple."
+      ]
+    },
+    {
+      "key": "gbu100.t5-9",
+      "legacyId": "t5-9",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which rehearsal method is mentioned in the lecture?",
+      "explanation": "Rehearse: learn your lines, practise delivering them (mirror, recording), go back over rough spots, and do a dress rehearsal in front of peers.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Memorise the slides only",
+        "Stand in front of a mirror or record yourself",
+        "Skip rehearsal to sound natural",
+        "Read the script aloud once on the day"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "You need to learn your lines, not just the slides.",
+        null,
+        "Rehearsal is a key step.",
+        "The lecture says don’t talk from a script."
+      ]
+    },
+    {
+      "key": "gbu100.t5-10",
+      "legacyId": "t5-10",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "During his presentation, Ben stands still behind the lectern with his arms crossed and reads his notes. Which advice from the lecture would MOST improve his delivery?",
+      "explanation": "Speak effectively: don’t talk from a script, use your space, face different sections of the audience. Project a positive image: avoid defensive body language.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Use more jargon to sound expert",
+        "Use your space, avoid defensive body language and don’t talk from a script",
+        "Speak faster to finish on time",
+        "Face only the front row"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Avoid jargon.",
+        null,
+        "The lecture advises pausing and taking deep breaths, not rushing.",
+        "Address different sections of the audience in turn."
+      ]
+    },
+    {
+      "key": "gbu100.t5-11",
+      "legacyId": "t5-11",
+      "week": 5,
+      "type": "tf",
+      "prompt": "According to the lecture, if a presenter doesn’t show confidence or commitment, their message may be discounted.",
+      "explanation": "True. Image is a contributing factor; demeanour and body language are considered, and the message will be discounted if they don’t show confidence or commitment.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t5-12",
+      "legacyId": "t5-12",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Why should you tell the audience when you will take questions?",
+      "explanation": "Letting the audience know you’ll take questions prevents interruptions, and the audience will have listened to the entire presentation before asking.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "So they forget their questions",
+        "To prevent interruptions, and so they hear the whole presentation before asking",
+        "Because questions are not allowed in business presentations",
+        "To make the presentation shorter"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not the purpose.",
+        null,
+        "Questions help engage the audience and clarify points.",
+        "Not the purpose."
+      ]
+    },
+    {
+      "key": "gbu100.t5-13",
+      "legacyId": "t5-13",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is one of the five actions for handling questions shown in the lecture?",
+      "explanation": "The five actions: anticipate likely questions, paraphrase the question, clarify the issue, demonstrate empathy, give feedback.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Ignore difficult questions",
+        "Paraphrase the question",
+        "Answer before the person finishes",
+        "Ask the audience to vote on the answer"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not a lecture strategy.",
+        null,
+        "Listen and clarify first.",
+        "Not a lecture strategy."
+      ]
+    },
+    {
+      "key": "gbu100.t5-14",
+      "legacyId": "t5-14",
+      "week": 5,
+      "type": "short",
+      "prompt": "List four strategies from the lecture for keeping an audience engaged.",
+      "explanation": "Engagement strategies break up the presentation and get the audience actively involved.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "Change what you’re doing; ask a question; ask for a show of hands; put your audience in the hot seat; add humour; use visuals to good effect.",
+      "keyPoints": [
+        "Any four of: change what you’re doing, ask a question, show of hands, hot seat, humour, visuals"
+      ]
+    },
+    {
+      "key": "gbu100.t5-15",
+      "legacyId": "t5-15",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Gillespie (n.d.) describes the nature of debate as:",
+      "explanation": "Debate is bilateral (two sides), fair (equal time/rules) and rational (reasoned arguments).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Bilateral, fairness, rationality",
+        "Emotional, personal, unstructured",
+        "One-sided, persuasive, commercial",
+        "Credibility, trust, expertise"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Debate is structured and rational, and personal opinion is irrelevant.",
+        "Debate is two-sided.",
+        "These relate to persuasion."
+      ]
+    },
+    {
+      "key": "gbu100.t5-16",
+      "legacyId": "t5-16",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "In a formal debate, the two teams are called:",
+      "explanation": "The affirmative/proposition argues for the motion; the negative/opposition argues against it.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Sender and receiver",
+        "Affirmative and negative (proposition and opposition)",
+        "Forming and storming",
+        "High and low context"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "These are communication model terms.",
+        null,
+        "These are Tuckman stages.",
+        "These are Hall’s context types."
+      ]
+    },
+    {
+      "key": "gbu100.t5-17",
+      "legacyId": "t5-17",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In a formal debate, you should only argue for the side you personally agree with.",
+      "explanation": "False. Personal opinion is irrelevant in a formal debate. A neutral third party judges which team is more cogent and convincing.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t5-18",
+      "legacyId": "t5-18",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which is the structure of a debate, according to the slide?",
+      "explanation": "A debate includes an introduction, arguments/reasons, rebuttal and a conclusion, with equal time for each side.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Introduction, argument/reasons, rebuttal, conclusion",
+        "Problem, solution, action",
+        "Forming, storming, norming",
+        "Method, results, discussion"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is part of the professional presentation structure.",
+        "Those are Tuckman stages.",
+        "Those are report sections."
+      ]
+    },
+    {
+      "key": "gbu100.t5-19",
+      "legacyId": "t5-19",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Persuasion is defined in the lecture as a process that enables a person or group to:",
+      "explanation": "Persuasion changes OR reinforces attitudes, opinions or behaviours, combining a rational case with emotional appeal.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "issue orders that others must follow",
+        "change or reinforce others’ attitudes, opinions, or behaviors",
+        "avoid conflict at all costs",
+        "win a formal debate"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is command-and-control, which managers are moving away from.",
+        null,
+        "Not the definition.",
+        "Debate is a different activity."
+      ]
+    },
+    {
+      "key": "gbu100.t5-20",
+      "legacyId": "t5-20",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Why is persuasion described as a critical managerial skill?",
+      "explanation": "Organisations are steering away from command-and-control; people are more accustomed to questioning authority; managers cannot simply issue orders.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Because managers can simply issue orders",
+        "Because organisations are moving away from command-and-control, and people question authority more",
+        "Because it replaces the need for credibility",
+        "Because staff no longer need information"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The opposite: they cannot simply issue orders.",
+        null,
+        "Credibility is an ELEMENT of persuasion.",
+        "Not a reason in the lecture."
+      ]
+    },
+    {
+      "key": "gbu100.t5-21",
+      "legacyId": "t5-21",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "According to the lecture, credibility equals:",
+      "explanation": "Credibility = Trust + Expertise.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "options": [
+        "Confidence + Charisma",
+        "Trust + Expertise",
+        "Experience + Age",
+        "Argument + Emotion"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not the lecture’s formula.",
+        null,
+        "Not the lecture’s formula.",
+        "Persuasion combines a rational case with emotional appeal, but that is not the credibility formula."
+      ]
+    },
+    {
+      "key": "gbu100.t5-22",
+      "legacyId": "t5-22",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Before proposing a new process, Ravi tells the board honestly about both the advantages and the risks. Which does this mainly build?",
+      "explanation": "“Tell both sides of the story: be candid about the pros and cons” is a way to earn TRUST.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Expertise",
+        "Trust",
+        "Network of influence",
+        "Rebuttal"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Expertise comes from research, experience, credentials, trusted sources, allies, endorsements.",
+        null,
+        "That is about understanding the audience.",
+        "Rebuttal is a debate term."
+      ]
+    },
+    {
+      "key": "gbu100.t5-23",
+      "legacyId": "t5-23",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Lena gets the respected head of finance to publicly support her budget plan. This builds her:",
+      "explanation": "Gathering endorsements and teaming up with credible allies are ways to build expertise.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "options": [
+        "Trust, by keeping confidences",
+        "Expertise, through endorsements and credible allies",
+        "Trust, by putting others first",
+        "Audience understanding"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "She isn’t keeping a confidence.",
+        null,
+        "Not the main effect here.",
+        "Not the main effect here."
+      ]
+    },
+    {
+      "key": "gbu100.t5-24",
+      "legacyId": "t5-24",
+      "week": 5,
+      "type": "short",
+      "prompt": "Name the four elements of persuasion and explain what “understanding the audience” involves.",
+      "explanation": "Each element answers a different question: why should they believe me, who decides, why is this right, and how do I say it?",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "modelAnswer": "The four elements are credibility, an understanding of the audience, a solid argument, and effective communication. Understanding the audience means identifying the decision makers, key stakeholders and the network of influence; analysing the audience’s likely receptivity; and determining how the people you want to persuade will make the decision.",
+      "keyPoints": [
+        "Credibility",
+        "Understanding of the audience",
+        "Solid argument",
+        "Effective communication",
+        "Audience: decision makers/stakeholders/network of influence, receptivity, how they decide"
+      ]
+    }
+  ]
+}
