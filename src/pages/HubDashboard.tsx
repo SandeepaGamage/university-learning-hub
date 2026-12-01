@@ -9,7 +9,10 @@ import { Icon } from '@/components/Icon'
 import { useProgress } from '@/features/progress/store'
 import { useAuth } from '@/features/auth/auth'
 import { useInstall } from '@/lib/install'
-import { useDates } from '@/features/preferences/preferences'
+import { useDates, usePreferences } from '@/features/preferences/preferences'
+import { useStudyCards } from '@/features/review/useStudyCards'
+import { dueSummary, remaining } from '@/features/review/deck'
+import { addDays } from '@/lib/dates'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -22,6 +25,10 @@ export function HubDashboard() {
   const { installed } = useInstall()
   const dates = useDates()
   const dayStart = dates.startOfToday()
+  const { newCardsPerDay } = usePreferences()
+  const study = useStudyCards()
+  const today = dates.today()
+  const cardsLeft = study.loading ? null : remaining(dueSummary(study.cards, state, { now: Date.now(), today, endOfToday: dates.dayStart(addDays(today, 1)), newLimit: newCardsPerDay }))
   const focusToday = Math.round(state.focus.filter((f) => f.startedAt >= dayStart).reduce((n, f) => n + f.focusedSeconds, 0) / 60)
 
   const byKey = new Map<string, Found>()
@@ -50,6 +57,9 @@ export function HubDashboard() {
                 <Icon name="download" className="h-4 w-4" /> Download to your device
               </Link>
             )}
+            <Link to="/review" className="btn-soft">
+              <Icon name="cards" className="h-4 w-4" /> {cardsLeft === null ? 'Flashcard review' : cardsLeft ? `Review ${cardsLeft} flashcards` : 'Flashcards done today'}
+            </Link>
             <Link to="/focus" className="btn-soft">
               <Icon name="clock" className="h-4 w-4" /> Focus timer · {focusToday} min today
             </Link>
