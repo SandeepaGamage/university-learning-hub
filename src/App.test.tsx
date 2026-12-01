@@ -21,6 +21,17 @@ describe('navigation', () => {
     for (const name of ['Economics for Business', 'Business Communications', 'Principles of Accounting', 'Human Resource Management']) expect(await screen.findByText(name)).toBeInTheDocument()
   })
 
+  it('the main menu lists the sections and units and opens Settings', async () => {
+    renderAt('/')
+    fireEvent.click(await screen.findByRole('button', { name: 'Open menu' }))
+    const menu = screen.getByRole('navigation', { name: 'Main menu' })
+    expect(menu).toHaveTextContent('Focus timer')
+    expect(await screen.findAllByText('Human Resource Management')).not.toHaveLength(0)
+    fireEvent.click(screen.getByRole('link', { name: /Settings/ }))
+    expect(await screen.findByRole('heading', { level: 1, name: 'Settings' })).toBeInTheDocument()
+    expect(screen.queryByRole('navigation', { name: 'Main menu' })).not.toBeInTheDocument()
+  })
+
   it('unit page shows the unit label, quizzes and weeks', async () => {
     renderAt('/units/hrm200')
     expect(await screen.findByRole('heading', { level: 1, name: 'Human Resource Management' })).toBeInTheDocument()

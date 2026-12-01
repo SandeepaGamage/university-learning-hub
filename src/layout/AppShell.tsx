@@ -1,7 +1,9 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { Icon } from '@/components/Icon'
-import { useTheme } from '@/lib/theme'
+import { preferences, useApplyTheme } from '@/features/preferences/preferences'
+import { usePreferencesSync } from '@/features/preferences/sync'
+import { MainMenu } from './MainMenu'
 import { contentFromDatabase, contentRepo, useUnits } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
 import { useAuth } from '@/features/auth/auth'
@@ -13,9 +15,10 @@ import { UpdatePrompt } from '@/lib/pwa'
 import { promptInstall, useInstall } from '@/lib/install'
 
 export function AppShell() {
-  const [dark, toggle] = useTheme()
+  const dark = useApplyTheme()
   const auth = useAuth()
   useSyncEngine(auth.client, !!auth.session)
+  usePreferencesSync(auth.client, auth.session?.user.id ?? null)
   useDailyOfflineSave(contentRepo, contentFromDatabase && !!auth.session)
   const { data } = useUnits()
   // Where accounts are on, unit names are only shown to signed-in students.
@@ -47,13 +50,14 @@ export function AppShell() {
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-1">
-            <button type="button" onClick={toggle} className="btn-ghost !px-2.5" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
+            <button type="button" onClick={() => preferences.update({ theme: dark ? 'light' : 'dark' })} className="btn-ghost !px-2.5 max-sm:!hidden" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
               <Icon name={dark ? 'sun' : 'moon'} />
             </button>
             <InstallButton />
             <AdminLink />
             <FocusChip />
             <AccountButton />
+            {(!auth.configured || auth.session) && <MainMenu units={units} />}
           </div>
         </div>
       </header>
@@ -151,7 +155,7 @@ function AdminLink() {
   const { profile } = useAuth()
   if (profile?.role !== 'admin') return null
   return (
-    <NavLink to="/admin" className={({ isActive }) => `btn-ghost !px-2.5 text-sm font-semibold ${isActive ? 'text-accent-700 dark:text-accent-300' : ''}`}>
+    <NavLink to="/admin" className={({ isActive }) => `btn-ghost !px-2.5 text-sm font-semibold max-sm:!hidden ${isActive ? 'text-accent-700 dark:text-accent-300' : ''}`}>
       Review
     </NavLink>
   )

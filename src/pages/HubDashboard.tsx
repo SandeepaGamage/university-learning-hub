@@ -9,6 +9,7 @@ import { Icon } from '@/components/Icon'
 import { useProgress } from '@/features/progress/store'
 import { useAuth } from '@/features/auth/auth'
 import { useInstall } from '@/lib/install'
+import { useDates } from '@/features/preferences/preferences'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -19,7 +20,8 @@ export function HubDashboard() {
   const state = useProgress()
   const { configured, session, profile } = useAuth()
   const { installed } = useInstall()
-  const dayStart = new Date().setHours(0, 0, 0, 0)
+  const dates = useDates()
+  const dayStart = dates.startOfToday()
   const focusToday = Math.round(state.focus.filter((f) => f.startedAt >= dayStart).reduce((n, f) => n + f.focusedSeconds, 0) / 60)
 
   const byKey = new Map<string, Found>()
@@ -128,7 +130,7 @@ export function HubDashboard() {
                     <span className="min-w-0">
                       <span className="block truncate font-medium">{a.title}</span>
                       <span className="text-xs text-slate-500">
-                        {u?.code} · {new Date(a.finishedAt).toLocaleDateString()}
+                        {u?.code} · {dates.date(a.finishedAt)}
                       </span>
                     </span>
                     <span className={`shrink-0 font-bold ${pct >= 65 ? 'text-emerald-600' : 'text-amber-600'}`}>
