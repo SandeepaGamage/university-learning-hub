@@ -50,4 +50,38 @@ describe('break room', () => {
     renderAt('/break/chess')
     expect(await screen.findByText(/not found|can't find|cannot find/i)).toBeInTheDocument()
   })
+
+  it('shows today\'s challenges and the rest tools', async () => {
+    const { dailyResults } = await import('@/features/games/dailyResults')
+    dailyResults.reset()
+    renderAt('/break')
+    expect(await screen.findByRole('heading', { name: "Today's challenges" })).toBeInTheDocument()
+    expect(screen.getByText(/0 of 5 solved/)).toBeInTheDocument()
+    for (const t of ['Daily word', 'Number pattern', 'Mini Sudoku', 'Memory digits', 'Riddle', 'Breathing exercise', 'Break timer', 'Desk stretches']) expect(screen.getByText(t)).toBeInTheDocument()
+  })
+
+  it('a riddle can be answered and the outcome stays', async () => {
+    const { dailyResults } = await import('@/features/games/dailyResults')
+    const { dailyRiddle } = await import('@/features/games/daily')
+    const { datesFor, effectiveTimeZone, preferences } = await import('@/features/preferences/preferences')
+    dailyResults.reset()
+    const today = datesFor(effectiveTimeZone(preferences.get().prefs)).today()
+    renderAt('/break/daily/riddle')
+    const box = await screen.findByLabelText('Your answer')
+    fireEvent.change(box, { target: { value: 'definitely wrong' } })
+    fireEvent.click(screen.getByRole('button', { name: 'Check' }))
+    expect(await screen.findByText(/2 tries left/)).toBeInTheDocument()
+    fireEvent.change(screen.getByLabelText('Your answer'), { target: { value: dailyRiddle(today).answers[0] } })
+    fireEvent.click(screen.getByRole('button', { name: 'Check' }))
+    expect(await screen.findByText('Solved in 2 tries!')).toBeInTheDocument()
+    expect(dailyResults.get().days[today]?.riddle).toEqual({ solved: true, tries: 2 })
+  })
+
+  it('opens the breathing exercise and the stretches', async () => {
+    renderAt('/break/breathe')
+    fireEvent.click(await screen.findByRole('button', { name: 'Start' }))
+    expect(screen.getByText('Breathe in')).toBeInTheDocument()
+    renderAt('/break/stretch')
+    expect(await screen.findByText(/not medical advice/)).toBeInTheDocument()
+  })
 })

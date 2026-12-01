@@ -1,4 +1,4 @@
--- Break Room: each student's personal bests in the solo games.
+-- Break Room: personal bests in the solo games, and daily challenge results.
 --
 -- One row per student and game. Students cannot write rows directly: results go through
 -- record_game_results(), which checks each game's limits (so a broken or edited result cannot
@@ -94,3 +94,74 @@ $$;
 
 revoke execute on function public.game_rule(text), public.record_game_results(jsonb), public.my_game_bests() from public, anon;
 grant execute on function public.record_game_results(jsonb), public.my_game_bests() to authenticated;
+
+-- ---------- Daily challenges ----------
+-- One row per student, day and challenge. The puzzles themselves come from the date, so only the
+-- outcome is stored. A result can only be saved for today (give or take a day, for time zones).
+
+create table public.daily_results (
+  user_id uuid not null references public.profiles (id) on delete cascade,
+  day date not null,
+  kind text not null check (kind in ('word', 'number', 'logic', 'memory', 'riddle')),
+  solved boolean not null,
+  tries smallint not null check (tries between 1 and 20),
+  created_at timestamptz not null default now(),
+  primary key (user_id, day, kind)
+);
+
+alter table public.daily_results enable row level security;
+create policy "Read own daily results" on public.daily_results for select to authenticated
+  using (user_id = (select auth.uid()));
+revoke all on public.daily_results from anon, authenticated;
+grant select on public.daily_results to authenticated;
+
+/** Save daily challenge outcomes: [{day, kind, solved, tries}]. The first saved outcome for a day stands. */
+create function public.record_daily_results(p_results jsonb)
+returns integer
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  uid uuid := (select auth.uid());
+  r jsonb;
+  d date;
+  saved integer := 0;
+  n integer;
+begin
+  if uid is null then
+    raise exception 'Sign in first' using errcode = '42501';
+  end if;
+  if jsonb_typeof(p_results) <> 'array' or jsonb_array_length(p_results) > 20 then
+    raise exception 'Send at most 20 results at a time' using errcode = '22023';
+  end if;
+  for r in select * from jsonb_array_elements(p_results) loop
+    continue when (r ->> 'day') !~ '^\d{4}-\d{2}-\d{2}$'
+      or (r ->> 'kind') not in ('word', 'number', 'logic', 'memory', 'riddle')
+      or jsonb_typeof(r -> 'solved') <> 'boolean'
+      or jsonb_typeof(r -> 'tries') <> 'number';
+    d := (r ->> 'day')::date;
+    continue when d < current_date - 1 or d > current_date + 1;
+    continue when (r ->> 'tries')::numeric not between 1 and 20 or (r ->> 'tries')::numeric <> trunc((r ->> 'tries')::numeric);
+    insert into public.daily_results (user_id, day, kind, solved, tries)
+    values (uid, d, r ->> 'kind', (r ->> 'solved')::boolean, (r ->> 'tries')::smallint)
+    on conflict do nothing;
+    get diagnostics n = row_count;
+    saved := saved + n;
+  end loop;
+  return saved;
+end;
+$$;
+
+create function public.my_daily_results(p_from date)
+returns setof public.daily_results
+language sql
+stable
+security invoker
+set search_path = ''
+as $$
+  select * from public.daily_results where user_id = (select auth.uid()) and day >= p_from order by day;
+$$;
+
+revoke execute on function public.record_daily_results(jsonb), public.my_daily_results(date) from public, anon;
+grant execute on function public.record_daily_results(jsonb), public.my_daily_results(date) to authenticated;

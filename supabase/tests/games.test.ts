@@ -49,3 +49,20 @@ describe('game bests', () => {
     await expect(as(null, `select public.record_game_results('[]'::jsonb)`)).rejects.toThrow(/permission denied/)
   })
 })
+
+describe('daily challenge results', () => {
+  const today = new Date().toISOString().slice(0, 10)
+  const saveDaily = async (uid: string, results: unknown[]) => (await as<{ n: number }>(uid, `select public.record_daily_results($1::jsonb) as n`, [JSON.stringify(results)]))[0].n
+
+  it('saves today only, once per challenge, and only for the owner', async () => {
+    expect(await saveDaily(SAM, [{ day: today, kind: 'word', solved: true, tries: 4 }, { day: today, kind: 'riddle', solved: false, tries: 3 }])).toBe(2)
+    // The first outcome stands; old days, unknown kinds and odd values are skipped.
+    expect(await saveDaily(SAM, [{ day: today, kind: 'word', solved: true, tries: 1 }, { day: '2020-01-01', kind: 'number', solved: true, tries: 1 }, { day: today, kind: 'chess', solved: true, tries: 1 }, { day: today, kind: 'logic', solved: 'yes', tries: 1 }, { day: today, kind: 'memory', solved: true, tries: 0 }])).toBe(0)
+    const rows = await as<{ kind: string; solved: boolean; tries: number }>(SAM, `select kind, solved, tries from public.my_daily_results(current_date - 7)`)
+    expect(rows).toEqual(expect.arrayContaining([{ kind: 'word', solved: true, tries: 4 }, { kind: 'riddle', solved: false, tries: 3 }]))
+    expect(rows).toHaveLength(2)
+    expect(await as(ALEX, `select * from public.daily_results`)).toEqual([])
+    await expect(as(SAM, `insert into public.daily_results (user_id, day, kind, solved, tries) values ($1, current_date, 'number', true, 1)`, [SAM])).rejects.toThrow(/permission denied/)
+  })
+})
+
