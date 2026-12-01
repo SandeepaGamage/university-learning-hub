@@ -1,25 +1,20 @@
-import { Route, Routes } from "react-router-dom";
-import { AppShell } from "@/layout/AppShell";
-import { UnitLayout } from "@/layout/UnitLayout";
-import { HubDashboard } from "@/pages/HubDashboard";
-import { UnitHome } from "@/pages/UnitHome";
-import { WeekPage } from "@/pages/WeekPage";
-import { LessonPage } from "@/pages/LessonPage";
-import { NotFound } from "@/pages/NotFound";
-import { Account } from "@/pages/Account";
-import { Focus } from "@/pages/Focus";
-import { AuthProvider } from "@/features/auth/auth";
-import { QuizHub } from "@/pages/unit/QuizHub";
-import { PracticeSession } from "@/pages/unit/PracticeSession";
-import { Flashcards } from "@/pages/unit/Flashcards";
-import {
-  Comparisons,
-  Coverage,
-  Formulas,
-  Glossary,
-  Revision,
-} from "@/pages/unit/Reference";
-import { Search } from "@/pages/unit/Search";
+import { Route, Routes } from 'react-router-dom'
+import { AppShell } from '@/layout/AppShell'
+import { UnitLayout } from '@/layout/UnitLayout'
+import { HubDashboard } from '@/pages/HubDashboard'
+import { UnitHome } from '@/pages/UnitHome'
+import { WeekPage } from '@/pages/WeekPage'
+import { LessonPage } from '@/pages/LessonPage'
+import { NotFound } from '@/pages/NotFound'
+import { Account } from '@/pages/Account'
+import { Focus } from '@/pages/Focus'
+import { AdminGate, AdminHome, AdminRelease } from '@/pages/admin/Admin'
+import { AuthProvider } from '@/features/auth/auth'
+import { QuizHub } from '@/pages/unit/QuizHub'
+import { PracticeSession } from '@/pages/unit/PracticeSession'
+import { Flashcards } from '@/pages/unit/Flashcards'
+import { Comparisons, Coverage, Formulas, Glossary, Revision } from '@/pages/unit/Reference'
+import { Search } from '@/pages/unit/Search'
 
 export default function App() {
   return (
@@ -29,6 +24,10 @@ export default function App() {
           <Route index element={<HubDashboard />} />
           <Route path="account" element={<Account />} />
           <Route path="focus" element={<Focus />} />
+          <Route path="admin" element={<AdminGate />}>
+            <Route index element={<AdminHome />} />
+            <Route path="releases/:id" element={<AdminRelease />} />
+          </Route>
           <Route path="units/:slug" element={<UnitLayout />}>
             <Route index element={<UnitHome />} />
             <Route path="weeks/:number" element={<WeekPage />} />
@@ -47,5 +46,5 @@ export default function App() {
         </Route>
       </Routes>
     </AuthProvider>
-  );
+  )
 }

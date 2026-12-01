@@ -37,6 +37,7 @@ npm run check      # lint + type check + tests + production build (what CI runs)
 ## More documentation
 - [Architecture](docs/ARCHITECTURE.md)
 - [Accounts, sync, focus timer and offline mode](docs/ACCOUNTS_AND_OFFLINE.md)
+- [How content gets from Claude to students](docs/CONTENT_WORKFLOW.md)
 
 ## Plan
 
