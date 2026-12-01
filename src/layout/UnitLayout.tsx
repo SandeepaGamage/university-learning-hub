@@ -31,8 +31,8 @@ export function UnitLayout() {
 
   return (
     <div style={accentVars(u.accent)}>
-      <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:py-8">
-        <aside className="min-w-0 lg:sticky lg:top-20 lg:self-start">
+      <div data-unit-grid className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:py-8">
+        <aside data-chrome className="min-w-0 lg:sticky lg:top-20 lg:self-start">
           <div className="mb-3 hidden lg:block">
             <div className="text-xs font-bold uppercase tracking-wider text-accent-600 dark:text-accent-400">{u.code}</div>
             <div className="font-bold leading-snug">{u.name}</div>

@@ -6,12 +6,19 @@ import { Icon } from '@/components/Icon'
 import { InteractiveBlock } from '@/interactives/InteractiveBlock'
 
 /** Renders validated lesson blocks with trusted components only. */
-export function Blocks({ blocks }: { blocks: Block[] }) {
+export function Blocks({ blocks, marked = false }: { blocks: Block[]; marked?: boolean }) {
   return (
     <>
-      {blocks.map((b, i) => (
-        <BlockView key={i} block={b} />
-      ))}
+      {blocks.map((b, i) =>
+        marked ? (
+          // Marks each top-level block, so a highlight remembers roughly where it is. No effect on layout.
+          <div key={i} data-block={i} className="contents">
+            <BlockView block={b} />
+          </div>
+        ) : (
+          <BlockView key={i} block={b} />
+        ),
+      )}
     </>
   )
 }

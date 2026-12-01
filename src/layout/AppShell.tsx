@@ -1,7 +1,10 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { Icon } from '@/components/Icon'
-import { useTheme } from '@/lib/theme'
+import { preferences, useApplyTheme, usePreferences } from '@/features/preferences/preferences'
+import { useApplyReading } from '@/features/preferences/reading'
+import { usePreferencesSync } from '@/features/preferences/sync'
+import { MainMenu } from './MainMenu'
 import { contentFromDatabase, contentRepo, useUnits } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
 import { useAuth } from '@/features/auth/auth'
@@ -11,11 +14,14 @@ import { chime, focus, formatClock, remainingSeconds, useFocusTimer, useNow } fr
 import { useOnline } from '@/lib/online'
 import { UpdatePrompt } from '@/lib/pwa'
 import { promptInstall, useInstall } from '@/lib/install'
+import { Avatar } from '@/features/account/Avatar'
 
 export function AppShell() {
-  const [dark, toggle] = useTheme()
+  const dark = useApplyTheme()
+  useApplyReading(usePreferences())
   const auth = useAuth()
   useSyncEngine(auth.client, !!auth.session)
+  usePreferencesSync(auth.client, auth.session?.user.id ?? null)
   useDailyOfflineSave(contentRepo, contentFromDatabase && !!auth.session)
   const { data } = useUnits()
   // Where accounts are on, unit names are only shown to signed-in students.
@@ -25,12 +31,12 @@ export function AppShell() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:shadow">
         Skip to content
       </a>
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/85 backdrop-blur dark:border-slate-800 dark:bg-slate-950/85">
+      <header data-chrome className="sticky top-0 z-30 border-b border-slate-200 bg-white/85 backdrop-blur dark:border-slate-800 dark:bg-slate-950/85">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-3 px-4 sm:px-6">
-          <Link to="/" className="flex shrink-0 items-center gap-2 font-extrabold tracking-tight">
-            <img src="/favicon.svg" alt="" className="h-7 w-7" />
+          <Link to="/" className="flex min-w-0 items-center gap-2 font-extrabold tracking-tight">
+            <img src="/favicon.svg" alt="" className="h-7 w-7 shrink-0" />
             <span className="hidden sm:inline">University Learning Hub</span>
-            <span className="sm:hidden">Learning Hub</span>
+            <span className="truncate sm:hidden">Learning Hub</span>
           </Link>
           <nav aria-label="Units" className="ml-2 hidden flex-1 items-center gap-1 overflow-x-auto md:flex">
             {units?.map((u) => (
@@ -46,22 +52,25 @@ export function AppShell() {
               </NavLink>
             ))}
           </nav>
-          <div className="ml-auto flex items-center gap-1">
-            <button type="button" onClick={toggle} className="btn-ghost !px-2.5" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
+          <div className="ml-auto flex shrink-0 items-center gap-1">
+            <button type="button" onClick={() => preferences.update({ theme: dark ? 'light' : 'dark' })} className="btn-ghost !px-2.5 max-sm:!hidden" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
               <Icon name={dark ? 'sun' : 'moon'} />
             </button>
             <InstallButton />
             <AdminLink />
             <FocusChip />
             <AccountButton />
+            {(!auth.configured || auth.session) && <MainMenu units={units} />}
           </div>
         </div>
       </header>
-      <StatusBanners />
+      <div data-chrome>
+        <StatusBanners />
+      </div>
       <div id="main" className="flex-1">
         <Outlet />
       </div>
-      <footer className="border-t border-slate-200 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+      <footer data-chrome className="border-t border-slate-200 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
         University Learning Hub · Study notes built from your lecture materials. Lecture content and extra explanations are always labelled.
       </footer>
     </div>
@@ -113,13 +122,12 @@ function InstallButton() {
 }
 
 function AccountButton() {
-  const { configured, session, profile } = useAuth()
+  const { configured, session } = useAuth()
   const sync = useSyncStatus()
-  const initial = (profile?.display_name || session?.user.email || '?').trim()[0]?.toUpperCase()
   return (
     <Link to="/account" className="btn-ghost relative !px-2.5" aria-label={session ? 'Your account' : 'Sign in'}>
       {session ? (
-        <span className="grid h-6 w-6 place-items-center rounded-full bg-accent-600 text-xs font-bold text-white">{initial}</span>
+        <Avatar />
       ) : (
         <>
           <Icon name="user" />
@@ -151,7 +159,7 @@ function AdminLink() {
   const { profile } = useAuth()
   if (profile?.role !== 'admin') return null
   return (
-    <NavLink to="/admin" className={({ isActive }) => `btn-ghost !px-2.5 text-sm font-semibold ${isActive ? 'text-accent-700 dark:text-accent-300' : ''}`}>
+    <NavLink to="/admin" className={({ isActive }) => `btn-ghost !px-2.5 text-sm font-semibold max-sm:!hidden ${isActive ? 'text-accent-700 dark:text-accent-300' : ''}`}>
       Review
     </NavLink>
   )

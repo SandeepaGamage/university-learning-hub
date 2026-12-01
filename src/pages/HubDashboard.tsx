@@ -9,6 +9,14 @@ import { Icon } from '@/components/Icon'
 import { useProgress } from '@/features/progress/store'
 import { useAuth } from '@/features/auth/auth'
 import { useInstall } from '@/lib/install'
+import { useDates, usePreferences } from '@/features/preferences/preferences'
+import { useStudyCards } from '@/features/review/useStudyCards'
+import { dueSummary, remaining } from '@/features/review/deck'
+import { addDays, daysBetween } from '@/lib/dates'
+import { UNIT_WORD, currentStreak, goalFor, goalProgress, yearRange } from '@/features/insights/activity'
+import { useActivity } from '@/features/insights/useInsights'
+import { Reminders } from '@/features/reminders/Reminders'
+import { BadgeCard, NewBadges } from '@/features/achievements/Badges'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -19,7 +27,12 @@ export function HubDashboard() {
   const state = useProgress()
   const { configured, session, profile } = useAuth()
   const { installed } = useInstall()
-  const dayStart = new Date().setHours(0, 0, 0, 0)
+  const dates = useDates()
+  const dayStart = dates.startOfToday()
+  const { newCardsPerDay } = usePreferences()
+  const study = useStudyCards()
+  const today = dates.today()
+  const cardsLeft = study.loading ? null : remaining(dueSummary(study.cards, state, { now: Date.now(), today, endOfToday: dates.dayStart(addDays(today, 1)), newLimit: newCardsPerDay }))
   const focusToday = Math.round(state.focus.filter((f) => f.startedAt >= dayStart).reduce((n, f) => n + f.focusedSeconds, 0) / 60)
 
   const byKey = new Map<string, Found>()
@@ -33,8 +46,21 @@ export function HubDashboard() {
     .sort(([, a], [, b]) => b - a)
     .map(([k]) => byKey.get(k))
     .filter((x): x is Found => !!x)
-  const attempts = state.attempts.slice(0, 6)
+    .slice(0, 5)
+  const attempts = state.attempts.slice(0, 5)
   const unitById = new Map(list.map((u) => [u.id, u]))
+  const comingUp = Object.entries(state.assessments)
+    .map(([id, a]) => ({ id, a, days: daysBetween(today, dates.dayKey(a.due)) }))
+    .filter((x) => !x.a.completed && x.days >= 0)
+    .sort((x, y) => x.a.due - y.a.due)
+    .slice(0, 3)
+  const planToday = Object.values(state.plan).filter((p) => p.day === today)
+  const planLeft = planToday.filter((p) => p.status === 'todo')
+  const [from, to] = yearRange(today)
+  const { activity } = useActivity(from, to)
+  const goal = goalFor(today, state.goals)
+  const streak = currentStreak(activity, state.goals, today)
+  const [goalDone, goalNeed] = goalProgress(activity[today], goal)
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:py-10">
@@ -48,6 +74,9 @@ export function HubDashboard() {
                 <Icon name="download" className="h-4 w-4" /> Download to your device
               </Link>
             )}
+            <Link to="/review" className="btn-soft">
+              <Icon name="cards" className="h-4 w-4" /> {cardsLeft === null ? 'Flashcard review' : cardsLeft ? `Review ${cardsLeft} flashcards` : 'Flashcards done today'}
+            </Link>
             <Link to="/focus" className="btn-soft">
               <Icon name="clock" className="h-4 w-4" /> Focus timer · {focusToday} min today
             </Link>
@@ -60,6 +89,68 @@ export function HubDashboard() {
             ? 'All your units in one place. Your progress is saved on this device. Sign in to keep it on every device.'
             : 'All your units in one place. Your progress is saved on this device.'}
       </PageHeader>
+
+      <Reminders
+        today={today}
+        input={{
+          cardsLeft,
+          assessments: Object.entries(state.assessments)
+            .filter(([, a]) => !a.completed)
+            .map(([id, a]) => ({ id, title: a.title, unitCode: unitById.get(a.unit)?.code ?? a.unit, days: daysBetween(today, dates.dayKey(a.due)) })),
+          goalMet: goalDone >= goalNeed,
+          hour: Math.floor((Date.now() - dayStart) / 3_600_000),
+        }}
+      />
+
+      <NewBadges />
+
+      <section aria-label="Coming up" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <Link to="/progress" className="card flex items-center gap-3 p-4 transition hover:shadow-md">
+            <Icon name="flame" className={`h-9 w-9 shrink-0 ${streak ? 'text-amber-500' : 'text-slate-300 dark:text-slate-600'}`} />
+            <div className="min-w-0">
+              <div className="font-bold">{streak} day streak</div>
+              <div className="flex items-center gap-1 text-xs text-slate-500">
+                {goalDone >= goalNeed ? (
+                  <>
+                    <Icon name="check" className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> Today's goal met
+                  </>
+                ) : goal.kind === 'any' ? (
+                  'Study something today to keep it going'
+                ) : (
+                  `Today: ${goalDone} of ${goalNeed} ${UNIT_WORD[goal.kind]}`
+                )}
+              </div>
+            </div>
+          </Link>
+          <BadgeCard />
+          {comingUp.map(({ id, a, days }) => {
+            const u = unitById.get(a.unit)
+            return (
+              <Link key={id} to="/planner" style={u ? accentVars(u.accent) : undefined} className="card flex items-center gap-3 p-4 transition hover:shadow-md">
+                <div className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl text-center ${days <= 3 ? 'bg-rose-50 text-rose-700 dark:bg-rose-950/50 dark:text-rose-300' : 'bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200'}`}>
+                  <div>
+                    <div className="text-lg font-extrabold leading-none tabular-nums">{days}</div>
+                    <div className="text-[10px] font-semibold">{days === 1 ? 'day' : 'days'}</div>
+                  </div>
+                </div>
+                <div className="min-w-0">
+                  <div className="text-xs font-bold text-accent-700 dark:text-accent-300">{u?.code ?? a.unit}</div>
+                  <div className="truncate font-bold">{a.title}</div>
+                  <div className="text-xs text-slate-500">{days === 0 ? 'Today' : days === 1 ? 'Tomorrow' : dates.date(a.due)}</div>
+                </div>
+              </Link>
+            )
+          })}
+          {planToday.length > 0 && (
+            <Link to="/planner" className="card flex items-center gap-3 p-4 transition hover:shadow-md">
+              <Icon name="target" className="h-8 w-8 shrink-0 text-accent-600 dark:text-accent-400" />
+              <div>
+                <div className="font-bold">{planLeft.length ? `${planLeft.length} study ${planLeft.length === 1 ? 'task' : 'tasks'} today` : 'Today\'s plan is done'}</div>
+                <div className="text-xs text-slate-500">{planLeft.length ? `About ${planLeft.reduce((n, p) => n + p.minutes, 0)} minutes` : 'Nice work'}</div>
+              </div>
+            </Link>
+          )}
+        </section>
 
       <section aria-labelledby="units-heading">
         <h2 id="units-heading" className="mb-4 text-lg font-bold">
@@ -106,7 +197,7 @@ export function HubDashboard() {
       </section>
 
       <div className="mt-10 grid gap-4 lg:grid-cols-3">
-        <Panel icon="clock" title="Continue learning">
+        <Panel icon="clock" title="Continue learning" more={{ to: '/progress', label: 'My progress' }}>
           {recent.length ? (
             <ul className="space-y-2">
               {recent.map((l) => (
@@ -117,7 +208,7 @@ export function HubDashboard() {
             <Empty>Lessons you open will appear here.</Empty>
           )}
         </Panel>
-        <Panel icon="trophy" title="Recent quiz practice">
+        <Panel icon="trophy" title="Recent quiz practice" more={{ to: '/progress#weak-heading', label: 'Weak topics' }}>
           {attempts.length ? (
             <ul className="space-y-2">
               {attempts.map((a) => {
@@ -128,7 +219,7 @@ export function HubDashboard() {
                     <span className="min-w-0">
                       <span className="block truncate font-medium">{a.title}</span>
                       <span className="text-xs text-slate-500">
-                        {u?.code} · {new Date(a.finishedAt).toLocaleDateString()}
+                        {u?.code} · {dates.date(a.finishedAt)}
                       </span>
                     </span>
                     <span className={`shrink-0 font-bold ${pct >= 65 ? 'text-emerald-600' : 'text-amber-600'}`}>
@@ -142,7 +233,7 @@ export function HubDashboard() {
             <Empty>Finish a practice set and your scores will appear here.</Empty>
           )}
         </Panel>
-        <Panel icon="bookmark" title="Bookmarks">
+        <Panel icon="bookmark" title="Bookmarks" more={{ to: '/library?tab=saved', label: 'All saved' }}>
           {bookmarks.length ? (
             <ul className="space-y-2">
               {bookmarks.map((l) => (
@@ -159,12 +250,19 @@ export function HubDashboard() {
   )
 }
 
-function Panel({ icon, title, children }: { icon: 'clock' | 'trophy' | 'bookmark'; title: string; children: React.ReactNode }) {
+function Panel({ icon, title, more, children }: { icon: 'clock' | 'trophy' | 'bookmark'; title: string; more?: { to: string; label: string }; children: React.ReactNode }) {
   return (
     <section className="card p-5" aria-label={title}>
-      <h2 className="mb-3 flex items-center gap-2 font-bold">
-        <Icon name={icon} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
-      </h2>
+      <div className="mb-3 flex items-center justify-between gap-2">
+        <h2 className="flex items-center gap-2 font-bold">
+          <Icon name={icon} className="h-5 w-5 text-accent-600 dark:text-accent-400" /> {title}
+        </h2>
+        {more && (
+          <Link to={more.to} className="text-xs font-semibold text-accent-700 hover:underline dark:text-accent-300">
+            {more.label}
+          </Link>
+        )}
+      </div>
       {children}
     </section>
   )
