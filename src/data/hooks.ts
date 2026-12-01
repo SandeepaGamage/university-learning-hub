@@ -1,8 +1,13 @@
 import { useQuery } from '@tanstack/react-query'
 import { localRepository } from './local/localRepository'
 import type { ContentRepository } from './repository'
+import { createSupabaseRepository } from './supabase/supabaseRepository'
+import { supabase } from '@/lib/supabase'
 
-const repo: ContentRepository = localRepository
+// Content comes from Supabase once sign-in exists (Phase 6) and VITE_CONTENT_SOURCE=supabase is set.
+// Until then the site uses the built-in preview content.
+const repo: ContentRepository =
+  import.meta.env.VITE_CONTENT_SOURCE === 'supabase' && supabase ? createSupabaseRepository(supabase) : localRepository
 
 export const useUnits = () => useQuery({ queryKey: ['units'], queryFn: () => repo.listUnits() })
 export const useUnit = (slug: string | undefined) => useQuery({ queryKey: ['unit', slug], queryFn: () => repo.getUnitBySlug(slug!), enabled: !!slug })
