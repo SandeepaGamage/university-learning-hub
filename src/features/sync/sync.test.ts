@@ -13,6 +13,7 @@ function fakeRpc(handler: (ops: { id: string; type: string }[], fn: string) => {
     if (fn === 'my_flashcards') return flashcards ? { data: flashcards, error: null } : { data: null, error: MISSING }
     if (fn === 'my_notes') return notes ? { data: notes, error: null } : { data: null, error: MISSING }
     if (fn === 'my_planner') return { data: { assessments: {}, plan: {} }, error: null }
+    if (fn === 'my_library') return { data: { links: {}, collections: {} }, error: null }
     const r = handler(args!.ops as { id: string; type: string }[], fn)
     return { data: r.data ?? null, error: r.error ?? null }
   }
@@ -28,7 +29,7 @@ describe('sync', () => {
     const [a, b] = progressOutbox.get()
     const { rpc, calls } = fakeRpc(() => ({ data: { applied: [a.id], pending: [b.id] } }))
     await syncOnce(rpc, true)
-    expect(calls).toEqual(['apply_progress_ops', 'my_progress', 'my_flashcards', 'my_notes', 'my_planner'])
+    expect(calls).toEqual(['apply_progress_ops', 'my_progress', 'my_flashcards', 'my_notes', 'my_planner', 'my_library'])
     expect(progressOutbox.get().map((o) => o.id)).toEqual([b.id])
     expect(progress.get().lessons['eco100.w1.a'].status).toBe('completed')
     // The unpublished lesson is still remembered locally.
@@ -105,5 +106,19 @@ describe('sync', () => {
     expect(sentTo).toEqual(['apply_note_ops'])
     expect(progressOutbox.get()).toEqual([])
     expect(progress.get().highlights.h1.color).toBe('yellow')
+  })
+  it('goal changes go to their own database function; a later change for the same day replaces an unsent one', async () => {
+    progress.setGoal('2026-12-01', 'minutes', 30)
+    progress.setGoal('2026-12-01', 'questions', 10)
+    expect(progressOutbox.get()).toHaveLength(1)
+    const sentTo: string[] = []
+    const ok = fakeRpc((ops, fn) => (sentTo.push(fn), { data: { applied: ops.map((o) => o.id), pending: [] } }))
+    await syncOnce(ok.rpc, true)
+    expect(sentTo).toEqual(['apply_goal_ops'])
+    expect(progress.get().goals).toEqual([{ day: '2026-12-01', kind: 'questions', target: 10 }])
+    // The account's goals arrive with the activity; ones not sent yet are kept.
+    progress.setGoal('2026-12-02', 'cards', 20)
+    progress.mergeGoals([{ day: '2026-11-01', kind: 'any', target: 1 }])
+    expect(progress.get().goals.map((g) => g.day)).toEqual(['2026-11-01', '2026-12-02'])
   })
 })

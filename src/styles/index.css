@@ -20,7 +20,7 @@
 }
 
 @layer base {
-  html { -webkit-tap-highlight-color: transparent; }
+  html { -webkit-tap-highlight-color: transparent; font-family: var(--font-read, Inter, system-ui, sans-serif); }
   body { @apply bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-200; }
   h1, h2, h3, h4 { @apply text-slate-900 dark:text-white; }
   ::selection { @apply bg-accent-200 dark:bg-accent-800; }
@@ -34,7 +34,7 @@
   .btn-soft { @apply btn bg-accent-50 text-accent-700 hover:bg-accent-100 dark:bg-accent-900/40 dark:text-accent-200 dark:hover:bg-accent-900/70; }
   .btn-ghost { @apply btn text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800; }
   .input { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-accent-500 focus:ring-2 focus:ring-accent-500/30 dark:border-slate-700 dark:bg-slate-900; }
-  .prose-lesson { @apply max-w-none text-[15.5px] leading-7 text-slate-700 dark:text-slate-300; }
+  .prose-lesson { @apply max-w-none text-slate-700 dark:text-slate-300; font-size: 0.97rem; line-height: var(--read-leading, 1.8); }
   .prose-lesson p { @apply my-3; }
   .prose-lesson ul { @apply my-3 list-disc space-y-1.5 pl-6; }
   .prose-lesson ol { @apply my-3 list-decimal space-y-1.5 pl-6; }
@@ -48,9 +48,26 @@
   .formula { @apply my-3 overflow-x-auto rounded-xl bg-slate-100 px-4 py-3 text-center font-mono text-[15px] text-slate-900 dark:bg-slate-800 dark:text-slate-100; }
 }
 
+/* Reduced motion: the device setting (unless the student chose full motion), or the student's own choice. */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  html:not(.motion-full) *, html:not(.motion-full) *::before, html:not(.motion-full) *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+
+/* High contrast: stronger text, borders and focus rings, in light and dark. */
+html.hc body { color: #020617; }
+html.hc.dark body { color: #fff; }
+html.hc .prose-lesson, html.hc .text-slate-700, html.hc .text-slate-600, html.hc .text-slate-500, html.hc .text-slate-400 { color: #0f172a; }
+html.hc.dark .prose-lesson, html.hc.dark .text-slate-700, html.hc.dark .text-slate-600, html.hc.dark .text-slate-500, html.hc.dark .text-slate-400, html.hc.dark .text-slate-300 { color: #f8fafc; }
+html.hc .card, html.hc .input, html.hc .border-slate-200, html.hc .border-slate-300 { border-color: #334155; }
+html.hc.dark .card, html.hc.dark .input, html.hc.dark .border-slate-700, html.hc.dark .border-slate-800 { border-color: #cbd5e1; }
+html.hc a:not(.btn):not(.btn-primary):not(.btn-soft):not(.btn-ghost):not(.card) { text-decoration: underline; text-underline-offset: 2px; }
+html.hc :focus-visible { box-shadow: 0 0 0 4px #f59e0b; }
+
+/* Focus reading: everything around the lesson is hidden until it is switched off. */
+html.focus-reading [data-chrome] { display: none !important; }
+html.focus-reading [data-unit-grid] { grid-template-columns: minmax(0, 1fr) !important; }
+html.focus-reading [data-reading] { margin-left: auto; margin-right: auto; }
 
 @layer components {
   .tbl-wrap { @apply my-4 overflow-x-auto; }

@@ -13,6 +13,8 @@ import { useDates, usePreferences } from '@/features/preferences/preferences'
 import { useStudyCards } from '@/features/review/useStudyCards'
 import { dueSummary, remaining } from '@/features/review/deck'
 import { addDays, daysBetween } from '@/lib/dates'
+import { UNIT_WORD, currentStreak, goalFor, goalProgress, yearRange } from '@/features/insights/activity'
+import { useActivity } from '@/features/insights/useInsights'
 
 type Found = LessonSummary & { unit: Unit }
 
@@ -51,6 +53,11 @@ export function HubDashboard() {
     .slice(0, 3)
   const planToday = Object.values(state.plan).filter((p) => p.day === today)
   const planLeft = planToday.filter((p) => p.status === 'todo')
+  const [from, to] = yearRange(today)
+  const { activity } = useActivity(from, to)
+  const goal = goalFor(today, state.goals)
+  const streak = currentStreak(activity, state.goals, today)
+  const [goalDone, goalNeed] = goalProgress(activity[today], goal)
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:py-10">
@@ -80,8 +87,24 @@ export function HubDashboard() {
             : 'All your units in one place. Your progress is saved on this device.'}
       </PageHeader>
 
-      {(comingUp.length > 0 || planToday.length > 0) && (
-        <section aria-label="Coming up" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <section aria-label="Coming up" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <Link to="/progress" className="card flex items-center gap-3 p-4 transition hover:shadow-md">
+            <Icon name="flame" className={`h-9 w-9 shrink-0 ${streak ? 'text-amber-500' : 'text-slate-300 dark:text-slate-600'}`} />
+            <div className="min-w-0">
+              <div className="font-bold">{streak} day streak</div>
+              <div className="flex items-center gap-1 text-xs text-slate-500">
+                {goalDone >= goalNeed ? (
+                  <>
+                    <Icon name="check" className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> Today's goal met
+                  </>
+                ) : goal.kind === 'any' ? (
+                  'Study something today to keep it going'
+                ) : (
+                  `Today: ${goalDone} of ${goalNeed} ${UNIT_WORD[goal.kind]}`
+                )}
+              </div>
+            </div>
+          </Link>
           {comingUp.map(({ id, a, days }) => {
             const u = unitById.get(a.unit)
             return (
@@ -110,7 +133,6 @@ export function HubDashboard() {
             </Link>
           )}
         </section>
-      )}
 
       <section aria-labelledby="units-heading">
         <h2 id="units-heading" className="mb-4 text-lg font-bold">

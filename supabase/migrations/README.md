@@ -13,6 +13,9 @@ Migrations are applied to the development project first and tested, then to prod
 | `…190000_spaced_repetition` | `personal_decks`, `personal_cards`, `card_schedules`, `card_reviews` (each visible only to its owner), starting schedules made from old "known / still learning" marks (the old rows are kept), and the `apply_flashcard_ops` / `my_flashcards` functions |
 | `…200000_notes_and_highlights` | `notes` (title, text, tags, pinned) and `highlights` (lesson key and version, quoted words with context, colour, note), each visible only to its owner, and the `apply_note_ops` / `my_notes` functions |
 | `…210000_assessments_and_planner` | `assessments` (dates, what they cover, weight) and `plan_items` (study plan tasks), each visible only to its owner, and the `apply_planner_ops` / `my_planner` functions |
+| `…220000_goals_and_activity` | `study_goals` (each change of daily goal, from the day it starts, visible only to its owner), `apply_goal_ops`, and `my_activity` / `my_question_stats`, which count study days and right answers straight from existing records |
+| `…230000_library` | `saved_links` (web addresses only, with title, note and tags) and `collections` (named groups that hold references such as `lesson:<key>` or `note:<id>`, never copies), each visible only to its owner, and the `apply_library_ops` / `my_library` functions |
+| `…240000_documents` | private Storage bucket `documents` (10 MB a file, safe types only) with folder-per-student rules, the `documents` table (name, type, size, unit, note, tags), and `start_document_upload` / `finish_document_upload` / `my_document_usage`, which keep each student within 100 MB |
 
 ## How content gets published
 

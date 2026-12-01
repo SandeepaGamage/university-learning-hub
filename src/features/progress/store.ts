@@ -116,6 +116,35 @@ export interface PlanItem {
   editedAt: number
 }
 
+/** A web page saved to the library. */
+export interface SavedLink {
+  unit: string | null
+  url: string
+  title: string
+  note: string
+  tags: string[]
+  createdAt: number
+  editedAt: number
+}
+/** A reference to something in the library: "lesson:<key>", "question:<key>", "note:<id>", "link:<id>" or "doc:<id>". */
+export type LibraryRef = `${'lesson' | 'question' | 'note' | 'link' | 'doc'}:${string}`
+/** A named group of library items. It holds references, never copies. */
+export interface Collection {
+  name: string
+  description: string
+  items: LibraryRef[]
+  createdAt: number
+  editedAt: number
+}
+
+export type GoalKind = 'any' | 'minutes' | 'questions' | 'cards' | 'lessons'
+/** A daily study goal, in force from `day` (in the student's time zone) until the next change. */
+export interface Goal {
+  day: string
+  kind: GoalKind
+  target: number
+}
+
 export interface ProgressState {
   v: 1
   /** Last answer to each question, by question key. */
@@ -137,6 +166,10 @@ export interface ProgressState {
   highlights: Record<string, Highlight>
   assessments: Record<string, Assessment>
   plan: Record<string, PlanItem>
+  /** Every change of daily goal, oldest first. */
+  goals: Goal[]
+  links: Record<string, SavedLink>
+  collections: Record<string, Collection>
 }
 
 /** One change, as sent to the database's apply_progress_ops function. */
@@ -155,6 +188,9 @@ export type ProgressOp = { id: string; at: string; key?: string } & (
   | ({ type: 'highlight'; key: string; deleted?: boolean } & Partial<Omit<Highlight, 'createdAt' | 'editedAt'>>)
   | ({ type: 'assessment'; key: string; deleted?: boolean } & Partial<Omit<Assessment, 'editedAt' | 'due'> & { due: string }>)
   | ({ type: 'plan_item'; key: string; deleted?: boolean } & Partial<Omit<PlanItem, 'editedAt'>>)
+  | { type: 'goal'; key: string; day: string; kind: GoalKind; target: number }
+  | ({ type: 'link'; key: string; deleted?: boolean } & Partial<Omit<SavedLink, 'createdAt' | 'editedAt'>>)
+  | ({ type: 'collection'; key: string; deleted?: boolean } & Partial<Omit<Collection, 'createdAt' | 'editedAt'>>)
 )
 
 /** Actions saved by apply_flashcard_ops rather than apply_progress_ops. */
@@ -163,12 +199,16 @@ export const FLASHCARD_OPS = new Set<ProgressOp['type']>(['review', 'deck', 'pca
 export const NOTE_OPS = new Set<ProgressOp['type']>(['note', 'highlight'])
 /** Actions saved by apply_planner_ops. */
 export const PLANNER_OPS = new Set<ProgressOp['type']>(['assessment', 'plan_item'])
+/** Actions saved by apply_goal_ops. */
+export const GOAL_OPS = new Set<ProgressOp['type']>(['goal'])
+/** Actions saved by apply_library_ops. */
+export const LIBRARY_OPS = new Set<ProgressOp['type']>(['link', 'collection'])
 
 type NewOp = ProgressOp extends infer T ? (T extends ProgressOp ? Omit<T, 'id' | 'at'> : never) : never
 
 const KEY = 'ulh-progress-v1'
 const OUTBOX = 'ulh-outbox-v1'
-export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [], schedules: {}, reviews: [], decks: {}, pcards: {}, notes: {}, highlights: {}, assessments: {}, plan: {} })
+export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [], schedules: {}, reviews: [], decks: {}, pcards: {}, notes: {}, highlights: {}, assessments: {}, plan: {}, goals: [], links: {}, collections: {} })
 
 function read<T>(key: string, fallback: T, ok: (x: unknown) => boolean): T {
   try {
@@ -213,7 +253,7 @@ function set(update: (s: ProgressState) => ProgressState) {
   listeners.forEach((l) => l())
 }
 /** Later changes to the same lesson, bookmark or card replace earlier unsent ones. */
-const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card', 'deck', 'pcard', 'note', 'highlight', 'assessment', 'plan_item'])
+const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card', 'deck', 'pcard', 'note', 'highlight', 'assessment', 'plan_item', 'goal', 'link', 'collection'])
 
 function queue(op: NewOp, id = uuid()) {
   const keep = REPLACEABLE.has(op.type) ? outbox.filter((o) => !(o.type === op.type && o.key === op.key)) : outbox
@@ -367,6 +407,7 @@ export const progress = {
       return { ...s, notes }
     })
     queue({ type: 'note', key: id, deleted: true })
+    this.removeFromCollections(`note:${id}`)
   },
   /** Save a new highlight, or change the colour or note of an existing one (its place never moves). */
   saveHighlight(id: string, h: Omit<Highlight, 'createdAt' | 'editedAt'>) {
@@ -416,6 +457,56 @@ export const progress = {
     for (const id of remove) queue({ type: 'plan_item', key: id, deleted: true })
     for (const [id, p] of save) queue({ type: 'plan_item', key: id, ...p })
   },
+  saveLink(id: string, link: Omit<SavedLink, 'createdAt' | 'editedAt'>) {
+    const clean = { ...link, url: link.url.trim().slice(0, 2000), title: link.title.trim().slice(0, 200), note: link.note.slice(0, 2000), tags: cleanTags(link.tags) }
+    set((s) => ({ ...s, links: { ...s.links, [id]: { ...clean, createdAt: s.links[id]?.createdAt ?? Date.now(), editedAt: Date.now() } } }))
+    queue({ type: 'link', key: id, ...clean })
+  },
+  deleteLink(id: string) {
+    set((s) => {
+      const links = { ...s.links }
+      delete links[id]
+      return { ...s, links }
+    })
+    queue({ type: 'link', key: id, deleted: true })
+    this.removeFromCollections(`link:${id}`)
+  },
+  saveCollection(id: string, c: Omit<Collection, 'createdAt' | 'editedAt'>) {
+    const clean = { name: c.name.trim().slice(0, 80), description: c.description.slice(0, 500), items: [...new Set(c.items)].slice(0, 500) }
+    set((s) => ({ ...s, collections: { ...s.collections, [id]: { ...clean, createdAt: s.collections[id]?.createdAt ?? Date.now(), editedAt: Date.now() } } }))
+    queue({ type: 'collection', key: id, ...clean })
+  },
+  deleteCollection(id: string) {
+    set((s) => {
+      const collections = { ...s.collections }
+      delete collections[id]
+      return { ...s, collections }
+    })
+    queue({ type: 'collection', key: id, deleted: true })
+  },
+  /** Add or take out one item. */
+  toggleInCollection(id: string, ref: LibraryRef) {
+    const c = state.collections[id]
+    if (!c) return
+    this.saveCollection(id, { ...c, items: c.items.includes(ref) ? c.items.filter((x) => x !== ref) : [...c.items, ref] })
+  },
+  /** When something is deleted, it leaves every collection too. */
+  removeFromCollections(ref: LibraryRef) {
+    for (const [id, c] of Object.entries(state.collections)) if (c.items.includes(ref)) this.saveCollection(id, { ...c, items: c.items.filter((x) => x !== ref) })
+  },
+  /** Set the daily goal from `day` (today) on. */
+  setGoal(day: string, kind: GoalKind, target: number) {
+    const t = Math.min(1000, Math.max(1, Math.round(target)))
+    set((s) => ({ ...s, goals: withGoal(s.goals, { day, kind, target: t }) }))
+    queue({ type: 'goal', key: day, day, kind, target: t })
+  },
+  /** Take the account's goals, keeping changes not sent yet. */
+  mergeGoals(server: Goal[]) {
+    const pending = outbox.filter((o): o is Extract<ProgressOp, { type: 'goal' }> => o.type === 'goal')
+    let goals = [...server].sort((a, b) => a.day.localeCompare(b.day))
+    for (const o of pending) goals = withGoal(goals, { day: o.day, kind: o.kind, target: o.target })
+    if (JSON.stringify(goals) !== JSON.stringify(state.goals)) set((s) => ({ ...s, goals }))
+  },
   /**
    * Replace local progress with what the account holds, keeping local changes that have not been
    * saved to the account yet (they are still in the outbox).
@@ -456,7 +547,7 @@ export const progressOutbox = {
  * What the account sends back. The flashcard parts are missing until the database has the
  * spaced-repetition update; local copies are kept as they are until then.
  */
-type Optional = 'schedules' | 'reviews' | 'decks' | 'pcards' | 'notes' | 'highlights' | 'assessments' | 'plan'
+type Optional = 'goals' | 'links' | 'collections' | 'schedules' | 'reviews' | 'decks' | 'pcards' | 'notes' | 'highlights' | 'assessments' | 'plan'
 export type ServerProgress = Omit<ProgressState, 'v' | 'mistakes' | Optional> & Partial<Pick<ProgressState, Optional>>
 
 export function mergeProgress(local: ProgressState, server: ServerProgress, pending: ProgressOp[]): ProgressState {
@@ -494,7 +585,14 @@ export function mergeProgress(local: ProgressState, server: ServerProgress, pend
     highlights: server.highlights ? keepLocal(server.highlights, local.highlights) : local.highlights,
     assessments: server.assessments ? keepLocal(server.assessments, local.assessments) : local.assessments,
     plan: server.plan ? keepLocal(server.plan, local.plan) : local.plan,
+    goals: local.goals,
+    links: server.links ? keepLocal(server.links, local.links) : local.links,
+    collections: server.collections ? keepLocal(server.collections, local.collections) : local.collections,
   }
+}
+
+function withGoal(goals: Goal[], g: Goal): Goal[] {
+  return [...goals.filter((x) => x.day !== g.day), g].sort((a, b) => a.day.localeCompare(b.day))
 }
 
 export function useProgress(): ProgressState {

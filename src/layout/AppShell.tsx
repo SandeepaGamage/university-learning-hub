@@ -1,7 +1,8 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { Icon } from '@/components/Icon'
-import { preferences, useApplyTheme } from '@/features/preferences/preferences'
+import { preferences, useApplyTheme, usePreferences } from '@/features/preferences/preferences'
+import { useApplyReading } from '@/features/preferences/reading'
 import { usePreferencesSync } from '@/features/preferences/sync'
 import { MainMenu } from './MainMenu'
 import { contentFromDatabase, contentRepo, useUnits } from '@/data/hooks'
@@ -16,6 +17,7 @@ import { promptInstall, useInstall } from '@/lib/install'
 
 export function AppShell() {
   const dark = useApplyTheme()
+  useApplyReading(usePreferences())
   const auth = useAuth()
   useSyncEngine(auth.client, !!auth.session)
   usePreferencesSync(auth.client, auth.session?.user.id ?? null)
@@ -28,12 +30,12 @@ export function AppShell() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:shadow">
         Skip to content
       </a>
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/85 backdrop-blur dark:border-slate-800 dark:bg-slate-950/85">
+      <header data-chrome className="sticky top-0 z-30 border-b border-slate-200 bg-white/85 backdrop-blur dark:border-slate-800 dark:bg-slate-950/85">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-3 px-4 sm:px-6">
-          <Link to="/" className="flex shrink-0 items-center gap-2 font-extrabold tracking-tight">
-            <img src="/favicon.svg" alt="" className="h-7 w-7" />
+          <Link to="/" className="flex min-w-0 items-center gap-2 font-extrabold tracking-tight">
+            <img src="/favicon.svg" alt="" className="h-7 w-7 shrink-0" />
             <span className="hidden sm:inline">University Learning Hub</span>
-            <span className="sm:hidden">Learning Hub</span>
+            <span className="truncate sm:hidden">Learning Hub</span>
           </Link>
           <nav aria-label="Units" className="ml-2 hidden flex-1 items-center gap-1 overflow-x-auto md:flex">
             {units?.map((u) => (
@@ -49,7 +51,7 @@ export function AppShell() {
               </NavLink>
             ))}
           </nav>
-          <div className="ml-auto flex items-center gap-1">
+          <div className="ml-auto flex shrink-0 items-center gap-1">
             <button type="button" onClick={() => preferences.update({ theme: dark ? 'light' : 'dark' })} className="btn-ghost !px-2.5 max-sm:!hidden" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
               <Icon name={dark ? 'sun' : 'moon'} />
             </button>
@@ -61,11 +63,13 @@ export function AppShell() {
           </div>
         </div>
       </header>
-      <StatusBanners />
+      <div data-chrome>
+        <StatusBanners />
+      </div>
       <div id="main" className="flex-1">
         <Outlet />
       </div>
-      <footer className="border-t border-slate-200 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+      <footer data-chrome className="border-t border-slate-200 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
         University Learning Hub · Study notes built from your lecture materials. Lecture content and extra explanations are always labelled.
       </footer>
     </div>
