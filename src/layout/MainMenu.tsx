@@ -12,6 +12,7 @@ export const SECTIONS: { to: string; label: string; icon: IconName; hint: string
   { to: '/planner', label: 'Planner', icon: 'flag', hint: 'Assessment dates and your study plan' },
   { to: '/review', label: 'Flashcard review', icon: 'cards', hint: 'Cards due today, all units' },
   { to: '/review/decks', label: 'My flashcard decks', icon: 'layers', hint: 'Make your own cards' },
+  { to: '/library', label: 'My Resources', icon: 'bookmark', hint: 'Notes, saved items, links and collections' },
   { to: '/notes', label: 'My notes', icon: 'notes', hint: 'Your notes and lesson highlights' },
   { to: '/focus', label: 'Focus timer', icon: 'clock', hint: 'Timed study sessions' },
   { to: '/settings', label: 'Settings', icon: 'settings', hint: 'Theme, time zone and dates' },

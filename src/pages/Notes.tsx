@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { useQueries } from '@tanstack/react-query'
 import { contentRepo, useUnits } from '@/data/hooks'
 import { blocksToText } from '@/content/blockText'
@@ -29,7 +29,9 @@ export function Notes() {
   const [unit, setUnit] = useState('all')
   const [kind, setKind] = useState<Kind>('all')
   const [tag, setTag] = useState<string | null>(null)
-  const [editing, setEditing] = useState<string | null>(null)
+  const [params] = useSearchParams()
+  // "?note=<id>" opens that note straight away (links from My Resources).
+  const [editing, setEditing] = useState<string | null>(() => params.get('note'))
 
   const unitList = units.data ?? []
   const unitById = new Map(unitList.map((u) => [u.id, u]))

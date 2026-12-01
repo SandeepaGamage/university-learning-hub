@@ -13,6 +13,7 @@ function fakeRpc(handler: (ops: { id: string; type: string }[], fn: string) => {
     if (fn === 'my_flashcards') return flashcards ? { data: flashcards, error: null } : { data: null, error: MISSING }
     if (fn === 'my_notes') return notes ? { data: notes, error: null } : { data: null, error: MISSING }
     if (fn === 'my_planner') return { data: { assessments: {}, plan: {} }, error: null }
+    if (fn === 'my_library') return { data: { links: {}, collections: {} }, error: null }
     const r = handler(args!.ops as { id: string; type: string }[], fn)
     return { data: r.data ?? null, error: r.error ?? null }
   }
@@ -28,7 +29,7 @@ describe('sync', () => {
     const [a, b] = progressOutbox.get()
     const { rpc, calls } = fakeRpc(() => ({ data: { applied: [a.id], pending: [b.id] } }))
     await syncOnce(rpc, true)
-    expect(calls).toEqual(['apply_progress_ops', 'my_progress', 'my_flashcards', 'my_notes', 'my_planner'])
+    expect(calls).toEqual(['apply_progress_ops', 'my_progress', 'my_flashcards', 'my_notes', 'my_planner', 'my_library'])
     expect(progressOutbox.get().map((o) => o.id)).toEqual([b.id])
     expect(progress.get().lessons['eco100.w1.a'].status).toBe('completed')
     // The unpublished lesson is still remembered locally.

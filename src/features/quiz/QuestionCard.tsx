@@ -4,6 +4,7 @@ import { SOURCE_LABEL } from '@/content/schema/questions'
 import { renderInline } from '@/content/inline'
 import { Badge } from '@/components/ui'
 import { Icon } from '@/components/Icon'
+import { progress, useProgress } from '@/features/progress/store'
 import { isCorrect, optionOrder, parseNum, seeded, type Response } from './grading'
 
 const KIND: Record<Question['kind'], string> = { concept: 'Concept', scenario: 'Scenario', application: 'Application', calculation: 'Calculation' }
@@ -49,6 +50,7 @@ export function QuestionCard({ q, periodLabel = 'Week', number, total, seed = 1,
   const [showHint, setShowHint] = useState(false)
   const submitted = result !== null
   const id = `q-${q.key}`
+  const saved = !!useProgress().bookmarks[q.key]
 
   const canSubmit =
     q.type === 'num' ? !Number.isNaN(parseNum(text)) : q.type === 'short' ? true : q.type === 'multi' ? choices.length > 0 : q.type === 'match' ? Object.keys(pairs).length === q.pairs.length : choice !== null
@@ -92,7 +94,16 @@ export function QuestionCard({ q, periodLabel = 'Week', number, total, seed = 1,
         )}
         <Badge tone="sky">{TYPE[q.type]}</Badge>
         <Badge tone="amber">{KIND[q.kind]}</Badge>
-        <span className="ml-auto">
+        <span className="ml-auto flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => progress.toggleBookmark(q.key)}
+            aria-pressed={saved}
+            className={`inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-semibold transition hover:bg-slate-200 dark:hover:bg-slate-800 ${saved ? 'text-amber-600 dark:text-amber-400' : 'text-slate-500'}`}
+            title={saved ? 'Saved to My Resources' : 'Save this question to My Resources'}
+          >
+            <Icon name="bookmark" className="h-3.5 w-3.5" /> {saved ? 'Saved' : 'Save'}
+          </button>
           <SourceTag q={q} />
         </span>
       </div>
