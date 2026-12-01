@@ -28,7 +28,10 @@ npm run check      # lint + type check + tests + production build (what CI runs)
 | `src/interactives/` | Trusted interactive components and their prop schemas. Lessons reference them by key, e.g. `core.StepDiagram`. |
 | `src/design/accents.ts` | Approved unit accent palettes. Units store only the palette name. |
 | `src/data/` | Content repository interface. `local/` holds the audited unit structure until Supabase is connected. |
-| `supabase/migrations/` | Database schema (Phase 3). |
+| `supabase/migrations/` | Database schema, security rules and publishing functions. See its README. |
+| `supabase/tests/` | Database tests (run in an in-memory Postgres). |
+| `content/` | Migrated course content as validated JSON, one folder per unit. |
+| `scripts/migrate-legacy/` | The tool that converted the four original study sites. |
 | `docs/` | Architecture and workflow notes. |
 
 ## Plan
@@ -39,8 +42,8 @@ The approved audit and architecture plan: https://claude.ai/artifact/2Gv1b2Qu7fo
 | --- | --- |
 | 1. Audit and plan | Done, approved 1 Dec 2026 |
 | 2. Foundation (this code) | In review |
-| 3. Database (Supabase) | Waiting for Supabase setup |
-| 4. Content migration | Not started |
+| 3. Database (Supabase) | In review: development database set up |
+| 4. Content migration | Conversion tool done; upload waits for the review screen |
 | 5. Student experience, interactive library | Not started |
 | 6. Accounts, cloud progress, focus timer, offline app | Not started |
 | 7. Content review and Claude workflow | Not started |
