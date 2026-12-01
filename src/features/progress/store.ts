@@ -80,6 +80,42 @@ export interface Highlight {
   editedAt: number
 }
 
+export type AssessmentKind = 'quiz' | 'test' | 'exam' | 'assignment' | 'presentation' | 'other'
+/** A quiz, exam or assignment date the student added. */
+export interface Assessment {
+  unit: string
+  /** The unit quiz it matches, e.g. "eco100.q1". */
+  quiz: string | null
+  title: string
+  kind: AssessmentKind
+  /** When it is due (ms). */
+  due: number
+  /** Which weeks or topics it covers. */
+  weeks: number[]
+  weight: number | null
+  notes: string
+  completed: boolean
+  editedAt: number
+}
+export type PlanKind = 'lesson' | 'practice' | 'flashcards' | 'review' | 'custom'
+/** One task in the study plan. */
+export interface PlanItem {
+  /** Calendar day in the student's time zone. */
+  day: string
+  unit: string | null
+  assessment: string | null
+  kind: PlanKind
+  /** A lesson key, or a week number for practice. */
+  target: string | null
+  title: string
+  minutes: number
+  status: 'todo' | 'done' | 'skipped'
+  /** Planner tasks may be replaced when the plan is made again; the student's own never are. */
+  source: 'auto' | 'manual'
+  position: number
+  editedAt: number
+}
+
 export interface ProgressState {
   v: 1
   /** Last answer to each question, by question key. */
@@ -99,6 +135,8 @@ export interface ProgressState {
   pcards: Record<string, PersonalCard>
   notes: Record<string, Note>
   highlights: Record<string, Highlight>
+  assessments: Record<string, Assessment>
+  plan: Record<string, PlanItem>
 }
 
 /** One change, as sent to the database's apply_progress_ops function. */
@@ -115,18 +153,22 @@ export type ProgressOp = { id: string; at: string; key?: string } & (
   | { type: 'pcard'; key: string; deck?: string; front?: string; back?: string; deleted?: boolean }
   | ({ type: 'note'; key: string; deleted?: boolean } & Partial<{ unit: string | null; lesson: string | null; title: string; body: string; tags: string[]; pinned: boolean }>)
   | ({ type: 'highlight'; key: string; deleted?: boolean } & Partial<Omit<Highlight, 'createdAt' | 'editedAt'>>)
+  | ({ type: 'assessment'; key: string; deleted?: boolean } & Partial<Omit<Assessment, 'editedAt' | 'due'> & { due: string }>)
+  | ({ type: 'plan_item'; key: string; deleted?: boolean } & Partial<Omit<PlanItem, 'editedAt'>>)
 )
 
 /** Actions saved by apply_flashcard_ops rather than apply_progress_ops. */
 export const FLASHCARD_OPS = new Set<ProgressOp['type']>(['review', 'deck', 'pcard'])
 /** Actions saved by apply_note_ops. */
 export const NOTE_OPS = new Set<ProgressOp['type']>(['note', 'highlight'])
+/** Actions saved by apply_planner_ops. */
+export const PLANNER_OPS = new Set<ProgressOp['type']>(['assessment', 'plan_item'])
 
 type NewOp = ProgressOp extends infer T ? (T extends ProgressOp ? Omit<T, 'id' | 'at'> : never) : never
 
 const KEY = 'ulh-progress-v1'
 const OUTBOX = 'ulh-outbox-v1'
-export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [], schedules: {}, reviews: [], decks: {}, pcards: {}, notes: {}, highlights: {} })
+export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [], schedules: {}, reviews: [], decks: {}, pcards: {}, notes: {}, highlights: {}, assessments: {}, plan: {} })
 
 function read<T>(key: string, fallback: T, ok: (x: unknown) => boolean): T {
   try {
@@ -171,7 +213,7 @@ function set(update: (s: ProgressState) => ProgressState) {
   listeners.forEach((l) => l())
 }
 /** Later changes to the same lesson, bookmark or card replace earlier unsent ones. */
-const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card', 'deck', 'pcard', 'note', 'highlight'])
+const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card', 'deck', 'pcard', 'note', 'highlight', 'assessment', 'plan_item'])
 
 function queue(op: NewOp, id = uuid()) {
   const keep = REPLACEABLE.has(op.type) ? outbox.filter((o) => !(o.type === op.type && o.key === op.key)) : outbox
@@ -344,6 +386,36 @@ export const progress = {
     })
     queue({ type: 'highlight', key: id, deleted: true })
   },
+  saveAssessment(id: string, a: Omit<Assessment, 'editedAt'>) {
+    const clean = { ...a, title: a.title.trim().slice(0, 120), notes: a.notes.slice(0, 2000), weeks: [...new Set(a.weeks)].filter((w) => w >= 1 && w <= 60).sort((x, y) => x - y) }
+    set((s) => ({ ...s, assessments: { ...s.assessments, [id]: { ...clean, editedAt: Date.now() } } }))
+    queue({ type: 'assessment', key: id, ...clean, due: new Date(clean.due).toISOString() })
+  },
+  /** Deletes an assessment. Its tasks stay in the plan, no longer linked to it. */
+  deleteAssessment(id: string) {
+    const linked = Object.entries(state.plan).filter(([, p]) => p.assessment === id)
+    set((s) => {
+      const assessments = { ...s.assessments }
+      delete assessments[id]
+      const plan = { ...s.plan }
+      for (const [k, p] of linked) plan[k] = { ...p, assessment: null }
+      return { ...s, assessments, plan }
+    })
+    queue({ type: 'assessment', key: id, deleted: true })
+  },
+  /** Add or change plan tasks, and remove others, in one go. */
+  savePlan(changes: { save?: [string, Omit<PlanItem, 'editedAt'>][]; remove?: string[] }) {
+    const save = (changes.save ?? []).map(([id, p]) => [id, { ...p, title: p.title.trim().slice(0, 160), minutes: Math.min(480, Math.max(5, Math.round(p.minutes))) }] as const)
+    const remove = changes.remove ?? []
+    set((s) => {
+      const plan = { ...s.plan }
+      for (const id of remove) delete plan[id]
+      for (const [id, p] of save) plan[id] = { ...p, editedAt: Date.now() }
+      return { ...s, plan }
+    })
+    for (const id of remove) queue({ type: 'plan_item', key: id, deleted: true })
+    for (const [id, p] of save) queue({ type: 'plan_item', key: id, ...p })
+  },
   /**
    * Replace local progress with what the account holds, keeping local changes that have not been
    * saved to the account yet (they are still in the outbox).
@@ -384,7 +456,7 @@ export const progressOutbox = {
  * What the account sends back. The flashcard parts are missing until the database has the
  * spaced-repetition update; local copies are kept as they are until then.
  */
-type Optional = 'schedules' | 'reviews' | 'decks' | 'pcards' | 'notes' | 'highlights'
+type Optional = 'schedules' | 'reviews' | 'decks' | 'pcards' | 'notes' | 'highlights' | 'assessments' | 'plan'
 export type ServerProgress = Omit<ProgressState, 'v' | 'mistakes' | Optional> & Partial<Pick<ProgressState, Optional>>
 
 export function mergeProgress(local: ProgressState, server: ServerProgress, pending: ProgressOp[]): ProgressState {
@@ -420,6 +492,8 @@ export function mergeProgress(local: ProgressState, server: ServerProgress, pend
     pcards: server.pcards ? keepLocal(server.pcards, local.pcards) : local.pcards,
     notes: server.notes ? keepLocal(server.notes, local.notes) : local.notes,
     highlights: server.highlights ? keepLocal(server.highlights, local.highlights) : local.highlights,
+    assessments: server.assessments ? keepLocal(server.assessments, local.assessments) : local.assessments,
+    plan: server.plan ? keepLocal(server.plan, local.plan) : local.plan,
   }
 }
 

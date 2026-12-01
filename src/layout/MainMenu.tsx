@@ -8,6 +8,7 @@ import { useAuth } from '@/features/auth/auth'
 /** Main sections of the app. New sections are added here as they are built. */
 export const SECTIONS: { to: string; label: string; icon: IconName; hint: string }[] = [
   { to: '/', label: 'Dashboard', icon: 'home', hint: 'Your units and recent study' },
+  { to: '/planner', label: 'Planner', icon: 'flag', hint: 'Assessment dates and your study plan' },
   { to: '/review', label: 'Flashcard review', icon: 'cards', hint: 'Cards due today, all units' },
   { to: '/review/decks', label: 'My flashcard decks', icon: 'layers', hint: 'Make your own cards' },
   { to: '/notes', label: 'My notes', icon: 'notes', hint: 'Your notes and lesson highlights' },

@@ -1,6 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { FLASHCARD_OPS, NOTE_OPS, progress, progressOutbox, type ProgressOp, type ServerProgress } from '@/features/progress/store'
+import { FLASHCARD_OPS, NOTE_OPS, PLANNER_OPS, progress, progressOutbox, type ProgressOp, type ServerProgress } from '@/features/progress/store'
 
 /**
  * Sends saved-on-device study actions to the student's account and pulls back what their other
@@ -36,7 +36,7 @@ const isNetwork = (e: { message: string }) => /fetch|network|Failed to fetch|Loa
 const isMissing = (e: { message: string; code?: string }) => e.code === 'PGRST202' || e.code === '42883' || /Could not find the function/i.test(e.message)
 
 /** Which database function saves each kind of action. */
-const rpcFor = (o: ProgressOp) => (FLASHCARD_OPS.has(o.type) ? 'apply_flashcard_ops' : NOTE_OPS.has(o.type) ? 'apply_note_ops' : 'apply_progress_ops')
+const rpcFor = (o: ProgressOp) => (FLASHCARD_OPS.has(o.type) ? 'apply_flashcard_ops' : NOTE_OPS.has(o.type) ? 'apply_note_ops' : PLANNER_OPS.has(o.type) ? 'apply_planner_ops' : 'apply_progress_ops')
 
 /** Send the outbox, then pull the account's progress. Safe to call repeatedly. */
 export async function syncOnce(rpc: Rpc, online = typeof navigator === 'undefined' || navigator.onLine): Promise<void> {
@@ -64,10 +64,13 @@ export async function syncOnce(rpc: Rpc, online = typeof navigator === 'undefine
     if (cards.error && !isMissing(cards.error)) throw cards.error
     const notes = await rpc('my_notes')
     if (notes.error && !isMissing(notes.error)) throw notes.error
+    const planner = await rpc('my_planner')
+    if (planner.error && !isMissing(planner.error)) throw planner.error
     progress.mergeFromServer({
       ...(data as ServerProgress),
       ...((cards.error ? {} : cards.data) as Partial<ServerProgress>),
       ...((notes.error ? {} : notes.data) as Partial<ServerProgress>),
+      ...((planner.error ? {} : planner.data) as Partial<ServerProgress>),
     })
     setStatus({ state: 'idle', lastSynced: Date.now() })
   } catch (e) {
