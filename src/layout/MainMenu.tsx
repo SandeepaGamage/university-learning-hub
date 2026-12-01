@@ -15,8 +15,9 @@ export const SECTIONS: { to: string; label: string; icon: IconName; hint: string
   { to: '/library', label: 'My Resources', icon: 'bookmark', hint: 'Notes, saved items, links and collections' },
   { to: '/notes', label: 'My notes', icon: 'notes', hint: 'Your notes and lesson highlights' },
   { to: '/focus', label: 'Focus timer', icon: 'clock', hint: 'Timed study sessions' },
-  { to: '/settings', label: 'Settings', icon: 'settings', hint: 'Theme, time zone and dates' },
-  { to: '/account', label: 'Account', icon: 'user', hint: 'Sign in, sync and offline' },
+  { to: '/break', label: 'Break Room', icon: 'puzzle', hint: 'Short games for a study break' },
+  { to: '/settings', label: 'Settings', icon: 'settings', hint: 'Theme, reading, reminders and dates' },
+  { to: '/account', label: 'Account', icon: 'user', hint: 'Profile, password, your data, sign out' },
 ]
 
 /** The menu button in the top bar: every section, plus the units (the unit tabs are hidden on phones). */

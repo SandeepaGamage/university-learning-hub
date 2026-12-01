@@ -65,7 +65,9 @@ export function accountApi(db: SupabaseClient, uid: string) {
       return r.signedUrl
     },
     async exportAll(): Promise<unknown> {
-      return must(await db.rpc('my_data_export'))
+      const data = must(await db.rpc('my_data_export')) as Record<string, unknown>
+      const games = await db.rpc('my_game_bests')
+      return games.error ? data : { ...data, game_bests: (games.data as Record<string, unknown>[]).map(({ user_id: _, ...r }) => r) }
     },
     /**
      * Delete every file the student has in Storage, then the account and all its data.
