@@ -23,6 +23,8 @@ export const PreferencesSchema = z.object({
     .transform((tz) => (isValidTimeZone(tz) ? tz : null)),
   dateFormat: z.enum(['auto', 'dmy', 'mdy', 'ymd']).catch('auto'),
   timeFormat: z.enum(['auto', '12h', '24h']).catch('auto'),
+  /** How many never-seen flashcards Due Today introduces each day. */
+  newCardsPerDay: z.number().int().min(0).max(200).catch(20),
 })
 export type Preferences = z.infer<typeof PreferencesSchema>
 const KNOWN = Object.keys(PreferencesSchema.shape) as (keyof Preferences)[]

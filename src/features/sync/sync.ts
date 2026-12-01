@@ -1,6 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { progress, progressOutbox, type ProgressOp, type ProgressState } from '@/features/progress/store'
+import { FLASHCARD_OPS, progress, progressOutbox, type ProgressOp, type ServerProgress } from '@/features/progress/store'
 
 /**
  * Sends saved-on-device study actions to the student's account and pulls back what their other
@@ -32,6 +32,11 @@ type Rpc = (fn: string, args?: Record<string, unknown>) => PromiseLike<{ data: u
 
 const BATCH = 200
 const isNetwork = (e: { message: string }) => /fetch|network|Failed to fetch|Load failed|timeout/i.test(e.message)
+/** The database does not have this function yet (an update not applied there). Actions wait, nothing is lost. */
+const isMissing = (e: { message: string; code?: string }) => e.code === 'PGRST202' || e.code === '42883' || /Could not find the function/i.test(e.message)
+
+/** Which database function saves each kind of action. */
+const rpcFor = (o: ProgressOp) => (FLASHCARD_OPS.has(o.type) ? 'apply_flashcard_ops' : 'apply_progress_ops')
 
 /** Send the outbox, then pull the account's progress. Safe to call repeatedly. */
 export async function syncOnce(rpc: Rpc, online = typeof navigator === 'undefined' || navigator.onLine): Promise<void> {
@@ -39,15 +44,25 @@ export async function syncOnce(rpc: Rpc, online = typeof navigator === 'undefine
   setStatus({ state: 'syncing', error: null })
   try {
     const sent = new Set<string>()
+    const unavailable = new Set<string>()
     for (;;) {
-      const batch = progressOutbox.get().filter((o) => !sent.has(o.id)).slice(0, BATCH)
-      if (!batch.length) break
+      const next = progressOutbox.get().filter((o) => !sent.has(o.id) && !unavailable.has(rpcFor(o)))
+      if (!next.length) break
+      // Send actions in order, in runs that go to the same database function.
+      const fn = rpcFor(next[0])
+      const batch: ProgressOp[] = []
+      for (const o of next) {
+        if (rpcFor(o) !== fn || batch.length >= BATCH) break
+        batch.push(o)
+      }
       batch.forEach((o) => sent.add(o.id))
-      await sendBatch(rpc, batch)
+      if ((await sendBatch(rpc, fn, batch)) === 'missing') unavailable.add(fn)
     }
     const { data, error } = await rpc('my_progress')
     if (error) throw error
-    progress.mergeFromServer(data as Omit<ProgressState, 'v' | 'mistakes'>)
+    const cards = await rpc('my_flashcards')
+    if (cards.error && !isMissing(cards.error)) throw cards.error
+    progress.mergeFromServer({ ...(data as ServerProgress), ...((cards.error ? {} : cards.data) as Partial<ServerProgress>) })
     setStatus({ state: 'idle', lastSynced: Date.now() })
   } catch (e) {
     const err = e as { message: string }
@@ -55,17 +70,22 @@ export async function syncOnce(rpc: Rpc, online = typeof navigator === 'undefine
   }
 }
 
-async function sendBatch(rpc: Rpc, batch: ProgressOp[]) {
-  const { data, error } = await rpc('apply_progress_ops', { ops: batch })
-  if (!error) return progressOutbox.remove((data as { applied: string[] }).applied)
+async function sendBatch(rpc: Rpc, fn: string, batch: ProgressOp[]): Promise<'ok' | 'missing'> {
+  const { data, error } = await rpc(fn, { ops: batch })
+  if (!error) {
+    progressOutbox.remove((data as { applied: string[] }).applied)
+    return 'ok'
+  }
   if (isNetwork(error)) throw error
+  if (isMissing(error)) return 'missing'
   // One bad action must not block the rest: send them one at a time and drop any the account refuses.
   for (const op of batch) {
-    const r = await rpc('apply_progress_ops', { ops: [op] })
+    const r = await rpc(fn, { ops: [op] })
     if (!r.error) progressOutbox.remove((r.data as { applied: string[] }).applied)
     else if (isNetwork(r.error)) throw r.error
     else progressOutbox.remove([op.id])
   }
+  return 'ok'
 }
 
 /** Keeps the account in sync while signed in: on sign-in, on reconnect, after changes and every few minutes. */

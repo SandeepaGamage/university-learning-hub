@@ -6,8 +6,8 @@ describe('preferences', () => {
   beforeEach(() => preferences.reset())
 
   it('falls back to defaults for missing or invalid values', () => {
-    expect(parsePreferences(null)).toEqual({ theme: 'system', timeZone: null, dateFormat: 'auto', timeFormat: 'auto' })
-    expect(parsePreferences({ theme: 'purple', timeZone: 'Mars/Olympus', dateFormat: 'dmy' })).toEqual({ theme: 'system', timeZone: null, dateFormat: 'dmy', timeFormat: 'auto' })
+    expect(parsePreferences(null)).toEqual({ theme: 'system', timeZone: null, dateFormat: 'auto', timeFormat: 'auto', newCardsPerDay: 20 })
+    expect(parsePreferences({ theme: 'purple', timeZone: 'Mars/Olympus', dateFormat: 'dmy' })).toEqual({ theme: 'system', timeZone: null, dateFormat: 'dmy', timeFormat: 'auto', newCardsPerDay: 20 })
   })
 
   it('a change is saved on the device and waits to be sent', () => {

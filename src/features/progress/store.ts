@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import type { CardSchedule, Rating } from '@/features/review/scheduler'
 
 /**
  * Study progress, saved on this device first so everything works offline and without an account.
@@ -26,6 +27,26 @@ export interface Attempt {
   finishedAt: number
 }
 
+/** One flashcard answer. `day` is the calendar day in the student's time zone. */
+export interface ReviewRecord {
+  id: string
+  key: string
+  rating: Rating
+  at: number
+  day: string
+}
+export interface PersonalDeck {
+  name: string
+  unit: string | null
+  createdAt: number
+}
+export interface PersonalCard {
+  deck: string
+  front: string
+  back: string
+  createdAt: number
+}
+
 export interface ProgressState {
   v: 1
   /** Last answer to each question, by question key. */
@@ -37,6 +58,12 @@ export interface ProgressState {
   cards: Record<string, 'known' | 'learning'>
   attempts: Attempt[]
   focus: FocusRecord[]
+  /** Spaced-repetition schedule per card key (built-in keys, or "p.<id>" for the student's own cards). */
+  schedules: Record<string, CardSchedule>
+  /** Recent flashcard answers, newest first. */
+  reviews: ReviewRecord[]
+  decks: Record<string, PersonalDeck>
+  pcards: Record<string, PersonalCard>
 }
 
 /** One change, as sent to the database's apply_progress_ops function. */
@@ -48,13 +75,19 @@ export type ProgressOp = { id: string; at: string; key?: string } & (
   | { type: 'answer'; key: string; attemptId: string; unit: string; mode: string; title: string; correct: boolean; response?: unknown }
   | { type: 'attempt_finish'; attemptId: string; unit: string; mode: string; title: string; score: number; total: number }
   | { type: 'focus'; sessionId: string; unit: string | null; label: string | null; startedAt: string; plannedSeconds: number; focusedSeconds: number; completed: boolean }
+  | { type: 'review'; key: string; unit: string | null; rating: Rating; day: string; before: number | null; s: { state: CardSchedule['state']; due: string; interval: number; ease: number; reps: number; lapses: number; step: number } }
+  | { type: 'deck'; key: string; name?: string; unit?: string | null; deleted?: boolean }
+  | { type: 'pcard'; key: string; deck?: string; front?: string; back?: string; deleted?: boolean }
 )
+
+/** Actions saved by apply_flashcard_ops rather than apply_progress_ops. */
+export const FLASHCARD_OPS = new Set<ProgressOp['type']>(['review', 'deck', 'pcard'])
 
 type NewOp = ProgressOp extends infer T ? (T extends ProgressOp ? Omit<T, 'id' | 'at'> : never) : never
 
 const KEY = 'ulh-progress-v1'
 const OUTBOX = 'ulh-outbox-v1'
-export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [] })
+export const emptyProgress = (): ProgressState => ({ v: 1, answers: {}, mistakes: {}, lessons: {}, bookmarks: {}, cards: {}, attempts: [], focus: [], schedules: {}, reviews: [], decks: {}, pcards: {} })
 
 function read<T>(key: string, fallback: T, ok: (x: unknown) => boolean): T {
   try {
@@ -86,6 +119,12 @@ const uuid = () =>
     ? crypto.randomUUID()
     : 'xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx'.replace(/x/g, () => ((Math.random() * 16) | 0).toString(16))
 const unitOf = (key: string) => key.split('.')[0]
+/** The unit of a card: from its key for built-in cards, from its deck for the student's own cards. */
+export function cardUnit(s: ProgressState, key: string): string | null {
+  if (!key.startsWith('p.')) return unitOf(key)
+  const c = s.pcards[key.slice(2)]
+  return (c && s.decks[c.deck]?.unit) || null
+}
 
 function set(update: (s: ProgressState) => ProgressState) {
   state = update(state)
@@ -93,11 +132,11 @@ function set(update: (s: ProgressState) => ProgressState) {
   listeners.forEach((l) => l())
 }
 /** Later changes to the same lesson, bookmark or card replace earlier unsent ones. */
-const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card'])
+const REPLACEABLE = new Set(['lesson_open', 'lesson_complete', 'bookmark', 'card', 'deck', 'pcard'])
 
-function queue(op: NewOp) {
+function queue(op: NewOp, id = uuid()) {
   const keep = REPLACEABLE.has(op.type) ? outbox.filter((o) => !(o.type === op.type && o.key === op.key)) : outbox
-  outbox = [...keep, { ...op, id: uuid(), at: new Date().toISOString() } as ProgressOp]
+  outbox = [...keep, { ...op, id, at: new Date().toISOString() } as ProgressOp]
   write(OUTBOX, outbox)
   outboxListeners.forEach((l) => l())
 }
@@ -166,11 +205,70 @@ export const progress = {
       completed: f.completed,
     })
   },
+  /** Save a flashcard answer and the card's new schedule. Each answer is saved exactly once. */
+  recordReview(key: string, rating: Rating, next: CardSchedule, day: string) {
+    const id = uuid()
+    const prev = state.schedules[key]
+    set((s) => ({
+      ...s,
+      schedules: { ...s.schedules, [key]: next },
+      reviews: [{ id, key, rating, at: next.last ?? Date.now(), day }, ...s.reviews].slice(0, 2000),
+    }))
+    queue(
+      {
+        type: 'review',
+        key,
+        unit: cardUnit(state, key),
+        rating,
+        day,
+        before: prev ? prev.interval : null,
+        s: { state: next.state, due: new Date(next.due).toISOString(), interval: next.interval, ease: next.ease, reps: next.reps, lapses: next.lapses, step: next.step },
+      },
+      id,
+    )
+  },
+  saveDeck(id: string, deck: { name: string; unit: string | null }) {
+    set((s) => ({ ...s, decks: { ...s.decks, [id]: { createdAt: s.decks[id]?.createdAt ?? Date.now(), ...deck } } }))
+    queue({ type: 'deck', key: id, name: deck.name, unit: deck.unit })
+  },
+  /** Deletes a deck, its cards and their schedules. */
+  deleteDeck(id: string) {
+    const cardIds = Object.entries(state.pcards).filter(([, c]) => c.deck === id).map(([k]) => k)
+    set((s) => {
+      const decks = { ...s.decks }
+      delete decks[id]
+      const pcards = { ...s.pcards }
+      const schedules = { ...s.schedules }
+      for (const c of cardIds) {
+        delete pcards[c]
+        delete schedules[`p.${c}`]
+      }
+      return { ...s, decks, pcards, schedules }
+    })
+    // Unsent edits to its cards are no longer needed.
+    const gone = new Set(cardIds)
+    outbox = outbox.filter((o) => !(o.type === 'pcard' && gone.has(o.key)))
+    queue({ type: 'deck', key: id, deleted: true })
+  },
+  saveCard(id: string, card: { deck: string; front: string; back: string }) {
+    set((s) => ({ ...s, pcards: { ...s.pcards, [id]: { createdAt: s.pcards[id]?.createdAt ?? Date.now(), ...card } } }))
+    queue({ type: 'pcard', key: id, ...card })
+  },
+  deleteCard(id: string) {
+    set((s) => {
+      const pcards = { ...s.pcards }
+      delete pcards[id]
+      const schedules = { ...s.schedules }
+      delete schedules[`p.${id}`]
+      return { ...s, pcards, schedules }
+    })
+    queue({ type: 'pcard', key: id, deleted: true })
+  },
   /**
    * Replace local progress with what the account holds, keeping local changes that have not been
    * saved to the account yet (they are still in the outbox).
    */
-  mergeFromServer(server: Omit<ProgressState, 'v' | 'mistakes'>) {
+  mergeFromServer(server: ServerProgress) {
     set((local) => mergeProgress(local, server, outbox))
   },
   /** Forget everything on this device (used when signing out). Account data is untouched. */
@@ -202,9 +300,16 @@ export const progressOutbox = {
   },
 }
 
-export function mergeProgress(local: ProgressState, server: Omit<ProgressState, 'v' | 'mistakes'>, pending: ProgressOp[]): ProgressState {
+/**
+ * What the account sends back. The flashcard parts are missing until the database has the
+ * spaced-repetition update; local copies are kept as they are until then.
+ */
+export type ServerProgress = Omit<ProgressState, 'v' | 'mistakes' | 'schedules' | 'reviews' | 'decks' | 'pcards'> &
+  Partial<Pick<ProgressState, 'schedules' | 'reviews' | 'decks' | 'pcards'>>
+
+export function mergeProgress(local: ProgressState, server: ServerProgress, pending: ProgressOp[]): ProgressState {
   const keys = new Set(pending.map((o) => o.key).filter(Boolean) as string[])
-  const ids = new Set(pending.flatMap((o) => (o.type === 'attempt_finish' ? [o.attemptId] : o.type === 'focus' ? [o.sessionId] : [])))
+  const ids = new Set(pending.flatMap((o) => (o.type === 'attempt_finish' ? [o.attemptId] : o.type === 'focus' ? [o.sessionId] : o.type === 'review' ? [o.id] : [])))
   const keepLocal = <T,>(srv: Record<string, T>, loc: Record<string, T>) => {
     const out = { ...srv }
     for (const k of keys) {
@@ -227,6 +332,12 @@ export function mergeProgress(local: ProgressState, server: Omit<ProgressState, 
     cards: keepLocal(server.cards, local.cards),
     attempts: [...local.attempts.filter((a) => ids.has(a.id)), ...server.attempts.filter((a) => !ids.has(a.id))].sort((a, b) => b.finishedAt - a.finishedAt).slice(0, 100),
     focus: [...local.focus.filter((f) => ids.has(f.id)), ...server.focus.filter((f) => !ids.has(f.id))].sort((a, b) => b.startedAt - a.startedAt).slice(0, 200),
+    schedules: server.schedules ? keepLocal(server.schedules, local.schedules) : local.schedules,
+    reviews: server.reviews
+      ? [...local.reviews.filter((r) => ids.has(r.id)), ...server.reviews.filter((r) => !ids.has(r.id))].sort((a, b) => b.at - a.at).slice(0, 2000)
+      : local.reviews,
+    decks: server.decks ? keepLocal(server.decks, local.decks) : local.decks,
+    pcards: server.pcards ? keepLocal(server.pcards, local.pcards) : local.pcards,
   }
 }
 

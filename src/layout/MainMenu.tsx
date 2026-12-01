@@ -8,6 +8,8 @@ import { useAuth } from '@/features/auth/auth'
 /** Main sections of the app. New sections are added here as they are built. */
 export const SECTIONS: { to: string; label: string; icon: IconName; hint: string }[] = [
   { to: '/', label: 'Dashboard', icon: 'home', hint: 'Your units and recent study' },
+  { to: '/review', label: 'Flashcard review', icon: 'cards', hint: 'Cards due today, all units' },
+  { to: '/review/decks', label: 'My flashcard decks', icon: 'layers', hint: 'Make your own cards' },
   { to: '/focus', label: 'Focus timer', icon: 'clock', hint: 'Timed study sessions' },
   { to: '/settings', label: 'Settings', icon: 'settings', hint: 'Theme, time zone and dates' },
   { to: '/account', label: 'Account', icon: 'user', hint: 'Sign in, sync and offline' },
@@ -58,7 +60,7 @@ export function MainMenu({ units }: { units?: Unit[] }) {
           <ul>
             {SECTIONS.map((s) => (
               <li key={s.to}>
-                <NavLink to={s.to} end={s.to === '/'} className={link}>
+                <NavLink to={s.to} end={s.to === '/' || s.to === '/review'} className={link}>
                   <Icon name={s.icon} className="h-5 w-5 shrink-0 text-accent-600 dark:text-accent-400" />
                   <span>
                     <span className="block font-semibold">{s.label}</span>
