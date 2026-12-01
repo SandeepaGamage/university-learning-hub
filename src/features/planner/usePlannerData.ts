@@ -12,6 +12,8 @@ export interface UnitPlanData {
   lessons: PlanLesson[]
   /** Question keys per week number. */
   questions: Map<number, string[]>
+  /** Every question's key, week and kind of question. */
+  questionMeta: { key: string; week: number; kind: string }[]
 }
 
 /** Every unit's weeks, lessons (with whether they are read), quizzes and question keys, for planning. */
@@ -41,6 +43,7 @@ export function usePlannerData(): { units: UnitPlanData[]; loading: boolean; err
       quizzes: (quizzes[i]?.data ?? []) as Quiz[],
       lessons: ls.map((l) => ({ key: l.key, unit: unit.id, week: numberOf.get(l.weekId) ?? 0, title: inlineToText(l.title), order: l.displayOrder, done: state.lessons[l.key]?.status === 'completed' })),
       questions: byWeek,
+      questionMeta: qs.map((x) => ({ key: x.key, week: x.week, kind: x.kind })),
     }
   })
   return { units: data, loading, error }

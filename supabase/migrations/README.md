@@ -13,6 +13,7 @@ Migrations are applied to the development project first and tested, then to prod
 | `…190000_spaced_repetition` | `personal_decks`, `personal_cards`, `card_schedules`, `card_reviews` (each visible only to its owner), starting schedules made from old "known / still learning" marks (the old rows are kept), and the `apply_flashcard_ops` / `my_flashcards` functions |
 | `…200000_notes_and_highlights` | `notes` (title, text, tags, pinned) and `highlights` (lesson key and version, quoted words with context, colour, note), each visible only to its owner, and the `apply_note_ops` / `my_notes` functions |
 | `…210000_assessments_and_planner` | `assessments` (dates, what they cover, weight) and `plan_items` (study plan tasks), each visible only to its owner, and the `apply_planner_ops` / `my_planner` functions |
+| `…220000_goals_and_activity` | `study_goals` (each change of daily goal, from the day it starts, visible only to its owner), `apply_goal_ops`, and `my_activity` / `my_question_stats`, which count study days and right answers straight from existing records |
 
 ## How content gets published
 

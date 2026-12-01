@@ -106,4 +106,18 @@ describe('sync', () => {
     expect(progressOutbox.get()).toEqual([])
     expect(progress.get().highlights.h1.color).toBe('yellow')
   })
+  it('goal changes go to their own database function; a later change for the same day replaces an unsent one', async () => {
+    progress.setGoal('2026-12-01', 'minutes', 30)
+    progress.setGoal('2026-12-01', 'questions', 10)
+    expect(progressOutbox.get()).toHaveLength(1)
+    const sentTo: string[] = []
+    const ok = fakeRpc((ops, fn) => (sentTo.push(fn), { data: { applied: ops.map((o) => o.id), pending: [] } }))
+    await syncOnce(ok.rpc, true)
+    expect(sentTo).toEqual(['apply_goal_ops'])
+    expect(progress.get().goals).toEqual([{ day: '2026-12-01', kind: 'questions', target: 10 }])
+    // The account's goals arrive with the activity; ones not sent yet are kept.
+    progress.setGoal('2026-12-02', 'cards', 20)
+    progress.mergeGoals([{ day: '2026-11-01', kind: 'any', target: 1 }])
+    expect(progress.get().goals.map((g) => g.day)).toEqual(['2026-11-01', '2026-12-02'])
+  })
 })
