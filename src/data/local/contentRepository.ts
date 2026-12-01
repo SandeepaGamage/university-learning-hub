@@ -91,3 +91,12 @@ export const contentRepository: ContentRepository = {
     return files.flatMap((f) => f.questions.map((q): UnitQuestion => ({ ...q, week: f.week })))
   },
 }
+
+/** All of a unit's content files exactly as bundled with the site (used by the admin screen to stage releases). */
+export async function bundledUnitFiles(unitId: string): Promise<{ unit: UnitFile; weeks: WeekFile[]; questions: QuestionFile[] } | null> {
+  const unit = unitFileList.find((u) => u.id === unitId)
+  if (!unit) return null
+  const [weeks, questions] = await Promise.all([loadWeeks(unitId), Promise.all(filesFor(questionFiles, unitId).map((load) => load()))])
+  return { unit, weeks, questions: questions.sort((a, b) => a.week - b.week) }
+}
+export const bundledUnitIds = () => unitFileList.map((u) => u.id)

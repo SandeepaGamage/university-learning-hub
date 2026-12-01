@@ -45,6 +45,7 @@ export function AppShell() {
             <button type="button" onClick={toggle} className="btn-ghost !px-2.5" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}>
               <Icon name={dark ? 'sun' : 'moon'} />
             </button>
+            <AdminLink />
             <FocusChip />
             <AccountButton />
           </div>
@@ -116,5 +117,15 @@ function StatusBanners() {
       )}
       <UpdatePrompt />
     </>
+  )
+}
+
+function AdminLink() {
+  const { profile } = useAuth()
+  if (profile?.role !== 'admin') return null
+  return (
+    <NavLink to="/admin" className={({ isActive }) => `btn-ghost !px-2.5 text-sm font-semibold ${isActive ? 'text-accent-700 dark:text-accent-300' : ''}`}>
+      Review
+    </NavLink>
   )
 }
