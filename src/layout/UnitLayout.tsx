@@ -1,0 +1,51 @@
+import { NavLink, Outlet, useParams } from 'react-router-dom'
+import { useUnit, useWeeks } from '@/data/hooks'
+import { accentVars } from '@/design/accents'
+import { ErrorState, LoadingState } from '@/components/ui'
+import { Icon } from '@/components/Icon'
+import { NotFound } from '@/pages/NotFound'
+
+const link = ({ isActive }: { isActive: boolean }) =>
+  `flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition ${isActive ? 'bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'}`
+
+export function UnitLayout() {
+  const { slug } = useParams()
+  const unit = useUnit(slug)
+  const weeks = useWeeks(unit.data?.id)
+
+  if (unit.isLoading) return <Page><LoadingState /></Page>
+  if (unit.isError) return <Page><ErrorState message="This unit could not be loaded." onRetry={() => unit.refetch()} /></Page>
+  if (!unit.data) return <NotFound />
+  const u = unit.data
+
+  return (
+    <div style={accentVars(u.accent)}>
+      <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:py-8">
+        <aside className="min-w-0 lg:sticky lg:top-20 lg:self-start">
+          <div className="mb-3 hidden lg:block">
+            <div className="text-xs font-bold uppercase tracking-wider text-accent-600 dark:text-accent-400">{u.code}</div>
+            <div className="font-bold leading-snug">{u.name}</div>
+          </div>
+          <nav aria-label={`${u.code} sections`} className="-mx-1 flex gap-1 overflow-x-auto pb-1 lg:mx-0 lg:flex-col lg:overflow-visible">
+            <NavLink end to={`/units/${u.slug}`} className={link}>
+              <Icon name="home" className="h-4 w-4 shrink-0" /> <span className="whitespace-nowrap">Overview</span>
+            </NavLink>
+            {weeks.data?.map((w) => (
+              <NavLink key={w.id} to={`/units/${u.slug}/weeks/${w.number}`} className={link}>
+                <span className="grid h-5 w-5 shrink-0 place-items-center rounded-md bg-slate-100 text-[11px] font-bold dark:bg-slate-800">{w.number}</span>
+                <span className="whitespace-nowrap lg:whitespace-normal">{w.shortTitle}</span>
+              </NavLink>
+            ))}
+          </nav>
+        </aside>
+        <main className="min-w-0">
+          <Outlet context={u} />
+        </main>
+      </div>
+    </div>
+  )
+}
+
+function Page({ children }: { children: React.ReactNode }) {
+  return <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">{children}</div>
+}
