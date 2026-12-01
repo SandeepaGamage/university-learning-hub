@@ -113,6 +113,16 @@ export function BreakRoom() {
       </PageHeader>
       <BreakBar />
       <DailySection />
+      <Link to="/break/play" className="card mb-8 flex items-center gap-4 p-4 transition hover:shadow-md">
+        <span className="text-3xl" aria-hidden>
+          🤝
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">Play with a friend</span>
+          <span className="text-sm text-slate-600 dark:text-slate-400">Tic-Tac-Toe or Connect Four in a private room. Share a code or link to invite someone.</span>
+        </span>
+        <Icon name="chevron" className="h-5 w-5 shrink-0 text-slate-400" />
+      </Link>
       <h2 className="mb-3 text-lg font-bold">Games</h2>
       <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {GAME_LIST.map((g) => (

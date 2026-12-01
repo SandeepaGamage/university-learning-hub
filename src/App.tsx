@@ -17,6 +17,7 @@ import { Planner } from '@/pages/Planner'
 import { MyProgress } from '@/pages/MyProgress'
 import { Library } from '@/pages/Library'
 import { BreakDaily, BreakGame, BreakRoom } from '@/pages/BreakRoom'
+import { PlayLobby, PlayRoom } from '@/pages/PlayFriend'
 import { AdminGate, AdminHome, AdminRelease } from '@/pages/admin/Admin'
 import { AuthProvider } from '@/features/auth/auth'
 import { RequireSignIn } from '@/features/auth/RequireSignIn'
@@ -45,6 +46,8 @@ export default function App() {
             <Route path="library" element={<Library />} />
             <Route path="break" element={<BreakRoom />} />
             <Route path="break/daily/:kind" element={<BreakDaily />} />
+            <Route path="break/play" element={<PlayLobby />} />
+            <Route path="break/play/:code" element={<PlayRoom />} />
             <Route path="break/:game" element={<BreakGame />} />
             <Route path="admin" element={<AdminGate />}>
               <Route index element={<AdminHome />} />

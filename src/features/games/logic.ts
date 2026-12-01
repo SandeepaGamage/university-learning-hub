@@ -430,3 +430,31 @@ export const REACTION_ROUNDS = 5
 /** Waiting time before the screen turns green, so it cannot be guessed. */
 export const reactionDelay = (rand: Rand = Math.random) => 1500 + Math.floor(rand() * 2500)
 export const average = (xs: number[]) => (xs.length ? Math.round(xs.reduce((a, b) => a + b, 0) / xs.length) : 0)
+
+// ---------------------------------------------------------------- Lines (for showing a win)
+
+/** The cells of the first line of `n` same non-empty values on a rows × cols board, or []. */
+export function findLine(b: number[], rows: number, cols: number, n: number): number[] {
+  const dirs = [
+    [0, 1],
+    [1, 0],
+    [1, 1],
+    [1, -1],
+  ]
+  for (let r = 0; r < rows; r++)
+    for (let c = 0; c < cols; c++) {
+      const p = b[r * cols + c]
+      if (!p) continue
+      for (const [dr, dc] of dirs) {
+        const line = [r * cols + c]
+        for (let k = 1; k < n; k++) {
+          const rr = r + dr! * k
+          const cc = c + dc! * k
+          if (rr < 0 || cc < 0 || rr >= rows || cc >= cols || b[rr * cols + cc] !== p) break
+          line.push(rr * cols + cc)
+        }
+        if (line.length === n) return line
+      }
+    }
+  return []
+}
