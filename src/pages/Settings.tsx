@@ -7,6 +7,7 @@ import { datesFor, preferences, useStoredPreferences, type Preferences, type The
 import { allTimeZones, deviceTimeZone } from '@/lib/dates'
 import { useOnline } from '@/lib/online'
 import { alertsSupported } from '@/features/reminders/reminders'
+import { EmailSettingsPanel } from '@/features/email/EmailSettings'
 
 /** Settings: appearance and regional preferences. Saved on this device and to the student's account. */
 export function Settings() {
@@ -23,7 +24,7 @@ export function Settings() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:py-10">
       <PageHeader eyebrow="Settings" title="Settings">
-        Choose how the Learning Hub looks, how comfortable it is to read, how it shows dates and times, and which reminders you see. Changes apply straight away.
+        Choose how the Learning Hub looks, how comfortable it is to read, how it shows dates and times, and which reminders you see or get by email. Changes apply straight away.
       </PageHeader>
       <SaveStatus dirty={stored.dirty} />
 
@@ -145,7 +146,7 @@ export function Settings() {
 
       <Section icon="bell" title="Reminders" id="notifications">
         <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">
-          Reminders appear at the top of your home page. Close one and it stays hidden until tomorrow. Nothing is sent to your email.
+          Reminders appear at the top of your home page. Close one and it stays hidden until tomorrow. Email reminders are separate and set below.
         </p>
         <div className="grid gap-4">
           <Toggle label="Flashcards waiting for review" hint="When you have flashcards due today." checked={p.remindDue} onChange={(remindDue) => set({ remindDue })} />
@@ -163,6 +164,10 @@ export function Settings() {
           <Toggle label="Daily goal not met yet" hint="From 5 pm, if you haven't reached today's study goal." checked={p.remindGoal} onChange={(remindGoal) => set({ remindGoal })} />
           <BrowserAlerts on={p.browserAlerts} onChange={(browserAlerts) => set({ browserAlerts })} />
         </div>
+      </Section>
+
+      <Section icon="mail" title="Email reminders" id="email">
+        <EmailSettingsPanel Toggle={Toggle} />
       </Section>
 
       <Section icon="user" title="Account and privacy" id="more">
