@@ -10,6 +10,7 @@ import { Account } from '@/pages/Account'
 import { Install } from '@/pages/Install'
 import { Focus } from '@/pages/Focus'
 import { Settings } from '@/pages/Settings'
+import { Unsubscribe } from '@/pages/Unsubscribe'
 import { DueToday } from '@/pages/review/DueToday'
 import { Decks } from '@/pages/review/Decks'
 import { Notes } from '@/pages/Notes'
@@ -34,6 +35,7 @@ export default function App() {
         <Route element={<AppShell />}>
           <Route path="account" element={<Account />} />
           <Route path="install" element={<Install />} />
+          <Route path="unsubscribe" element={<Unsubscribe />} />
           <Route element={<RequireSignIn />}>
             <Route index element={<HubDashboard />} />
             <Route path="focus" element={<Focus />} />

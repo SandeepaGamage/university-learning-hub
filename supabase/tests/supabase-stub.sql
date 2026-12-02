@@ -45,3 +45,7 @@ grant select, insert, update, delete on storage.objects to anon, authenticated, 
 grant select on storage.buckets to anon, authenticated, service_role;
 create function storage.foldername(name text) returns text[] language sql immutable
 as $$ select (string_to_array(name, '/'))[1:array_length(string_to_array(name, '/'), 1) - 1] $$;
+
+-- Supabase Vault: only the view the migrations read secrets from.
+create schema vault;
+create table vault.decrypted_secrets (name text primary key, decrypted_secret text);
