@@ -4,7 +4,7 @@
   "slug": "gbu100",
   "name": "Business Communications",
   "provider": "Polytechnic Institute Australia",
-  "description": "Communication models, teamwork, intercultural communication, referencing, professional writing, presentations and persuasion.",
+  "description": "Communication models, teamwork, intercultural communication, referencing, professional writing, presentations, persuasion, online communication, social media, professional profiles and career planning.",
   "accent": "teal",
   "periodLabel": "Topic",
   "displayOrder": 2,
@@ -26,6 +26,16 @@
         3,
         4,
         5
+      ]
+    },
+    {
+      "id": "gbu100.q3",
+      "title": "Quiz 3",
+      "description": "Topic 6 (Online communication & social media), Topic 7 (Professional profile: skills, resume/CV, LinkedIn) and Topic 8 (Career planning, finding a job with no experience & cover letters).",
+      "weekNumbers": [
+        6,
+        7,
+        8
       ]
     }
   ]

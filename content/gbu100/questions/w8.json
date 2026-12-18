@@ -1,0 +1,588 @@
+{
+  "unitId": "gbu100",
+  "week": 8,
+  "questions": [
+    {
+      "key": "gbu100.t8-1",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "Which is **NOT** a reason for a career plan given in the lecture?",
+      "explanation": "Reasons: reduces stress, increases perceived employability, connects you to your purpose; motivating and keeps the big picture; skills take time; long-term goals give flexibility. Nothing guarantees a job.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.career-plan",
+      "options": [
+        "It can reduce career-related stress",
+        "It increases your perceived employability",
+        "It guarantees you will get your dream job",
+        "Long-term goals give you flexibility"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "A reason.",
+        "A reason.",
+        null,
+        "A reason."
+      ]
+    },
+    {
+      "key": "gbu100.t8-2",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "What is the **first** step in making a career plan, according to the lecture?",
+      "explanation": "First step: reflect & brainstorm (how you want your career to develop; your primary goal, passion and skills). Then research, set goals, and create an action plan.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.career-plan",
+      "options": [
+        "Set SMART goals",
+        "Reflect and brainstorm",
+        "Create an action plan",
+        "Apply for jobs on Seek"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That comes after research.",
+        null,
+        "That is the last step.",
+        "Applying is not a planning step."
+      ]
+    },
+    {
+      "key": "gbu100.t8-3",
+      "week": 8,
+      "type": "tf",
+      "prompt": "The lecture says developing transferable skills takes time, which is one reason to make a career plan.",
+      "explanation": "True: so planning early lets you build the skills you will need.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.career-plan",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t8-4",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "Which two self-assessment tools are given as examples in the lecture?",
+      "explanation": "O*NET Interest Profiler (mynextmove.org) and 16Personalities.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.career-plan",
+      "options": [
+        "O*NET Interest Profiler and 16Personalities",
+        "Seek and LinkedIn",
+        "GradConnection and Prosple",
+        "Upwork and Fiverr"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Job search sites.",
+        "Graduate job search sites.",
+        "Freelancing platforms (Week 8 Video 2)."
+      ]
+    },
+    {
+      "key": "gbu100.t8-5",
+      "week": 8,
+      "type": "match",
+      "prompt": "Match each website to its purpose in the lecture.",
+      "explanation": "From Week 8 Videos 1 and 2.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.research",
+      "pairs": [
+        {
+          "left": "GradConnection",
+          "right": "Graduate job search site"
+        },
+        {
+          "left": "Seek",
+          "right": "General job search site"
+        },
+        {
+          "left": "16Personalities",
+          "right": "Self-assessment tool"
+        },
+        {
+          "left": "Upwork",
+          "right": "Freelancing platform"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.t8-6",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "What is the **hidden job market**?",
+      "explanation": "The hidden job market is accessed through networking, approaching employers directly, information interviewing and social media.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.research",
+      "options": [
+        "Jobs advertised only on Seek",
+        "Jobs that are not publicly advertised and are found through networking and direct approaches",
+        "Illegal jobs",
+        "Jobs that are only available overseas"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Seek jobs are advertised.",
+        null,
+        "Not what it means.",
+        "Not what it means."
+      ]
+    },
+    {
+      "key": "gbu100.t8-7",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "Lin wants to work at a local marketing agency that isn’t advertising any jobs. Following the lecture, what should she do **before** contacting them?",
+      "explanation": "Approaching employers directly: be clear about what you want; choose your method of contact; do your research; prepare a resume/cover letter.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.research",
+      "options": [
+        "Send a generic email to every agency in the city",
+        "Be clear about what she wants to do, choose a contact method, research the agency, and prepare a resume/cover letter",
+        "Wait until they advertise",
+        "Post on social media that she needs a job"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Generic approaches ignore the research step.",
+        null,
+        "That misses the hidden job market.",
+        "Not the lecture’s method."
+      ]
+    },
+    {
+      "key": "gbu100.t8-8",
+      "week": 8,
+      "type": "tf",
+      "prompt": "An information interview is a formal job interview for an advertised position.",
+      "explanation": "False. It is an informal conversation to learn about a job or industry from someone working in it; you are not asking for a job.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.research",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t8-9",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "Why does using the right key search terms help with **Applicant Tracking Systems (ATS)**?",
+      "explanation": "Many employers use ATS software that filters applications by keywords; aligning your terms with the job ad helps you get through.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.research",
+      "options": [
+        "ATS software scans applications for keywords from the job ad",
+        "ATS software only reads handwritten applications",
+        "ATS deletes applications with keywords",
+        "ATS is a type of social media"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Not true.",
+        "The opposite.",
+        "It is hiring software."
+      ]
+    },
+    {
+      "key": "gbu100.t8-10",
+      "week": 8,
+      "type": "short",
+      "prompt": "List four things the lecture says you can search by when looking for jobs.",
+      "explanation": "From the ‘Research: key search terms’ slide.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.research",
+      "modelAnswer": "Any four of: field or industry; location; desired job title; industry-specific skills, tools and jargon; company names; job types.",
+      "keyPoints": [
+        "Any four of the six listed search terms"
+      ]
+    },
+    {
+      "key": "gbu100.t8-11",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "What does the **M** in SMART stand for?",
+      "explanation": "SMART = Specific, Measurable, Attainable/Achievable, Relevant, Time-bound.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.goals",
+      "options": [
+        "Motivating",
+        "Measurable",
+        "Meaningful",
+        "Manageable"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not in SMART.",
+        null,
+        "Not in SMART.",
+        "Not in SMART."
+      ]
+    },
+    {
+      "key": "gbu100.t8-12",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "In the lecture’s SMART example (improving communication when serving customers), what is the **measurable** part?",
+      "explanation": "Measurable = a number you can check: 80% → 85%.",
+      "source": "lecture",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.goals",
+      "options": [
+        "Answering customers’ queries and resolving problems",
+        "Increase customer service rating from 80% to 85%",
+        "It may lead to promotion",
+        "Over the next four months"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is the Specific part.",
+        null,
+        "That is the Relevant part.",
+        "That is the Time-bound part."
+      ],
+      "sourceRef": "Week 8 Video 1, SMART example"
+    },
+    {
+      "key": "gbu100.t8-13",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "“I will attend three networking events and add 20 industry contacts on LinkedIn.” Which SMART element is missing?",
+      "explanation": "There are numbers (measurable) and clear actions (specific), but no deadline.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.goals",
+      "options": [
+        "Specific",
+        "Measurable",
+        "Relevant",
+        "Time-bound"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "It is specific.",
+        "It is measurable (3 events, 20 contacts).",
+        "Networking is relevant to a career.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t8-14",
+      "week": 8,
+      "type": "short",
+      "prompt": "Rewrite “I want to get better at Excel” as a SMART goal.",
+      "explanation": "Any goal that clearly meets all five elements is correct.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.goals",
+      "modelAnswer": "E.g. “By 30 June, I will complete an online Excel course and pass the Microsoft Office Specialist Excel exam, so I can apply for data-entry internships.”",
+      "keyPoints": [
+        "Specific action",
+        "A measure (e.g. pass an exam, a score)",
+        "Realistic",
+        "Relevant to a career goal",
+        "A deadline"
+      ]
+    },
+    {
+      "key": "gbu100.t8-15",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "In the lecture’s CPA example, which is the **long-term** professional goal?",
+      "explanation": "Long-term goal: obtain a CPA licence. Short-term goals: high GPA (activity: study schedule) and a job meeting CPA requirements (activity: find an internship).",
+      "source": "lecture",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.goals",
+      "options": [
+        "Get a high GPA",
+        "Make a study schedule",
+        "Obtain a CPA licence",
+        "Find an internship"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Short-term goal.",
+        "Activity.",
+        null,
+        "Activity."
+      ],
+      "sourceRef": "Week 8 Video 1, CPA example"
+    },
+    {
+      "key": "gbu100.t8-16",
+      "week": 8,
+      "type": "tf",
+      "prompt": "According to the lecture, an action plan means writing down development activities and creating a timeline.",
+      "explanation": "True.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.goals",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t8-17",
+      "week": 8,
+      "type": "short",
+      "prompt": "(Topic 8 Activity Worksheet 3) Write one long-term goal, two short-term goals, and an activity for each short-term goal for your own career.",
+      "explanation": "This is your worksheet task; the example answer is Claude’s, modelled on the lecture’s CPA example.",
+      "source": "workshop",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.goals",
+      "modelAnswer": "Example: Long-term: become a digital marketing manager. Short-term 1: complete GBU100 with a distinction (activity: weekly study schedule). Short-term 2: gain marketing experience within 12 months (activity: apply for three marketing internships this semester).",
+      "keyPoints": [
+        "A clear long-term goal",
+        "Two short-term goals that lead to it",
+        "A concrete activity for each",
+        "Ideally SMART, with dates"
+      ],
+      "sourceRef": "Topic 8 Activity Worksheet 3"
+    },
+    {
+      "key": "gbu100.t8-18",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "Why do employers ask for experience, according to the lecture?",
+      "explanation": "That is the slide’s reason; your response is to highlight relevant skills.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.no-experience",
+      "options": [
+        "To narrow the application pool and attract people with at least a little knowledge",
+        "Because experienced workers are cheaper",
+        "Because the law requires it",
+        "To avoid interviewing anyone"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Usually the opposite.",
+        "Not true.",
+        "Not the reason."
+      ]
+    },
+    {
+      "key": "gbu100.t8-19",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "A recent graduate with little work experience is writing a resume. What does Tip 1 recommend?",
+      "explanation": "Tip 1: highlight your education first (your most valuable asset), including relevant subjects and grades, thesis and awards.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.no-experience",
+      "options": [
+        "Put education first, with relevant core subjects, grades, thesis and recognitions",
+        "Hide your education",
+        "Leave the resume at half a page",
+        "List every job you’ve ever applied for"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "The opposite.",
+        "Not advised.",
+        "Not advised."
+      ]
+    },
+    {
+      "key": "gbu100.t8-20",
+      "week": 8,
+      "type": "short",
+      "prompt": "List the seven tips from the lecture for finding a job with no experience.",
+      "explanation": "From Week 8 Video 2.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.no-experience",
+      "modelAnswer": "1. Highlight your education & qualifications; 2. Highlight transferable skills; 3. Volunteer / internship / placements; 4. Networking; 5. Consulting / freelance work; 6. Invest in your education (courses, certification); 7. Be confident.",
+      "keyPoints": [
+        "Education",
+        "Transferable skills",
+        "Volunteer/internship/placement",
+        "Networking",
+        "Consulting/freelance",
+        "Invest in education",
+        "Be confident"
+      ]
+    },
+    {
+      "key": "gbu100.t8-21",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "According to the lecture, which skills do **hospitality** jobs show?",
+      "explanation": "Retail: customer service, sales, problem-solving. Hospitality: work under pressure, handle difficult situations with grace, exceptional service to guests.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.no-experience",
+      "options": [
+        "Bookkeeping and auditing",
+        "Working under pressure, handling difficult situations with grace, and providing exceptional service",
+        "Programming and cybersecurity",
+        "Typography and colour theory"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Accounting skills.",
+        null,
+        "Computer technology skills.",
+        "Design skills."
+      ]
+    },
+    {
+      "key": "gbu100.t8-22",
+      "week": 8,
+      "type": "tf",
+      "prompt": "The lecture suggests creating profiles on freelancing platforms such as Upwork, Freelancer and Fiverr, including testimonials and client reviews.",
+      "explanation": "True: Tip 5, consulting/freelance work.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.no-experience",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t8-23",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "Which is **NOT** one of the three things a cover letter should demonstrate?",
+      "explanation": "Purpose: strong interest, how you meet the criteria, and excellent written communication. Including your whole resume is on the ‘what NOT to include’ list.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.cover-letter",
+      "options": [
+        "A strong interest in the role/organisation",
+        "How you meet the job description/selection criteria",
+        "Excellent written communication skills",
+        "A full list of every job you have ever had"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Part of the purpose.",
+        "Part of the purpose.",
+        "Part of the purpose.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t8-24",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "How long should a cover letter be, according to the lecture?",
+      "explanation": "Keep it to one A4 page, in a professional font such as Arial or Calibri.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.cover-letter",
+      "options": [
+        "Half a line",
+        "One A4 page",
+        "Three pages",
+        "As long as your resume"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Too short.",
+        null,
+        "Too long.",
+        "It should not repeat the resume."
+      ]
+    },
+    {
+      "key": "gbu100.t8-25",
+      "week": 8,
+      "type": "mcq",
+      "prompt": "Tom’s cover letter says: “I have also applied to Coles and Aldi, so please reply quickly.” What is wrong?",
+      "explanation": "‘What NOT to include’: typos or mistakes, your whole resume, using ‘I’ too much, and mentioning other job applications.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.cover-letter",
+      "options": [
+        "Nothing, it shows he is in demand",
+        "The lecture says not to mention other job applications",
+        "He should have used a decorative font",
+        "He should have included his whole resume too"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The lecture says the opposite.",
+        null,
+        "Use a professional font like Arial or Calibri.",
+        "Including your whole resume is also on the NOT list."
+      ]
+    },
+    {
+      "key": "gbu100.t8-26",
+      "week": 8,
+      "type": "tf",
+      "prompt": "The lecture says you can send the same cover letter to every job to save time.",
+      "explanation": "False. Each cover letter should be different for each job, matched to what the employer is looking for.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.cover-letter",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t8-27",
+      "week": 8,
+      "type": "short",
+      "prompt": "Name four things the lecture says to include in a cover letter.",
+      "explanation": "From the ‘What to include’ slide.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w8.cover-letter",
+      "modelAnswer": "Any four of: your name & contact details; their name & contact details; the job title (be clear which job); relevant skills; explanation of why you’re right for the job; speak their language; ask them to contact you.",
+      "keyPoints": [
+        "Any four of the seven listed items"
+      ]
+    },
+    {
+      "key": "gbu100.t8-28",
+      "week": 8,
+      "type": "short",
+      "prompt": "A job ad for a Customer Service Officer asks for communication skills and problem-solving. Write the middle paragraph of a cover letter for someone who has worked two years in retail.",
+      "explanation": "Combines Tip 2 (transferable skills) with the cover-letter guidance.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "hard",
+      "reviseLessonKey": "gbu100.w8.cover-letter",
+      "modelAnswer": "“In two years at Kmart I served hundreds of customers each week and developed strong communication skills, explaining returns policies clearly and calmly. I regularly resolved customer complaints by finding practical solutions, such as arranging exchanges from other stores, which improved customer satisfaction. I am confident these skills would help me deliver excellent service as your Customer Service Officer.”",
+      "keyPoints": [
+        "Uses the ad’s words (speak their language)",
+        "Gives specific evidence of each skill",
+        "Explains why this makes them right for the job",
+        "Doesn’t overuse ‘I’ or repeat the whole resume"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2019 @@
+{
+  "unitId": "gbu100",
+  "number": 6,
+  "title": "Online Communication & Social Media",
+  "shortTitle": "Online communication",
+  "description": "How technology changes communication, synchronous vs asynchronous tools, devices, the Internet and cloud computing, email components and etiquette, SMS, websites, IM and video, social media platforms, and social media issues.",
+  "sources": "Week 6 slides: Video 1 (Online Communication), Video 2 (Online Communication pt2), Video 3 (Social Media), Video 4 (Social Media pt2); Topic 6 Activity (Email and Social Media)",
+  "topicTitle": "Online Communication & Social Media",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Almost all business communication now goes through technology: email, chat, video calls, websites and social media. Topic 6 explains **what these tools are, how they changed communication, and how to use each one professionally**."
+    },
+    {
+      "type": "paragraph",
+      "text": "The first half covers **online communication** (technology’s role, synchronous vs asynchronous tools, devices, the Internet, the cloud, email, SMS, websites, IM and video). The second half covers **social media**: how it differs from old media, the main platforms, and its issues (monetisation, privacy, copyright and cyberbullying)."
+    }
+  ],
+  "objectives": [
+    "Acknowledge the role of technology in communication",
+    "Describe ways in which technology networks allow worldwide communication",
+    "Describe the range of communication channels and devices that aid communication",
+    "Distinguish synchronous from asynchronous communication, with examples",
+    "Explain cloud computing, its uses and its issues",
+    "Identify the components of an email and apply email etiquette",
+    "Outline the key differences between old (traditional) and new (social) media",
+    "Explain the basics of social media sites and tools",
+    "Discuss social media issues: marketing and monetisation, privacy, copyright and plagiarism, cyberbullying"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w6.technology",
+      "title": "The role of technology in communication",
+      "summary": "How new technology changes the way businesses communicate: speed and cost, quality, accessibility, the nature and style of messages, and why adaptability matters.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Think about how a manager in 1980 sent an urgent message to a supplier overseas: a letter (a week or more), a fax, or an expensive international phone call. Today the same manager types a message on a phone and it arrives in seconds, for almost nothing. Topic 6 is about that change: **how technology has reshaped business communication**, and how to choose the right tool for each job."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "New and constantly changing technology has:"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "made communication **easier and more efficient**;",
+                "**influenced the way we work**;",
+                "made us **increasingly dependent** on the Internet and other technology;",
+                "**constantly adjusted the way we communicate**."
+              ]
+            }
+          ],
+          "title": "From the lecture (Week 6 Video 1)"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Five areas technology has changed"
+        },
+        {
+          "type": "paragraph",
+          "text": "The slide names five areas but gives no detail. Here is what each one means, with examples, so you can explain them in your own words:"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture headings (Week 6 Video 1); explanations by Claude",
+            "items": [
+              {
+                "title": "Speed & cost",
+                "tag": "Faster and cheaper",
+                "body": "Messages that once took days by post now arrive instantly, and sending them costs very little.",
+                "more": "Example: a Sydney business emails a contract to a client in Singapore and gets it back signed the same afternoon, instead of paying for courier delivery."
+              },
+              {
+                "title": "Quality",
+                "tag": "Richer messages",
+                "body": "We can share high-resolution images, video, live documents and clear audio, not just plain text.",
+                "more": "Example: an engineer sends a 3D design file that the client can rotate and inspect, which explains far more than a written description."
+              },
+              {
+                "title": "Accessibility",
+                "tag": "Anywhere, any time",
+                "body": "People can send and receive messages from almost anywhere with an Internet connection, on many devices.",
+                "more": "Example: a sales representative answers a customer from a phone at the airport. Accessibility features (captions, screen readers) also help people with disabilities."
+              },
+              {
+                "title": "Nature of communication",
+                "tag": "Who talks to whom",
+                "body": "Communication has become more two-way, more public and more continuous: customers can reply, comment and share.",
+                "more": "Example: a customer complaint on social media can be seen by thousands of people, so the business must respond quickly and in public."
+              },
+              {
+                "title": "Change in style",
+                "tag": "Shorter, more informal",
+                "body": "Messages have become shorter, faster and often more informal (emails, chats, emojis).",
+                "more": "Example: a team chat message may simply say “Meeting moved to 3pm, thumbs-up emoji”. Part of being professional is knowing when this informal style is NOT appropriate."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Adaptability: keeping up with the technology"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Adaptability**: the ability to quickly learn and keep up with the evolution of technology.",
+                "Be aware of, and **select effective tools** for, business communication."
+              ]
+            }
+          ],
+          "title": "From the lecture"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does this matter? Because the tools keep changing (MSN Messenger and Skype have come and gone; Teams and Zoom became essential almost overnight during the pandemic). An employee who can learn a new tool quickly is valuable. And having many tools is not enough: you must **choose the right one** for each message. Remember Priestley’s paradox from Topic 1: more ways to communicate can actually mean *worse* communication if the wrong tool is used."
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before you send a message, ask: **How urgent is it? How complex or sensitive is it? Does it need a record? Does it need a conversation?**"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Urgent and needs discussion → phone or video call (synchronous).",
+                "Detailed and needs a record → email (asynchronous).",
+                "Quick, low-stakes update to the team → instant message.",
+                "Sensitive (e.g. bad news to an employee) → face to face or video, not text."
+              ]
+            }
+          ],
+          "title": "Choosing the right tool: a quick test"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w6.sync-async",
+      "title": "Synchronous vs asynchronous communication",
+      "summary": "Asynchronous tools let people read and reply when convenient (email, voicemail, SMS, social media, websites, blogs); synchronous tools happen in real time (phone, IM, video, web conferences).",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The lecture sorts communication tools into two big groups. The difference is all about **time**: do the people have to be there at the same moment, or not?"
+        },
+        {
+          "type": "concept",
+          "title": "Asynchronous communication",
+          "source": "Week 6 Video 1",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "“A-synchronous” means “not at the same time”. Messages are **accessed at the receiver’s convenient time**, and the communication **does not require participants to be present** at the same moment."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask: *could the receiver read this tomorrow and still reply?* If yes, it is asynchronous. Lecture examples: **email, voicemail, text messaging, social media, websites, blogs**. Online courses or distance learning are examples of **asynchronous teaching** (recorded lectures you watch when you like)."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Useful when people are in different time zones or busy, and when the receiver needs time to think before replying. The downside: replies can be slow, and you cannot be sure when (or whether) the message has been read."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "You leave a voicemail for a friend; they listen to it after work and call you back."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A manager in Perth emails the London office at 5pm. London reads it when they start work, many hours later."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Synchronous communication",
+          "source": "Week 6 Video 1",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "“Synchronous” means “at the same time”. Communication **takes place in real time**: participants are **connected and communicating at the same time**."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ask: *are both people there right now, responding to each other live?* Lecture examples: **telephone, instant messaging, video messaging, teleconferencing (web conference)**. Online courses **can also be synchronous** (a live Zoom class)."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Best for urgent issues, discussion, brainstorming and sensitive conversations, because you get immediate feedback and can clear up misunderstandings on the spot. The downside: everyone must be available at the same time."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "A video call with family overseas."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A Teams meeting where a project team solves a problem together, or a live job interview by video."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The lecture lists instant messaging (IM) as synchronous because it is designed for **quick, real-time conversations** (see the IM slide). In practice a chat message *can* sit unread for hours, so some tools blur the line. Twitter is described in the slides as a **blend** of both. For the quiz, follow the lecture’s lists."
+            }
+          ],
+          "title": "Why is instant messaging listed as synchronous?"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Practice: synchronous or asynchronous?",
+            "intro": "Decide whether each situation is real-time (synchronous) or read-when-convenient (asynchronous), using the lecture’s categories.",
+            "source": "Extra practice (Claude)",
+            "extra": true,
+            "categories": [
+              {
+                "id": "sync",
+                "label": "Synchronous"
+              },
+              {
+                "id": "async",
+                "label": "Asynchronous"
+              }
+            ],
+            "items": [
+              {
+                "text": "A weekly team meeting on Zoom",
+                "answer": "sync",
+                "why": "Web conference: everyone is connected at the same time."
+              },
+              {
+                "text": "An email to your lecturer asking about an extension",
+                "answer": "async",
+                "why": "Email is read and answered at the receiver’s convenient time."
+              },
+              {
+                "text": "A recorded lecture video you watch on Sunday night",
+                "answer": "async",
+                "why": "Distance-learning recordings are the lecture’s example of asynchronous teaching."
+              },
+              {
+                "text": "A phone call to a client",
+                "answer": "sync",
+                "why": "Telephone is real-time."
+              },
+              {
+                "text": "A voicemail left for a supplier",
+                "answer": "async",
+                "why": "Voicemail is listened to later."
+              },
+              {
+                "text": "A company blog post about a new product",
+                "answer": "async",
+                "why": "Blogs and websites are read whenever the reader chooses."
+              },
+              {
+                "text": "A quick back-and-forth chat on Microsoft Teams with a colleague",
+                "answer": "sync",
+                "why": "The lecture classes instant messaging as real-time."
+              },
+              {
+                "text": "A job interview by video",
+                "answer": "sync",
+                "why": "Video communication happens in real time."
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Asynchronous",
+            "Synchronous"
+          ],
+          "rows": [
+            [
+              "Timing",
+              "Receiver chooses when to read and reply",
+              "Real time; everyone at once"
+            ],
+            [
+              "Participants present?",
+              "Not required",
+              "Required (connected at the same time)"
+            ],
+            [
+              "Lecture examples",
+              "Email, voicemail, SMS, social media, websites, blogs",
+              "Telephone, IM, video messaging, teleconferencing"
+            ],
+            [
+              "Online courses",
+              "Distance learning (recordings)",
+              "Live online classes"
+            ],
+            [
+              "Best for (extra)",
+              "Detailed info, records, different time zones",
+              "Urgent matters, discussion, sensitive issues"
+            ]
+          ],
+          "caption": "Comparison (last row is Claude’s addition)"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w6.devices-internet",
+      "title": "Devices, the Internet and cloud computing",
+      "summary": "Mobile devices and other hardware, what the Internet is and how it helps business, its four advantages, cloud computing, its everyday uses and its four issues.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Mobile devices"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Types: **smartphone, tablet, e-reader**.",
+                "They are **handheld computers** used to connect to the Internet and perform computing tasks.",
+                "They help in **keeping track of business while away from the office or travelling**.",
+                "**Mobile sites and mobile apps** support mobile use."
+              ]
+            }
+          ],
+          "title": "From the lecture (Week 6 Video 2)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why it matters: work no longer happens only at a desk. A real estate agent can send a contract from a property inspection, and a manager can approve a purchase from the airport. That is why companies build **mobile sites** (websites that fit a small screen) and **mobile apps** (programs installed on the phone)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Other devices and hardware"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Desktop computer or standard laptop",
+            "Scanner / fax / multifunction printer",
+            "Digital camera / video camera",
+            "Webcam (essential for video meetings and interviews)"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The Internet"
+        },
+        {
+          "type": "concept",
+          "title": "The Internet",
+          "source": "Week 6 Video 2",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A **system of computer networks** (millions of computers connected together worldwide), and a **major source of information and communication services**."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Because the networks are linked worldwide, a message or file can travel from one side of the world to the other in seconds. This is how technology networks allow **worldwide communication**, one of this topic’s learning objectives."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "The lecture lists five ways the Internet helps: **global communication, document sharing, real-time collaboration, multitasking and enhancing productivity**. Example: a team in Melbourne and a designer in Manila edit the same online document at the same time."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Four advantages of the Internet (lecture)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Reduces the time** needed to complete projects (no waiting for posted documents).",
+            "Makes communication **more convenient** (any time, any place).",
+            "**Enhances the quality** of communication (files, images, video, instant feedback).",
+            "Makes the **work environment more pleasant** (e.g. flexibility, remote work, less tedious paperwork)."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Cloud computing"
+        },
+        {
+          "type": "concept",
+          "title": "Cloud computing",
+          "source": "Week 6 Video 2",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "**Online services, resources and applications delivered over the Internet** and accessed through Internet-connected devices. “The cloud” is simply someone else’s powerful computers (servers) that you use over the Internet instead of storing everything on your own machine."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The lecture gives four benefits: it **provides a place to store documents**; it **allows everyone to stay connected** wherever they have an Internet connection; and it **reduces the stress of maintenance** (the provider looks after the servers, updates and repairs)."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Your photos back up to Google Photos or iCloud; if you lose your phone, the photos are still safe."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A small business uses Microsoft 365 or Google Workspace: staff open the same files from the office, at home or on their phone, and the business doesn’t need its own server room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Cloud computing in daily routine** (lecture): manage a **to-do list**; **store documents and files** that can be accessed anywhere from multiple devices; **organise note-taking**; **enable offline reading** (download now, read later without Internet)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Issues of cloud computing"
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture asks: *What are the disadvantages of the cloud?* It gives four issues:"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Issue",
+            "What it means (explained)"
+          ],
+          "rows": [
+            [
+              "Constant backups required",
+              "Data can still be lost (deleted by mistake, account locked, provider failure), so important files need regular backups."
+            ],
+            [
+              "Cost",
+              "Most services charge monthly or yearly subscriptions, and costs grow as you store more or add more users."
+            ],
+            [
+              "Security",
+              "Your data sits on another company’s servers and is reachable over the Internet, so it can be hacked or leaked if not protected (strong passwords, two-step sign-in)."
+            ],
+            [
+              "Stability and performance",
+              "No Internet, or a slow or failing service, means you can’t reach your files or apps when you need them."
+            ]
+          ],
+          "caption": "Four issues (lecture); explanations by Claude"
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Saying the cloud means files are stored “on the Internet itself” or “nowhere”. They are stored on a provider’s physical servers in data centres, which you access through the Internet."
+            }
+          ],
+          "title": "Common mistake"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w6.email",
+      "title": "Email: components and etiquette",
+      "summary": "Email is the most basic and relied-upon form of mediated communication and the standard business correspondence. Learn its four components and the lecture’s dos and don’ts.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Electronic mail (email):"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "is the **most basic, relied-upon form of mediated communication** (communication that goes through a technology rather than face to face);",
+                "**resembles the old-fashioned paper memorandum** (memo);",
+                "**tends to be more informal** than traditional mail;",
+                "can be useful with **attached services** (attachments, calendar invitations, links);",
+                "has **become the standard form of correspondence in business settings**."
+              ]
+            }
+          ],
+          "title": "From the lecture (Week 6 Video 2)"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The four components of an email"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "Explore the parts of a professional email",
+            "source": "Lecture: Week 6 Video 2",
+            "items": [
+              {
+                "label": "1. Subject",
+                "sub": "Purpose of the email",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The subject line tells the reader the **purpose of the email** before they open it. Busy people decide what to read first from subject lines."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Good: *“UX Research Contract Opportunity”* (the slide’s example). Weak: *“Hi”* or an empty subject."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "2. Body",
+                "sub": "The main content",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Contains the **main content**. It should be written **concisely** and **revised carefully** before sending."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "A simple structure: greeting → why you are writing → the details → what you want the reader to do → polite closing."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "3. Signature",
+                "sub": "About the sender",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Gives **more information about the sender**: name, job title, organisation and often contact details."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "In the slide example: *Sincerely, Alan Goto, User Experience Director, ABC Company, Inc.*"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "4. Formatting",
+                "sub": "Keep it plain",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Use **plain text**; **avoid decorative fonts, colours and images**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Why? Fancy formatting can display badly on other devices, distracts from the message and looks unprofessional."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "title": "Reading the slide’s sample email",
+          "source": "Lecture example (Week 6 Video 2), analysed by Claude",
+          "extra": false,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The lecture shows an email from Alan Goto (UX Director, ABC Company) to Amal about a UX research contract. Why is it a good business email?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Subject:** “UX Research Contract Opportunity” states the purpose clearly."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Greeting and purpose:** “Hello Amal, I hope this message finds you well. I’m reaching out today because…” – polite, and the reason comes in the first paragraph."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Details:** the second paragraph gives the key facts (three months, starting 1 February, about 15 hours per week, remote work possible)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Action:** “Please let me know if you’re interested… we can set up some time to discuss.” The reader knows exactly what to do next."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Signature:** full name, title and company."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "It is short, polite, well organised and easy to act on: the components working together."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Email etiquette"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Etiquette** means the accepted rules of polite behaviour. Email etiquette matters because an email is a written record that can be forwarded, saved and judged long after you send it."
+        },
+        {
+          "type": "table",
+          "header": [
+            "DOs (lecture)",
+            "Why (explained)"
+          ],
+          "rows": [
+            [
+              "Be careful which button to hit",
+              "“Reply all” instead of “Reply”, or sending before you finish, can send a message to the wrong people."
+            ],
+            [
+              "Consider an appropriate time to give a response",
+              "Reply within a reasonable time (often within one business day), and think about when you send (not 2am to your manager)."
+            ],
+            [
+              "Include the proper level of formality in the greeting and content",
+              "“Dear Dr Nguyen” for a lecturer you don’t know well; “Hi Sam” may suit a close colleague."
+            ],
+            [
+              "Read your email before sending",
+              "Catch typos, missing attachments and a tone that could be misread."
+            ],
+            [
+              "Respect all senders of email messages",
+              "Be polite even when you disagree; never send angry replies."
+            ]
+          ],
+          "caption": "Email DOs"
+        },
+        {
+          "type": "table",
+          "header": [
+            "DON’Ts (lecture)",
+            "Why (explained)"
+          ],
+          "rows": [
+            [
+              "Forward someone else’s message",
+              "The writer may not want others to see it; forwarding without permission can break trust or confidentiality."
+            ],
+            [
+              "Give someone a short deadline",
+              "It is unfair and stressful; give people reasonable time to respond."
+            ],
+            [
+              "Assume the email you sent was actually received",
+              "Emails can go to spam or be missed; follow up on important messages."
+            ],
+            [
+              "Get upset if an email is not quickly returned",
+              "Email is asynchronous; people read it at their convenience."
+            ],
+            [
+              "Use emojis, jokes, clip-art or inappropriate material in business emails",
+              "They look unprofessional and humour is easily misunderstood in writing."
+            ]
+          ],
+          "caption": "Email DON’Ts"
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide lists this as a DON’T without qualification. In real workplaces messages are forwarded all the time. The sensible meaning is: **don’t forward someone else’s message without their permission**, especially if it is personal or confidential. For the quiz, remember it is on the DON’Ts list."
+            }
+          ],
+          "title": "Read “forward someone else’s message” carefully"
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "*You missed a class because you were sick. There was a quiz that day, and you have a medical certificate from your GP. Write an email to your lecturer to show proof that you missed class for a legitimate reason and ask what you need to do to take the missed quiz.*"
+            },
+            {
+              "type": "paragraph",
+              "text": "Try it yourself first, then open the model answer below."
+            }
+          ],
+          "title": "Activity sheet task (Topic 6 Activity)"
+        },
+        {
+          "type": "collapsible",
+          "title": "Show a model answer (written by Claude)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**To:** (your lecturer’s address from Moodle)"
+            },
+            {
+              "type": "paragraph",
+              "text": "**Subject:** GBU100 – Missed Quiz on [date] (medical certificate attached)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Dear [Lecturer’s name],"
+            },
+            {
+              "type": "paragraph",
+              "text": "I am writing to let you know that I was unable to attend the GBU100 class on [date] because I was unwell. I visited my GP that day, and I have attached my medical certificate as proof."
+            },
+            {
+              "type": "paragraph",
+              "text": "I understand that a quiz was held during that class. Could you please let me know what I need to do to complete the missed quiz, and whether there is a deadline or form I need to submit?"
+            },
+            {
+              "type": "paragraph",
+              "text": "Thank you for your time and understanding."
+            },
+            {
+              "type": "paragraph",
+              "text": "Kind regards,"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Full name], Student ID [number], GBU100 [class day/time]"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "blocks": [
+                {
+                  "type": "list",
+                  "style": "bullet",
+                  "items": [
+                    "Clear subject that names the unit and purpose.",
+                    "Formal greeting and polite tone.",
+                    "Purpose in the first sentence; evidence attached and mentioned.",
+                    "A specific question (what to do, by when).",
+                    "Signature with student ID so the lecturer can find you quickly.",
+                    "No emojis, slang or excuses beyond the facts."
+                  ]
+                }
+              ],
+              "title": "Why this works"
+            }
+          ],
+          "tone": "answer"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w6.other-channels",
+      "title": "Text messages, websites, instant messaging and video",
+      "summary": "SMS for brief business texts, what makes a useful website (concise, inverted pyramid, good search and site map), instant messaging, and voice/video communication in business.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Text messaging (SMS)"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "SMS (Short Message Service) sends **brief text messages person to person** via a wireless or cellular network.",
+                "It is the **most widely used data application**.",
+                "Businesses use SMS to **communicate with clients/customers** (e.g. appointment reminders, delivery updates, verification codes).",
+                "Business texts should be **professional: no shortcuts and improper grammar**."
+              ]
+            }
+          ],
+          "title": "From the lecture"
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture asks: *In which situations are shortcuts and abbreviations acceptable?* A reasonable answer: in **informal messages to friends and family**, or with a close colleague who uses the same shortcuts, when the message is quick and low-stakes. They are **not** acceptable with clients, managers, lecturers or anyone you are trying to impress, because “pls cu 2moro” looks careless and can be misunderstood."
+        },
+        {
+          "type": "example",
+          "title": "Rewrite an unprofessional business text",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A dental clinic receptionist texts a patient: *“hey u r booked 4 tmrw @ 3 dont b l8 thx”*. Rewrite it professionally."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Replace shortcuts with full words: *you are*, *for tomorrow*, *at 3pm*."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Identify the business so the patient knows who is texting."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Keep it brief (it is still an SMS) and give a way to respond."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "“Hi Priya, this is Bright Smile Dental. Your appointment is confirmed for tomorrow (Tuesday) at 3:00pm. Please arrive 10 minutes early. Reply C to confirm or call 9123 4567 to reschedule.”"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Websites"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Collections of **web pages on the World Wide Web**, accessed via a **browser**.",
+                "The **face of the company**, providing essential information and services.",
+                "**Helping hands for business to compete** in the marketplace."
+              ]
+            }
+          ],
+          "title": "From the lecture"
+        },
+        {
+          "type": "paragraph",
+          "text": "A website is often the first contact a customer has with a business, like a shop window that is open 24 hours a day. The lecture gives a checklist for a **useful website**:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Be **concise**.",
+            "Be laid out with **visual aids**.",
+            "Be **linked** to other levels of related blocks of text via **hyperlinks** (so readers can go deeper if they want).",
+            "Feature **one idea per paragraph**.",
+            "Use the **direct mode** of exposition, with **conclusions first** (the **inverted pyramid** style).",
+            "Use **objective (neutral) language**.",
+            "**Highlight and differentiate** points (headings, bold, bullet points).",
+            "Be as **technically simple** as possible.",
+            "Be supported by a good **site search** function.",
+            "Be supported by a good **site map** (a page listing all pages of the site)."
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "The inverted pyramid",
+          "source": "Week 6 Video 2 (useful website)",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A way of writing where the **most important information (the conclusion) comes first**, followed by supporting details, with the least important details last. Picture a pyramid upside down: the wide, important part at the top."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Online readers **scan** and often leave after a few lines. If the key point is at the top, they get it even if they read nothing else. Journalists use the same style in news stories."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Read only the first sentence. If it tells you the main point, the text uses the inverted pyramid."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A bank’s web page starts: *“Our branches will close at 2pm on 24 December.”* The reasons and other branch details follow below."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Instant messaging (IM)"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A **text-based messaging system**.",
+                "Allows **quick, real-time conversations** across the office or the world.",
+                "Examples: **Facebook Messenger, Microsoft Teams, Google Chat, WhatsApp, Skype**."
+              ]
+            }
+          ],
+          "title": "From the lecture"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Voice and video communication"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Provides **real-time communication** using images, video or voice.",
+                "An effective business tool to: **connect stakeholders**, use in **conferencing and meetings**, **collaborate**, **conduct job interviews**, and **explain a new product in real time**."
+              ]
+            }
+          ],
+          "title": "From the lecture"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why video is powerful: it brings back **nonverbal communication** (facial expressions, gestures, tone of voice) that text loses. Remember from Topic 1 that much of meaning is carried by nonverbal signals, so video is the closest thing to face-to-face when people are far apart."
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w6.social-media",
+      "title": "What social media is: old media vs social media",
+      "summary": "Social media as an online community hub supported by smartphones, free access and Web 2.0, and the ten key differences between old (traditional) and new (social) media.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Media** are the channels that carry information to large audiences. **Old (traditional) media** are newspapers, magazines, radio and television. **New (social) media** are online platforms where ordinary users create and share content themselves."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Social media is an **online communication platform** that acts as a:"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**global community hub**;",
+                "place to **share information, opinions and experiences**;",
+                "way to **connect with others**;",
+                "way to **create a sense of belonging and community**."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "It is **supported by**: **technology (smartphones)**, **free/unlimited access**, and being **part of Web 2.0**."
+            }
+          ],
+          "title": "From the lecture (Week 6 Video 3)"
+        },
+        {
+          "type": "concept",
+          "title": "Web 2.0",
+          "source": "Week 6 Video 3",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "The “second generation” of the web (from the mid-2000s), where users don’t just **read** websites but **create, share and comment** on content themselves."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Early websites (“Web 1.0”) were like online brochures: one-way. Web 2.0 made the web two-way and participatory, which is what made social media possible."
+            }
+          ],
+          "everyday": [
+            {
+              "type": "paragraph",
+              "text": "Writing a Google review, posting on Instagram or editing Wikipedia are all Web 2.0 activities."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Old media vs social media (Eunson, 2016, Table 21.2)"
+        },
+        {
+          "type": "paragraph",
+          "text": "This table is in the lecture and is a likely quiz source. Learn the **pattern**: old media is one-way, expensive, centrally controlled and permanent; social media is two-way, cheap, decentralised and constantly changing."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Feature",
+            "Old media",
+            "Social media"
+          ],
+          "rows": [
+            [
+              "Communication flow",
+              "One-way (partial exception: talkback radio)",
+              "Two-way"
+            ],
+            [
+              "Participant roles",
+              "Producers (but sometimes consumers, e.g. when newsroom journalists monitor personal networks for breaking stories)",
+              "Producers of straight content, but also sampling, mashups, remixing (also consumers of existing media for entertainment, but may also legally/illegally download content)"
+            ],
+            [
+              "Intellectual property",
+              "High respect for copyright, original format of artefact",
+              "Often low respect for copyright"
+            ],
+            [
+              "Technical skills needed",
+              "High",
+              "Low–medium"
+            ],
+            [
+              "Set-up costs",
+              "High",
+              "Low"
+            ],
+            [
+              "Recording and disseminating events, views",
+              "Slow",
+              "Fast, not so slow"
+            ],
+            [
+              "Permanency of artefacts",
+              "Permanent (except where editing is done for malicious effect)",
+              "Not necessarily permanent: other creators may change content: ‘it never ends’; process, not product"
+            ],
+            [
+              "Editorial control of content",
+              "Strong — centralised",
+              "Weak — decentralised (but some controller may act on legal grounds to censor)"
+            ],
+            [
+              "Financial viability",
+              "Once invincible, but some newspapers have closed as advertising revenues have migrated to websites",
+              "Some producers produce for the love of it. Others accept ads, bringing in some cash flow"
+            ],
+            [
+              "Physical posture of user",
+              "Lean back — take it in passively",
+              "Lean forward — engage with it actively"
+            ]
+          ],
+          "caption": "Old vs social media (lecture slide, from Eunson, 2016)"
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Talkback radio** is the partial exception to one-way old media because listeners can phone in and speak on air.",
+                "**Mashups/remixing**: social media users take existing content (a song, a video clip) and combine or change it to make something new, e.g. a TikTok using a movie sound.",
+                "**Process, not product**: a Wikipedia article or a comment thread is never “finished”; anyone can keep changing it. A printed newspaper is a finished product.",
+                "**Lean back vs lean forward**: you lean back on the couch to watch TV; you lean forward to type, like, comment and share."
+              ]
+            }
+          ],
+          "title": "Making sense of the trickier rows"
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: old media or social media?",
+            "source": "Extra practice (Claude), based on the lecture table",
+            "extra": true,
+            "cats": [
+              {
+                "id": "old",
+                "label": "Old media"
+              },
+              {
+                "id": "social",
+                "label": "Social media"
+              }
+            ],
+            "items": [
+              {
+                "text": "Communication flows one way, from producer to audience",
+                "cat": "old"
+              },
+              {
+                "text": "Low set-up costs: anyone with a phone can start",
+                "cat": "social"
+              },
+              {
+                "text": "Strong, centralised editorial control",
+                "cat": "old"
+              },
+              {
+                "text": "Users ‘lean forward’ and engage actively",
+                "cat": "social"
+              },
+              {
+                "text": "Content may be changed by other creators; ‘it never ends’",
+                "cat": "social"
+              },
+              {
+                "text": "High respect for copyright",
+                "cat": "old"
+              },
+              {
+                "text": "High technical skills needed",
+                "cat": "old"
+              },
+              {
+                "text": "Weak, decentralised editorial control",
+                "cat": "social"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w6.platforms",
+      "title": "Social media platforms and tools",
+      "summary": "Twitter (microblogging), Facebook, blogs and citizen journalism, wikis/Wikipedia/WikiLeaks, YouTube and viral marketing, podcasting, and QR codes: what each is and how business uses it.",
+      "displayOrder": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The lecture describes several platforms (based on Eunson, 2016). For each one, learn **what it is**, **how business uses it**, and **its problems**."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "Explore each platform",
+            "source": "Lecture: Week 6 Video 3",
+            "items": [
+              {
+                "label": "Twitter",
+                "sub": "Microblogging",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**Microblogging** = posting very short messages. Twitter **blends asynchronous and synchronous** communication (you can read later, or follow a live event as it happens)."
+                    },
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "A message is a **tweet**, limited to **140 characters** (per the slide).",
+                        "People **follow** or are followed and discuss topics they are interested in; topics **trend** through the **hashtag (#)**.",
+                        "It moved from **personal exchanges to business and political messages**: hashtags hold a topic together, **politicians** use it to communicate, **businesses** use it to promote products and interact with clients."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Value of tweets?** Criticisms in the lecture: **trivial personal details**; a **narcissistic generation focused on self**; **security concerns** (personal details available to all); and links to professional sites such as LinkedIn mean **possible reputation damage**."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Facebook",
+                "sub": "Social networking",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "The **most visited social networking site** (per the lecture), established in **2004**.",
+                        "Users **over 13 years old** can create their own personal page.",
+                        "Load photographs, messages and videos; **control access and privacy settings**.",
+                        "**Business tool**: become customers’ ‘friend’ or invite them to follow, to **advertise, promote, inform** about activities or events, and **direct them to the company’s website**."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Controversies and criticisms**: **privacy and security** remain big issues; blurred **boundaries between personal and professional lives**; controversies about **tracking users’ locations**; a platform to **create an impression** (self-promotion, damage control, role modelling)."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Blogs",
+                "sub": "Web logs",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "A **log, record or diary on the web**, with **frequent entries by individuals**.",
+                        "Does **not require special web development knowledge** or skills.",
+                        "Contains **articles, links, opinions** and other content.",
+                        "Encourages **interaction** through comments and discussion spaces."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This leads to the concept of **citizen journalism**: ordinary people (not professional journalists) reporting and commenting on news and events."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Wikis",
+                "sub": "Wikipedia & WikiLeaks",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "**Wiki**: a document with **multiple collaborating authors**.",
+                        "**Wikipedia**: an online encyclopedia (the slide says “online dictionary”) where the **public can create and edit entries**, reflecting the **egalitarian spirit** of contributors (everyone is equal). **Challenge: reliability** of entries and possibly low standards.",
+                        "**WikiLeaks**: **full disclosure of all documents regardless of consequences**."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "*Egalitarian* means believing everyone is equal, so anyone can contribute, expert or not. That is both Wikipedia’s strength (huge, fast-growing) and its weakness (errors). This is why you should not cite Wikipedia in assignments (remember CRAAP from Topic 2)."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "YouTube",
+                "sub": "Video sharing",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "**Anyone can upload a video for free**; playback on computers, blogs, email or mobile devices.",
+                        "Main content: **music videos**; also advertisements, movie trailers, events, newscasts.",
+                        "**Copyright** is an issue.",
+                        "It changed from young people’s entertainment into the domain of **politics, news and technical communication**: an **instrument of propaganda** for politicians and a **means of marketing** for business."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Viral marketing**: advertising with **quirky, edgy or striking content** can spread by **word of mouth or link-sharing** (go “viral”) and build **brand awareness**. It has advantages over conventional marketing thanks to the **power of an interactive medium**."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Podcasting",
+                "sub": "iPod + broadcast",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Podcast = **iPod + broadcast**.",
+                        "**Video or audio files that can be downloaded**.",
+                        "Initially recorded **music only**; gradually used for audio backups, **speeches**, etc.",
+                        "Audio files are often **MP3**, playable on audio software and devices."
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "QR codes",
+                "sub": "Quick Response",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "**QR = Quick Response**: a special type of **bar code**.",
+                        "Represents a **URL, phone number, street address, digital file, place**, etc.",
+                        "Can be found on **many types of media**.",
+                        "Became popular in **schools, organisations and business after the pandemic** (e.g. check-ins, menus)."
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Twitter is now called X** (renamed in 2023), and the limit was raised from **140 to 280 characters in 2017**; paid accounts can post longer. The lecture’s source (Eunson, 2016) predates these changes. **For the quiz, use the slide’s answer (140 characters)** unless your lecturer says otherwise.",
+                "The slide spells Twitter “Tweeter” once; that is a typo.",
+                "The slide calls Wikipedia an “online dictionary”; it is really an **online encyclopedia**.",
+                "“Most visited social networking site” for Facebook is the source’s claim at the time of writing; rankings change over time."
+              ]
+            }
+          ],
+          "title": "Out-of-date and unclear points on the Twitter and Wikipedia slides"
+        },
+        {
+          "type": "example",
+          "title": "Which platform would you choose?",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A new café wants to (a) announce its opening event, (b) show a fun behind-the-scenes video, and (c) let customers open its menu on their phones at the table. Which tools from the lecture fit each goal?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "(a) **Facebook**: create an event, invite followers and direct them to the website (the lecture’s business use of Facebook)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(b) **YouTube** (or a similar video platform): quirky, striking content that might be shared widely, i.e. **viral marketing** for brand awareness."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "(c) **QR code** on each table linking to the online menu (a QR code can represent a URL)."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Matching the tool to the goal is exactly the “select effective tools” skill from Video 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w6.issues",
+      "title": "Social media issues: monetisation, privacy, copyright, cyberbullying",
+      "summary": "How business makes money from online content (News Limited’s paywall), and the three main social media issues: privacy, copyright and plagiarism, and cyberbullying.",
+      "displayOrder": 8,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Marketing and monetisation"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Monetisation** means turning something into money. The challenge for businesses: social media is free for users, so how do you **make money from online content or products**, and how do you **fit social media into marketing**?"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "It is a challenge to incorporate social media into business marketing efforts.",
+                "How to make money from online content/products?",
+                "Example: **News Limited** restricted online access to **premium content** (a **paywall**) and **prevented links to news aggregators** (sites like Google News that collect headlines from many sources).",
+                "Question: **Will consumers pay now for what they have had for free?**"
+              ]
+            }
+          ],
+          "title": "From the lecture (Week 6 Video 4)"
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Many people resist paying for something they used to get free, which is the problem the lecture raises. Some businesses have succeeded with **subscriptions** when the content is unique and valuable (streaming services, specialist news), while others rely on **advertising** or a **“freemium”** model (basic version free, premium features paid). There is no single right answer; in a quiz, explain both sides."
+            }
+          ],
+          "title": "Thinking about the lecture’s question"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The three main issues of social media"
+        },
+        {
+          "type": "concept",
+          "title": "Privacy",
+          "source": "Week 6 Video 4",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Lecture points: **attitudes to privacy seem to be changing**; **most electronic communication cannot be considered private**; privacy is **one of the main concerns of social networking**."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Anything you post or send can be copied, screenshotted, forwarded, stored by the platform, or found later by an employer. People share far more personal detail today than earlier generations would have, but the risks have not gone away."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A job applicant’s public party photos are found by a recruiter. A staff member’s private chat complaining about a client is screenshotted and shared. Treat every work message as if it could become public."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Copyright and plagiarism",
+          "source": "Week 6 Video 4",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "**Copyright** is the legal right of creators to control how their work is copied and used. **Plagiarism** is presenting someone else’s work or ideas as your own. Lecture points: digital technology has **dramatically changed the way we use material**; the **ease of copyright infringement makes it appear that all material is fair game**; **most universities have severe penalties for plagiarism**."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Copy-paste and download buttons make it feel as if everything online is free to use. It isn’t: an image found on Google still belongs to its creator, and copying text into an assignment without referencing is plagiarism (link this to academic integrity in Topic 1 and APA referencing in Topic 3)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A company uses a photographer’s image from the Internet in its advertisement without a licence and receives a legal demand for payment."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Cyberbullying",
+          "source": "Week 6 Video 4",
+          "meaning": [
+            {
+              "type": "callout",
+              "variant": "lecture",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "“The use of information and communication technologies to support **deliberate, repeated, and hostile behavior** by an individual or group, that is **meant to harm others**.”"
+                }
+              ],
+              "title": "Definition (Bill Belsey)"
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Check the key words of the definition: is it **deliberate** (on purpose)? **Repeated**? **Hostile**? **Meant to harm**? A single clumsy joke is not the same as a campaign of repeated hostile posts."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "The lecture notes that **laws are currently being considered** to deal with it, and that it **can be difficult to deal with and prosecute** (bullies can be anonymous, content spreads fast, and it crosses borders)."
+            }
+          ],
+          "business": [
+            {
+              "type": "paragraph",
+              "text": "A group of employees repeatedly post mocking comments about a colleague in a team chat. This is cyberbullying in the workplace, and employers have a duty to act on it."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your Topic 6 activity asks: *What are the 4 social media strategies for businesses? Give advantages and disadvantages. More than 10 years later, has anything changed?* The reading is not in the slides, so the summary below is supplementary."
+            }
+          ],
+          "title": "Activity sheet reading: “What’s your social media strategy?” (Wilson et al., 2011)"
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The article groups companies by two questions: how much **uncertainty** they accept about results, and how **wide** their social media use is across the company."
+            },
+            {
+              "type": "table",
+              "header": [
+                "Strategy",
+                "What it is",
+                "Advantage",
+                "Disadvantage"
+              ],
+              "rows": [
+                [
+                  "Predictive practitioner",
+                  "Social media kept to one area (e.g. customer service) where results can be measured",
+                  "Low risk, clear measurable results",
+                  "Limited reach; misses wider benefits"
+                ],
+                [
+                  "Creative experimenter",
+                  "Small-scale tests to learn and improve particular functions",
+                  "Learns cheaply; finds new ideas",
+                  "Experiments may stay small and never scale"
+                ],
+                [
+                  "Social media champion",
+                  "Large, planned initiatives with predictable results, coordinated across departments",
+                  "Big impact; well-organised",
+                  "Needs lots of resources and coordination"
+                ],
+                [
+                  "Social media transformer",
+                  "Large-scale use that changes how the whole company works, including with customers and partners",
+                  "Can transform the business and relationships",
+                  "Hardest, riskiest and most expensive"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Has it changed? Arguably the strategies still apply, but social media is now so central (TikTok, influencer marketing, AI tools) that most large firms are pushed toward the champion or transformer end. Check your lecturer’s version in class."
+            }
+          ],
+          "title": "The four strategies (summary of Wilson et al., 2011, by Claude)"
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Technology has changed communication’s speed & cost, quality, accessibility, nature and style; adaptability means learning new tools quickly and choosing the right one.",
+    "Asynchronous = read when convenient (email, voicemail, SMS, social media, websites, blogs). Synchronous = real time (phone, IM, video, web conferences).",
+    "The Internet is a system of computer networks; it saves time, makes communication convenient, improves its quality and makes work more pleasant.",
+    "Cloud computing delivers services over the Internet; issues are backups, cost, security, and stability/performance.",
+    "An email has a subject, body, signature and plain formatting; check it before sending and keep it professional (no emojis or jokes).",
+    "Useful websites are concise, use the inverted pyramid (conclusion first), one idea per paragraph, neutral language, good search and a site map.",
+    "Old media: one-way, high cost, centralised control, permanent, lean back. Social media: two-way, low cost, decentralised, never finished, lean forward.",
+    "Main social media issues: privacy, copyright and plagiarism, cyberbullying (deliberate, repeated, hostile behaviour meant to harm)."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Email is synchronous because replies can be fast.",
+      "right": "Email is asynchronous: the receiver reads it at a convenient time; participants need not be present together."
+    },
+    {
+      "wrong": "Business texts can use shortcuts like “u” and “thx” because SMS is short.",
+      "right": "The lecture says business texts must be professional, with no shortcuts or improper grammar."
+    },
+    {
+      "wrong": "Put background first and the conclusion last on a website.",
+      "right": "Use the inverted pyramid: conclusions first, details after."
+    },
+    {
+      "wrong": "Cloud computing has no downsides because the provider handles everything.",
+      "right": "Issues: constant backups needed, cost, security, and stability/performance."
+    },
+    {
+      "wrong": "Social media has strong editorial control.",
+      "right": "Old media has strong, centralised control; social media has weak, decentralised control."
+    },
+    {
+      "wrong": "Any mean comment online is cyberbullying.",
+      "right": "Belsey’s definition requires deliberate, repeated, hostile behaviour meant to harm others."
+    },
+    {
+      "wrong": "If it is online, it is free to copy.",
+      "right": "Copyright still applies; the ease of copying only makes it ‘appear’ that all material is fair game."
+    }
+  ],
+  "glossary": [
+    {
+      "key": "gbu100.w6.term-1",
+      "term": "Asynchronous communication",
+      "definition": "Communication where messages are accessed at the receiver’s convenient time; participants need not be present at the same time (e.g. email, voicemail, blogs)."
+    },
+    {
+      "key": "gbu100.w6.term-2",
+      "term": "Synchronous communication",
+      "definition": "Communication that takes place in real time, with participants connected at the same time (e.g. phone, IM, video conference)."
+    },
+    {
+      "key": "gbu100.w6.term-3",
+      "term": "Adaptability",
+      "definition": "The ability to quickly learn and keep up with the evolution of technology."
+    },
+    {
+      "key": "gbu100.w6.term-4",
+      "term": "Mediated communication",
+      "definition": "Communication that passes through a technology (email, phone, video) rather than face to face."
+    },
+    {
+      "key": "gbu100.w6.term-5",
+      "term": "The Internet",
+      "definition": "A system of computer networks; a major source of information and communication services."
+    },
+    {
+      "key": "gbu100.w6.term-6",
+      "term": "Cloud computing",
+      "definition": "Online services, resources and applications delivered over the Internet and accessed through Internet-connected devices."
+    },
+    {
+      "key": "gbu100.w6.term-7",
+      "term": "Email etiquette",
+      "definition": "The accepted rules of polite, professional behaviour when writing and replying to emails."
+    },
+    {
+      "key": "gbu100.w6.term-8",
+      "term": "SMS",
+      "definition": "Short Message Service: brief text messages sent person to person via a wireless or cellular network."
+    },
+    {
+      "key": "gbu100.w6.term-9",
+      "term": "Inverted pyramid",
+      "definition": "A writing style that puts the conclusion or most important information first, then the details."
+    },
+    {
+      "key": "gbu100.w6.term-10",
+      "term": "Site map",
+      "definition": "A page that lists and links to all the pages of a website, helping users find content."
+    },
+    {
+      "key": "gbu100.w6.term-11",
+      "term": "Instant messaging (IM)",
+      "definition": "A text-based messaging system for quick, real-time conversations (e.g. Teams, WhatsApp)."
+    },
+    {
+      "key": "gbu100.w6.term-12",
+      "term": "Social media",
+      "definition": "Online communication platforms that act as a global community hub for sharing information, opinions and experiences and connecting with others."
+    },
+    {
+      "key": "gbu100.w6.term-13",
+      "term": "Web 2.0",
+      "definition": "The participatory web, where users create, share and comment on content rather than just reading it."
+    },
+    {
+      "key": "gbu100.w6.term-14",
+      "term": "Microblogging",
+      "definition": "Posting very short messages, as on Twitter (tweets)."
+    },
+    {
+      "key": "gbu100.w6.term-15",
+      "term": "Hashtag (#)",
+      "definition": "A tag that groups posts on the same topic so it can be followed and can trend."
+    },
+    {
+      "key": "gbu100.w6.term-16",
+      "term": "Citizen journalism",
+      "definition": "Ordinary people (not professional journalists) reporting and commenting on news, e.g. through blogs."
+    },
+    {
+      "key": "gbu100.w6.term-17",
+      "term": "Wiki",
+      "definition": "A document with multiple collaborating authors."
+    },
+    {
+      "key": "gbu100.w6.term-18",
+      "term": "Viral marketing",
+      "definition": "Marketing content that spreads rapidly by word of mouth and link-sharing, building brand awareness."
+    },
+    {
+      "key": "gbu100.w6.term-19",
+      "term": "Podcast",
+      "definition": "Downloadable audio or video files (iPod + broadcast), often MP3."
+    },
+    {
+      "key": "gbu100.w6.term-20",
+      "term": "QR code",
+      "definition": "Quick Response code: a special bar code that represents a URL, phone number, address, file or place."
+    },
+    {
+      "key": "gbu100.w6.term-21",
+      "term": "Monetisation",
+      "definition": "Turning online content or products into money, e.g. through paywalls, subscriptions or ads."
+    },
+    {
+      "key": "gbu100.w6.term-22",
+      "term": "Cyberbullying",
+      "definition": "“The use of information and communication technologies to support deliberate, repeated, and hostile behavior by an individual or group, that is meant to harm others” (Belsey)."
+    }
+  ],
+  "flashcards": [
+    {
+      "key": "gbu100.w6.card-1",
+      "front": "Five areas technology has changed in communication",
+      "back": "Speed & cost; quality; accessibility; nature of communication; change in style."
+    },
+    {
+      "key": "gbu100.w6.card-2",
+      "front": "Asynchronous examples (lecture)",
+      "back": "Email, voicemail, text messaging, social media, websites, blogs (and distance-learning courses)."
+    },
+    {
+      "key": "gbu100.w6.card-3",
+      "front": "Synchronous examples (lecture)",
+      "back": "Telephone, instant messaging, video messaging, teleconferencing (web conference)."
+    },
+    {
+      "key": "gbu100.w6.card-4",
+      "front": "Four advantages of the Internet",
+      "back": "Reduces project time; more convenient communication; better quality communication; more pleasant work environment."
+    },
+    {
+      "key": "gbu100.w6.card-5",
+      "front": "Four issues of cloud computing",
+      "back": "Constant backups required; cost; security; stability and performance."
+    },
+    {
+      "key": "gbu100.w6.card-6",
+      "front": "Four components of an email",
+      "back": "Subject (purpose), body (concise, revised), signature (sender info), formatting (plain text)."
+    },
+    {
+      "key": "gbu100.w6.card-7",
+      "front": "Email DON’Ts from the lecture (name any three)",
+      "back": "Forward someone else’s message; give a short deadline; assume it was received; get upset at slow replies; use emojis/jokes/clip-art."
+    },
+    {
+      "key": "gbu100.w6.card-8",
+      "front": "Inverted pyramid",
+      "back": "Conclusions first, then supporting details."
+    },
+    {
+      "key": "gbu100.w6.card-9",
+      "front": "Social media is supported by…",
+      "back": "Technology (smartphones), free/unlimited access, and Web 2.0."
+    },
+    {
+      "key": "gbu100.w6.card-10",
+      "front": "Old vs social media: communication flow",
+      "back": "Old: one-way (except talkback radio). Social: two-way."
+    },
+    {
+      "key": "gbu100.w6.card-11",
+      "front": "Old vs social media: posture",
+      "back": "Old: lean back (passive). Social: lean forward (active)."
+    },
+    {
+      "key": "gbu100.w6.card-12",
+      "front": "Twitter character limit (per the slide)",
+      "back": "140 characters (now 280 on X since 2017)."
+    },
+    {
+      "key": "gbu100.w6.card-13",
+      "front": "Podcast comes from…",
+      "back": "iPod + broadcast."
+    },
+    {
+      "key": "gbu100.w6.card-14",
+      "front": "QR stands for…",
+      "back": "Quick Response."
+    },
+    {
+      "key": "gbu100.w6.card-15",
+      "front": "Three main issues of social media",
+      "back": "Privacy; copyright and plagiarism; cyberbullying."
+    },
+    {
+      "key": "gbu100.w6.card-16",
+      "front": "Key words in Belsey’s cyberbullying definition",
+      "back": "Deliberate, repeated, hostile, meant to harm others."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Email structure",
+      "formula": "Subject → Body (concise, revised) → Signature, in plain formatting",
+      "use": "Writing any business email.",
+      "example": "Subject: “UX Research Contract Opportunity”"
+    },
+    {
+      "name": "Inverted pyramid",
+      "formula": "Conclusion first → key details → background",
+      "use": "Writing website content (and emails) for readers who scan.",
+      "example": "“Branches close at 2pm on 24 Dec.” first, reasons after."
+    },
+    {
+      "name": "Sync vs async test",
+      "formula": "Same time, live? → synchronous. Read later? → asynchronous.",
+      "use": "Classifying any communication tool."
+    },
+    {
+      "name": "Cyberbullying checklist",
+      "formula": "Deliberate + repeated + hostile + meant to harm (using ICT)",
+      "use": "Deciding whether online behaviour fits Belsey’s definition."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.sync-async",
+      "title": "Asynchronous vs Synchronous",
+      "a": "Asynchronous",
+      "b": "Synchronous",
+      "rows": [
+        [
+          "Timing",
+          "Receiver’s convenient time",
+          "Real time"
+        ],
+        [
+          "Presence",
+          "Participants need not be present together",
+          "Participants connected at the same time"
+        ],
+        [
+          "Examples",
+          "Email, voicemail, SMS, social media, websites, blogs",
+          "Phone, IM, video messaging, web conference"
+        ]
+      ],
+      "tip": "Ask: does the other person have to be there right now?"
+    },
+    {
+      "key": "gbu100.old-social-media",
+      "title": "Old media vs Social media",
+      "a": "Old media",
+      "b": "Social media",
+      "rows": [
+        [
+          "Communication flow",
+          "One-way",
+          "Two-way"
+        ],
+        [
+          "Set-up costs / skills",
+          "High / high",
+          "Low / low–medium"
+        ],
+        [
+          "Editorial control",
+          "Strong, centralised",
+          "Weak, decentralised"
+        ],
+        [
+          "Permanency",
+          "Permanent",
+          "Not permanent: process, not product"
+        ],
+        [
+          "Copyright",
+          "High respect",
+          "Often low respect"
+        ],
+        [
+          "User posture",
+          "Lean back (passive)",
+          "Lean forward (active)"
+        ]
+      ],
+      "tip": "Old media = few producers broadcasting to many; social media = everyone can produce."
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 6 Video 1, slides 3–6",
+      "covers": "Learning objectives; role of technology; five areas; adaptability",
+      "lessonKey": "gbu100.w6.technology"
+    },
+    {
+      "material": "Week 6 Video 1, slides 7–9",
+      "covers": "Asynchronous and synchronous communication",
+      "lessonKey": "gbu100.w6.sync-async"
+    },
+    {
+      "material": "Week 6 Video 2, slides 3–12",
+      "covers": "Mobile devices, other hardware, the Internet, advantages, cloud computing and its issues",
+      "lessonKey": "gbu100.w6.devices-internet"
+    },
+    {
+      "material": "Week 6 Video 2, slides 13–18",
+      "covers": "Email, its components and etiquette (DOs and DON’Ts)",
+      "lessonKey": "gbu100.w6.email"
+    },
+    {
+      "material": "Week 6 Video 2, slides 19–26",
+      "covers": "SMS, websites (useful website), IM, voice and video",
+      "lessonKey": "gbu100.w6.other-channels"
+    },
+    {
+      "material": "Week 6 Video 3, slides 3–7",
+      "covers": "Social media definition; Table 21.1 (platform screenshots); Table 21.2 old vs social media",
+      "lessonKey": "gbu100.w6.social-media",
+      "note": "Table 21.1 is only screenshots of platforms; Table 21.2 appears twice."
+    },
+    {
+      "material": "Week 6 Video 3, slides 8–22",
+      "covers": "Twitter, Facebook, blogs, wikis, YouTube, podcasting, QR codes",
+      "lessonKey": "gbu100.w6.platforms"
+    },
+    {
+      "material": "Week 6 Video 4",
+      "covers": "Marketing and monetisation; privacy; copyright and plagiarism; cyberbullying",
+      "lessonKey": "gbu100.w6.issues"
+    },
+    {
+      "material": "Topic 6 Activity: Email and Social Media",
+      "covers": "Email review, sick-day email task, Wilson et al. (2011) social media strategies",
+      "lessonKey": "gbu100.w6.email",
+      "note": "The two sample email images in the activity sheet were not readable as text; the strategy reading is summarised in the Issues lesson as supplementary content."
+    }
+  ]
+}

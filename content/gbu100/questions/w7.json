@@ -1,0 +1,625 @@
+{
+  "unitId": "gbu100",
+  "week": 7,
+  "questions": [
+    {
+      "key": "gbu100.t7-1",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "According to the lecture, a professional profile is…",
+      "explanation": "Definition (citing Indeed): “a description that highlights your skills and expertise and it shows employers what assets you will bring to the role you are applying for.”",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.profile",
+      "options": [
+        "A list of your hobbies and interests",
+        "A description that highlights your skills and expertise and shows employers what assets you will bring to the role",
+        "Your social media posts",
+        "A record of your university grades only"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Resumes and CVs don’t usually include personal interests.",
+        null,
+        "Not the definition.",
+        "Too narrow."
+      ]
+    },
+    {
+      "key": "gbu100.t7-2",
+      "week": 7,
+      "type": "short",
+      "prompt": "What are the two purposes of professional profiles given in the lecture?",
+      "explanation": "Both purposes are on the Week 7 Video 1 slide.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.profile",
+      "modelAnswer": "1. Help you find roles that align with your interests and skills. 2. Make a good impression.",
+      "keyPoints": [
+        "Find roles aligned with interests and skills",
+        "Make a good impression"
+      ]
+    },
+    {
+      "key": "gbu100.t7-3",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which is **NOT** one of the four types of professional profile in the lecture?",
+      "explanation": "The four types: resume, CV, LinkedIn profile, personal websites.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.profile",
+      "options": [
+        "Resume",
+        "LinkedIn profile",
+        "Personal website",
+        "Payslip"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "A type.",
+        "A type.",
+        "A type.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t7-4",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "In the lecture scenario, John applies to Company A, a large established food and beverage corporation. What should his cover letter emphasise?",
+      "explanation": "For Company A, John highlights traditional advertising, market research and brand management, emphasises quantifiable achievements, and uses a formal, professional tone suited to a structured environment.",
+      "source": "lecture",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.audience",
+      "options": [
+        "Adaptability and passion for the tech industry",
+        "Established marketing practices and a proven, quantified track record, in a formal tone",
+        "Informal humour to stand out",
+        "His ability to work independently in a chaotic startup"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is the approach for Company B (tech startup).",
+        null,
+        "Not recommended for either.",
+        "That fits Company B."
+      ],
+      "sourceRef": "Week 7 Video 1, John scenario"
+    },
+    {
+      "key": "gbu100.t7-5",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "For Company B (a small, fast-growing tech startup), what tone does the lecture recommend for John’s letter?",
+      "explanation": "For Company B the tone is more enthusiastic and forward-thinking, showing passion for tech and eagerness to contribute to a growing company.",
+      "source": "lecture",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.audience",
+      "options": [
+        "Formal and conservative",
+        "Enthusiastic and forward-thinking",
+        "Neutral and technical",
+        "Apologetic"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That suits Company A.",
+        null,
+        "Not what the lecture says.",
+        "Never recommended."
+      ],
+      "sourceRef": "Week 7 Video 1, John scenario"
+    },
+    {
+      "key": "gbu100.t7-6",
+      "week": 7,
+      "type": "short",
+      "prompt": "List the three questions the lecture suggests asking to know your audience.",
+      "explanation": "Knowing your audience lets you tailor your profile to the role and organisation.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.audience",
+      "modelAnswer": "Who are they? What are their needs, challenges and goals (and how can you help them)? What key skills, qualifications and achievements are they looking for?",
+      "keyPoints": [
+        "Who are they?",
+        "Their needs, challenges and goals / how you can help",
+        "Skills, qualifications and achievements they want"
+      ]
+    },
+    {
+      "key": "gbu100.t7-7",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which is **NOT** listed in the lecture as a way to find out more about your audience?",
+      "explanation": "Ways listed: job descriptions, company websites, industry blogs, social media profiles of hiring managers and recruiters, and networking.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.audience",
+      "options": [
+        "Job descriptions",
+        "Company websites",
+        "Social media profiles of hiring managers and recruiters",
+        "Guessing based on the company name"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "Listed.",
+        "Listed.",
+        "Listed.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t7-8",
+      "week": 7,
+      "type": "tf",
+      "prompt": "‘Strategic self-awareness’ is part of knowing your audience in the lecture.",
+      "explanation": "True. Along with tailoring your profile to the role and organisation, the lecture lists strategic self-awareness: knowing your strengths so you present the most relevant ones.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.audience",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t7-9",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "How does the lecture describe **hard skills**?",
+      "explanation": "Hard skills: job specific or technical; formal training or experience. Soft skills: transferable; used for any role.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.skills",
+      "options": [
+        "Transferable skills used for any role",
+        "Job-specific or technical skills from formal training or experience",
+        "Personality traits such as honesty",
+        "Skills that can’t be learned"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That describes soft skills.",
+        null,
+        "That is closer to the worksheet’s ‘self-management’ soft skills.",
+        "Hard skills are learned."
+      ]
+    },
+    {
+      "key": "gbu100.t7-10",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which of these is a **soft skill** on the lecture’s list?",
+      "explanation": "Soft skills listed: communication, critical thinking, adaptability, creativity, problem-solving, organisation, willingness to learn, leadership, dependability, work ethic, teamwork, time management, decision-making.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.skills",
+      "options": [
+        "Bookkeeping",
+        "Data mining",
+        "Adaptability",
+        "Search engine optimisation"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Accounting hard skill.",
+        "Data analysis hard skill.",
+        null,
+        "Marketing hard skill."
+      ]
+    },
+    {
+      "key": "gbu100.t7-11",
+      "week": 7,
+      "type": "match",
+      "prompt": "Match each hard skill to its category in the lecture.",
+      "explanation": "Categories: computer technology, administrative, data analysis, accounting, marketing, design, communication, management.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.skills",
+      "pairs": [
+        {
+          "left": "A/B testing",
+          "right": "Marketing"
+        },
+        {
+          "left": "Touch typing",
+          "right": "Administrative"
+        },
+        {
+          "left": "Colour theory",
+          "right": "Design"
+        },
+        {
+          "left": "Revenue recognition",
+          "right": "Accounting"
+        },
+        {
+          "left": "Data visualisation",
+          "right": "Data analysis"
+        },
+        {
+          "left": "Budgeting",
+          "right": "Management"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.t7-12",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Sara speaks fluent Vietnamese and translates documents at work. How does the lecture classify this?",
+      "explanation": "The lecture lists fluency in a language other than English, translating and transcribing as **communication hard skills**.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.skills",
+      "options": [
+        "A soft skill",
+        "A communication hard skill",
+        "A management hard skill",
+        "Not a skill"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "General ‘communication’ is soft, but language fluency and translation are technical.",
+        null,
+        "Wrong category.",
+        "It is a valuable skill."
+      ]
+    },
+    {
+      "key": "gbu100.t7-13",
+      "week": 7,
+      "type": "short",
+      "prompt": "The Soft/Transferable/Hard Skills worksheet uses three categories. Define each.",
+      "explanation": "Note the slides use only two categories (hard and soft = transferable).",
+      "source": "workshop",
+      "kind": "concept",
+      "difficulty": "hard",
+      "reviseLessonKey": "gbu100.w7.skills",
+      "modelAnswer": "Soft skills: ‘self-management’ skills, i.e. personal traits, attitude and personality. Transferable skills: ‘portable’ skills that can be carried from one job to another. Hard skills: ‘job-related’ skills directly related to a job task.",
+      "keyPoints": [
+        "Soft = self-management, traits/attitude/personality",
+        "Transferable = portable between jobs",
+        "Hard = job-related, directly related to a job task"
+      ],
+      "sourceRef": "Soft Skills, Transferable Skills, Hard Skills worksheet"
+    },
+    {
+      "key": "gbu100.t7-14",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which three methods does the lecture give for **improving soft skills**?",
+      "explanation": "How to improve soft skills: mimic others; reflect; practise.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.identify-skills",
+      "options": [
+        "Mimic others, reflect, practise",
+        "Study, sit an exam, get certified",
+        "Read, memorise, recite",
+        "Network, freelance, volunteer"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "These suit hard skills more.",
+        "Not the lecture’s list.",
+        "These are Week 8 job-search tips."
+      ]
+    },
+    {
+      "key": "gbu100.t7-15",
+      "week": 7,
+      "type": "tf",
+      "prompt": "The lecture says you should promote your hard skills both when applying for jobs and during job interviews.",
+      "explanation": "True: those are the two moments named on the slide.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.identify-skills",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t7-16",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which is one of the lecture’s **top 10 skills in demand**?",
+      "explanation": "Top 10: cloud computing, artificial intelligence, analytical reasoning, people management, UX design, mobile application development, video production, sales leadership, translation, audio production.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.identify-skills",
+      "options": [
+        "Shorthand",
+        "Cloud computing",
+        "Filing",
+        "Typewriter repair"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Shorthand is a communication hard skill but not in the top 10.",
+        null,
+        "Administrative skill, not in the top 10.",
+        "Not listed."
+      ]
+    },
+    {
+      "key": "gbu100.t7-17",
+      "week": 7,
+      "type": "short",
+      "prompt": "List the five steps to identify your skills from the lecture.",
+      "explanation": "From Week 7 Video 2.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.identify-skills",
+      "modelAnswer": "Self-reflection & listing; leverage past experiences; analyse job postings; seek external feedback; use self-assessment tools.",
+      "keyPoints": [
+        "Self-reflection & listing",
+        "Leverage past experiences",
+        "Analyse job postings",
+        "Seek external feedback",
+        "Self-assessment tools"
+      ]
+    },
+    {
+      "key": "gbu100.t7-18",
+      "week": 7,
+      "type": "short",
+      "prompt": "Using the worksheet’s Skill → Statement → Connection method, write a statement for the skill “I am well organised”.",
+      "explanation": "This mirrors the worksheet’s own ‘well-organised’ example. Any honest example with all three parts is fine.",
+      "source": "workshop",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.identify-skills",
+      "modelAnswer": "Skill: I am a well-organised person. Statement: At my last job I had six bosses, so I organised my time and set priorities to get the job done to everyone’s satisfaction. Connection: If I could handle that, I can deal with the organisational demands of this job.",
+      "keyPoints": [
+        "Names the skill",
+        "Gives specific evidence (a statement of when it was used)",
+        "Connects it to how it will help in the new job"
+      ],
+      "sourceRef": "Turning skills into statements worksheet"
+    },
+    {
+      "key": "gbu100.t7-19",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which statement about resumes and CVs is TRUE according to the lecture?",
+      "explanation": "Both: types of professional profile, tailored, represent you as the best candidate, help you get an interview, and do not usually include personal interests.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.resume-cv",
+      "options": [
+        "Both usually include personal interests",
+        "Both are tailored for the specific job or organisation and aim to help you get an interview",
+        "A resume is always longer than a CV",
+        "Neither needs contact information"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They do not usually include personal interests.",
+        null,
+        "A CV is longer (multi-page); a resume is 1–2 pages.",
+        "Contact information is an essential component."
+      ]
+    },
+    {
+      "key": "gbu100.t7-20",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Mai is applying for a university research assistant position overseas. Which document is most appropriate?",
+      "explanation": "CVs are used for academic, research, international or creative/artistic positions.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.resume-cv",
+      "options": [
+        "A resume",
+        "A CV",
+        "A cover letter only",
+        "A LinkedIn post"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Resumes are preferred for business, industry, government, non-profit and entry-level roles.",
+        null,
+        "A cover letter goes with a resume/CV, not instead of it.",
+        "Not an application document."
+      ]
+    },
+    {
+      "key": "gbu100.t7-21",
+      "week": 7,
+      "type": "tf",
+      "prompt": "‘Curriculum vitae’ means ‘course of one’s life’, and ‘résumé’ means ‘summary’.",
+      "explanation": "True, as stated in the lecture.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.resume-cv",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t7-22",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "How long should the **professional summary** on a resume be, according to the lecture?",
+      "explanation": "About 50–150 words describing relevant experience and key skills, using keywords from the job description.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.resume-cv",
+      "options": [
+        "About 10 words",
+        "About 50–150 words",
+        "About 500 words",
+        "Two full pages"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Too short.",
+        null,
+        "Too long.",
+        "That is the length of a whole resume."
+      ]
+    },
+    {
+      "key": "gbu100.t7-23",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which is correct about the **work experience** section?",
+      "explanation": "Work experience is the most detailed section; most recent on top; employer, position and primary responsibilities; quantify accomplishments.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.resume-cv",
+      "options": [
+        "List the oldest job first",
+        "It is the shortest section",
+        "List the most recent position on top and quantify your accomplishments",
+        "Only include the employer’s name"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Most recent goes on top.",
+        "It is the most detailed.",
+        null,
+        "Also position and responsibilities."
+      ]
+    },
+    {
+      "key": "gbu100.t7-24",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "What does the lecture say about **references** on a resume?",
+      "explanation": "Resume: not usually included (“available upon request”). CV: common to include name, title and contact. Always ask the person first.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.resume-cv",
+      "options": [
+        "Always list three referees with phone numbers",
+        "Not usually included: write “References are available upon request”",
+        "Never mention references at all",
+        "List your family members"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is more typical of a CV.",
+        null,
+        "‘Available upon request’ is the guidance.",
+        "Inappropriate referees."
+      ]
+    },
+    {
+      "key": "gbu100.t7-25",
+      "week": 7,
+      "type": "short",
+      "prompt": "Name the seven essential components of a resume/CV listed in the lecture.",
+      "explanation": "From Week 7 Video 3.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.resume-cv",
+      "modelAnswer": "Contact information; professional summary; skills summary; achievements; work experience; education & qualifications; references.",
+      "keyPoints": [
+        "Contact information",
+        "Professional summary",
+        "Skills summary",
+        "Achievements",
+        "Work experience",
+        "Education & qualifications",
+        "References"
+      ]
+    },
+    {
+      "key": "gbu100.t7-26",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which is **NOT** a reason given in the lecture to create an online profile?",
+      "explanation": "Reasons: increased visibility, network building, personal branding, job search assistance, demonstrating expertise. You still need a resume.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.online-profile",
+      "options": [
+        "Increased visibility",
+        "Network building",
+        "Personal branding",
+        "Avoiding the need for a resume"
+      ],
+      "answer": 3,
+      "whyWrong": [
+        "A reason.",
+        "A reason.",
+        "A reason.",
+        null
+      ]
+    },
+    {
+      "key": "gbu100.t7-27",
+      "week": 7,
+      "type": "mcq",
+      "prompt": "Which is one of the lecture’s tips to improve a LinkedIn profile?",
+      "explanation": "Tips: headshot, catchy headline, interesting summary, right keywords, highlight experience, include skills, visual media, make connections, ask for recommendations, keep the page active.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.online-profile",
+      "options": [
+        "Post jokes and party photos to seem friendly",
+        "Use the right keywords",
+        "Leave the summary blank",
+        "Never connect with people you don’t know well"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Could cause reputation damage.",
+        null,
+        "Craft an interesting summary instead.",
+        "Making connections is a tip."
+      ]
+    },
+    {
+      "key": "gbu100.t7-28",
+      "week": 7,
+      "type": "tf",
+      "prompt": "The lecture says your LinkedIn profile can make your name come up in a Google search.",
+      "explanation": "True: one of the ‘Why LinkedIn?’ reasons.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.online-profile",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t7-29",
+      "week": 7,
+      "type": "short",
+      "prompt": "Give four reasons from the lecture for using LinkedIn.",
+      "explanation": "The 600 million figure is from older sources; LinkedIn now reports over one billion members.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w7.online-profile",
+      "modelAnswer": "Any four of: 600 million professional profiles; powerful job board; accessible to build your own brand; your name comes up in Google; keeps your list of contacts; research companies and employees; get industry news; networking.",
+      "keyPoints": [
+        "Any four of the lecture’s listed reasons"
+      ]
+    }
+  ]
+}

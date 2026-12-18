@@ -1,0 +1,1565 @@
+{
+  "unitId": "gbu100",
+  "number": 7,
+  "title": "Professional Profile",
+  "shortTitle": "Professional profile",
+  "description": "What a professional profile is, knowing your audience and tailoring, hard vs soft skills, identifying and promoting your skills, resumes vs CVs and their components, and online profiles (LinkedIn).",
+  "sources": "Week 7 slides: Video 1 (Professional Profile pt1), Video 2 (Identify Skills), Video 3 (Resume & CV), Video 4 (Online Profiles); Topic 7 Activity Worksheet 1; Soft/Transferable/Hard Skills worksheet; List of Soft Skills; SEEK resume template",
+  "topicTitle": "Professional Profile",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Before an employer meets you, they meet your **professional profile**: your resume, CV, LinkedIn page or personal website. Topic 7 teaches you to build one that gets you an interview."
+    },
+    {
+      "type": "paragraph",
+      "text": "You will learn to **know your audience** and tailor what you say, to **identify your hard and soft skills** and turn them into convincing statements, to write the **essential sections of a resume or CV**, and to make a strong **LinkedIn profile**."
+    }
+  ],
+  "objectives": [
+    "Define a professional profile and explain its purposes",
+    "Identify the four types of professional profile",
+    "Explain how to know your audience and tailor a profile to a role and organisation",
+    "Distinguish hard skills from soft skills, with examples",
+    "Describe how to promote hard skills, improve soft skills and identify your skills",
+    "Compare a resume and a CV",
+    "Describe the essential components of a resume and CV",
+    "Explain the benefits of an online profile (LinkedIn) and how to create a good one"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w7.profile",
+      "title": "What a professional profile is",
+      "summary": "A professional profile highlights your skills and expertise and shows employers what you will bring to a role. It helps you find matching roles and make a good impression; types are resumes, CVs, LinkedIn profiles and personal websites.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Topic 7 moves from communicating *about business* to communicating *about yourself*. When you apply for a job, the employer has never met you. Your **professional profile** is how you introduce yourself in writing, and it decides whether you get an interview."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A professional profile is “a description that **highlights your skills and expertise** and it shows employers **what assets you will bring** to the role you are applying for.”"
+            }
+          ],
+          "title": "Definition (from the lecture, citing Indeed)"
+        },
+        {
+          "type": "paragraph",
+          "text": "An **asset** is something valuable. So the question your profile must answer is: *Why would this employer be better off hiring me?*"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Purpose of professional profiles"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Help you find roles that align with your interests and skills.** Writing your profile forces you to see what you are good at and what you enjoy, so you apply for jobs that suit you.",
+            "**Make a good impression.** Recruiters may spend only seconds on each application; a clear, relevant profile makes you stand out."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Four types of professional profile"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture: Week 7 Video 1 (explanations by Claude)",
+            "items": [
+              {
+                "title": "Resume",
+                "tag": "1–2 page summary",
+                "body": "A short summary of your relevant experience and qualifications, tailored to a job.",
+                "more": "Most common for business, government and entry-level jobs. Covered in the Resume & CV lesson."
+              },
+              {
+                "title": "CV",
+                "tag": "Curriculum vitae",
+                "body": "A longer, detailed record of your academic and professional work.",
+                "more": "Used for academic, research, international or creative positions."
+              },
+              {
+                "title": "LinkedIn profile",
+                "tag": "Online",
+                "body": "A public online professional profile on LinkedIn, the professional networking site.",
+                "more": "Recruiters search it, and it helps you network. Covered in the Online profiles lesson."
+              },
+              {
+                "title": "Personal website",
+                "tag": "Online portfolio",
+                "body": "Your own site showing your work, projects and contact details.",
+                "more": "Especially useful for designers, writers, developers and marketers who can show samples of their work."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w7.audience",
+      "title": "Knowing your audience and tailoring your profile",
+      "summary": "Ask who the employer is, what they need and what they look for; tailor your profile and tone to each organisation (John’s two applications); use strategic self-awareness; research through job ads, company sites, blogs, recruiters’ profiles and networking.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In Topic 5 you learned that a presentation starts with understanding the audience. A professional profile works the same way: the “audience” is the employer, recruiter or hiring manager who will read it."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Who are they?**",
+                "**What are their needs, challenges and goals? How can you help them?**",
+                "**What key skills, qualifications and achievements are they looking for?**"
+              ]
+            }
+          ],
+          "title": "Questions to ask (lecture)"
+        },
+        {
+          "type": "paragraph",
+          "text": "It is also important to **understand the specific platform or context**: a LinkedIn summary, a resume for a bank, and a cover letter for a start-up all need different content and tone."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The lecture scenario: John applies for two marketing jobs"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Company A** is a large, established corporation in the food and beverage industry. **Company B** is a small, fast-growing startup in the technology sector. Same person, same job title, but two very different audiences:"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "Company A (large, established food & beverage)",
+            "b": "Company B (small, fast-growing tech startup)",
+            "rows": [
+              [
+                "Experience to highlight",
+                "Established marketing practices: traditional advertising, market research, brand management",
+                "Adaptability and digital marketing: social media marketing, content creation, website optimisation"
+              ],
+              [
+                "Evidence to emphasise",
+                "Proven track record with quantifiable achievements (e.g. increased brand awareness or sales growth)",
+                "Innovative thinking and ability to work independently in a fast-paced environment"
+              ],
+              [
+                "Tone",
+                "More formal and professional, showing he can thrive in a structured environment",
+                "More enthusiastic and forward-thinking, showing passion for tech and eagerness to help a growing company"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does this work? Each company has different **needs**. A big corporation values reliability and proven results; a startup values flexibility and new ideas. John is not lying in either letter: he is choosing **which true facts** about himself to put first."
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Tailor your profile** to demonstrate your suitability for the **specific role and organisation**.",
+                "**Strategic self-awareness**: knowing your own strengths, skills and values well enough to present the ones that matter most to this employer."
+              ]
+            }
+          ],
+          "title": "Key ideas (lecture)"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How can you find out more about your audience?"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Job descriptions** (the skills and keywords they list)",
+            "**Company websites** (values, products, news)",
+            "**Industry blogs**",
+            "**Social media profiles of hiring managers and recruiters** (e.g. LinkedIn)",
+            "**Networking** (talking to people who work there)"
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Tailor one sentence for two audiences",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Mei has worked two years at a busy café. Write one line for (a) a graduate role at a large bank and (b) a customer-success role at a new software startup."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Find the needs.** The bank’s ad stresses accuracy, compliance and reliability. The startup’s ad stresses energy, learning fast and solving customer problems."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Pick the matching true facts.** Bank: accurate cash handling and end-of-day reconciliation. Startup: handled rushes, learned a new ordering app in a day, turned complaints into repeat customers."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Match the tone.** Formal for the bank; enthusiastic for the startup."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "(a) “Reconciled daily takings of up to $4,000 with no discrepancies over two years.” (b) “Thrive in fast-paced environments: I learned our new ordering app in a day and turned unhappy customers into regulars.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w7.skills",
+      "title": "Hard skills vs soft skills",
+      "summary": "Hard skills are job-specific or technical and come from formal training or experience; soft skills are transferable and used in any role. The lecture’s eight hard-skill categories and thirteen soft skills.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Employers hire for **skills**. To write a strong profile you need to know what skills you have and how to name them. The lecture divides skills into two types."
+        },
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Hard skills",
+            "Soft skills"
+          ],
+          "rows": [
+            [
+              "Definition (lecture)",
+              "**Job specific or technical**",
+              "**Transferable**: used for any role"
+            ],
+            [
+              "How you get them",
+              "**Formal training or experience** (courses, certificates, on-the-job learning)",
+              "Life, work, study and practice; they are about how you behave and work with others"
+            ],
+            [
+              "Can you measure them? (extra)",
+              "Usually easy to test or certify (e.g. a typing speed, an Excel test)",
+              "Harder to measure; shown through examples and references"
+            ],
+            [
+              "Examples",
+              "Excel, accounting software, data analysis, a second language",
+              "Communication, teamwork, adaptability, time management"
+            ]
+          ],
+          "caption": "Hard vs soft skills (last two rows are Claude’s additions)"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Eight categories of hard skills (lecture)"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "Explore the hard-skill categories",
+            "source": "Lecture: Week 7 Video 2",
+            "items": [
+              {
+                "label": "Computer technology",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Microsoft Office",
+                        "Programming languages",
+                        "Social media management",
+                        "Online platforms",
+                        "Graphic user interfaces and application programming interfaces (APIs)",
+                        "Software revision control systems",
+                        "Cloud computing",
+                        "Artificial intelligence",
+                        "Systems implementation",
+                        "Blockchain",
+                        "Cybersecurity"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Administrative",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Filing and record-keeping",
+                        "Touch typing",
+                        "Telephone and email etiquette",
+                        "Data entry",
+                        "Scheduling"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Data analysis",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Database management",
+                        "Data engineering",
+                        "Data mining",
+                        "Data visualisation",
+                        "Analytical reasoning",
+                        "Using web analytics software"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Accounting",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Accounting software",
+                        "Bookkeeping",
+                        "Enterprise resource planning (ERP)",
+                        "Business intelligence platforms",
+                        "Revenue recognition",
+                        "Risk and compliance",
+                        "International Financial Reporting Standards (IFRS)"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Marketing",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Search engine marketing",
+                        "Email marketing",
+                        "Social media marketing",
+                        "Affiliate marketing",
+                        "Search engine optimisation (SEO)",
+                        "Conversion rate optimisation",
+                        "A/B testing"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "*A/B testing* = showing two versions (A and B) of an ad or web page to different people to see which works better."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Design",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "User experience (UX) design",
+                        "Design software",
+                        "Typography",
+                        "Photo editing",
+                        "Rendering",
+                        "Colour theory"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Communication",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Fluency in a language other than English",
+                        "Translating",
+                        "Transcribing",
+                        "Copywriting",
+                        "Editing",
+                        "Shorthand",
+                        "Researching and reporting"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Note: these are the **technical** communication skills (e.g. translating). General “good communication” is listed as a soft skill."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Management",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Strategic planning",
+                        "Growth strategy",
+                        "Budgeting",
+                        "Market access and value strategy",
+                        "Understanding of industry regulations and guidelines",
+                        "Change management"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Soft skills (lecture list of 13)"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Communication, critical thinking, adaptability, creativity, problem-solving, organisation, willingness to learn, leadership, dependability, work ethic, teamwork, time management, decision-making.**"
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The **slides** use two types: hard skills and soft skills, where soft skills *are* the transferable ones. The **Soft Skills / Transferable Skills / Hard Skills worksheet** in your folder uses **three** types:"
+            },
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Soft skills** = “self-management” skills: personal traits, attitude and personality (e.g. dependable, punctual, honest).",
+                "**Transferable skills** = “portable” skills that can be carried from one job to another (e.g. writing clearly, negotiating, managing time).",
+                "**Hard skills** = “job-related” skills directly related to a job task (e.g. bookkeeping, repairing, designing)."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For the quiz, use the slides’ definitions (hard = job-specific/technical; soft = transferable). If a question names three categories, use the worksheet’s definitions."
+            }
+          ],
+          "title": "Two skills or three? The slides and the worksheet differ"
+        },
+        {
+          "type": "interactive",
+          "component": "core.ClickSort",
+          "frame": "card",
+          "props": {
+            "title": "Practice: hard skill or soft skill?",
+            "source": "Extra practice (Claude), using the lecture’s lists",
+            "extra": true,
+            "cats": [
+              {
+                "id": "hard",
+                "label": "Hard skill"
+              },
+              {
+                "id": "soft",
+                "label": "Soft skill"
+              }
+            ],
+            "items": [
+              {
+                "text": "Bookkeeping in Xero",
+                "cat": "hard",
+                "why": "Accounting software: job-specific and learned through training."
+              },
+              {
+                "text": "Adaptability",
+                "cat": "soft",
+                "why": "On the lecture’s soft-skills list; useful in any role."
+              },
+              {
+                "text": "Touch typing",
+                "cat": "hard",
+                "why": "Administrative hard skill."
+              },
+              {
+                "text": "Teamwork",
+                "cat": "soft",
+                "why": "Transferable to any job."
+              },
+              {
+                "text": "Search engine optimisation (SEO)",
+                "cat": "hard",
+                "why": "Marketing hard skill."
+              },
+              {
+                "text": "Willingness to learn",
+                "cat": "soft",
+                "why": "On the soft-skills list."
+              },
+              {
+                "text": "Fluency in Mandarin",
+                "cat": "hard",
+                "why": "The lecture lists language fluency under communication hard skills."
+              },
+              {
+                "text": "Time management",
+                "cat": "soft",
+                "why": "On the soft-skills list."
+              },
+              {
+                "text": "Data visualisation",
+                "cat": "hard",
+                "why": "Data analysis hard skill."
+              },
+              {
+                "text": "Dependability",
+                "cat": "soft",
+                "why": "On the soft-skills list."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w7.identify-skills",
+      "title": "Promoting, improving and identifying your skills",
+      "summary": "Promote hard skills when applying and in interviews; improve soft skills by mimicking others, reflecting and practising; the top 10 skills in demand; five steps to identify your skills; turning skills into statements.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How to promote hard skills"
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture names two moments: **when applying for jobs** (list them in your resume’s skills summary and match the keywords in the job ad) and **during job interviews** (give examples of when you used them, or offer to demonstrate)."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How to improve soft skills"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture headings (Week 7 Video 2); examples by Claude",
+            "cols": 3,
+            "items": [
+              {
+                "title": "Mimic others",
+                "body": "Watch people who are good at a skill and copy what they do.",
+                "more": "Notice how a respected manager opens a difficult meeting, then try the same approach."
+              },
+              {
+                "title": "Reflect",
+                "body": "Think honestly about how you performed and what you could do better.",
+                "more": "After a group presentation, write down two things that went well and one to improve."
+              },
+              {
+                "title": "Practice",
+                "body": "Soft skills grow through use, like a muscle.",
+                "more": "Volunteer to chair a club meeting to practise leadership and time management."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Top 10 skills in demand (lecture)"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Cloud computing, artificial intelligence, analytical reasoning, people management, UX design, mobile application development, video production, sales leadership, translation, audio production.**"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Most of the in-demand skills are **hard (technical) skills** tied to new technology (cloud, AI, mobile apps, UX), but **people management** and **sales leadership** show that soft skills still matter. Combining both is powerful."
+            }
+          ],
+          "title": "Spot the pattern"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Five steps to identify your skills"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "Steps to identify skills (lecture)",
+            "numbered": true,
+            "source": "Lecture: Week 7 Video 2",
+            "steps": [
+              {
+                "title": "Self-reflection & listing",
+                "body": "Write down everything you have done (jobs, study, volunteering, hobbies) and the skills each needed. The Topic 7 free-writing activity does exactly this."
+              },
+              {
+                "title": "Leverage past experiences",
+                "body": "Look at specific achievements: what problem did you solve, and which skills did that take?"
+              },
+              {
+                "title": "Analyse job postings",
+                "body": "Read ads for jobs you want and list the skills that keep appearing. Compare them with your list."
+              },
+              {
+                "title": "Seek external feedback",
+                "body": "Ask managers, teachers, classmates or friends what they think you are good at; others often notice strengths you take for granted."
+              },
+              {
+                "title": "Self-assessment tools",
+                "body": "Use checklists and tests (e.g. the soft/transferable/hard skills checklist in your folder) to find skills you hadn’t named."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Turning skills into statements (worksheet)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Simply writing “I am organised” proves nothing. The worksheet teaches a three-part method: **Skill → Statement (evidence of using it) → Connection (how it will help in this job)**."
+        },
+        {
+          "type": "example",
+          "title": "The worksheet’s own example",
+          "source": "Soft/Transferable/Hard Skills worksheet",
+          "extra": false,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Skill: “I am a person who takes initiative.”"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Statement:** “In my last job, I worked at a call centre. I noticed certain queries that would come up again and again. I created a cheat sheet for my colleagues and me to use.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Connection:** “By creating a cheat sheet, I was able to help my colleagues and me become more efficient and better assist the customers’ needs.”"
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The statement gives evidence; the connection shows the employer the benefit to them."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Practise with your own job",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Use Activity 2 of the Topic 7 worksheet: describe a role using **action verbs** (words like *managed, trained, resolved, organised, increased*). Example: a retail assistant."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Weak: “I was responsible for the till and helped customers.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Pick action verbs and add numbers: “**Processed** 150+ transactions per shift with accurate end-of-day balancing.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Add a soft skill with evidence: “**Resolved** customer complaints calmly, earning a ‘Team Member of the Month’ award.”"
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Action verbs plus numbers make your skills specific and believable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w7.resume-cv",
+      "title": "Resume vs CV and their essential components",
+      "summary": "What resumes and CVs share and how they differ (length, detail, where used), the seven essential components (contact information to references), and other components to consider.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What resumes and CVs have in common (lecture)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Both are **types of professional profiles**.",
+            "Both are **tailored** for the specific job, company or organisation.",
+            "Both **represent you as the best candidate**.",
+            "Both aim to **help you get an interview**.",
+            "Both **do not usually include personal interests**."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Resume vs CV"
+        },
+        {
+          "type": "interactive",
+          "component": "core.VS",
+          "frame": "plain",
+          "props": {
+            "a": "CV (Curriculum Vitae)",
+            "b": "Resume",
+            "rows": [
+              [
+                "Meaning of the word",
+                "Latin: “course of one’s life”",
+                "French ‘résumé’: “summary”"
+              ],
+              [
+                "What it is",
+                "Detailed description of your academic and professional work; a brief biography",
+                "Summary of your relevant experiences and qualifications"
+              ],
+              [
+                "Length",
+                "Multi-page document",
+                "One to two pages"
+              ],
+              [
+                "Style",
+                "Detailed and complete",
+                "Concise and clear overview"
+              ],
+              [
+                "Used for",
+                "Academic, research, international, or creative/artistic positions",
+                "Business, industry, government, non-profit, internships/entry-level positions"
+              ],
+              [
+                "References",
+                "Common to include name, title and contact information",
+                "Not usually included: “References are available upon request”"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**R**esume = **R**educed (short summary). **CV** = **C**omplete **V**ersion of your career (long). For most business jobs in Australia, you will send a **resume**."
+            }
+          ],
+          "title": "Memory trick"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Seven essential components"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "Explore each section of a resume / CV",
+            "source": "Lecture: Week 7 Video 3",
+            "items": [
+              {
+                "label": "Contact information",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Name",
+                        "Phone number",
+                        "Email address (use a professional one, e.g. firstname.lastname@…)",
+                        "Web address (LinkedIn profile or online profile)"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Professional summary",
+                "sub": "50–150 words",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "About **50–150 words** describing your **relevant experience and key skills**: certifications, soft skills, technical skills, awards and achievements."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Include keywords from the job description** (this helps both human readers and the software that scans applications)."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Skills summary",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "A **brief bulleted list** of the systems, skills and competencies relevant to the job. Its job is to **capture the attention** of potential employers quickly."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Achievements",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Back them up with **facts, statistics and links**. Example: “Increased Instagram followers by 40% in six months” rather than “Good at social media”."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Work experience",
+                "sub": "Most detailed",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "The **most detailed** section.",
+                        "Positions listed with the **most recent on top** (reverse chronological order).",
+                        "Employer name, position and primary responsibilities.",
+                        "**Quantify your accomplishments** (numbers, percentages, amounts)."
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Education & qualifications",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Type of qualification (e.g. Masters, Bachelor, Diploma)",
+                        "Year of completion",
+                        "Institution’s name",
+                        "A one-sentence summary",
+                        "Awards or honours"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "References",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "**Resume**: not usually included; write “References are available upon request”.",
+                        "**CV**: common to include name, title and contact information.",
+                        "**Ask the person first** before you list them as a referee."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "A **referee** is someone (e.g. a former manager) who agrees to tell an employer about your work."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the essential components in the lecture’s order",
+            "source": "Lecture: Week 7 Video 3",
+            "extra": false,
+            "steps": [
+              "Contact information",
+              "Professional summary",
+              "Skills summary",
+              "Achievements",
+              "Work experience",
+              "Education & qualifications",
+              "References"
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Other components to consider (lecture)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Relevant course work or class projects",
+            "Travel",
+            "Research, publications, presentations and posters",
+            "Volunteer and community activities",
+            "Extracurricular activities or leadership experiences",
+            "Professional affiliations (memberships of professional bodies, e.g. CPA Australia)"
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fix a weak work-experience entry",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A student writes: *“Woolworths. Did customer service and stocking.”* Improve it using the lecture’s guidance."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Add the **position, employer and dates**: “Customer Service Assistant, Woolworths, Parramatta (2024–present)”."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "List **primary responsibilities** with action verbs: “Served customers at checkout; restocked shelves and managed stock rotation.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Quantify accomplishments**: “Processed 200+ transactions per shift; trained 3 new team members.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Make sure it is listed **above** any older job (most recent on top)."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Specific, quantified, reverse-chronological entries show the employer what you actually achieved."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your folder includes a **SEEK resume template** (Word). It has: contact details; a **Summary** (“your elevator pitch”, a few lines to sell yourself); **Key skills**; **Career history** (role title, company, dates, a 1–2 line overview, 2–3 key responsibilities and 2–3 achievements per role); **Education**; **Interests**; and **References: available upon request**."
+            },
+            {
+              "type": "paragraph",
+              "text": "Note: the template has an **Interests** section, but the lecture says resumes and CVs **do not usually include personal interests**. For the quiz, follow the lecture; in a real application, only include interests if they are relevant to the job."
+            }
+          ],
+          "title": "Template in your folder"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w7.online-profile",
+      "title": "Online profiles and LinkedIn",
+      "summary": "Why create an online profile (visibility, networking, personal branding, job search, expertise), why LinkedIn in particular, ten ways to improve a LinkedIn profile, and how to create one.",
+      "displayOrder": 6,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why create an online profile?"
+        },
+        {
+          "type": "interactive",
+          "component": "core.InfoGrid",
+          "frame": "plain",
+          "props": {
+            "source": "Lecture: Week 7 Video 4 (explanations by Claude)",
+            "items": [
+              {
+                "title": "Increased visibility",
+                "body": "Recruiters search online for candidates; a profile means they can find you even when you haven’t applied."
+              },
+              {
+                "title": "Network building",
+                "body": "Connect with classmates, colleagues and people in your industry, and keep those connections as careers move."
+              },
+              {
+                "title": "Personal branding",
+                "body": "Control the professional image people see when they look you up. Your ‘brand’ is what you are known for."
+              },
+              {
+                "title": "Job search assistance",
+                "body": "See job ads, get alerts, and apply directly; recruiters may contact you."
+              },
+              {
+                "title": "Demonstrate expertise",
+                "body": "Share posts, projects and articles that show what you know."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why LinkedIn?"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**600 million professional profiles** (lecture figure)",
+            "A **powerful job board**",
+            "**Accessible** for building your own brand",
+            "**Your name will come up in a Google search**",
+            "**Keeps your list of contacts**",
+            "**Research companies and employees**",
+            "Get **industry news**",
+            "**Networking**"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "slide",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slide’s figure of **600 million** comes from older sources. LinkedIn has since reported **over one billion members**. Learn the slide figure for the quiz, but use current figures in your own writing."
+            }
+          ],
+          "title": "The member number is out of date"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Ten ways to improve a LinkedIn profile (lecture)"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Tip",
+            "Why it helps (explained)"
+          ],
+          "rows": [
+            [
+              "Add your headshot",
+              "Profiles with a professional photo look trustworthy and get more views."
+            ],
+            [
+              "A catchy headline",
+              "The line under your name; say what you do or aim to do, e.g. “Business student | Aspiring digital marketer”."
+            ],
+            [
+              "Craft an interesting summary",
+              "Your ‘About’ section: a short story of who you are and what you offer."
+            ],
+            [
+              "Use the right keywords",
+              "Recruiters search by keywords, so use the terms found in job ads for your target roles."
+            ],
+            [
+              "Highlight your experience",
+              "List roles with achievements, as on a resume."
+            ],
+            [
+              "Include your skills",
+              "Add relevant hard and soft skills so others can endorse them."
+            ],
+            [
+              "Use visual media",
+              "Add images, presentations, documents or videos of your work."
+            ],
+            [
+              "Make connections",
+              "A bigger network means more visibility and opportunities."
+            ],
+            [
+              "Ask for recommendations",
+              "Written praise from managers or lecturers adds credibility."
+            ],
+            [
+              "Keep the page active",
+              "Post, comment and update regularly so your profile stays visible and current."
+            ]
+          ],
+          "caption": "LinkedIn tips"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "How to create a LinkedIn profile (lecture)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Go to linkedin.com.",
+            "Type your first and last name and email address; enter a password if prompted.",
+            "Click **Join now**.",
+            "Complete any additional steps as prompted."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mistake",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Treating LinkedIn like Facebook. Remember from Topic 6: linking casual social media to professional sites can cause **reputation damage**. Keep LinkedIn professional, and check what employers can see on your other accounts."
+            }
+          ],
+          "title": "Common mistake"
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "A professional profile highlights your skills and expertise and shows employers the assets you bring; it helps you find suitable roles and make a good impression.",
+    "Types: resume, CV, LinkedIn profile, personal website.",
+    "Know your audience: who they are, their needs and goals, and the skills they want; tailor content and tone (John: formal and proven results for Company A, enthusiastic and digital for Company B).",
+    "Hard skills are job-specific/technical from training or experience; soft skills are transferable to any role.",
+    "Improve soft skills: mimic others, reflect, practise. Identify skills: self-reflection, past experience, job postings, external feedback, self-assessment tools.",
+    "Resume = 1–2 page summary for business/government/entry-level; CV = multi-page detailed record for academic/research/international/creative roles.",
+    "Essential components: contact info, professional summary (50–150 words), skills summary, achievements, work experience (most recent first, quantified), education, references.",
+    "LinkedIn builds visibility, networks and your personal brand; improve it with a headshot, headline, summary, keywords, skills, media, connections, recommendations and activity."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Send the same resume and cover letter to every employer.",
+      "right": "Tailor your profile to the specific role and organisation (know your audience)."
+    },
+    {
+      "wrong": "Resume and CV are just two names for the same thing.",
+      "right": "A resume is a 1–2 page summary; a CV is a detailed multi-page record used for academic, research, international or creative roles."
+    },
+    {
+      "wrong": "Soft skills are less important than hard skills, so leave them out.",
+      "right": "Both matter; soft skills are transferable to any role and should be shown with evidence."
+    },
+    {
+      "wrong": "List work experience oldest first.",
+      "right": "Put the most recent position on top."
+    },
+    {
+      "wrong": "Write “good at customer service”.",
+      "right": "Quantify: facts, statistics and links (e.g. “served 200+ customers a shift”)."
+    },
+    {
+      "wrong": "Put a referee’s details on your resume without asking.",
+      "right": "Ask the person first; resumes usually just say “References available upon request”."
+    },
+    {
+      "wrong": "Include hobbies and personal interests on every resume.",
+      "right": "Resumes and CVs do not usually include personal interests."
+    }
+  ],
+  "glossary": [
+    {
+      "key": "gbu100.w7.term-1",
+      "term": "Professional profile",
+      "definition": "“A description that highlights your skills and expertise and it shows employers what assets you will bring to the role you are applying for.”"
+    },
+    {
+      "key": "gbu100.w7.term-2",
+      "term": "Tailoring",
+      "definition": "Adapting your profile’s content and tone to a specific role and organisation."
+    },
+    {
+      "key": "gbu100.w7.term-3",
+      "term": "Strategic self-awareness",
+      "definition": "Knowing your strengths, skills and values well enough to present the most relevant ones to each employer."
+    },
+    {
+      "key": "gbu100.w7.term-4",
+      "term": "Hard skills",
+      "definition": "Job-specific or technical skills gained through formal training or experience."
+    },
+    {
+      "key": "gbu100.w7.term-5",
+      "term": "Soft skills",
+      "definition": "Transferable skills used in any role, e.g. communication, teamwork, adaptability."
+    },
+    {
+      "key": "gbu100.w7.term-6",
+      "term": "Transferable skills",
+      "definition": "Skills that can be carried from one job to another (“portable” skills)."
+    },
+    {
+      "key": "gbu100.w7.term-7",
+      "term": "Action verbs",
+      "definition": "Strong verbs (managed, resolved, increased) used to describe roles and achievements in a resume."
+    },
+    {
+      "key": "gbu100.w7.term-8",
+      "term": "Curriculum vitae (CV)",
+      "definition": "Latin for “course of one’s life”: a detailed, multi-page record of academic and professional work."
+    },
+    {
+      "key": "gbu100.w7.term-9",
+      "term": "Resume",
+      "definition": "From French ‘résumé’ (summary): a 1–2 page summary of relevant experience and qualifications."
+    },
+    {
+      "key": "gbu100.w7.term-10",
+      "term": "Professional summary",
+      "definition": "A 50–150 word description of your relevant experience and key skills, using keywords from the job description."
+    },
+    {
+      "key": "gbu100.w7.term-11",
+      "term": "Skills summary",
+      "definition": "A brief bulleted list of the systems, skills and competencies relevant to the job."
+    },
+    {
+      "key": "gbu100.w7.term-12",
+      "term": "Reverse chronological order",
+      "definition": "Listing the most recent position first."
+    },
+    {
+      "key": "gbu100.w7.term-13",
+      "term": "Referee",
+      "definition": "A person who agrees to tell employers about your work and character."
+    },
+    {
+      "key": "gbu100.w7.term-14",
+      "term": "Personal branding",
+      "definition": "Shaping the professional image and reputation people see when they look you up."
+    },
+    {
+      "key": "gbu100.w7.term-15",
+      "term": "LinkedIn headline",
+      "definition": "The short line under your name on LinkedIn that says what you do or aim to do."
+    }
+  ],
+  "flashcards": [
+    {
+      "key": "gbu100.w7.card-1",
+      "front": "Two purposes of a professional profile",
+      "back": "Help you find roles that align with your interests and skills; make a good impression."
+    },
+    {
+      "key": "gbu100.w7.card-2",
+      "front": "Four types of professional profile",
+      "back": "Resume, CV, LinkedIn profile, personal website."
+    },
+    {
+      "key": "gbu100.w7.card-3",
+      "front": "Three questions to know your audience",
+      "back": "Who are they? What are their needs, challenges and goals (how can you help)? What skills, qualifications and achievements are they looking for?"
+    },
+    {
+      "key": "gbu100.w7.card-4",
+      "front": "John: tone for Company A vs Company B",
+      "back": "A (large corporation): formal and professional. B (tech startup): enthusiastic and forward-thinking."
+    },
+    {
+      "key": "gbu100.w7.card-5",
+      "front": "Five ways to find out about your audience",
+      "back": "Job descriptions, company websites, industry blogs, social media profiles of hiring managers/recruiters, networking."
+    },
+    {
+      "key": "gbu100.w7.card-6",
+      "front": "Hard vs soft skills",
+      "back": "Hard: job-specific/technical, from formal training or experience. Soft: transferable, used in any role."
+    },
+    {
+      "key": "gbu100.w7.card-7",
+      "front": "Eight hard-skill categories",
+      "back": "Computer technology, administrative, data analysis, accounting, marketing, design, communication, management."
+    },
+    {
+      "key": "gbu100.w7.card-8",
+      "front": "Three ways to improve soft skills",
+      "back": "Mimic others, reflect, practise."
+    },
+    {
+      "key": "gbu100.w7.card-9",
+      "front": "Five steps to identify skills",
+      "back": "Self-reflection & listing; leverage past experiences; analyse job postings; seek external feedback; self-assessment tools."
+    },
+    {
+      "key": "gbu100.w7.card-10",
+      "front": "Skill → Statement → Connection",
+      "back": "Name the skill, give evidence of using it, explain how it will help in the job."
+    },
+    {
+      "key": "gbu100.w7.card-11",
+      "front": "Resume length vs CV length",
+      "back": "Resume: 1–2 pages. CV: multi-page."
+    },
+    {
+      "key": "gbu100.w7.card-12",
+      "front": "When is a CV used?",
+      "back": "Academic, research, international or creative/artistic positions."
+    },
+    {
+      "key": "gbu100.w7.card-13",
+      "front": "Seven essential resume/CV components",
+      "back": "Contact info, professional summary, skills summary, achievements, work experience, education & qualifications, references."
+    },
+    {
+      "key": "gbu100.w7.card-14",
+      "front": "Professional summary length",
+      "back": "About 50–150 words."
+    },
+    {
+      "key": "gbu100.w7.card-15",
+      "front": "References on a resume vs CV",
+      "back": "Resume: usually not included (“available upon request”). CV: common to include name, title, contact."
+    },
+    {
+      "key": "gbu100.w7.card-16",
+      "front": "Five reasons to create an online profile",
+      "back": "Increased visibility, network building, personal branding, job search assistance, demonstrating expertise."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Skill statement",
+      "formula": "Skill → Statement (evidence) → Connection (benefit to the job)",
+      "use": "Turning a skill into a convincing resume line or interview answer.",
+      "example": "Takes initiative → made a cheat sheet for common call-centre queries → team became more efficient."
+    },
+    {
+      "name": "Know your audience",
+      "formula": "Who are they? + What do they need? + What do they look for? → tailor content and tone",
+      "use": "Before writing any resume, cover letter or profile."
+    },
+    {
+      "name": "Resume order",
+      "formula": "Contact → Professional summary → Skills → Achievements → Work experience → Education → References",
+      "use": "Laying out a resume or CV."
+    },
+    {
+      "name": "Achievement line",
+      "formula": "Action verb + what you did + number/result",
+      "example": "“Trained 3 new staff, cutting onboarding time by a week.”"
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.hard-soft",
+      "title": "Hard skills vs Soft skills",
+      "a": "Hard skills",
+      "b": "Soft skills",
+      "rows": [
+        [
+          "Definition",
+          "Job-specific or technical",
+          "Transferable; used for any role"
+        ],
+        [
+          "Gained through",
+          "Formal training or experience",
+          "Experience, reflection and practice"
+        ],
+        [
+          "Examples",
+          "Bookkeeping, SEO, data visualisation, touch typing",
+          "Communication, teamwork, adaptability, time management"
+        ]
+      ],
+      "tip": "Could you take it to any job? Probably soft. Do you need training for a specific task? Probably hard."
+    },
+    {
+      "key": "gbu100.resume-cv",
+      "title": "Resume vs CV",
+      "a": "Resume",
+      "b": "CV",
+      "rows": [
+        [
+          "Meaning",
+          "Summary (French)",
+          "Course of one’s life (Latin)"
+        ],
+        [
+          "Length",
+          "1–2 pages",
+          "Multi-page"
+        ],
+        [
+          "Used for",
+          "Business, industry, government, non-profit, entry level",
+          "Academic, research, international, creative"
+        ]
+      ],
+      "tip": "Resume = Reduced; CV = Complete Version."
+    },
+    {
+      "key": "gbu100.john-tailoring",
+      "title": "John’s cover letters: Company A vs Company B",
+      "a": "Company A (large food & beverage)",
+      "b": "Company B (tech startup)",
+      "rows": [
+        [
+          "Highlight",
+          "Traditional advertising, market research, brand management",
+          "Digital marketing, social media, content, website optimisation"
+        ],
+        [
+          "Emphasise",
+          "Proven, quantified track record",
+          "Innovation and independent work in a fast pace"
+        ],
+        [
+          "Tone",
+          "Formal and professional",
+          "Enthusiastic and forward-thinking"
+        ]
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 7 Video 1, slides 3–6",
+      "covers": "Definition, purposes and types of professional profiles",
+      "lessonKey": "gbu100.w7.profile"
+    },
+    {
+      "material": "Week 7 Video 1, slides 7–12",
+      "covers": "Knowing your audience; John scenario; tailoring; strategic self-awareness; finding out about the audience",
+      "lessonKey": "gbu100.w7.audience"
+    },
+    {
+      "material": "Week 7 Video 2, slides 3–14",
+      "covers": "Hard vs soft skills; eight hard-skill categories; soft skills list",
+      "lessonKey": "gbu100.w7.skills"
+    },
+    {
+      "material": "Week 7 Video 2, slides 15–19",
+      "covers": "Promoting hard skills; improving soft skills; top 10 skills; steps to identify skills",
+      "lessonKey": "gbu100.w7.identify-skills"
+    },
+    {
+      "material": "Week 7 Video 3",
+      "covers": "Resume vs CV; essential components; other components",
+      "lessonKey": "gbu100.w7.resume-cv"
+    },
+    {
+      "material": "Week 7 Video 4",
+      "covers": "Why create an online profile; why LinkedIn; improving and creating a LinkedIn profile",
+      "lessonKey": "gbu100.w7.online-profile"
+    },
+    {
+      "material": "Topic 7 Activity Worksheet 1",
+      "covers": "Free writing about jobs and skills; categorising hard/soft skills; action verbs",
+      "lessonKey": "gbu100.w7.identify-skills"
+    },
+    {
+      "material": "Soft/Transferable/Hard Skills worksheet; List of Soft Skills",
+      "covers": "Three-way skill definitions; skills checklists; turning skills into statements",
+      "lessonKey": "gbu100.w7.skills",
+      "note": "Long checklists are not reproduced in full; use the worksheet itself for self-assessment."
+    },
+    {
+      "material": "SEEK resume template",
+      "covers": "Example resume layout",
+      "lessonKey": "gbu100.w7.resume-cv"
+    }
+  ]
+}
