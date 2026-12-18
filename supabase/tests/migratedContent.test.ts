@@ -35,6 +35,6 @@ describe.skipIf(!existsSync(contentDir))('migrated content as a release', () => 
     expect(res.rows[0].r.error).toBeUndefined()
     expect(res.rows[0].r.added).toBe(expected)
     const counts = await db.query<{ kind: string; n: number }>(`select kind::text, count(*)::int as n from public.published_content group by kind order by kind`)
-    expect(Object.fromEntries(counts.rows.map((r) => [r.kind, r.n]))).toEqual({ unit: 4, week: 20, lesson: 189, question: 717, quiz: 8 })
+    expect(Object.fromEntries(counts.rows.map((r) => [r.kind, r.n]))).toEqual({ unit: 4, week: 23, lesson: 208, question: 808, quiz: 9 })
   }, 60_000)
 })
