@@ -37,7 +37,9 @@ export function applyReading(p: Preferences, root: HTMLElement = document.docume
 }
 
 export function useApplyReading(p: Preferences) {
-  useEffect(() => applyReading(p), [p])
+  useEffect(() => {
+    applyReading(p)
+  }, [p])
 }
 
 // ---- Focus reading: hides everything around a lesson until switched off ----

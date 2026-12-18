@@ -8,7 +8,9 @@ import { browserAlert, dismiss, dismissedToday, reminders, type ReminderInput } 
 export function Reminders({ today, input }: { today: string; input: ReminderInput }) {
   const p = usePreferences()
   const [closed, setClosed] = useState(() => dismissedToday(today))
-  useEffect(() => setClosed(dismissedToday(today)), [today])
+  useEffect(() => {
+    setClosed(dismissedToday(today))
+  }, [today])
   const all = reminders(p, input)
   const ready = input.cardsLeft !== null
   const key = all.map((r) => r.id).join('|')
