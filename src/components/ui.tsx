@@ -7,8 +7,8 @@ const CALLOUT: Record<CalloutVariant, { box: string; head: string; icon: IconNam
   tip: { box: 'border-emerald-200 bg-emerald-50 dark:border-emerald-900 dark:bg-emerald-950/40', head: 'text-emerald-700 dark:text-emerald-300', icon: 'bulb', label: 'Tip' },
   warn: { box: 'border-amber-200 bg-amber-50 dark:border-amber-900 dark:bg-amber-950/40', head: 'text-amber-700 dark:text-amber-300', icon: 'alert', label: 'Careful' },
   mistake: { box: 'border-rose-200 bg-rose-50 dark:border-rose-900 dark:bg-rose-950/40', head: 'text-rose-700 dark:text-rose-300', icon: 'alert', label: 'Common mistake' },
-  lecture: { box: 'border-indigo-200 bg-indigo-50 dark:border-indigo-900 dark:bg-indigo-950/40', head: 'text-indigo-700 dark:text-indigo-300', icon: 'book', label: 'From the lecture' },
-  extra: { box: 'border-violet-200 bg-violet-50 dark:border-violet-900 dark:bg-violet-950/40', head: 'text-violet-700 dark:text-violet-300', icon: 'bulb', label: 'Extra explanation (not from the slides)' },
+  lecture: { box: 'border-l-4 border-black bg-neutral-50 dark:border-white dark:bg-neutral-900', head: 'text-black dark:text-white', icon: 'book', label: 'From the lecture' },
+  extra: { box: 'border-dashed border-neutral-400 bg-white dark:border-neutral-600 dark:bg-black', head: 'text-neutral-700 dark:text-neutral-300', icon: 'bulb', label: 'Extra explanation (not from the slides)' },
   quiz: { box: 'border-accent-200 bg-accent-50 dark:border-accent-900 dark:bg-accent-950/40', head: 'text-accent-700 dark:text-accent-300', icon: 'quiz', label: 'Quiz tip' },
   slide: { box: 'border-orange-200 bg-orange-50 dark:border-orange-900 dark:bg-orange-950/40', head: 'text-orange-700 dark:text-orange-300', icon: 'flag', label: 'Note about the slides' },
 }
@@ -83,7 +83,7 @@ export function ProgressRing({ value, size = 64, stroke = 7, label, onDark = fal
           strokeLinecap="round"
           strokeDasharray={c}
           strokeDashoffset={c - (c * v) / 100}
-          className={`transition-all duration-500 ${onDark ? 'text-white' : 'text-accent-600 dark:text-accent-400'}`}
+          className={`transition-all duration-500 ${onDark ? 'text-white' : 'text-black dark:text-white'}`}
         />
       </svg>
       <span className="absolute text-sm font-bold">{label ?? `${Math.round(v)}%`}</span>
@@ -95,7 +95,7 @@ export function Bar({ value, className = '', label }: { value: number; className
   const v = Math.max(0, Math.min(100, value))
   return (
     <div className={`h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800 ${className}`} role="progressbar" aria-valuenow={Math.round(v)} aria-valuemin={0} aria-valuemax={100} aria-label={label}>
-      <div className="h-full rounded-full bg-accent-600 transition-all duration-500 dark:bg-accent-400" style={{ width: `${v}%` }} />
+      <div className="h-full rounded-full bg-black transition-all duration-500 dark:bg-white" style={{ width: `${v}%` }} />
     </div>
   )
 }

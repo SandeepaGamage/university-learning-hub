@@ -59,7 +59,7 @@ export function Settings() {
             value={p.font}
             onChange={(font) => set({ font })}
             options={[
-              { value: 'default', label: 'Standard (Inter)', hint: 'Clean and compact' },
+              { value: 'default', label: 'Standard (Lexend)', hint: 'Clean and easy to read' },
               { value: 'serif', label: 'Book style (Source Serif)', hint: 'Like a printed textbook' },
               { value: 'legible', label: 'Extra-clear letters (Atkinson Hyperlegible)', hint: 'Letters like I, l and 1 are easy to tell apart' },
               { value: 'dyslexic', label: 'Dyslexia-friendly (OpenDyslexic)', hint: 'Heavier letter bottoms and wider spacing; some readers with dyslexia find it easier' },

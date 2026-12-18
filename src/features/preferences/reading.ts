@@ -10,7 +10,7 @@ export const TEXT_SIZE: Record<Preferences['textSize'], string> = { small: '93.7
 export const LINE_SPACING: Record<Preferences['lineSpacing'], string> = { compact: '1.55', normal: '1.8', relaxed: '2.05', loose: '2.3' }
 export const READING_WIDTH: Record<Preferences['readingWidth'], string> = { narrow: '38rem', normal: '48rem', wide: '64rem' }
 export const FONT_STACK: Record<Preferences['font'], string> = {
-  default: "Inter, system-ui, sans-serif",
+  default: "Lexend, system-ui, sans-serif",
   serif: "'Source Serif 4', Georgia, serif",
   legible: "'Atkinson Hyperlegible', Inter, system-ui, sans-serif",
   dyslexic: "OpenDyslexic, 'Atkinson Hyperlegible', system-ui, sans-serif",

@@ -21,7 +21,7 @@ export default defineConfig({
         name: 'University Learning Hub',
         short_name: 'Learning Hub',
         description: 'Beginner-friendly lessons, interactive diagrams and quiz practice for every unit.',
-        theme_color: '#4f46e5',
+        theme_color: '#000000',
         background_color: '#f8fafc',
         display: 'standalone',
         start_url: '/',
