@@ -22,8 +22,16 @@ export const HUB_ACCENT: AccentName = 'indigo'
 
 const SHADES = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950] as const
 
-/** CSS custom properties for an accent, to spread into a `style` prop. */
+/**
+ * The site uses one black-and-white look, so units no longer paint their own colour: the accent
+ * comes from the grey scale in src/styles/index.css (which flips for dark mode). Set MONOCHROME to
+ * false to bring the per-unit colours back.
+ */
+export const MONOCHROME = true
+
+/** CSS custom properties for an accent, to spread into a `style` prop. Empty in the black-and-white look. */
 export function accentVars(name: AccentName): Record<string, string> {
+  if (MONOCHROME) return {}
   const palette = ACCENTS[name] ?? ACCENTS[HUB_ACCENT]
   return Object.fromEntries(SHADES.map((s, i) => [`--accent-${s}`, palette[i]]))
 }
