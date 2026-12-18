@@ -94,8 +94,8 @@ export function ProgressRing({ value, size = 64, stroke = 7, label, onDark = fal
 export function Bar({ value, className = '', label }: { value: number; className?: string; label?: string }) {
   const v = Math.max(0, Math.min(100, value))
   return (
-    <div className={`h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800 ${className}`} role="progressbar" aria-valuenow={Math.round(v)} aria-valuemin={0} aria-valuemax={100} aria-label={label}>
-      <div className="h-full rounded-full bg-black transition-all duration-500 dark:bg-white" style={{ width: `${v}%` }} />
+    <div className={`sk-well h-2 w-full overflow-hidden rounded-full ${className}`} role="progressbar" aria-valuenow={Math.round(v)} aria-valuemin={0} aria-valuemax={100} aria-label={label}>
+      <div className="h-full rounded-full bg-gradient-to-b from-neutral-600 to-black transition-all duration-500 dark:from-white dark:to-neutral-300" style={{ width: `${v}%` }} />
     </div>
   )
 }
