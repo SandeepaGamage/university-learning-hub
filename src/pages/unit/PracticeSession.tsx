@@ -63,7 +63,10 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
   const week = params.get('week')
   const title = params.get('keys') ? 'Retry incorrect answers' : mode === 'mistakes' ? 'My mistakes' : week ? `${p} ${week} practice` : quiz ? `${quiz.title} ${mode === 'random' ? 'random set' : 'practice'}` : 'Practice'
 
-  useEffect(() => top.current?.scrollIntoView?.({ block: 'start', behavior: 'auto' }), [index, finished])
+  // Braces matter: newer Chrome returns a Promise from scrollIntoView, and React would treat it as a cleanup.
+  useEffect(() => {
+    top.current?.scrollIntoView?.({ block: 'start', behavior: 'auto' })
+  }, [index, finished])
 
   const done = Object.keys(results).length
   const correct = Object.values(results).filter(Boolean).length

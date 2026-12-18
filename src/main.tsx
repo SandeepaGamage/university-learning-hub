@@ -5,6 +5,18 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import App from './App'
 import './styles/index.css'
 
+// After a new version is deployed, a page that is still open can ask for a code file that only
+// existed in (or only exists in) another version. Reload once to pick up a matching set of files
+// instead of showing "Failed to fetch dynamically imported module".
+window.addEventListener('vite:preloadError', (event) => {
+  const key = 'ulh-reloaded-after-chunk-error'
+  if (sessionStorage.getItem(key)) return
+  sessionStorage.setItem(key, '1')
+  event.preventDefault()
+  window.location.reload()
+})
+window.addEventListener('load', () => setTimeout(() => sessionStorage.removeItem('ulh-reloaded-after-chunk-error'), 10_000))
+
 const queryClient = new QueryClient({ defaultOptions: { queries: { staleTime: 5 * 60_000, retry: 2 } } })
 
 createRoot(document.getElementById('root')!).render(

@@ -29,7 +29,9 @@ export function MainMenu({ units }: { units?: Unit[] }) {
   const { pathname } = useLocation()
   const { profile } = useAuth()
 
-  useEffect(() => setOpen(false), [pathname])
+  useEffect(() => {
+    setOpen(false)
+  }, [pathname])
   useEffect(() => {
     if (!open) return
     const onKey = (e: KeyboardEvent) => {

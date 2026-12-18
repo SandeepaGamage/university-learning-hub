@@ -69,6 +69,21 @@ describe('navigation', () => {
     expect(progress.get().attempts[0]).toMatchObject({ unitId: 'acc100', score: 0, total: 1 })
   })
 
+  it('moving to the next question keeps the page when scrollIntoView returns a Promise (newer Chrome)', async () => {
+    const original = Element.prototype.scrollIntoView
+    Element.prototype.scrollIntoView = (() => Promise.resolve()) as unknown as typeof original
+    try {
+      progress.reset()
+      renderAt('/units/gbu100/practice?keys=gbu100.t6-3,gbu100.t6-6&mode=retry')
+      fireEvent.click(await screen.findByRole('radio', { name: /True/ }))
+      fireEvent.click(screen.getByRole('button', { name: 'Check answer' }))
+      fireEvent.click(screen.getByRole('button', { name: /Next question/ }))
+      expect(await screen.findByText(/quickly learn and keep up with the evolution of technology/)).toBeInTheDocument()
+    } finally {
+      Element.prototype.scrollIntoView = original
+    }
+  })
+
   it('every study tool page opens', async () => {
     for (const [path, heading] of [
       ['quiz', 'Quiz practice'],
