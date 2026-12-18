@@ -16,10 +16,12 @@ describe('bundled content matches the structure schemas', () => {
     }
   })
 
-  it('has the audited structure: 4 units x 5 weeks, HRM200 Quiz 2 is cumulative', async () => {
+  it('has the audited structure: 4 units (GBU100 has 8 topics), HRM200 Quiz 2 is cumulative', async () => {
     const units = await repo.listUnits()
     expect(units.map((u) => u.code)).toEqual(['ECO100', 'GBU100', 'ACC100', 'HRM200'])
-    for (const u of units) expect(await repo.listWeeks(u.id)).toHaveLength(5)
+    const weekCount: Record<string, number> = { gbu100: 8 }
+    for (const u of units) expect(await repo.listWeeks(u.id)).toHaveLength(weekCount[u.id] ?? 5)
+    expect((await repo.listQuizzes('gbu100')).find((q) => q.id === 'gbu100.q3')?.weekNumbers).toEqual([6, 7, 8])
     expect((await repo.listQuizzes('hrm200')).find((q) => q.id === 'hrm200.q2')?.weekNumbers).toEqual([1, 2, 3, 4, 5])
     expect((await repo.listQuizzes('acc100')).find((q) => q.id === 'acc100.q2')?.weekNumbers).toEqual([3, 4, 5])
     expect((await repo.listQuestions('eco100')).length).toBe(132)

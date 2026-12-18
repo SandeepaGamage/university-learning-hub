@@ -1,0 +1,1277 @@
+{
+  "unitId": "gbu100",
+  "number": 8,
+  "title": "Career Planning & Job Applications",
+  "shortTitle": "Career planning",
+  "description": "Why and how to make a career plan (reflect, research, SMART goals, action plan), the hidden job market and search terms, seven tips for finding a job with no experience, and writing a cover letter.",
+  "sources": "Week 8 slides: Video 1 (Making a Career Plan), Video 2 (How to find a job with no experience), Video 3 (Writing a cover letter); Topic 8 Activity Worksheet 3",
+  "topicTitle": "Career Planning & Job Applications",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Topic 7 helped you describe yourself. Topic 8 is about **where you are going and how to get there**: making a career plan, finding jobs (including ones that are never advertised), getting a job when you have little experience, and writing a cover letter that gets you an interview."
+    },
+    {
+      "type": "paragraph",
+      "text": "These skills are practical: you can use them this semester to find part-time work or an internship."
+    }
+  ],
+  "objectives": [
+    "Explain the purpose of a career plan",
+    "Describe the steps to create a career plan: reflect, research, set goals, create an action plan",
+    "Distinguish advertised jobs from the hidden job market and describe ways to access each",
+    "Explain why key search terms matter and what to search by",
+    "Write SMART goals and an action plan",
+    "Describe seven strategies for finding a job with no experience",
+    "Explain the purpose of a cover letter, what to include and what to avoid"
+  ],
+  "lessons": [
+    {
+      "key": "gbu100.w8.career-plan",
+      "title": "Why make a career plan, and step 1: reflect",
+      "summary": "A career plan reduces stress, raises perceived employability, connects you to your purpose, keeps you motivated and gives flexibility. Step 1 is to reflect and brainstorm, using guiding questions and self-assessment tools.",
+      "displayOrder": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **career plan** is a written map of where you want your working life to go and the steps you will take to get there. Topic 8 shows you how to build one, how to get a job even without experience, and how to write a cover letter."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why a career plan? (lecture)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "It **can reduce career-related stress, increase your perceived employability, and help you connect to your purpose**.",
+            "It is **motivating** and helps you **keep track of the big picture**.",
+            "**Developing (transferable) skills takes time**, so you need to start early.",
+            "**Long-term goals give you flexibility**."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "**Perceived employability** = how employable you *feel* you are. When you have a plan, you feel more confident and in control.",
+                "**Skills take time**: if your dream job needs leadership experience, you can’t gain it in the week before you apply. A plan tells you to start now (e.g. join a student club committee in first year).",
+                "**Flexibility**: a long-term goal is a direction, not a single path. If one door closes, you can take another route to the same destination."
+              ]
+            }
+          ],
+          "title": "What these reasons mean"
+        },
+        {
+          "type": "interactive",
+          "component": "core.Flow",
+          "frame": "plain",
+          "props": {
+            "title": "The career-planning process (lecture)",
+            "numbered": true,
+            "source": "Lecture: Week 8 Video 1",
+            "steps": [
+              {
+                "title": "Reflect & brainstorm",
+                "body": "Think about how you want your career to develop; identify your primary goal, your passion, and how your existing skills contribute to both. Use self-assessments."
+              },
+              {
+                "title": "Research",
+                "body": "Explore advertised jobs, the hidden job market and social media, using good search terms."
+              },
+              {
+                "title": "Set goals",
+                "body": "Turn your direction into SMART goals (long-term and short-term)."
+              },
+              {
+                "title": "Create an action plan",
+                "body": "Write down development activities and create a timeline."
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Step 1: Reflect and brainstorm"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Think about how you want your career to develop. Identify your primary goal, your passion, and how your existing skills can contribute to both.**"
+        },
+        {
+          "type": "callout",
+          "variant": "lecture",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "What am I passionate about?",
+                "What would I consider my dream job?",
+                "What background and skills do I already have?",
+                "What can I improve on? What skills do I need to develop?",
+                "What roles may I be qualified for that I’ve never considered?",
+                "What’s one thing holding me back that I can act on right now?"
+              ]
+            }
+          ],
+          "title": "Questions to ask yourself (lecture)"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Use self-assessments"
+        },
+        {
+          "type": "paragraph",
+          "text": "Self-assessment tools are questionnaires that suggest careers or describe your personality and interests. The lecture gives two examples:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**O*NET Interest Profiler** (mynextmove.org): asks what work activities you enjoy and suggests matching careers.",
+            "**16Personalities** (16personalities.com): a free personality test describing how you tend to think and work."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warn",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "These tools give ideas, not answers. Your results depend on how you feel on the day, and personality tests are not scientific predictions of success. Combine them with real research and feedback from people who know you (extra note by Claude)."
+            }
+          ],
+          "title": "Use the results as a starting point"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w8.research",
+      "title": "Step 2: research jobs and the hidden job market",
+      "summary": "Find advertised jobs on general and graduate job sites; reach the hidden job market through networking, approaching employers directly and information interviews; use key search terms to get targeted results and match applicant tracking systems.",
+      "displayOrder": 2,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Advertised jobs"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**General job search sites**: Seek, LinkedIn.",
+            "**Graduate job search sites**: GradConnection, Prosple.",
+            "**Organisation and industry websites** (the careers pages of companies you like; professional bodies’ job boards)."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "The hidden job market"
+        },
+        {
+          "type": "concept",
+          "title": "Hidden job market",
+          "source": "Week 8 Video 1",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "Jobs that are **never publicly advertised**. They are filled through contacts, referrals and direct approaches."
+            }
+          ],
+          "why": [
+            {
+              "type": "paragraph",
+              "text": "Advertising is slow and costly, and employers prefer candidates who come recommended by someone they trust. So many jobs are filled before an ad is ever written. If you only look at job ads, you miss these opportunities."
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "Ways in (lecture): **networking** (start with people you know and ask them to introduce you to their contacts; professional associations, career fairs, employer presentations); **approaching employers directly**; **information interviewing**; and **social media**."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Approaching employers directly (lecture checklist)"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "**Be clear about what you want to do.**",
+            "**Choose your method of contact** (email, phone, LinkedIn message, visiting in person).",
+            "**Do your research** on the organisation.",
+            "**Prepare a resume/cover letter.**"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A short, informal conversation (often 15–30 minutes) with someone working in a job or company that interests you, where **you ask them questions** about their work and industry. You are gathering information, **not asking for a job**, but it builds a contact who may later tell you about openings."
+            }
+          ],
+          "title": "What is an information interview?"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Key search terms"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Search terms** are the words you type into a job site’s search box. The lecture lists **why** good search terms matter and **what** to search by."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Why use key search terms? (lecture)",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Targeted results",
+              "You see jobs that actually fit, not hundreds of irrelevant ones."
+            ],
+            [
+              "Visibility",
+              "Using the same keywords in your profile helps recruiters find you."
+            ],
+            [
+              "Alignment with Applicant Tracking Systems (ATS)",
+              "Many employers use software (an ATS) that scans applications for keywords from the job ad. Knowing the right terms helps your application pass this filter."
+            ],
+            [
+              "Competitive edge",
+              "You find suitable jobs sooner and speak the industry’s language."
+            ],
+            [
+              "Clarity & focus",
+              "Choosing terms forces you to decide exactly what you are looking for."
+            ]
+          ],
+          "caption": "Why search terms matter"
+        },
+        {
+          "type": "paragraph",
+          "text": "**What to search by (lecture):** field or industry; location; desired job title; industry-specific skills, tools and jargon; company names; job types (full-time, part-time, casual, internship, graduate)."
+        },
+        {
+          "type": "example",
+          "title": "Build a search",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Ana is a second-year business student in Brisbane who wants marketing experience while studying."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Field/industry:** marketing, digital marketing."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Job title:** marketing assistant, social media coordinator, marketing intern."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Skills/tools/jargon:** Canva, Meta Ads, SEO, content creation."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Location:** Brisbane, or remote."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Job type:** part-time, casual, internship."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Search: “marketing intern” OR “social media coordinator”, Brisbane, part-time. She also adds “Canva” and “SEO” to her resume so an ATS can match them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w8.goals",
+      "title": "Steps 3 and 4: SMART goals and an action plan",
+      "summary": "Set SMART goals (specific, measurable, achievable, relevant, time-bound), using the lecture’s customer-service example, then create an action plan with development activities and a timeline, as in the CPA example.",
+      "displayOrder": 3,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Set SMART goals"
+        },
+        {
+          "type": "paragraph",
+          "text": "A vague goal (“get better at communication”) is hard to act on and impossible to check. **SMART** is a checklist that makes a goal clear and trackable."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Letter",
+            "Meaning",
+            "Question to ask"
+          ],
+          "rows": [
+            [
+              "S",
+              "Specific",
+              "Exactly what will I do?"
+            ],
+            [
+              "M",
+              "Measurable",
+              "How will I know I’ve done it (a number)?"
+            ],
+            [
+              "A",
+              "Attainable / Achievable",
+              "Is it realistic with my time and resources?"
+            ],
+            [
+              "R",
+              "Relevant",
+              "Does it matter for my bigger career goal?"
+            ],
+            [
+              "T",
+              "Time-bound",
+              "By when?"
+            ]
+          ],
+          "caption": "SMART goals"
+        },
+        {
+          "type": "example",
+          "title": "The lecture’s example: improve communication skills when serving customers",
+          "source": "Lecture example (Week 8 Video 1)",
+          "extra": false,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Turn “improve communication skills when serving customers” into a SMART goal."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Specific:** improve customer satisfaction by answering customers’ queries, explaining complicated matters and resolving any problems."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Measurable:** increase the customer service rating from **80% to 85%**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Achievable:** paying attention to customers’ problems and communicating more clearly helps improve customer service ratings."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Relevant:** learning to communicate better can help provide better customer service, which may lead to an eventual promotion."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Time-bound:** improve the customer service rating **over the next four months**."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "“Over the next four months, I will raise my customer service rating from 80% to 85% by listening carefully to customers’ problems, explaining clearly and resolving issues.”"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Sorter",
+          "frame": "card",
+          "props": {
+            "title": "Practice: which SMART element is missing?",
+            "intro": "Each goal is weak in one SMART element. Pick the one it most clearly lacks.",
+            "source": "Extra practice (Claude)",
+            "extra": true,
+            "categories": [
+              {
+                "id": "s",
+                "label": "Specific"
+              },
+              {
+                "id": "m",
+                "label": "Measurable"
+              },
+              {
+                "id": "a",
+                "label": "Achievable"
+              },
+              {
+                "id": "r",
+                "label": "Relevant"
+              },
+              {
+                "id": "t",
+                "label": "Time-bound"
+              }
+            ],
+            "items": [
+              {
+                "text": "“I will get better at stuff by the end of the semester.”",
+                "answer": "s",
+                "why": "“Stuff” is not specific: what exactly will improve?"
+              },
+              {
+                "text": "“I will improve my Excel skills by 30 June.”",
+                "answer": "m",
+                "why": "No measure: how will you know you improved (e.g. pass a certification test)?"
+              },
+              {
+                "text": "“I will become CEO of a major bank within 12 months of graduating.”",
+                "answer": "a",
+                "why": "Not realistic for a new graduate."
+              },
+              {
+                "text": "“I want to be an accountant, so I will learn to juggle five balls by March.”",
+                "answer": "r",
+                "why": "Juggling is not relevant to an accounting career."
+              },
+              {
+                "text": "“I will attend three networking events and add 20 industry contacts on LinkedIn.”",
+                "answer": "t",
+                "why": "No deadline: by when?"
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Create an action plan"
+        },
+        {
+          "type": "paragraph",
+          "text": "A goal without actions is just a wish. The lecture says: **write down any development activity** (what you will do to reach each goal) and **create a timeline** (when you will do it)."
+        },
+        {
+          "type": "example",
+          "title": "The lecture’s example: a future CPA",
+          "source": "Lecture example (Week 8 Video 1)",
+          "extra": false,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You are a first-year undergraduate studying economics and business."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Career interest:** be a successful corporate accountant at a firm in Australia."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Long-term professional goal:** obtain a **CPA** licence (CPA = Certified Practising Accountant, a professional accounting qualification)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Short-term goal 1:** get a high GPA in courses related to the CPA. **Activity:** make a study schedule."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Short-term goal 2:** find a job that meets the requirements for the CPA program. **Activity:** find an internship that will help you get work experience."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Long-term goal → short-term goals → concrete activities. Add dates to each activity and you have an action plan."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "quiz",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Fill in a table with **long-term goals**, **short-term goals** and **activities related to each goal**. Try it for your own career using the CPA example as a model, and make each short-term goal SMART."
+            }
+          ],
+          "title": "Activity Worksheet 3"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w8.no-experience",
+      "title": "Finding a job with no experience: seven tips",
+      "summary": "Employers want experience to narrow the applicant pool, so highlight relevant skills: education first, transferable skills, volunteering/internships/placements, networking, freelance work, further courses and certifications, and confidence.",
+      "displayOrder": 4,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Why do employers ask for experience?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The lecture gives the reason: **employers want to narrow the application pool and attract people with at least a little knowledge**. Your answer is to **highlight skills that are relevant**, even if they came from study, part-time work or volunteering."
+        },
+        {
+          "type": "interactive",
+          "component": "core.Explorer",
+          "frame": "card",
+          "props": {
+            "title": "The seven tips (lecture)",
+            "source": "Lecture: Week 8 Video 2",
+            "items": [
+              {
+                "label": "Tip 1",
+                "sub": "Education & qualifications",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**Put your education first**: it is your most valuable asset when you have little work experience. Include a description of **core subjects relevant to the job and your grades**, your **thesis**, and **recognitions**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Also: highlight **relevant projects or assignments**, discuss your **thesis research and findings**, and emphasise **extracurricular activities or leadership roles**."
+                    },
+                    {
+                      "type": "callout",
+                      "variant": "lecture",
+                      "blocks": [
+                        {
+                          "type": "list",
+                          "style": "bullet",
+                          "items": [
+                            "Bachelor of Business Administration, XYZ University. Major: Marketing.",
+                            "Core subjects relevant to job: Marketing Management (A), Consumer Behavior (A), Market Research (A).",
+                            "Thesis: “The Impact of Social Media Marketing on Consumer Purchasing Decisions” (recognised for excellence).",
+                            "Dean’s List: awarded for academic excellence."
+                          ]
+                        }
+                      ],
+                      "title": "Slide example"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Tip 2",
+                "sub": "Transferable skills",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**Retail or hospitality jobs** build customer service and communication skills; **extracurricular activities** build communication and leadership."
+                    },
+                    {
+                      "type": "table",
+                      "header": [
+                        "Skill",
+                        "How to describe it (slide example)"
+                      ],
+                      "rows": [
+                        [
+                          "Customer service",
+                          "Developed strong interpersonal skills and the ability to handle various customer needs effectively."
+                        ],
+                        [
+                          "Communication",
+                          "Demonstrated excellent communication skills through interactions with customers, colleagues and management."
+                        ],
+                        [
+                          "Problem-solving",
+                          "Successfully resolved customer complaints and found creative solutions to improve customer satisfaction."
+                        ],
+                        [
+                          "Teamwork",
+                          "Collaborated with colleagues to achieve team goals and deliver exceptional service."
+                        ],
+                        [
+                          "Time management",
+                          "Managed busy work schedules and multitasked efficiently in a fast-paced environment."
+                        ]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Retail** shows customer service, sales and problem-solving. **Hospitality** shows working under pressure, handling difficult situations with grace, and providing exceptional service to guests."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Tip 3",
+                "sub": "Volunteer / internship / placements",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Slide example, applying for a marketing position:"
+                    },
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "**Volunteering** develops leadership, communication and project-management skills: plan and run events, work with diverse teams, manage resources.",
+                        "**Internship** at a marketing agency: campaign planning, market research, client relations.",
+                        "**Placement** in a corporate marketing department: work with professionals, gain insight into industry trends, contribute to real projects."
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Tip 4",
+                "sub": "Networking",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Network with **professors, the organisation you volunteer with, classmates and alumni** (former students).",
+                        "Meet **prospective employers** at **conferences, career fairs and events**."
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Tip 5",
+                "sub": "Consulting / freelance",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "style": "bullet",
+                      "items": [
+                        "Create a profile on **freelancing platforms**: Upwork, Freelancer, Fiverr.",
+                        "Include **testimonials and client reviews**.",
+                        "**Build new customers** over time."
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Small paid projects (e.g. designing a logo, managing a small business’s Instagram) count as real experience."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Tip 6",
+                "sub": "Invest in your education",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**Enrol in courses** and **get certified** (e.g. short online courses or industry certificates in Google Analytics, Excel or Xero) to prove skills employers want."
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Tip 7",
+                "sub": "Be confident!",
+                "body": {
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Everyone starts with no experience. Believe in the value of your study, part-time work and volunteering, and present it with confidence."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "interactive",
+          "component": "core.OrderGame",
+          "frame": "card",
+          "props": {
+            "title": "Practice: the seven tips in the lecture’s order",
+            "source": "Lecture: Week 8 Video 2",
+            "extra": false,
+            "steps": [
+              "Highlight your education & qualifications",
+              "Highlight transferable skills",
+              "Volunteer / internship / placements",
+              "Networking",
+              "Consulting / freelance work",
+              "Invest in your education",
+              "Be confident"
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "title": "Turn a hospitality job into a resume asset",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Sam has worked 18 months as a waiter and is applying for an entry-level office administration job. Use Tip 2."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "Identify the transferable skills the office job needs: organisation, communication, working under pressure, attention to detail."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Find evidence in the waiting job: taking accurate orders for large tables, handling a busy Friday night, calming an upset customer."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "Write it in the slide’s style: “**Time management:** managed up to 8 tables at once during peak periods, prioritising tasks in a fast-paced environment.”"
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The job title is different, but the skills transfer. That is the whole point of transferable skills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gbu100.w8.cover-letter",
+      "title": "Writing a cover letter",
+      "summary": "A cover letter accompanies your resume to show strong interest, how you meet the selection criteria, and excellent written communication. Tailor it to each job, keep it to one A4 page, include the right parts and avoid four mistakes.",
+      "displayOrder": 5,
+      "blocks": [
+        {
+          "type": "concept",
+          "title": "Cover letter",
+          "source": "Week 8 Video 3",
+          "meaning": [
+            {
+              "type": "paragraph",
+              "text": "A **letter you include with your job application**. Include it with your resume/CV **unless the ad says not to**. It is **different from a resume**: the resume lists facts; the cover letter **explains, in sentences, why you are right for this job**."
+            }
+          ],
+          "why": [
+            {
+              "type": "callout",
+              "variant": "lecture",
+              "blocks": [
+                {
+                  "type": "list",
+                  "style": "bullet",
+                  "items": [
+                    "A **strong interest** in the role/organisation",
+                    "**How you meet the job description / selection criteria**",
+                    "**Excellent written communication skills**"
+                  ]
+                }
+              ],
+              "title": "Purpose: it should demonstrate (lecture)"
+            }
+          ],
+          "identify": [
+            {
+              "type": "paragraph",
+              "text": "**Selection criteria** are the specific skills and qualities an employer lists as required for a job (common in government jobs). The cover letter is where you show you meet them."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Tips (lecture)"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Each cover letter should be different** for each job you apply for.",
+            "**Match your letter to the job**: show what you know about the job and what the employer is looking for: **find out who to address it to**, find out more about the **job** and the **company**.",
+            "**Keep it to one A4 page.**",
+            "Use a **professional font** (e.g. Arial, Calibri)."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What to include"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Include (lecture)",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Your name & contact details",
+              "So they can reach you."
+            ],
+            [
+              "Their name & contact details",
+              "Address a real person if possible (“Dear Ms Chen”) rather than “To whom it may concern”."
+            ],
+            [
+              "Job title: be clear about which job you’re applying for",
+              "Employers may be hiring for several roles at once."
+            ],
+            [
+              "Relevant skills",
+              "The skills from the ad that you have, with brief evidence."
+            ],
+            [
+              "Explanation of why you’re right for the job",
+              "Link your skills and experience to their needs."
+            ],
+            [
+              "Speak their language",
+              "Use the words and keywords from the job ad and the company’s values."
+            ],
+            [
+              "Ask them to contact you",
+              "End with a call to action, e.g. “I would welcome the opportunity to discuss…”"
+            ]
+          ],
+          "caption": "What to include"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "What NOT to include"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "**Typos or mistakes** (they suggest carelessness, and the letter is testing your written communication).",
+            "**Your whole resume** (the letter should add explanation, not repeat the list).",
+            "**Using ‘I’ too much** (focus on what you can do for them; vary sentence openings).",
+            "**Mentioning other job applications**."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Build a short cover letter step by step",
+          "source": "Extra example",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Write a cover letter for a part-time Marketing Assistant role at GreenLeaf Organics, advertised on Seek. The ad asks for social media skills, teamwork and attention to detail."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Header:** your name, phone, email, LinkedIn; then the date; then the hiring manager’s name and company (found by checking the company website or LinkedIn)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Opening (job title + interest):** “Dear Ms Chen, I am writing to apply for the part-time Marketing Assistant position advertised on Seek. GreenLeaf’s commitment to sustainable farming is something I care about deeply.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Middle (relevant skills + why you fit, in their language):** “In my role managing the Business Students’ Society Instagram, followers grew by 35% in one semester. Working in a busy café has taught me teamwork and attention to detail under pressure.”"
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Close (ask them to contact you):** “I would welcome the opportunity to discuss how I could contribute to your team. Thank you for considering my application.” Sign off: “Kind regards, [name]”."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Check:** one A4 page, Arial or Calibri, no typos, not too many sentences starting with ‘I’, no mention of other applications."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Every paragraph answers the employer’s question: why this person, for this job?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The slides point to examples and templates from: SEEK’s free cover letter template, Indeed’s cover letter examples, and other sites such as Zety, Resume.io, Canva and MyPerfectResume. Use them for layout ideas, but always write the content yourself for each job."
+            }
+          ],
+          "title": "Templates and examples (lecture)"
+        }
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "A career plan reduces stress, increases perceived employability, connects you to your purpose, keeps you motivated, and gives flexibility; skills take time to develop.",
+    "Steps: reflect & brainstorm (with self-assessments such as O*NET Interest Profiler and 16Personalities) → research → set SMART goals → create an action plan.",
+    "Research advertised jobs (Seek, LinkedIn, GradConnection, Prosple, company sites) and the hidden job market (networking, direct approaches, information interviews, social media).",
+    "Good search terms give targeted results, visibility, ATS alignment, a competitive edge, and clarity; search by field, location, title, skills/jargon, company and job type.",
+    "SMART = Specific, Measurable, Attainable, Relevant, Time-bound; an action plan lists development activities on a timeline.",
+    "No experience? Highlight education, transferable skills, volunteering/internships/placements, networking, freelancing, further courses/certification, and be confident.",
+    "A cover letter shows interest, how you meet the criteria, and strong writing; tailor it, one A4 page, professional font; avoid typos, repeating your resume, overusing ‘I’, and mentioning other applications."
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Only apply to advertised jobs.",
+      "right": "Many jobs are in the hidden job market: use networking, direct approaches and information interviews."
+    },
+    {
+      "wrong": "“Improve my communication” is a good goal.",
+      "right": "Make it SMART: e.g. raise customer service rating from 80% to 85% over four months."
+    },
+    {
+      "wrong": "With no work experience, leave the resume nearly empty.",
+      "right": "Put education first and show transferable skills, projects, volunteering and extracurricular roles."
+    },
+    {
+      "wrong": "A cover letter repeats the resume.",
+      "right": "It explains why you suit this job; don’t include your whole resume."
+    },
+    {
+      "wrong": "Use one cover letter for every application.",
+      "right": "Each cover letter should be different and matched to the job."
+    },
+    {
+      "wrong": "Mention that you have also applied to other companies, to look in demand.",
+      "right": "The lecture says not to mention other job applications."
+    },
+    {
+      "wrong": "An information interview is a job interview.",
+      "right": "It is a conversation to learn about a job or industry, not to ask for a job."
+    }
+  ],
+  "glossary": [
+    {
+      "key": "gbu100.w8.term-1",
+      "term": "Career plan",
+      "definition": "A written plan of your career direction, goals and the steps and timeline to reach them."
+    },
+    {
+      "key": "gbu100.w8.term-2",
+      "term": "Perceived employability",
+      "definition": "How employable you feel you are; a career plan can increase it."
+    },
+    {
+      "key": "gbu100.w8.term-3",
+      "term": "Self-assessment tool",
+      "definition": "A questionnaire that helps identify your interests, personality or suitable careers (e.g. O*NET Interest Profiler, 16Personalities)."
+    },
+    {
+      "key": "gbu100.w8.term-4",
+      "term": "Hidden job market",
+      "definition": "Jobs that are never publicly advertised and are filled through networking, referrals and direct approaches."
+    },
+    {
+      "key": "gbu100.w8.term-5",
+      "term": "Networking",
+      "definition": "Building and using relationships with people who can share information, advice or job opportunities."
+    },
+    {
+      "key": "gbu100.w8.term-6",
+      "term": "Information interview",
+      "definition": "An informal conversation with someone in a job or industry of interest, to learn about it (not to ask for a job)."
+    },
+    {
+      "key": "gbu100.w8.term-7",
+      "term": "Applicant Tracking System (ATS)",
+      "definition": "Software employers use to collect and scan applications, often filtering them by keywords from the job ad."
+    },
+    {
+      "key": "gbu100.w8.term-8",
+      "term": "SMART goals",
+      "definition": "Goals that are Specific, Measurable, Attainable/Achievable, Relevant and Time-bound."
+    },
+    {
+      "key": "gbu100.w8.term-9",
+      "term": "Action plan",
+      "definition": "A list of development activities for each goal, with a timeline."
+    },
+    {
+      "key": "gbu100.w8.term-10",
+      "term": "Transferable skills",
+      "definition": "Skills developed in one setting (e.g. retail, hospitality, clubs) that are useful in another job."
+    },
+    {
+      "key": "gbu100.w8.term-11",
+      "term": "Internship / placement",
+      "definition": "A temporary work experience position, often for students, in a real workplace."
+    },
+    {
+      "key": "gbu100.w8.term-12",
+      "term": "Freelancing",
+      "definition": "Doing paid project work for different clients as a self-employed worker, e.g. through Upwork or Fiverr."
+    },
+    {
+      "key": "gbu100.w8.term-13",
+      "term": "Cover letter",
+      "definition": "A letter included with your resume that shows your interest, how you meet the selection criteria and your written communication skills."
+    },
+    {
+      "key": "gbu100.w8.term-14",
+      "term": "Selection criteria",
+      "definition": "The specific skills, qualifications and qualities an employer lists as required for a job."
+    },
+    {
+      "key": "gbu100.w8.term-15",
+      "term": "CPA",
+      "definition": "Certified Practising Accountant: a professional accounting qualification (the lecture’s long-term goal example)."
+    }
+  ],
+  "flashcards": [
+    {
+      "key": "gbu100.w8.card-1",
+      "front": "Why make a career plan? (any three)",
+      "back": "Reduces career stress; increases perceived employability; connects you to your purpose; motivating/big picture; skills take time; long-term goals give flexibility."
+    },
+    {
+      "key": "gbu100.w8.card-2",
+      "front": "Four steps of career planning",
+      "back": "Reflect & brainstorm → research → set (SMART) goals → create an action plan."
+    },
+    {
+      "key": "gbu100.w8.card-3",
+      "front": "Two self-assessment tools in the lecture",
+      "back": "O*NET Interest Profiler; 16Personalities."
+    },
+    {
+      "key": "gbu100.w8.card-4",
+      "front": "Graduate job sites in the lecture",
+      "back": "GradConnection and Prosple."
+    },
+    {
+      "key": "gbu100.w8.card-5",
+      "front": "Ways into the hidden job market",
+      "back": "Networking, approaching employers directly, information interviewing, social media."
+    },
+    {
+      "key": "gbu100.w8.card-6",
+      "front": "Approaching employers directly: four steps",
+      "back": "Be clear what you want; choose your contact method; do your research; prepare a resume/cover letter."
+    },
+    {
+      "key": "gbu100.w8.card-7",
+      "front": "Why use key search terms? (five)",
+      "back": "Targeted results, visibility, alignment with ATS, competitive edge, clarity & focus."
+    },
+    {
+      "key": "gbu100.w8.card-8",
+      "front": "What to search by (six)",
+      "back": "Field/industry, location, job title, industry skills/tools/jargon, company names, job types."
+    },
+    {
+      "key": "gbu100.w8.card-9",
+      "front": "SMART",
+      "back": "Specific, Measurable, Attainable/Achievable, Relevant, Time-bound."
+    },
+    {
+      "key": "gbu100.w8.card-10",
+      "front": "Lecture SMART example: measurable part",
+      "back": "Increase customer service rating from 80% to 85% (over four months)."
+    },
+    {
+      "key": "gbu100.w8.card-11",
+      "front": "Action plan = ?",
+      "back": "Development activities + a timeline."
+    },
+    {
+      "key": "gbu100.w8.card-12",
+      "front": "Seven tips for a job with no experience",
+      "back": "Education; transferable skills; volunteer/internship/placement; networking; consulting/freelance; invest in education; be confident."
+    },
+    {
+      "key": "gbu100.w8.card-13",
+      "front": "Why do employers want experience?",
+      "back": "To narrow the application pool and attract people with at least a little knowledge."
+    },
+    {
+      "key": "gbu100.w8.card-14",
+      "front": "Three things a cover letter should demonstrate",
+      "back": "Strong interest; how you meet the job description/selection criteria; excellent written communication."
+    },
+    {
+      "key": "gbu100.w8.card-15",
+      "front": "Cover letter length and font",
+      "back": "One A4 page; professional font such as Arial or Calibri."
+    },
+    {
+      "key": "gbu100.w8.card-16",
+      "front": "Four things NOT to include in a cover letter",
+      "back": "Typos/mistakes; your whole resume; using ‘I’ too much; mentioning other job applications."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Career plan",
+      "formula": "Reflect & brainstorm → Research → Set SMART goals → Action plan",
+      "use": "Planning your career direction."
+    },
+    {
+      "name": "SMART goal",
+      "formula": "Specific + Measurable + Attainable + Relevant + Time-bound",
+      "use": "Turning a vague aim into a trackable goal.",
+      "example": "Raise customer service rating from 80% to 85% over the next four months."
+    },
+    {
+      "name": "Goal ladder",
+      "formula": "Long-term goal → short-term goals → activities (with dates)",
+      "example": "CPA licence → high GPA → study schedule; CPA-eligible job → internship search."
+    },
+    {
+      "name": "Cover letter flow",
+      "formula": "Who you are + which job → relevant skills + why you fit (in their language) → ask them to contact you",
+      "use": "Structuring a one-page cover letter."
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "gbu100.advertised-hidden",
+      "title": "Advertised jobs vs the hidden job market",
+      "a": "Advertised jobs",
+      "b": "Hidden job market",
+      "rows": [
+        [
+          "Where",
+          "Seek, LinkedIn, GradConnection, Prosple, organisation and industry websites",
+          "Never advertised publicly"
+        ],
+        [
+          "How to access",
+          "Search with good key terms and apply",
+          "Networking, approaching employers directly, information interviews, social media"
+        ],
+        [
+          "Competition (extra)",
+          "Often many applicants",
+          "Fewer competitors; a contact may recommend you"
+        ]
+      ],
+      "tip": "Use both: search the ads and build your network."
+    },
+    {
+      "key": "gbu100.resume-cover",
+      "title": "Resume vs Cover letter",
+      "a": "Resume",
+      "b": "Cover letter",
+      "rows": [
+        [
+          "Purpose",
+          "Summarises your experience and qualifications",
+          "Shows interest, how you meet the criteria, and writing skill"
+        ],
+        [
+          "Format",
+          "Sections and bullet points, 1–2 pages",
+          "Letter in paragraphs, one A4 page"
+        ],
+        [
+          "Tailoring",
+          "Tailored to the job",
+          "Different for every job; addressed to a person"
+        ]
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "material": "Week 8 Video 1, slides 2–7",
+      "covers": "Why a career plan; reflect & brainstorm; questions; self-assessments",
+      "lessonKey": "gbu100.w8.career-plan"
+    },
+    {
+      "material": "Week 8 Video 1, slides 8–11",
+      "covers": "Research: advertised jobs, hidden job market, key search terms",
+      "lessonKey": "gbu100.w8.research"
+    },
+    {
+      "material": "Week 8 Video 1, slides 12–15",
+      "covers": "SMART goals with example; action plan; CPA example",
+      "lessonKey": "gbu100.w8.goals"
+    },
+    {
+      "material": "Week 8 Video 2",
+      "covers": "Why experience; seven tips for finding a job with no experience",
+      "lessonKey": "gbu100.w8.no-experience"
+    },
+    {
+      "material": "Week 8 Video 3",
+      "covers": "Cover letter purpose, tips, what to include, what not to include, templates",
+      "lessonKey": "gbu100.w8.cover-letter"
+    },
+    {
+      "material": "Topic 8 Activity Worksheet 3",
+      "covers": "Long-term goals, short-term goals and activities",
+      "lessonKey": "gbu100.w8.goals"
+    }
+  ]
+}

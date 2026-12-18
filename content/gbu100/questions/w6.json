@@ -1,0 +1,731 @@
+{
+  "unitId": "gbu100",
+  "week": 6,
+  "questions": [
+    {
+      "key": "gbu100.t6-1",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Which of these is an example of **asynchronous** communication, according to the lecture?",
+      "explanation": "Asynchronous messages are accessed at the receiver’s convenient time and don’t require participants to be present together. The lecture lists email, voicemail, text messaging, social media, websites and blogs.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.sync-async",
+      "options": [
+        "A web conference",
+        "A telephone call",
+        "Email",
+        "Video messaging"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "A web conference (teleconferencing) is real time: synchronous.",
+        "A phone call is real time: synchronous.",
+        null,
+        "Video messaging is listed as synchronous."
+      ]
+    },
+    {
+      "key": "gbu100.t6-2",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "What is the defining feature of **synchronous** communication?",
+      "explanation": "Synchronous = real time; participants are connected and communicating at the same time (phone, IM, video, web conference).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.sync-async",
+      "options": [
+        "Messages are stored in the cloud",
+        "It takes place in real time, with participants connected at the same time",
+        "It always uses video",
+        "It is more formal than asynchronous communication"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Storage location doesn’t decide it.",
+        null,
+        "A phone call is synchronous without video.",
+        "Formality isn’t the difference; timing is."
+      ]
+    },
+    {
+      "key": "gbu100.t6-3",
+      "week": 6,
+      "type": "tf",
+      "prompt": "The lecture says online courses can only ever be asynchronous.",
+      "explanation": "False. Distance learning is given as an example of asynchronous teaching, but the lecture also says online courses **can be synchronous** (live online classes).",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.sync-async",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t6-4",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "A manager in Sydney needs to discuss an urgent, sensitive problem with a supplier in Singapore today and reach a decision together. Which tool fits best?",
+      "explanation": "Urgent + needs discussion + sensitive → synchronous, rich communication. A video call gives real-time feedback and nonverbal cues.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.technology",
+      "options": [
+        "Email",
+        "A blog post",
+        "A video call",
+        "A voicemail"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Email is asynchronous; replies may be slow and back-and-forth discussion takes longer.",
+        "A blog is public and one-way.",
+        null,
+        "Voicemail is asynchronous and one-way."
+      ]
+    },
+    {
+      "key": "gbu100.t6-5",
+      "week": 6,
+      "type": "match",
+      "prompt": "Match each area of change to the best example.",
+      "explanation": "The lecture names five areas technology has changed: speed & cost, quality, accessibility, nature of communication and change in style. The examples are Claude’s.",
+      "source": "extra",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.technology",
+      "pairs": [
+        {
+          "left": "Speed & cost",
+          "right": "A contract emailed overseas arrives in seconds for almost nothing"
+        },
+        {
+          "left": "Quality",
+          "right": "Sharing a 3D design file and a video walkthrough"
+        },
+        {
+          "left": "Accessibility",
+          "right": "Answering a client from your phone at the airport"
+        },
+        {
+          "left": "Change in style",
+          "right": "Messages become shorter and more informal"
+        },
+        {
+          "left": "Nature of communication",
+          "right": "Customers can reply and comment publicly"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.t6-6",
+      "week": 6,
+      "type": "tf",
+      "prompt": "In the lecture, ‘adaptability’ means the ability to quickly learn and keep up with the evolution of technology.",
+      "explanation": "True: that is the lecture’s definition. It goes with being aware of and selecting effective tools for business communication.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.technology",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t6-7",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Which is **NOT** one of the four advantages of the Internet listed in the lecture?",
+      "explanation": "The four advantages are: reduce project time, more convenient communication, enhanced quality of communication, and a more pleasant work environment. The Internet does not guarantee privacy; Topic 6 says most electronic communication cannot be considered private.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.devices-internet",
+      "options": [
+        "Reduces the time in completing projects",
+        "Makes communication more convenient",
+        "Guarantees that all communication is private",
+        "Makes the work environment more pleasant"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "This is one of the four.",
+        "This is one of the four.",
+        null,
+        "This is one of the four."
+      ]
+    },
+    {
+      "key": "gbu100.t6-8",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Which is the best description of **cloud computing**?",
+      "explanation": "That is the lecture definition. The cloud stores documents, keeps everyone connected wherever there is Internet, and reduces maintenance stress.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.devices-internet",
+      "options": [
+        "Storing files only on your own computer’s hard drive",
+        "Online services, resources and applications delivered over the Internet and accessed through connected devices",
+        "A type of weather forecasting software",
+        "A private network inside one office with no Internet access"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That is local storage, the opposite of the cloud.",
+        null,
+        "Nothing to do with weather.",
+        "Cloud services are accessed over the Internet."
+      ]
+    },
+    {
+      "key": "gbu100.t6-9",
+      "week": 6,
+      "type": "short",
+      "prompt": "List the four issues (disadvantages) of cloud computing given in the lecture, and briefly explain one.",
+      "explanation": "The lecture asks ‘What are the disadvantages of the cloud?’ and lists these four.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.devices-internet",
+      "modelAnswer": "Constant backups required; cost; security; stability and performance. E.g. security: your data sits on another company’s servers reachable over the Internet, so it can be hacked if not protected.",
+      "keyPoints": [
+        "Constant backups",
+        "Cost",
+        "Security",
+        "Stability and performance",
+        "A sensible explanation of one"
+      ]
+    },
+    {
+      "key": "gbu100.t6-10",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "A small business stores all its files only in a cloud service. One morning the Internet connection fails and staff can’t open any files. Which cloud issue does this show?",
+      "explanation": "Without a working connection (or if the service is slow or down), you can’t reach your files: the stability and performance issue.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.devices-internet",
+      "options": [
+        "Cost",
+        "Stability and performance",
+        "Copyright",
+        "Cyberbullying"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Cost is about subscription fees.",
+        null,
+        "Copyright is a social media issue, not a cloud issue.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "gbu100.t6-11",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Which part of an email states its **purpose**?",
+      "explanation": "Lecture: 1. Subject = purpose of the email; 2. Body = main content; 3. Signature = more information about the sender; 4. Formatting = plain text.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.email",
+      "options": [
+        "The signature",
+        "The subject",
+        "The formatting",
+        "The attachment"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "The signature gives information about the sender.",
+        null,
+        "Formatting is about plain text and avoiding decoration.",
+        "Attachments are extra services, not one of the four components."
+      ]
+    },
+    {
+      "key": "gbu100.t6-12",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "According to the lecture, how should a business email be **formatted**?",
+      "explanation": "Formatting: plain text; avoid decorative fonts, colours and images.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.email",
+      "options": [
+        "With decorative fonts so it stands out",
+        "Plain text, avoiding decorative fonts, colours and images",
+        "With the company logo and bright colours in the body",
+        "All in capital letters for clarity"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Decorative fonts are to be avoided.",
+        null,
+        "Colours and images are to be avoided.",
+        "All capitals reads as shouting and is not mentioned as good practice."
+      ]
+    },
+    {
+      "key": "gbu100.t6-13",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Which of these is on the lecture’s list of email **DON’Ts**?",
+      "explanation": "DON’Ts: forward someone else’s message; give someone a short deadline; assume the email was actually received; get upset if an email is not quickly returned; use emojis, jokes, clip-art or inappropriate material.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.email",
+      "options": [
+        "Read your email before sending",
+        "Respect all senders of email messages",
+        "Assume that the email you sent was actually received",
+        "Consider an appropriate time to give a response"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "This is a DO.",
+        "This is a DO.",
+        null,
+        "This is a DO."
+      ]
+    },
+    {
+      "key": "gbu100.t6-14",
+      "week": 6,
+      "type": "tf",
+      "prompt": "The lecture says email tends to be **more informal** than traditional mail, but has become the standard form of business correspondence.",
+      "explanation": "True. Email resembles the old paper memo, tends to be more informal than traditional mail, and is now the standard business correspondence.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.email",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t6-15",
+      "week": 6,
+      "type": "short",
+      "prompt": "(Topic 6 Activity) You missed a class because you were sick, and there was a quiz that day. You have a medical certificate. Write the subject line and main body of an email to your lecturer to show proof and ask how to take the missed quiz.",
+      "explanation": "This task is from your Topic 6 activity sheet; the model answer is written by Claude. It applies the email components (subject, body, signature, plain formatting) and etiquette (proper formality, read before sending).",
+      "source": "workshop",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.email",
+      "modelAnswer": "Subject: GBU100 – Missed quiz on [date] (medical certificate attached)\n\nDear [Lecturer’s name],\n\nI was unable to attend the GBU100 class on [date] because I was unwell. I visited my GP and have attached my medical certificate.\n\nCould you please let me know what I need to do to complete the missed quiz, and whether there is a deadline?\n\nThank you for your understanding.\n\nKind regards,\n[Name], Student ID [number]",
+      "keyPoints": [
+        "Clear subject naming the unit and purpose",
+        "Formal greeting with the lecturer’s name",
+        "States the reason and mentions the attached certificate",
+        "Asks a specific question about the missed quiz",
+        "Polite close and signature with student ID",
+        "No emojis, slang or shortcuts"
+      ],
+      "sourceRef": "Topic 6 Activity, Q2"
+    },
+    {
+      "key": "gbu100.t6-16",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "A clinic texts patients: “u r booked 4 tmrw @ 3 dont b l8”. What does the lecture say about this?",
+      "explanation": "The lecture says businesses use SMS with clients, but business texts should be professional: no shortcuts and improper grammar.",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.other-channels",
+      "options": [
+        "It is fine because SMS should be as short as possible",
+        "Business texts should be professional, with no shortcuts and improper grammar",
+        "SMS should never be used by businesses",
+        "It should be sent by fax instead"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Brevity doesn’t excuse shortcuts in business texts.",
+        null,
+        "The lecture says businesses do use SMS with customers.",
+        "Not suggested."
+      ]
+    },
+    {
+      "key": "gbu100.t6-17",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "A useful website should use the ‘inverted pyramid’. What does that mean?",
+      "explanation": "The lecture: express content in the direct mode, with conclusions first (inverted pyramid). Online readers scan, so the key point must come first.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.other-channels",
+      "options": [
+        "Put the conclusion first, then the details",
+        "Put the background first and the conclusion last",
+        "Use a triangle-shaped logo",
+        "Put the site map at the top of every page"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is the opposite (an indirect structure).",
+        "Not related to layout of ideas.",
+        "A site map helps navigation but isn’t the inverted pyramid."
+      ]
+    },
+    {
+      "key": "gbu100.t6-18",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Which is **NOT** on the lecture’s checklist for a useful website?",
+      "explanation": "The lecture says to be as **technically simple** as possible.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.other-channels",
+      "options": [
+        "One idea per paragraph",
+        "Objective (neutral) language",
+        "As technically complex as possible to impress visitors",
+        "A good site search function and site map"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "On the list.",
+        "On the list.",
+        null,
+        "On the list."
+      ]
+    },
+    {
+      "key": "gbu100.t6-19",
+      "week": 6,
+      "type": "tf",
+      "prompt": "Microsoft Teams, WhatsApp and Google Chat are given in the lecture as examples of instant messaging.",
+      "explanation": "True. IM examples: Facebook Messenger, Microsoft Teams, Google Chat, WhatsApp, Skype.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.other-channels",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t6-20",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "According to Eunson’s table, which statement about **old media** is correct?",
+      "explanation": "Old media: one-way flow (exception: talkback radio), high set-up costs, high technical skills, strong centralised editorial control, permanent artefacts, lean-back posture.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.social-media",
+      "options": [
+        "Communication flow is two-way",
+        "Set-up costs are low",
+        "Editorial control is strong and centralised",
+        "Users lean forward and engage actively"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Two-way is social media.",
+        "Low costs is social media.",
+        null,
+        "Lean forward is social media."
+      ]
+    },
+    {
+      "key": "gbu100.t6-21",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "What is the ‘partial exception’ to one-way communication in old media?",
+      "explanation": "Talkback radio lets listeners phone in, so it is partly two-way.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.social-media",
+      "options": [
+        "Newspapers",
+        "Talkback radio",
+        "Television news",
+        "Magazines"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Newspapers are one-way.",
+        null,
+        "TV news is one-way.",
+        "Magazines are one-way."
+      ]
+    },
+    {
+      "key": "gbu100.t6-22",
+      "week": 6,
+      "type": "tf",
+      "prompt": "In the lecture table, social media artefacts are described as ‘process, not product’ because other creators may keep changing content.",
+      "explanation": "True: social media content is not necessarily permanent; ‘it never ends’.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.social-media",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t6-23",
+      "week": 6,
+      "type": "short",
+      "prompt": "Name the three things the lecture says social media is supported by.",
+      "explanation": "Web 2.0 is the participatory web where users create and share content.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.social-media",
+      "modelAnswer": "Technology (smartphones); free/unlimited access; being part of Web 2.0.",
+      "keyPoints": [
+        "Technology / smartphones",
+        "Free or unlimited access",
+        "Web 2.0"
+      ]
+    },
+    {
+      "key": "gbu100.t6-24",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "According to the slide, a tweet was limited to how many characters?",
+      "explanation": "The slide says 140 characters. (In reality Twitter, now X, raised it to 280 in 2017; use the slide’s figure in the quiz unless told otherwise.)",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.platforms",
+      "options": [
+        "50",
+        "140",
+        "500",
+        "1,000"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not the figure given.",
+        null,
+        "Not the figure given.",
+        "Not the figure given."
+      ],
+      "note": "The slide’s figure is out of date; see the explanation."
+    },
+    {
+      "key": "gbu100.t6-25",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Blogs led to the idea of…",
+      "explanation": "Blogs let ordinary individuals post articles, links and opinions without web skills, which leads to citizen journalism.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.platforms",
+      "options": [
+        "Viral marketing",
+        "Citizen journalism",
+        "Cloud computing",
+        "Monetisation"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Viral marketing is linked to YouTube in the lecture.",
+        null,
+        "Unrelated.",
+        "Monetisation is about making money from content."
+      ]
+    },
+    {
+      "key": "gbu100.t6-26",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "What is the main **challenge** of Wikipedia mentioned in the lecture?",
+      "explanation": "Because the public can create and edit entries (egalitarian spirit), reliability is the challenge.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.platforms",
+      "options": [
+        "It costs too much to use",
+        "The reliability of entries and possibly low standards",
+        "Only experts may edit it",
+        "It is only available on mobile devices"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It is free.",
+        null,
+        "The opposite: anyone can edit.",
+        "Not true."
+      ]
+    },
+    {
+      "key": "gbu100.t6-27",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "A shoe brand posts a quirky, striking video that people share widely, raising brand awareness. This is an example of…",
+      "explanation": "Quirky, edgy or striking content spreading by word of mouth and link-sharing = viral marketing (the lecture’s YouTube example).",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.platforms",
+      "options": [
+        "Podcasting",
+        "Viral marketing",
+        "Citizen journalism",
+        "Cyberbullying"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A podcast is a downloadable audio/video file.",
+        null,
+        "Citizen journalism is ordinary people reporting news.",
+        "Not related."
+      ]
+    },
+    {
+      "key": "gbu100.t6-28",
+      "week": 6,
+      "type": "match",
+      "prompt": "Match each term to its meaning.",
+      "explanation": "All five come from the Week 6 social media slides.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.platforms",
+      "pairs": [
+        {
+          "left": "Podcast",
+          "right": "Downloadable audio or video file (iPod + broadcast)"
+        },
+        {
+          "left": "QR code",
+          "right": "Quick Response bar code representing a URL, address, file etc."
+        },
+        {
+          "left": "Wiki",
+          "right": "Document with multiple collaborating authors"
+        },
+        {
+          "left": "WikiLeaks",
+          "right": "Full disclosure of all documents regardless of consequences"
+        },
+        {
+          "left": "Microblogging",
+          "right": "Posting very short messages, e.g. tweets"
+        }
+      ]
+    },
+    {
+      "key": "gbu100.t6-29",
+      "week": 6,
+      "type": "tf",
+      "prompt": "The lecture says Facebook allows users over 13 years old to create their own personal page.",
+      "explanation": "True. Facebook (est. 2004) allows users over 13 to create a page and control privacy settings.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.platforms",
+      "answer": true
+    },
+    {
+      "key": "gbu100.t6-30",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "News Limited restricted online access to premium content and prevented links to news aggregators. Which social media issue does this example illustrate?",
+      "explanation": "The example shows a business trying to make money from online content, raising the question: will consumers pay for what they had for free?",
+      "source": "extra",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.issues",
+      "options": [
+        "Cyberbullying",
+        "Marketing and monetisation",
+        "Privacy",
+        "Plagiarism"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "Not about harassment.",
+        null,
+        "Not mainly about privacy.",
+        "Not about copying work."
+      ]
+    },
+    {
+      "key": "gbu100.t6-31",
+      "week": 6,
+      "type": "mcq",
+      "prompt": "Which is the correct key element of Bill Belsey’s definition of cyberbullying?",
+      "explanation": "Belsey: “the use of information and communication technologies to support deliberate, repeated, and hostile behavior by an individual or group, that is meant to harm others.”",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.issues",
+      "options": [
+        "A single accidental rude message",
+        "Deliberate, repeated and hostile behaviour meant to harm others",
+        "Any disagreement on social media",
+        "Sharing a public news article"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "It must be deliberate and repeated.",
+        null,
+        "Disagreement is not hostile harm.",
+        "Not bullying."
+      ]
+    },
+    {
+      "key": "gbu100.t6-32",
+      "week": 6,
+      "type": "tf",
+      "prompt": "The lecture says most electronic communication can be considered private.",
+      "explanation": "False. It says most electronic communication **cannot** be considered private, and privacy is a main concern of social networking.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.issues",
+      "answer": false
+    },
+    {
+      "key": "gbu100.t6-33",
+      "week": 6,
+      "type": "short",
+      "prompt": "Explain why copyright and plagiarism are issues in social media, using the lecture’s points.",
+      "explanation": "From Week 6 Video 4.",
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "gbu100.w6.issues",
+      "modelAnswer": "Digital technology has dramatically changed the way we use material. Because copying is so easy, it appears that all material is ‘fair game’, but copyright still applies. Universities have severe penalties for plagiarism, so you must reference others’ work.",
+      "keyPoints": [
+        "Digital technology changed how we use material",
+        "Ease of infringement makes everything seem ‘fair game’",
+        "Universities have severe plagiarism penalties"
+      ]
+    },
+    {
+      "key": "gbu100.t6-34",
+      "week": 6,
+      "type": "short",
+      "prompt": "(Topic 6 Activity reading) Name the four social media strategies for businesses in Wilson et al. (2011) and give one advantage or disadvantage of one of them.",
+      "explanation": "The task comes from your activity sheet; the reading is not in the slides, so the answer is a supplementary summary by Claude. Check your class discussion.",
+      "source": "workshop",
+      "kind": "concept",
+      "difficulty": "hard",
+      "reviseLessonKey": "gbu100.w6.issues",
+      "modelAnswer": "Predictive practitioner, creative experimenter, social media champion, social media transformer. E.g. predictive practitioner: low risk and measurable results, but limited reach.",
+      "keyPoints": [
+        "Predictive practitioner",
+        "Creative experimenter",
+        "Social media champion",
+        "Social media transformer",
+        "One sensible advantage or disadvantage"
+      ],
+      "sourceRef": "Topic 6 Activity, Q3.1"
+    }
+  ]
+}
