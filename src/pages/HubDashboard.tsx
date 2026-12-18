@@ -4,7 +4,7 @@ import type { LessonSummary, Unit } from '@/content/schema/structure'
 import { contentRepo, useUnits } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
 import { renderInline } from '@/content/inline'
-import { Badge, EmptyState, ErrorState, LoadingState, PageHeader, ProgressRing } from '@/components/ui'
+import { EmptyState, ErrorState, LoadingState, PageHeader, ProgressRing } from '@/components/ui'
 import { Icon } from '@/components/Icon'
 import { useProgress } from '@/features/progress/store'
 import { useAuth } from '@/features/auth/auth'
@@ -168,24 +168,23 @@ export function HubDashboard() {
                 key={u.id}
                 to={`/units/${u.slug}`}
                 style={accentVars(u.accent)}
-                className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-md"
+                className="card group flex flex-col overflow-hidden transition hover:border-black dark:hover:border-white"
               >
-                <div className="bg-gradient-to-br from-accent-600 to-accent-800 px-5 py-4 text-white">
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <div className="text-xs font-bold uppercase tracking-wider text-white/80">{u.code}</div>
-                      <div className="mt-0.5 text-lg font-bold leading-snug">{u.name}</div>
-                    </div>
-                    <ProgressRing value={pct} size={52} stroke={6} onDark label={`${pct}%`} />
+                <div className="flex items-start justify-between gap-3 px-5 pt-5">
+                  <div>
+                    <div className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{u.code}</div>
+                    <div className="mt-0.5 text-lg font-bold leading-snug">{u.name}</div>
                   </div>
+                  <ProgressRing value={pct} size={52} stroke={5} label={`${pct}%`} />
                 </div>
-                <div className="flex flex-1 flex-col px-5 py-4">
+                <div className="flex flex-1 flex-col px-5 pb-5 pt-3">
                   <p className="text-sm leading-6 text-slate-600 dark:text-slate-400">{u.description}</p>
-                  <div className="mt-4 flex items-center justify-between">
-                    <Badge tone="accent">
+                  <MiniPath lessons={ls} isDone={(key) => state.lessons[key]?.status === 'completed'} />
+                  <div className="mt-4 flex items-center justify-between text-sm">
+                    <span className="text-slate-600 dark:text-slate-400">
                       {done}/{ls.length} lessons
-                    </Badge>
-                    <span className="flex items-center gap-1 text-sm font-semibold text-accent-700 group-hover:gap-2 dark:text-accent-300">
+                    </span>
+                    <span className="flex items-center gap-1 font-semibold group-hover:gap-2">
                       Open <Icon name="chevron" className="h-4 w-4 transition-all" />
                     </span>
                   </div>
@@ -265,6 +264,28 @@ function Panel({ icon, title, more, children }: { icon: 'clock' | 'trophy' | 'bo
       </div>
       {children}
     </section>
+  )
+}
+
+/** One dot per week or topic: filled when every lesson in it is done, half-filled once started. */
+function MiniPath({ lessons, isDone }: { lessons: { key: string; weekId: string }[]; isDone: (key: string) => boolean }) {
+  const weeks: string[] = []
+  for (const l of lessons) if (!weeks.includes(l.weekId)) weeks.push(l.weekId)
+  if (!weeks.length) return null
+  return (
+    <div className="mt-auto flex items-center pt-4" aria-hidden="true">
+      {weeks.map((w, i) => {
+        const ls = lessons.filter((l) => l.weekId === w)
+        const n = ls.filter((l) => isDone(l.key)).length
+        const dot = n === ls.length ? 'bg-black dark:bg-white' : n > 0 ? 'bg-slate-400 dark:bg-slate-500' : 'border-2 border-slate-300 dark:border-slate-700'
+        return (
+          <span key={w} className="flex flex-1 items-center last:flex-none">
+            <span className={`h-3 w-3 shrink-0 rounded-full ${dot}`} />
+            {i < weeks.length - 1 && <span className="h-px flex-1 bg-slate-300 dark:bg-slate-700" />}
+          </span>
+        )
+      })}
+    </div>
   )
 }
 
