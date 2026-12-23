@@ -33,6 +33,7 @@ export const toWeek = (r: PublishedRow): Week => ({
   id: r.key,
   unitId: r.unit_id,
   number: r.week_number!,
+  ...(r.body.label ? { label: str(r.body.label) } : {}),
   title: str(r.body.title),
   shortTitle: str(r.body.shortTitle),
   description: str(r.body.description),

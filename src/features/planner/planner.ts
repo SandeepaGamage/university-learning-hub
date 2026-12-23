@@ -40,8 +40,8 @@ export interface PlanSettings {
   /** Bits: Sunday = 1, Monday = 2 … Saturday = 64. */
   studyDays: number
   dailyMinutes: number
-  /** How each unit names its weeks, e.g. "Topic" or "Week". */
-  periodLabel?: (unit: string) => string
+  /** What a unit calls one of its weeks, e.g. "Topic 2" or "Assessment 2". */
+  periodName?: (unit: string, week: number) => string
 }
 export type NewPlanItem = Omit<PlanItem, 'editedAt'>
 export interface PlanResult {
@@ -65,7 +65,7 @@ export function studyDaysBetween(from: string, to: string, mask: number): string
 export const taskId = (kind: string, unit: string | null, target: string | null) => `${kind}:${unit ?? ''}:${target ?? ''}`
 
 export function makePlan(assessments: PlanAssessment[], lessons: PlanLesson[], existing: Record<string, PlanItem>, s: PlanSettings): PlanResult {
-  const label = (u: string) => s.periodLabel?.(u) ?? 'Week'
+  const label = (u: string, week: number) => s.periodName?.(u, week) ?? `Week ${week}`
   const kept = Object.values(existing).filter((p) => !(p.source === 'auto' && p.status === 'todo' && daysBetween(s.today, p.day) >= 0))
   // Minutes already used on each day by tasks that stay.
   const used = new Map<string, number>()
@@ -97,7 +97,7 @@ export function makePlan(assessments: PlanAssessment[], lessons: PlanLesson[], e
       const pid = taskId('practice', a.unit, String(week))
       if (weekLessons.length && !covered.has(pid)) {
         covered.add(pid)
-        tasks.push({ unit: a.unit, assessment: a.id, kind: 'practice', target: String(week), title: `Practise ${label(a.unit)} ${week} questions`, minutes: PRACTICE_MINUTES, status: 'todo', source: 'auto' })
+        tasks.push({ unit: a.unit, assessment: a.id, kind: 'practice', target: String(week), title: `Practise ${label(a.unit, week)} questions`, minutes: PRACTICE_MINUTES, status: 'todo', source: 'auto' })
       }
     }
     const last = days[days.length - 1]

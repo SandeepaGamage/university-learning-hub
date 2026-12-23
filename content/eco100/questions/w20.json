@@ -1,0 +1,1022 @@
+{
+  "unitId": "eco100",
+  "week": 20,
+  "questions": [
+    {
+      "key": "eco100.a2-1a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.case",
+      "legacyId": "elasticity-lab-1a",
+      "type": "mcq",
+      "prompt": "A brand sells 30m phones at $500 each. What is its revenue?",
+      "options": [
+        "$15,000m",
+        "$530m",
+        "$6,000m",
+        "$1,500m"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That adds the numbers. Revenue multiplies price by units.",
+        "That does not match $500 × 30m. Check the multiplication.",
+        "That is ten times too small: 500 × 30 = 15,000."
+      ],
+      "explanation": "Revenue = price × units = $500 × 30m = $15,000m. This is Xiaomi in Quarter 1."
+    },
+    {
+      "key": "eco100.a2-1b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.case",
+      "legacyId": "elasticity-lab-1b",
+      "type": "mcq",
+      "prompt": "Other brands went from 20m to 17m units. What is the ordinary percentage change?",
+      "options": [
+        "−15%",
+        "−17.6%",
+        "−3%",
+        "+15%"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That divides by the new number, 17. Divide by the old number, 20.",
+        "−3 is the change in millions of phones, not a percentage.",
+        "The size is right, but sales went down, so it is negative."
+      ],
+      "explanation": "(17 − 20) ÷ 20 × 100 = −15%. Dividing by the new number, 17, gives −17.6%, which is the usual slip."
+    },
+    {
+      "key": "eco100.a2-1c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.case",
+      "legacyId": "elasticity-lab-1c",
+      "type": "mcq",
+      "prompt": "Total units rose but total revenue fell. How is that possible?",
+      "options": [
+        "The average price fell by more than units rose",
+        "Costs went up during the quarter",
+        "The market shares in the table do not add up to 100%",
+        "Consumers had less income to spend"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Costs affect profit. Revenue is only price × units.",
+        "The shares do add up to 100%, and they do not affect revenue.",
+        "Average income rose by 4% in the case."
+      ],
+      "explanation": "Units rose 7.1%, but the average price fell 11.1%. Costs do not affect revenue, and income actually rose."
+    },
+    {
+      "key": "eco100.a2-2a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.supply-demand",
+      "legacyId": "elasticity-lab-2a",
+      "type": "mcq",
+      "prompt": "TechnoSmart enters. Which curve on slide 5 moves, and which way?",
+      "options": [
+        "Supply, to the right",
+        "Demand, to the right",
+        "Supply, to the left",
+        "Demand, to the left"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "A new seller changes what is offered, not what buyers want.",
+        "Left would mean fewer phones offered at each price.",
+        "Total demand for smartphones is held still on slide 5."
+      ],
+      "explanation": "A new seller means more phones offered at every price, so market supply shifts right."
+    },
+    {
+      "key": "eco100.a2-2b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.supply-demand",
+      "legacyId": "elasticity-lab-2b",
+      "type": "mcq",
+      "prompt": "Why does the price fall after supply shifts right?",
+      "options": [
+        "At the old price, more is offered than buyers want",
+        "At the old price, buyers want more than is offered",
+        "The government sets a new, lower price",
+        "Buyers suddenly prefer cheaper things"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is a shortage, which pushes the price up.",
+        "Nobody sets this price. It comes from buyers and sellers.",
+        "A change in taste would move demand. Here supply moved."
+      ],
+      "explanation": "That gap is excess supply. Unsold stock pushes sellers to lower prices until the two sides match."
+    },
+    {
+      "key": "eco100.a2-2c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.supply-demand",
+      "legacyId": "elasticity-lab-2c",
+      "type": "mcq",
+      "prompt": "You would have paid $900 for a phone and paid $743. What is the $157 called?",
+      "options": [
+        "Consumer surplus",
+        "Producer surplus",
+        "Excess supply",
+        "Total revenue"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is the seller’s version: price received above the lowest they would accept.",
+        "That is unsold stock, not a buyer’s gain.",
+        "Revenue is price × units for the seller."
+      ],
+      "explanation": "Consumer surplus is what you were willing to pay minus what you did pay."
+    },
+    {
+      "key": "eco100.a2-3a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.move-or-shift",
+      "legacyId": "elasticity-lab-3a",
+      "type": "mcq",
+      "prompt": "Which of these moves you along Xiaomi’s demand curve, without shifting it?",
+      "options": [
+        "Xiaomi cuts its own price",
+        "TechnoSmart launches a $400 phone",
+        "Average income rises by 4%",
+        "Reviews make Xiaomi more popular"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "A rival’s launch is not Xiaomi’s own price, so the curve shifts.",
+        "Income shifts demand.",
+        "Tastes shift demand."
+      ],
+      "explanation": "Only a change in the product’s own price is a movement along the curve. The rest shift it."
+    },
+    {
+      "key": "eco100.a2-3b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.move-or-shift",
+      "legacyId": "elasticity-lab-3b",
+      "type": "mcq",
+      "prompt": "Why are “Other brands” the clearest proof of a demand shift?",
+      "options": [
+        "Their price did not change, but sales still fell",
+        "Their price rose, so sales had to fall",
+        "They have the lowest price in the market",
+        "They lost more units than Apple did"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Their price stayed at $300.",
+        "A low price says nothing about whether the curve moved.",
+        "They lost 3m units and Apple lost 5m."
+      ],
+      "explanation": "With the price fixed at $300, there is no movement along the curve, so the whole fall is a shift. They lost 3m units and Apple lost 5m."
+    },
+    {
+      "key": "eco100.a2-3c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.move-or-shift",
+      "legacyId": "elasticity-lab-3c",
+      "type": "mcq",
+      "prompt": "Two products are substitutes. What sign is their cross-price elasticity?",
+      "options": [
+        "Positive",
+        "Negative",
+        "Always zero",
+        "Always exactly one"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Negative is for complements, such as phones and phone cases.",
+        "Zero means the products are unrelated.",
+        "The sign is fixed for substitutes, but the size can be any positive number."
+      ],
+      "explanation": "If one gets dearer, sales of the other rise. Same direction means positive. Section 3.2 of the report has this backwards."
+    },
+    {
+      "key": "eco100.a2-4a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.elasticity",
+      "legacyId": "elasticity-lab-4a",
+      "type": "mcq",
+      "prompt": "A 10% price rise cuts sales by 15%. Demand is…",
+      "options": [
+        "elastic, with |PED| = 1.5",
+        "inelastic, with |PED| = 0.67",
+        "elastic, with |PED| = 0.67",
+        "inelastic, with |PED| = 1.5"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "0.67 is 10 ÷ 15, which is upside down.",
+        "0.67 is upside down, and a value below 1 would be inelastic.",
+        "The number is right, but above 1 means elastic."
+      ],
+      "explanation": "15 ÷ 10 = 1.5. Above 1 is elastic. This matches Other brands in the case."
+    },
+    {
+      "key": "eco100.a2-4b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.elasticity",
+      "legacyId": "elasticity-lab-4b",
+      "type": "mcq",
+      "prompt": "Which is the best reason that Apple’s demand is inelastic?",
+      "options": [
+        "Leaving means giving up apps and accessories that work together",
+        "Apple sells more phones than any other brand",
+        "Apple phones have the highest average price of all the brands in the market",
+        "Apple cut its price in Quarter 2"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "High sales are a result, not a reason buyers ignore price.",
+        "A high price does not make buyers react less.",
+        "Cutting the price does not explain how buyers react to it."
+      ],
+      "explanation": "Lock-in and few close substitutes explain weak reactions to price. A high price or high sales do not cause inelastic demand."
+    },
+    {
+      "key": "eco100.a2-4c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.elasticity",
+      "legacyId": "elasticity-lab-4c",
+      "type": "mcq",
+      "prompt": "What does |PED| = 0.6 for Samsung mean?",
+      "options": [
+        "A 1% price change moves sales by about 0.6%",
+        "A $1 price change moves sales by 0.6 units",
+        "Samsung has 0.6 of the total market",
+        "Sales always fall by 0.6% each quarter"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "PED compares percentages, not dollars and units.",
+        "That would be market share.",
+        "PED describes a reaction to price, not a trend over time."
+      ],
+      "explanation": "PED compares percentages with percentages. It is never about dollars or units."
+    },
+    {
+      "key": "eco100.a2-4d",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.elasticity",
+      "legacyId": "elasticity-lab-4d",
+      "type": "mcq",
+      "prompt": "Where did the PED values on slide 8 come from?",
+      "options": [
+        "They were given in the case",
+        "The group calculated them from Q1 and Q2",
+        "They are averages from other textbooks",
+        "They come from the market shares"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That calculation would mix in the demand shift.",
+        "The slides do not take them from textbooks.",
+        "Market share says nothing about how buyers react to price."
+      ],
+      "explanation": "They are case values. If you divide the Q1 and Q2 changes, you get different and misleading numbers."
+    },
+    {
+      "key": "eco100.a2-5a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.midpoint",
+      "legacyId": "elasticity-lab-5a",
+      "type": "mcq",
+      "prompt": "What does the midpoint method divide by?",
+      "options": [
+        "The average of the old and new values",
+        "The old value only",
+        "The new value only",
+        "The difference between the two values"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is the ordinary method.",
+        "That gives yet another answer and is not a standard method.",
+        "The difference goes on top, not underneath."
+      ],
+      "explanation": "Using the average gives the same percentage whether you go up or down."
+    },
+    {
+      "key": "eco100.a2-5b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.midpoint",
+      "legacyId": "elasticity-lab-5b",
+      "type": "mcq",
+      "prompt": "Samsung’s price goes from $900 to $850. What is the midpoint percentage change?",
+      "options": [
+        "−5.7%",
+        "−5.6%",
+        "−5.9%",
+        "−50%"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That divides by the old price, 900.",
+        "That divides by the new price, 850.",
+        "−50 is the change in dollars."
+      ],
+      "explanation": "−50 ÷ 875 = −5.7%. Dividing by 900 gives −5.6%, and by 850 gives −5.9%."
+    },
+    {
+      "key": "eco100.a2-5c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.midpoint",
+      "legacyId": "elasticity-lab-5c",
+      "type": "mcq",
+      "prompt": "Slide 6 says Apple’s price fell 4.2%. Slide 9 says 4.3%. Why?",
+      "options": [
+        "Slide 6 uses the ordinary method and slide 9 uses midpoint",
+        "One of the two slides has a calculation error",
+        "They describe two different quarters",
+        "Slide 9 also includes the effect of TechnoSmart entering"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Both are right for the method they use.",
+        "Both compare Quarter 1 with Quarter 2.",
+        "The price change is only about Apple’s own price."
+      ],
+      "explanation": "50 ÷ 1,200 = 4.2% and 50 ÷ 1,175 = 4.3%. Both are correct for their method."
+    },
+    {
+      "key": "eco100.a2-6a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.demand-split",
+      "legacyId": "elasticity-lab-6a",
+      "type": "mcq",
+      "prompt": "How do you find the “price-only” change in quantity?",
+      "options": [
+        "PED × % change in price",
+        "PED ÷ % change in price",
+        "% change in price ÷ PED",
+        "Observed % change in quantity × PED"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "To predict quantity you multiply by the price change. You do not divide.",
+        "This also divides. Rearranging PED = %ΔQ ÷ %ΔP gives a multiplication.",
+        "The observed change already includes the shift."
+      ],
+      "explanation": "PED = %ΔQ ÷ %ΔP, so %ΔQ = PED × %ΔP."
+    },
+    {
+      "key": "eco100.a2-6b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.demand-split",
+      "legacyId": "elasticity-lab-6b",
+      "type": "mcq",
+      "prompt": "Xiaomi: observed −6.9%, price-only +4.9%. What is the demand shift?",
+      "options": [
+        "−11.8 points",
+        "−2.0 points",
+        "+11.8 points",
+        "−6.9 points"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That adds 4.9. You need to subtract it.",
+        "The size is right, but demand shifted left, so it is negative.",
+        "That is the observed change before taking off the price effect."
+      ],
+      "explanation": "−6.9 − (+4.9) = −11.8. Subtracting a positive makes the answer more negative."
+    },
+    {
+      "key": "eco100.a2-6c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.demand-split",
+      "legacyId": "elasticity-lab-6c",
+      "type": "mcq",
+      "prompt": "Why is 2.5 the wrong elasticity for Apple?",
+      "options": [
+        "It mixes the price reaction with a demand shift",
+        "It uses ordinary percentages, not midpoint",
+        "Elasticity can never be higher than 1",
+        "Apple did not really change its price"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Changing the method barely changes the answer.",
+        "Elasticity can be any size. Other brands’ is 1.5.",
+        "It did: from $1,200 to $1,150."
+      ],
+      "explanation": "PED needs everything else to stay the same. A rival entered, so the 2.5 captures both effects at once."
+    },
+    {
+      "key": "eco100.a2-6d",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "application",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.demand-split",
+      "legacyId": "elasticity-lab-6d",
+      "type": "mcq",
+      "prompt": "According to slide 9, which brand had the smallest demand shift?",
+      "options": [
+        "Samsung",
+        "Apple",
+        "Xiaomi",
+        "They were all equal"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Apple’s was the largest of the three, at −12.2.",
+        "Xiaomi’s was −11.8.",
+        "They ran from −8.6 to −12.2."
+      ],
+      "explanation": "Samsung −8.6, Xiaomi −11.8, Apple −12.2. That is why “modest for luxury, strong for mid-range” does not fit the table."
+    },
+    {
+      "key": "eco100.a2-7a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "legacyId": "elasticity-lab-7a",
+      "type": "mcq",
+      "prompt": "Demand is inelastic and the firm cuts its price. Revenue…",
+      "options": [
+        "falls",
+        "rises",
+        "stays the same",
+        "rises first, then falls"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That happens when demand is elastic.",
+        "That happens only at unit elasticity.",
+        "The rule gives one direction: revenue follows the price."
+      ],
+      "explanation": "You lose more on each unit than you gain from the few extra sales."
+    },
+    {
+      "key": "eco100.a2-7b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "legacyId": "elasticity-lab-7b",
+      "type": "mcq",
+      "prompt": "What does your group recommend for Apple and Samsung?",
+      "options": [
+        "Differentiate and keep list prices",
+        "Match TechnoSmart’s $400 price",
+        "Cut prices until sales recover",
+        "Leave the luxury market"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Their buyers barely react to price, so this would lose a lot of revenue.",
+        "With inelastic demand, each cut loses revenue.",
+        "They still hold more than half the market between them."
+      ],
+      "explanation": "Their demand is inelastic, so cuts lose revenue. Innovation, ecosystem and trade-ins protect demand."
+    },
+    {
+      "key": "eco100.a2-7c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "legacyId": "elasticity-lab-7c",
+      "type": "mcq",
+      "prompt": "TechnoSmart (PED −1.3) cuts its price 1% and rivals do nothing. Revenue changes by about…",
+      "options": [
+        "+0.3%",
+        "+1.3%",
+        "−0.3%",
+        "+0.6%"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "1.3% is the change in quantity, not revenue.",
+        "With elastic demand, a small cut raises revenue.",
+        "0.6% is Xiaomi’s whole 4.1% cut."
+      ],
+      "explanation": "0.99 × 1.013 = 1.003, so about +0.3%. The +1.3% is the change in quantity, not revenue."
+    },
+    {
+      "key": "eco100.a2-7d",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "legacyId": "elasticity-lab-7d",
+      "type": "mcq",
+      "prompt": "What is a price war?",
+      "options": [
+        "Rivals keep matching cuts, so margins shrink for everyone",
+        "One firm raises its price and rivals follow",
+        "The government forces every firm in the market to cut its prices",
+        "Buyers refuse to pay the listed price"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "A price war is about cuts, not rises.",
+        "Firms do this themselves. No law is involved.",
+        "That would just be weak demand."
+      ],
+      "explanation": "If everyone cuts together, few customers move, and each phone earns less."
+    },
+    {
+      "key": "eco100.a2-8a",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.long-run",
+      "legacyId": "elasticity-lab-8a",
+      "type": "mcq",
+      "prompt": "In the short run, phone firms mainly respond by changing…",
+      "options": [
+        "prices and promotions",
+        "factory size",
+        "the number of firms in the market",
+        "patent law"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Factories take a long time to build.",
+        "Entry and exit are long-run changes.",
+        "Firms do not control the law."
+      ],
+      "explanation": "Capacity and product lines are fixed in the short run, so price and promotion move first."
+    },
+    {
+      "key": "eco100.a2-8b",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.long-run",
+      "legacyId": "elasticity-lab-8b",
+      "type": "mcq",
+      "prompt": "Which feature best describes an oligopoly?",
+      "options": [
+        "A few large firms that watch each other",
+        "Many small firms selling identical goods",
+        "One firm with no rivals at all",
+        "Any market where prices are falling"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "That is perfect competition.",
+        "That is monopoly.",
+        "Falling prices can happen in any market."
+      ],
+      "explanation": "Few firms and interdependence are the key features."
+    },
+    {
+      "key": "eco100.a2-8c",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.long-run",
+      "legacyId": "elasticity-lab-8c",
+      "type": "mcq",
+      "prompt": "In a recession, the slides expect luxury phone demand to…",
+      "options": [
+        "shift left as people trade down",
+        "shift right as people save up",
+        "stay fixed because it is price inelastic",
+        "move along the curve to a lower price"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "Falling incomes reduce demand for luxury phones.",
+        "Price inelastic is about price. Income is a different cause.",
+        "Income shifts the whole curve."
+      ],
+      "explanation": "Income changes shift demand. Being price inelastic does not protect a brand from falling incomes."
+    },
+    {
+      "key": "eco100.a2-n1",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.case",
+      "type": "num",
+      "prompt": "Apple’s revenue was $1,200 × 50m in Quarter 1 and $1,150 × 45m in Quarter 2. What is the ordinary percentage change in revenue?",
+      "answer": -13.75,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Both price and units fell, so revenue fell by about 13.8%.",
+      "steps": [
+        "Quarter 1: 1,200 × 50 = $60,000m.",
+        "Quarter 2: 1,150 × 45 = $51,750m.",
+        "(51,750 − 60,000) ÷ 60,000 × 100 = −13.75%."
+      ]
+    },
+    {
+      "key": "eco100.a2-n2",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.supply-demand",
+      "type": "num",
+      "prompt": "You would have paid $500 for a TechnoSmart phone. It costs $400. How many dollars of consumer surplus do you get?",
+      "answer": 100,
+      "tolerance": 0,
+      "unit": "$",
+      "explanation": "Consumer surplus is what you were willing to pay minus what you did pay.",
+      "steps": [
+        "Start with what you were willing to pay: $500.",
+        "500 − 400 = $100."
+      ]
+    },
+    {
+      "key": "eco100.a2-n3",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.midpoint",
+      "type": "num",
+      "prompt": "Xiaomi’s price goes from $500 to $480. What is the midpoint percentage change, to one decimal place?",
+      "answer": -4.1,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "The price fell, so the answer is negative. This is Xiaomi’s first number on slide 9.",
+      "steps": [
+        "Average price = (500 + 480) ÷ 2 = 490.",
+        "−20 ÷ 490 × 100 = −4.1%."
+      ]
+    },
+    {
+      "key": "eco100.a2-n4",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.midpoint",
+      "type": "num",
+      "prompt": "Other brands sold 20m phones, then 17m. What is the midpoint percentage change, to one decimal place?",
+      "answer": -16.2,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Dividing by the average gives −16.2%. The ordinary method would give −15%.",
+      "steps": [
+        "Average quantity = (20 + 17) ÷ 2 = 18.5.",
+        "−3 ÷ 18.5 × 100 = −16.2%."
+      ]
+    },
+    {
+      "key": "eco100.a2-n5",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.demand-split",
+      "type": "num",
+      "prompt": "Samsung’s PED is −0.6 and its price fell 5.7%. What should the price cut alone have done to sales, to one decimal place?",
+      "answer": 3.4,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "A price cut alone raises sales, so the answer is positive.",
+      "steps": [
+        "Price-only change = PED × % price change.",
+        "−0.6 × −5.7 = +3.4%."
+      ]
+    },
+    {
+      "key": "eco100.a2-n6",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.demand-split",
+      "type": "num",
+      "prompt": "A café cuts its price by 10%. Its PED is −0.5, but sales fall by 8%. What is the demand shift, in percentage points?",
+      "answer": -13,
+      "tolerance": 0.1,
+      "unit": "points",
+      "explanation": "The cut alone should have added 5%. Sales fell 8% instead, so demand shifted left by 13 points.",
+      "steps": [
+        "Price-only change = −0.5 × −10 = +5%.",
+        "Demand shift = observed − price-only = −8 − 5 = −13 points."
+      ]
+    },
+    {
+      "key": "eco100.a2-n7",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "type": "num",
+      "prompt": "Apple’s PED is −0.4. If it raised its price by 5% and nothing else changed, by what percentage would revenue change, to one decimal place?",
+      "answer": 2.9,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Demand is inelastic, so revenue follows the price up.",
+      "steps": [
+        "Quantity change = −0.4 × 5 = −2%.",
+        "1.05 × 0.98 = 1.029.",
+        "1.029 is 2.9% above 1, so revenue rises 2.9%."
+      ]
+    },
+    {
+      "key": "eco100.a2-n8",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "calculation",
+      "difficulty": "hard",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "type": "num",
+      "prompt": "Xiaomi’s PED is −1.2. If it cut its price by 1% and rivals did nothing, by what percentage would revenue change, to one decimal place?",
+      "answer": 0.2,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "The gain is real but small. It is smaller than TechnoSmart’s 0.3% because Xiaomi’s demand is less elastic.",
+      "steps": [
+        "Quantity change = −1.2 × −1 = +1.2%.",
+        "0.99 × 1.012 = 1.002, so revenue rises about 0.2%."
+      ]
+    },
+    {
+      "key": "eco100.a2-tf1",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.move-or-shift",
+      "type": "tf",
+      "prompt": "If a brand’s price and its sales both fall, its demand curve must have shifted.",
+      "answer": true,
+      "explanation": "A price cut on its own moves you down the curve to more sales. If sales fell, something else moved the curve left."
+    },
+    {
+      "key": "eco100.a2-tf2",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.elasticity",
+      "type": "tf",
+      "prompt": "A PED of −1.5 means demand is inelastic, because −1.5 is less than 1.",
+      "answer": false,
+      "explanation": "Ignore the minus sign and look at the size. 1.5 is above 1, so demand is elastic."
+    },
+    {
+      "key": "eco100.a2-tf3",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.midpoint",
+      "type": "tf",
+      "prompt": "The midpoint method gives the same size of change whether a price goes from $400 to $500 or from $500 to $400.",
+      "answer": true,
+      "explanation": "Both divide by the average, $450, so the change is 22.2% each way. Only the sign is different."
+    },
+    {
+      "key": "eco100.a2-tf4",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "type": "tf",
+      "prompt": "If a price cut raises revenue, it must also raise profit.",
+      "answer": false,
+      "explanation": "Selling more phones also costs more to make. Profit is revenue minus costs, and it could fall."
+    },
+    {
+      "key": "eco100.a2-tf5",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "concept",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.long-run",
+      "type": "tf",
+      "prompt": "A brand can be price inelastic and income elastic at the same time.",
+      "answer": true,
+      "explanation": "They measure different things. Apple’s buyers may ignore a $50 price change but delay buying if they lose their job."
+    },
+    {
+      "key": "eco100.a2-teach-1",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.elasticity",
+      "type": "short",
+      "prompt": "Teach it back: Explain elasticity to a friend who has never studied economics. Use an example that is not phones.",
+      "modelAnswer": "Elasticity tells you how strongly people react when a price changes. If the only bus to work gets 10% dearer, almost everyone still takes it, so demand is inelastic. If one brand of bottled water gets 10% dearer, lots of people pick another, so demand is elastic. We compare the percentage change in sales with the percentage change in price.",
+      "keyPoints": [
+        "Says it is about how strongly people react to a price change",
+        "Compares percentages",
+        "Mentions both elastic and inelastic",
+        "Gives an everyday example"
+      ],
+      "explanation": "If you can say it simply, you understand it. Compare your answer with the key points and practise the ones you missed."
+    },
+    {
+      "key": "eco100.a2-teach-2",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.move-or-shift",
+      "type": "short",
+      "prompt": "Teach it back: Apple cut its price and sold fewer phones. Explain how that can happen.",
+      "modelAnswer": "Two things happened at once. The price cut on its own would have raised sales a little, by about 1.7%. But a cheaper rival arrived, and tastes moved slightly away from luxury, so Apple’s whole demand curve shifted left. The shift was much stronger, so sales fell overall.",
+      "keyPoints": [
+        "Says a price cut alone would raise sales",
+        "Says the demand curve shifted left",
+        "Gives a reason: the new rival or changed tastes",
+        "Says the shift was stronger than the price effect"
+      ],
+      "explanation": "If you can say it simply, you understand it. Compare your answer with the key points and practise the ones you missed."
+    },
+    {
+      "key": "eco100.a2-teach-3",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.demand-split",
+      "type": "short",
+      "prompt": "Teach it back: Why is 2.5 the wrong elasticity for Apple?",
+      "modelAnswer": "You get 2.5 by dividing the 10.5% fall in sales by the 4.3% price cut. But that fall was not only a reaction to price. It mixes a movement along the curve with a shift of the curve, because a new rival arrived. PED should measure the price reaction alone, so we use the case value of 0.4.",
+      "keyPoints": [
+        "Says where 2.5 comes from (10.5 ÷ 4.3)",
+        "Says it mixes two effects",
+        "Separates a movement from a shift",
+        "Says the case value of 0.4 is used"
+      ],
+      "explanation": "If you can say it simply, you understand it. Compare your answer with the key points and practise the ones you missed."
+    },
+    {
+      "key": "eco100.a2-teach-4",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "type": "short",
+      "prompt": "Teach it back: Should a luxury brand cut its price? Convince the room in 30 seconds.",
+      "modelAnswer": "No. Luxury demand is inelastic: buyers are loyal and locked in, so a lower price brings very few extra sales. Apple’s 4.3% cut would add only 1.7% to sales, so revenue falls by about 2.6%. It is better to protect the price and give people a reason to pay it: innovation, the ecosystem and trade-in offers.",
+      "keyPoints": [
+        "Says demand is inelastic",
+        "Says revenue falls",
+        "Explains that few extra buyers come",
+        "Says what to do instead"
+      ],
+      "explanation": "If you can say it simply, you understand it. Compare your answer with the key points and practise the ones you missed."
+    },
+    {
+      "key": "eco100.a2-teach-5",
+      "week": 20,
+      "source": "extra",
+      "sourceRef": "Assessment 2 case",
+      "kind": "scenario",
+      "difficulty": "medium",
+      "reviseLessonKey": "eco100.w20.pricing",
+      "type": "short",
+      "prompt": "Teach it back: Explain a price war, and why budget brands are most at risk.",
+      "modelAnswer": "A price war is when rivals keep matching each other’s cuts. Budget buyers switch easily, so if one brand cuts its price the others must follow or lose customers. In the end nobody gains customers and everyone earns less per phone. It is safer to pair a fair price with better specs and service.",
+      "keyPoints": [
+        "Says rivals copy each other’s cuts",
+        "Says margins or revenue shrink for everyone",
+        "Links it to elastic demand or easy switching",
+        "Offers a safer option"
+      ],
+      "explanation": "If you can say it simply, you understand it. Compare your answer with the key points and practise the ones you missed."
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { periodMark, periodName } from '@/content/period'
 import { Link, useOutletContext } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
 import { useLessons, useQuestions, useQuizzes, useWeeks } from '@/data/hooks'
@@ -87,11 +88,11 @@ export function UnitHome() {
                 <li key={w.id} className={offset}>
                   <Link to={`${base}/weeks/${w.number}`} className="group flex max-w-md items-center gap-4 rounded-2xl p-2 transition hover:bg-black/5 dark:hover:bg-white/5">
                     <span className={`grid shrink-0 place-items-center rounded-full text-lg font-bold ${node}`}>
-                      {complete ? <Icon name="check" className="h-6 w-6" /> : w.number}
+                      {complete ? <Icon name="check" className="h-6 w-6" /> : periodMark(w)}
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="block text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                        {unit.periodLabel} {w.number}
+                        {periodName(unit, w)}
                         {current ? ' · You are here' : complete ? ' · Done' : ''}
                       </span>
                       <span className={`block ${current ? 'font-bold' : 'font-semibold'}`}>{w.title}</span>

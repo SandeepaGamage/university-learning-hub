@@ -1,3 +1,4 @@
+import { periodNameOf } from '@/content/period'
 import type { LibraryRef, ProgressState } from '@/features/progress/store'
 import type { UnitPlanData } from '@/features/planner/usePlannerData'
 import { ALLOWED_TYPES, formatBytes, type StudyDocument } from './documents'
@@ -57,15 +58,15 @@ export function libraryItems(s: ProgressState, units: UnitPlanData[], idx = inde
   for (const [key, at] of Object.entries(s.bookmarks)) {
     const l = idx.lessons.get(key)
     if (l) {
-      out.push({ ref: `lesson:${key}`, kind: 'lesson', title: l.title, detail: `${l.unit.unit.periodLabel} ${l.week}`, unit: l.unit.unit.id, unitCode: l.unit.unit.code, week: l.week, to: `/units/${l.unit.unit.slug}/lessons/${key}`, external: false, at, tags: [] })
+      out.push({ ref: `lesson:${key}`, kind: 'lesson', title: l.title, detail: periodNameOf(l.unit.unit, l.unit.weeks, l.week), unit: l.unit.unit.id, unitCode: l.unit.unit.code, week: l.week, to: `/units/${l.unit.unit.slug}/lessons/${key}`, external: false, at, tags: [] })
       continue
     }
     const q = idx.questions.get(key)
-    if (q) out.push({ ref: `question:${key}`, kind: 'question', title: short(q.prompt), detail: `${q.unit.unit.periodLabel} ${q.week} question`, unit: q.unit.unit.id, unitCode: q.unit.unit.code, week: q.week, to: questionLink(q.unit, key), external: false, at, tags: [] })
+    if (q) out.push({ ref: `question:${key}`, kind: 'question', title: short(q.prompt), detail: `${periodNameOf(q.unit.unit, q.unit.weeks, q.week)} question`, unit: q.unit.unit.id, unitCode: q.unit.unit.code, week: q.week, to: questionLink(q.unit, key), external: false, at, tags: [] })
   }
   for (const [key, at] of Object.entries(s.mistakes)) {
     const q = idx.questions.get(key)
-    if (q) out.push({ ref: `question:${key}`, kind: 'mistake', title: short(q.prompt), detail: `${q.unit.unit.periodLabel} ${q.week} · answered wrong last time`, unit: q.unit.unit.id, unitCode: q.unit.unit.code, week: q.week, to: questionLink(q.unit, key), external: false, at, tags: [] })
+    if (q) out.push({ ref: `question:${key}`, kind: 'mistake', title: short(q.prompt), detail: `${periodNameOf(q.unit.unit, q.unit.weeks, q.week)} · answered wrong last time`, unit: q.unit.unit.id, unitCode: q.unit.unit.code, week: q.week, to: questionLink(q.unit, key), external: false, at, tags: [] })
   }
   for (const [id, n] of Object.entries(s.notes)) {
     const l = n.lesson ? idx.lessons.get(n.lesson) : undefined

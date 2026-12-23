@@ -1,3 +1,4 @@
+import { periodName } from '@/content/period'
 import { useMemo, useState } from 'react'
 import { Link, useOutletContext } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
@@ -82,7 +83,7 @@ export function Flashcards() {
           <option value="all">All {unit.periodLabel.toLowerCase()}s</option>
           {(materials.data ?? []).map((w) => (
             <option key={w.number} value={w.number}>
-              {unit.periodLabel} {w.number}: {w.shortTitle}
+              {periodName(unit, w)}: {w.shortTitle}
             </option>
           ))}
         </select>
@@ -107,7 +108,7 @@ export function Flashcards() {
             key={`${card.key}-${answered}`}
             card={card}
             schedule={sch}
-            label={`${unit.periodLabel} ${card.week}`}
+            label={card.weekLabel ?? `${unit.periodLabel} ${card.week}`}
             now={now}
             tz={dates.tz}
             onRate={rate}

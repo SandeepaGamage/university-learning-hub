@@ -1,4 +1,5 @@
 /** Reference pages built from each week's materials: glossary, formulas, comparisons, revision, coverage. */
+import { periodName } from '@/content/period'
 import { useMemo, useState } from 'react'
 import { Link, useOutletContext } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
@@ -22,7 +23,7 @@ function WeekHeading({ unit, w }: { unit: Unit; w: WeekMaterials }) {
   return (
     <h2 className="mb-3 mt-8 flex items-baseline gap-2 text-lg font-bold">
       <span className="text-sm font-bold uppercase tracking-wider text-accent-600 dark:text-accent-400">
-        {unit.periodLabel} {w.number}
+        {periodName(unit, w)}
       </span>
       <Link to={`/units/${unit.slug}/weeks/${w.number}`} className="hover:underline">
         {w.title}
@@ -47,7 +48,7 @@ export function Glossary() {
   if (loading) return <LoadingState />
   const match = (t: { term: string; definition: string }) => !q || norm(t.term).includes(q.toLowerCase()) || norm(t.definition).includes(q.toLowerCase())
   const total = weeks.reduce((n, w) => n + w.glossary.length, 0)
-  const az = weeks.flatMap((w) => w.glossary.filter(match).map((g) => ({ ...g, week: w.number }))).sort((a, b) => norm(a.term).localeCompare(norm(b.term)))
+  const az = weeks.flatMap((w) => w.glossary.filter(match).map((g) => ({ ...g, week: periodName(unit, w) }))).sort((a, b) => norm(a.term).localeCompare(norm(b.term)))
 
   return (
     <div>
@@ -78,7 +79,7 @@ export function Glossary() {
   )
 }
 
-function TermList({ items, unit }: { items: { key: string; term: string; definition: string; week?: number }[]; unit?: Unit }) {
+function TermList({ items, unit }: { items: { key: string; term: string; definition: string; week?: string }[]; unit?: Unit }) {
   return (
     <dl className="grid gap-3 md:grid-cols-2">
       {items.map((t) => (
@@ -87,7 +88,7 @@ function TermList({ items, unit }: { items: { key: string; term: string; definit
             {R(t.term)}
             {unit && t.week && (
               <span className="ml-2 text-xs font-normal text-slate-500">
-                {unit.periodLabel} {t.week}
+                {t.week}
               </span>
             )}
           </dt>

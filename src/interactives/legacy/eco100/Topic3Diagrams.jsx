@@ -13,6 +13,7 @@ const PRESETS = [
   { label: 'Bus fares', mode: 'PED', v: [0.5, 1, 1000, 600], src: 'Week 3 lecture, slide 17' },
   { label: 'Mutton', mode: 'PED', v: [15, 18, 50, 30], src: 'Week 3 lecture, slide 40' },
   { label: 'Running shoes', mode: 'PED', v: [140, 160, 300, 280], src: 'Week 3 workshop, Q2' },
+  { label: 'Apple (case)', mode: 'PED', v: [1200, 1150, 50, 45], src: 'Assessment 2 case, Q1 to Q2 (units in millions)' },
   { label: 'Wine & income', mode: 'IED', v: [600, 800, 7, 5], src: 'Week 3 lecture, slide 23' },
   { label: 'Good Y & income', mode: 'IED', v: [30000, 50000, 20, 10], src: 'Week 3 lecture, slide 35' },
   { label: 'Mutton price → beef', mode: 'CED', v: [15, 18, 100, 150], src: 'Week 3 lecture, slide 40' },
@@ -23,6 +24,7 @@ function classify(mode, e) {
   if (mode === 'PED' || mode === 'PES') {
     const a = Math.abs(e)
     const word = mode === 'PED' ? 'demand' : 'supply'
+    if (mode === 'PED' && e > 0) return 'Positive → price and quantity moved the SAME way, so demand must have SHIFTED. This number is not a price elasticity.'
     if (a === 0) return `Perfectly inelastic ${word} (|E| = 0)`
     if (a < 0.999) return `Inelastic ${word} (|E| < 1): quantity responds LESS than price`
     if (a <= 1.001) return `Unit elastic ${word} (|E| = 1)`
@@ -90,10 +92,10 @@ export function ElasticityCalculator() {
           </div>
           <div>
             Step 3: {fmt2(a)} × {fmt2(b)} = <b className="text-base text-brand-700 dark:text-brand-300">{fmt2(e)}</b>
-            {(mode === 'PED' || mode === 'PES') && <span> → absolute value |{fmt2(e)}| = {fmt2(Math.abs(e))}</span>}
+            {((mode === 'PED' && e <= 0) || mode === 'PES') && <span> → absolute value |{fmt2(e)}| = {fmt2(Math.abs(e))}</span>}
           </div>
           <div className="pt-1 font-sans font-semibold">{classify(mode, e)}</div>
-          {mode === 'PED' && (
+          {mode === 'PED' && e <= 0 && (
             <div className="border-t border-slate-200 pt-2 font-sans dark:border-slate-700">
               Total revenue test: TR₁ = {x1} × {q1} = <b>{money(x1 * q1)}</b>, TR₂ = {x2} × {q2} = <b>{money(x2 * q2)}</b>.{' '}
               {x2 * q2 > x1 * q1 ? 'TR went UP' : x2 * q2 < x1 * q1 ? 'TR went DOWN' : 'TR unchanged'} while price went {x2 > x1 ? 'UP' : 'DOWN'}

@@ -1,3 +1,4 @@
+import { periodName } from '@/content/period'
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Badge, Bar, ErrorState, LoadingState, PageHeader } from '@/components/ui'
@@ -589,7 +590,7 @@ function groupsFor(units: UnitPlanData[], by: GroupBy, prefix: boolean): GroupDe
       for (const w of u.weeks)
         out.push({
           id: `${u.unit.id}.w${w.number}`,
-          label: name(u, `${u.unit.periodLabel} ${w.number}: ${w.shortTitle}`),
+          label: name(u, `${periodName(u.unit, w)}: ${w.shortTitle}`),
           revise: `${base}/weeks/${w.number}`,
           keys: u.questionMeta.filter((q) => q.week === w.number).map((q) => q.key),
         })

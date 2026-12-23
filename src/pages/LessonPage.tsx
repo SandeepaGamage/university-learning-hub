@@ -1,3 +1,4 @@
+import { periodName } from '@/content/period'
 import { useEffect, useRef } from 'react'
 import { Link, useOutletContext, useParams } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
@@ -8,6 +9,7 @@ import { Icon } from '@/components/Icon'
 import { Blocks } from '@/features/lesson/BlockRenderer'
 import { LessonAnnotations } from '@/features/notes/LessonAnnotations'
 import { progress, useProgress } from '@/features/progress/store'
+import { LessonCheck } from '@/features/quiz/LessonCheck'
 import { focusReadingMode, useFocusReading } from '@/features/preferences/reading'
 import { NotFound } from './NotFound'
 
@@ -65,7 +67,7 @@ export function LessonPage() {
         <Icon name="chevron" className="h-3.5 w-3.5" />
         {week && (
           <Link to={`${base}/weeks/${week.number}`} className="hover:text-accent-700 dark:hover:text-accent-300">
-            {unit.periodLabel} {week.number}: {week.shortTitle}
+            {periodName(unit, week)}: {week.shortTitle}
           </Link>
         )}
       </nav>
@@ -113,6 +115,7 @@ export function LessonPage() {
         <Blocks blocks={l.blocks} marked />
       </div>
       <LessonAnnotations lesson={l} unit={unit} rootRef={body} />
+      <LessonCheck key={l.key} unit={unit} lessonKey={l.key} period={week && periodName(unit, week)} />
 
       <section className="card mt-4 p-5" aria-label="Finish this lesson">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -125,7 +128,7 @@ export function LessonPage() {
           <div className="flex flex-wrap gap-2">
             {week && (
               <Link to={`${base}/practice?week=${week.number}&mode=ordered`} className="btn-soft">
-                <Icon name="quiz" className="h-4 w-4" /> Practise {unit.periodLabel.toLowerCase()} {week.number}
+                <Icon name="quiz" className="h-4 w-4" /> Practise {week.label ?? `${unit.periodLabel.toLowerCase()} ${week.number}`}
               </Link>
             )}
             <button type="button" className={completed ? 'btn-soft' : 'btn-primary'} onClick={() => progress.setLessonComplete(l.key, !completed)} aria-pressed={completed}>

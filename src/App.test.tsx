@@ -44,6 +44,30 @@ describe('navigation', () => {
     expect(await screen.findByText('ECO100 · Topic 2')).toBeInTheDocument()
   })
 
+  it('assessment material uses its own label instead of a topic number', async () => {
+    renderAt('/units/eco100/weeks/20')
+    expect(await screen.findByText('ECO100 · Assessment 2')).toBeInTheDocument()
+    expect(screen.queryByText(/Topic 20/)).not.toBeInTheDocument()
+  })
+
+  it('a lesson check at the end of a lesson saves answers and shows a result', async () => {
+    progress.reset()
+    renderAt('/units/eco100/lessons/eco100.w20.long-run')
+    fireEvent.click(await screen.findByRole('button', { name: 'Start' }))
+    for (let i = 1; i <= 4; i++) {
+      expect(await screen.findByText(`Question ${i} of 4`)).toBeInTheDocument()
+      const form = screen.getByRole('radiogroup')
+      const right = form.querySelectorAll('[role=radio]')
+      const wanted = /prices and promotions|A few large firms|shift left|True/
+      fireEvent.click([...right].find((r) => wanted.test(r.textContent!))!)
+      fireEvent.click(screen.getByRole('button', { name: 'Check answer' }))
+      fireEvent.click(screen.getByRole('button', { name: /Next question|See result/ }))
+    }
+    expect(await screen.findByText('4 of 4 correct')).toBeInTheDocument()
+    // The account's database only accepts known modes.
+    expect(progress.get().attempts[0]).toMatchObject({ unitId: 'eco100', mode: 'practice', score: 4, total: 4 })
+  })
+
   it('lesson page tracks completion and bookmarks', async () => {
     progress.reset()
     renderAt('/units/acc100/lessons/acc100.w1.what')

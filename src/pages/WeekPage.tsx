@@ -1,3 +1,4 @@
+import { periodName } from '@/content/period'
 import { Link, useOutletContext, useParams } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
 import { useLessons, useQuestions, useWeekMaterials } from '@/data/hooks'
@@ -28,7 +29,7 @@ export function WeekPage() {
 
   return (
     <div>
-      <PageHeader eyebrow={`${unit.code} · ${p} ${week.number}`} title={week.title}>
+      <PageHeader eyebrow={`${unit.code} · ${periodName(unit, week)}`} title={week.title}>
         {week.description}
       </PageHeader>
       {week.sources && (
@@ -135,7 +136,7 @@ export function WeekPage() {
             <Bar value={items.length ? (done / items.length) * 100 : 0} className="mt-2" />
             <div className="mt-4 grid gap-2">
               <Link to={`${base}/practice?week=${week.number}&mode=ordered`} className={`btn-primary ${qCount ? '' : 'pointer-events-none opacity-50'}`}>
-                <Icon name="quiz" className="h-4 w-4" /> Practise this {p.toLowerCase()} ({qCount})
+                <Icon name="quiz" className="h-4 w-4" /> Practise {week.label ?? `this ${p.toLowerCase()}`} ({qCount})
               </Link>
               <Link to={`${base}/flashcards`} className="btn-soft">
                 <Icon name="cards" className="h-4 w-4" /> Flashcards ({week.glossary.length + week.flashcards.length})

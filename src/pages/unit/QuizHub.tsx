@@ -1,3 +1,4 @@
+import { periodName } from '@/content/period'
 import { useState } from 'react'
 import { Link, useOutletContext } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
@@ -112,7 +113,7 @@ export function QuizHub() {
           return (
             <div key={w.id} className="card flex flex-col p-5">
               <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                {p} {w.number}
+                {periodName(unit, w)}
               </div>
               <h3 className="mt-1 font-bold">{w.title}</h3>
               <div className="mt-2 flex flex-wrap gap-1.5">
