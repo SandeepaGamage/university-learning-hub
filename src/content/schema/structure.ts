@@ -22,6 +22,8 @@ export const WeekSchema = z
     id: z.string(),
     unitId: z.string(),
     number: z.number().int().positive(),
+    /** Replaces "Topic 20" for material that is not a teaching week, e.g. "Assessment 2". */
+    label: z.string().min(1).max(30).optional(),
     title: z.string(),
     shortTitle: z.string(),
     description: z.string(),

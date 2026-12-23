@@ -1,3 +1,4 @@
+import { periodMark } from '@/content/period'
 import { NavLink, Outlet, useParams } from 'react-router-dom'
 import { useUnit, useWeeks } from '@/data/hooks'
 import { accentVars } from '@/design/accents'
@@ -43,7 +44,7 @@ export function UnitLayout() {
             </NavLink>
             {weeks.data?.map((w) => (
               <NavLink key={w.id} to={`/units/${u.slug}/weeks/${w.number}`} className={link}>
-                <span className="grid h-5 w-5 shrink-0 place-items-center rounded-md bg-slate-100 text-[11px] font-bold dark:bg-slate-800">{w.number}</span>
+                <span className="grid h-5 w-5 shrink-0 place-items-center rounded-md bg-slate-100 text-[11px] font-bold dark:bg-slate-800">{periodMark(w)}</span>
                 <span className="whitespace-nowrap lg:whitespace-normal">{w.shortTitle}</span>
               </NavLink>
             ))}

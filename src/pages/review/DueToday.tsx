@@ -54,7 +54,7 @@ export function DueToday() {
   const label = (c: typeof card) => {
     if (!c) return ''
     const u = c.unitId ? unitById.get(c.unitId) : undefined
-    return [u?.code, c.week && u ? `${u.periodLabel} ${c.week}` : null, c.kind === 'My card' ? state.decks[c.deckId ?? '']?.name : null].filter(Boolean).join(' · ')
+    return [u?.code, c.week && u ? (c.weekLabel ?? `${u.periodLabel} ${c.week}`) : null, c.kind === 'My card' ? state.decks[c.deckId ?? '']?.name : null].filter(Boolean).join(' · ')
   }
 
   return (

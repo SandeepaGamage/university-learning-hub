@@ -242,6 +242,7 @@ export function Seg({ options, value, onChange }) {
         <button
           key={v}
           type="button"
+          aria-pressed={value === v}
           onClick={() => onChange(v)}
           className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${value === v ? 'bg-white text-brand-700 shadow dark:bg-slate-950 dark:text-brand-300' : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'}`}
         >

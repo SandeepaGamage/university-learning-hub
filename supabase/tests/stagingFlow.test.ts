@@ -32,10 +32,10 @@ describe.skipIf(!existsSync(contentDir))('staging the site content files', () =>
     }
 
     const first = planRelease(bundle, await published(), units)
-    expect(first.items).toHaveLength(1052)
+    expect(first.items).toHaveLength(1113)
     const id = await stageAll(first.items, 'Initial import')
     const r = (await admin<{ r: { ok: boolean; added: number } }>(`select public.publish_release($1) as r`, [id]))[0].r
-    expect(r).toMatchObject({ ok: true, added: 1052 })
+    expect(r).toMatchObject({ ok: true, added: 1113 })
 
     // What the database stores compares equal to the files, so nothing is staged again.
     expect(planRelease(bundle, await published(), units).items).toEqual([])

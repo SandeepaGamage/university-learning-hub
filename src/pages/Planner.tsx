@@ -1,3 +1,4 @@
+import { periodNameOf } from '@/content/period'
 import { useId, useState, type FormEvent, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { Badge, Bar, EmptyState, ErrorState, LoadingState, PageHeader } from '@/components/ui'
@@ -45,7 +46,10 @@ export function Planner() {
       upcoming.map(([id, a]) => ({ id, unit: a.unit, title: a.title, dueDay: dueDay(a), weeks: a.weeks })),
       data.units.flatMap((u) => u.lessons),
       state.plan,
-      { today, studyDays: prefs.studyDays, dailyMinutes: prefs.planMinutes, periodLabel: (u) => byUnit.get(u)?.unit.periodLabel ?? 'Week' },
+      { today, studyDays: prefs.studyDays, dailyMinutes: prefs.planMinutes, periodName: (id, week) => {
+        const u = byUnit.get(id)
+        return u ? periodNameOf(u.unit, u.weeks, week) : `Week ${week}`
+      } },
     )
     progress.savePlan({ remove: replaceable(state.plan, today), save: items.map((i) => [newId(), i]) })
     const names = tight
@@ -260,7 +264,7 @@ function AssessmentForm({ units, today, tz, initial, onSave, onCancel, onDelete 
             {u.weeks.map((w) => (
               <label key={w.id} className="flex items-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1.5 text-sm dark:border-slate-700">
                 <input type="checkbox" className="h-4 w-4" checked={weeks.includes(w.number)} onChange={(e) => setWeeks(e.target.checked ? [...weeks, w.number] : weeks.filter((x) => x !== w.number))} />
-                {u.unit.periodLabel} {w.number}: {w.shortTitle}
+                {periodNameOf(u.unit, u.weeks, w.number)}: {w.shortTitle}
               </label>
             ))}
           </div>
@@ -337,7 +341,6 @@ function AssessmentCard({
   onDone: () => void
 }) {
   const r = readiness(lessons, questions, answers)
-  const label = unit?.unit.periodLabel ?? 'Week'
   const base = unit ? `/units/${unit.unit.slug}` : ''
   return (
     <li className="card flex flex-col overflow-hidden" style={unit ? accentVars(unit.unit.accent) : undefined}>
@@ -382,7 +385,7 @@ function AssessmentCard({
                 return (
                   <div key={w}>
                     <div className="font-semibold">
-                      {label} {w}
+                      {unit ? periodNameOf(unit.unit, unit.weeks, w) : `Week ${w}`}
                     </div>
                     <ul className="mt-1 space-y-1">
                       {ls.map((l) => (
