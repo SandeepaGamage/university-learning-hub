@@ -27,7 +27,8 @@ function SourceTag({ q }: { q: Question }) {
 
 export interface QuestionCardProps {
   q: Question & { week?: number }
-  periodLabel?: string
+  /** Where the question belongs, e.g. "Topic 3" or "Assessment 2". */
+  period?: string
   number?: number
   total?: number
   /** Changes the option order; the same seed always gives the same order. */
@@ -38,7 +39,7 @@ export interface QuestionCardProps {
 }
 
 /** One question with checking, explanations, why-wrong notes and worked steps. */
-export function QuestionCard({ q, periodLabel = 'Week', number, total, seed = 1, onAnswer, footer }: QuestionCardProps) {
+export function QuestionCard({ q, period, number, total, seed = 1, onAnswer, footer }: QuestionCardProps) {
   const order = useMemo(() => optionOrder(q, seeded(seed * 7919 + q.key.length)), [q, seed])
   const pairOrder = useMemo(() => (q.type === 'match' ? optionOrder({ ...q, type: 'mcq', options: q.pairs.map((p) => p.right), answer: 0 }, seeded(seed + 17)) : []), [q, seed])
   const [choice, setChoice] = useState<number | null>(null)
@@ -89,7 +90,7 @@ export function QuestionCard({ q, periodLabel = 'Week', number, total, seed = 1,
         )}
         {q.week != null && (
           <Badge>
-            {periodLabel} {q.week}
+            {period ?? `Week ${q.week}`}
           </Badge>
         )}
         <Badge tone="sky">{TYPE[q.type]}</Badge>

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useOutletContext, useSearchParams } from 'react-router-dom'
-import type { Unit } from '@/content/schema/structure'
-import { useQuestions, useQuizzes } from '@/data/hooks'
+import type { Unit, Week } from '@/content/schema/structure'
+import { periodNameOf } from '@/content/period'
+import { useQuestions, useQuizzes, useWeeks } from '@/data/hooks'
 import type { UnitQuestion } from '@/data/repository'
 import { Bar, EmptyState, LoadingState, ProgressRing } from '@/components/ui'
 import { Icon } from '@/components/Icon'
@@ -20,9 +21,10 @@ export function PracticeSession() {
   const [params] = useSearchParams()
   const questions = useQuestions(unit.id)
   const quizzes = useQuizzes(unit.id)
-  if (questions.isLoading || quizzes.isLoading) return <LoadingState label="Preparing questions" />
+  const weeks = useWeeks(unit.id)
+  if (questions.isLoading || quizzes.isLoading || weeks.isLoading) return <LoadingState label="Preparing questions" />
   // Remount (fresh run) whenever the URL changes, e.g. "retry incorrect".
-  return <Run key={params.toString()} unit={unit} all={questions.data ?? []} quizzes={quizzes.data ?? []} params={params} />
+  return <Run key={params.toString()} unit={unit} all={questions.data ?? []} quizzes={quizzes.data ?? []} weeks={weeks.data ?? []} params={params} />
 }
 
 function pickQuestions(all: UnitQuestion[], params: URLSearchParams, quizWeeks: number[] | undefined, mistakes: Record<string, number>, seed: number) {
@@ -46,7 +48,7 @@ function pickQuestions(all: UnitQuestion[], params: URLSearchParams, quizWeeks: 
   return pool
 }
 
-function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; quizzes: { id: string; title: string; weekNumbers: number[] }[]; params: URLSearchParams }) {
+function Run({ unit, all, quizzes, weeks, params }: { unit: Unit; all: UnitQuestion[]; quizzes: { id: string; title: string; weekNumbers: number[] }[]; weeks: Week[]; params: URLSearchParams }) {
   const navigate = useNavigate()
   const state = useProgress()
   const [seed] = useState(() => Date.now() % 100000)
@@ -58,10 +60,12 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
   const [results, setResults] = useState<Record<string, boolean>>({})
   const [finished, setFinished] = useState(false)
   const top = useRef<HTMLDivElement>(null)
-  const p = unit.periodLabel
+  const nameOf = (n: number) => periodNameOf(unit, weeks, n)
   const mode = params.get('mode')
+  // The account only accepts these modes; anything else (e.g. a link from search) is ordinary practice.
+  const savedMode = mode && ['ordered', 'random', 'retry', 'mistakes'].includes(mode) ? mode : 'practice'
   const week = params.get('week')
-  const title = params.get('keys') ? 'Retry incorrect answers' : mode === 'mistakes' ? 'My mistakes' : week ? `${p} ${week} practice` : quiz ? `${quiz.title} ${mode === 'random' ? 'random set' : 'practice'}` : 'Practice'
+  const title = params.get('keys') ? 'Retry incorrect answers' : mode === 'mistakes' ? 'My mistakes' : week ? `${nameOf(Number(week))} practice` : quiz ? `${quiz.title} ${mode === 'random' ? 'random set' : 'practice'}` : 'Practice'
 
   // Braces matter: newer Chrome returns a Promise from scrollIntoView, and React would treat it as a cleanup.
   useEffect(() => {
@@ -72,7 +76,7 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
   const correct = Object.values(results).filter(Boolean).length
   const finish = () => {
     setFinished(true)
-    if (done > 0) progress.recordAttempt({ id: attemptId, unitId: unit.id, mode: mode ?? 'ordered', title, score: correct, total: done })
+    if (done > 0) progress.recordAttempt({ id: attemptId, unitId: unit.id, mode: savedMode, title, score: correct, total: done })
   }
 
   if (list.length === 0)
@@ -84,7 +88,7 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
       </EmptyState>
     )
 
-  if (finished) return <Results unit={unit} list={list} results={results} title={title} onRetry={(keys) => navigate(`/units/${unit.slug}/practice?keys=${keys.join(',')}&mode=retry`)} />
+  if (finished) return <Results unit={unit} nameOf={nameOf} list={list} results={results} title={title} onRetry={(keys) => navigate(`/units/${unit.slug}/practice?keys=${keys.join(',')}&mode=retry`)} />
 
   const q = list[index]
   const last = index === list.length - 1
@@ -110,13 +114,13 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
       <QuestionCard
         key={q.key}
         q={q}
-        periodLabel={p}
+        period={nameOf(q.week)}
         number={index + 1}
         total={list.length}
         seed={seed + index}
         onAnswer={(ok, response) => {
           setResults((r) => ({ ...r, [q.key]: ok }))
-          progress.recordAnswer(q.key, ok, { attemptId, mode: mode ?? 'ordered', title, response })
+          progress.recordAnswer(q.key, ok, { attemptId, mode: savedMode, title, response })
         }}
         footer={
           <button type="button" className="btn-primary" onClick={() => (last ? finish() : setIndex(index + 1))}>
@@ -128,7 +132,7 @@ function Run({ unit, all, quizzes, params }: { unit: Unit; all: UnitQuestion[]; 
   )
 }
 
-function Results({ unit, list, results, title, onRetry }: { unit: Unit; list: UnitQuestion[]; results: Record<string, boolean>; title: string; onRetry: (keys: string[]) => void }) {
+function Results({ unit, nameOf, list, results, title, onRetry }: { unit: Unit; nameOf: (week: number) => string; list: UnitQuestion[]; results: Record<string, boolean>; title: string; onRetry: (keys: string[]) => void }) {
   const answered = list.filter((q) => results[q.key] !== undefined)
   const wrong = answered.filter((q) => !results[q.key])
   const correct = answered.length - wrong.length
@@ -175,9 +179,7 @@ function Results({ unit, list, results, title, onRetry }: { unit: Unit; list: Un
           <ul className="space-y-2">
             {byWeek.map(([w, s]) => (
               <li key={w} className="grid grid-cols-[6rem_1fr_4rem] items-center gap-3 text-sm">
-                <span>
-                  {unit.periodLabel} {w}
-                </span>
+                <span>{nameOf(w)}</span>
                 <Bar value={(s.right / s.total) * 100} />
                 <span className="text-right font-semibold">
                   {s.right}/{s.total}
@@ -194,9 +196,7 @@ function Results({ unit, list, results, title, onRetry }: { unit: Unit; list: Un
           <ol className="space-y-3">
             {wrong.map((q) => (
               <li key={q.key} className="rounded-xl border border-slate-200 p-3 text-sm dark:border-slate-800">
-                <div className="mb-1 text-xs font-semibold text-slate-500">
-                  {unit.periodLabel} {q.week}
-                </div>
+                <div className="mb-1 text-xs font-semibold text-slate-500">{nameOf(q.week)}</div>
                 <div className="font-medium">{renderInline(q.prompt)}</div>
                 <div className="mt-1 text-slate-600 dark:text-slate-400">{renderInline(q.explanation)}</div>
               </li>

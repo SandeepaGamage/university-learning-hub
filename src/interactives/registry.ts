@@ -34,6 +34,16 @@ const core = (name: string, title: string, description: string): InteractiveDefi
   loadSchema: () => teachingSchema().then((m) => (m as unknown as Record<string, ZodType>)[`${name}Props`]),
 })
 
+const presentation = () => import('./eco100/Presentation')
+const presentationTool = (name: keyof Awaited<ReturnType<typeof presentation>> & string, title: string, description: string): InteractiveDefinition => ({
+  key: `eco100.${name}`,
+  title,
+  description,
+  load: pick(presentation, name),
+  loadSchema: () => import('./eco100/presentation.schema').then((m) => (m as unknown as Record<string, ZodType>)[`${name}Props`]),
+  selfFramed: true,
+})
+
 // Unit tools carried over from the original study sites. They take no settings.
 const NoProps = z.object({}).strict()
 const legacy = {
@@ -43,6 +53,7 @@ const legacy = {
     t3: () => import('./legacy/eco100/Topic3Diagrams.jsx'),
     t4: () => import('./legacy/eco100/Topic4Diagrams.jsx'),
     t5: () => import('./legacy/eco100/Topic5Diagrams.jsx'),
+    case: () => import('./eco100/TechnoSmart'),
   },
   gbu100: {
     t1: () => import('./legacy/gbu100/Topic1Diagrams.jsx'),
@@ -73,6 +84,14 @@ const UNIT_TOOLS: [string, () => Promise<Record<string, unknown>>, string, strin
   ['eco100', legacy.eco100.t5, 'CompetitiveFirmTable', 'Competitive firm table'],
   ['eco100', legacy.eco100.t5, 'MonopolyDiagram', 'Monopoly diagram'],
   ['eco100', legacy.eco100.t5, 'PayoffGame', 'Payoff matrix game'],
+  ['eco100', legacy.eco100.case, 'CaseExplorer', 'Case data explorer'],
+  ['eco100', legacy.eco100.case, 'EntrySupplyShift', 'A new firm shifts supply'],
+  ['eco100', legacy.eco100.case, 'PriceReaction', 'How far sales move when price changes'],
+  ['eco100', legacy.eco100.case, 'MidpointRebuild', 'Rebuild the midpoint table'],
+  ['eco100', legacy.eco100.case, 'DemandSplit', 'Price effect or demand shift'],
+  ['eco100', legacy.eco100.case, 'PricingManager', 'Pricing manager'],
+  ['eco100', legacy.eco100.case, 'RevenueCurves', 'Revenue at every price change'],
+  ['eco100', legacy.eco100.case, 'IncomeShift', 'Boom and recession'],
   ['gbu100', legacy.gbu100.t1, 'ModelExplorer', 'Communication models'],
   ['gbu100', legacy.gbu100.t1, 'PriestleyChart', 'Priestley chart'],
   ['gbu100', legacy.gbu100.t1, 'MatrixGrid', 'Prioritising matrix'],
@@ -124,6 +143,18 @@ const defs: InteractiveDefinition[] = [
   core('ClickSort', 'Sorting game', 'Place each item in the right group.'),
   core('OrderGame', 'Put in order', 'Click the steps in the right order.'),
   core('Explorer', 'Explorer', 'Tabs that reveal the detail of each item.'),
+  {
+    key: 'core.Predict',
+    title: 'Your prediction',
+    description: 'A guess before the explanation, with feedback on every option.',
+    load: () => import('./core/Predict') as unknown as Promise<{ default: AnyComponent }>,
+    loadSchema: () => import('./core/Predict.schema').then((m) => m.PredictProps),
+  },
+  presentationTool('CaseSlide', 'Assignment slide', 'A picture of slide 8, 9 or 10.'),
+  presentationTool('SlideScript', 'Slide script', 'What to say on one slide, with the saved speaker names filled in.'),
+  presentationTool('HandoverNames', 'Handover names', 'Names of the speakers before and after, used in the scripts.'),
+  presentationTool('SlideRehearsal', 'Rehearsal timer', 'Timed practice with full script, keywords or no notes.'),
+  presentationTool('LecturerQuestions', 'Lecturer questions', 'Likely questions with model answers.'),
   ...UNIT_TOOLS.map(([unit, load, name, title]) => ({
     key: `${unit}.${name}`,
     title,

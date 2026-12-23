@@ -11,6 +11,8 @@ export interface StudyCard {
   back: string
   kind: 'Definition' | 'Concept' | 'My card'
   week?: number
+  /** The week's own name when it is not a teaching week, e.g. "Assessment 2". */
+  weekLabel?: string
   deckId?: string
 }
 
@@ -19,8 +21,8 @@ export function builtInCards(unitId: string, materials: WeekMaterials[]): StudyC
   return [...materials]
     .sort((a, b) => a.number - b.number)
     .flatMap((w) => [
-      ...w.glossary.map((g) => ({ key: g.key, unitId, front: g.term, back: g.definition, kind: 'Definition' as const, week: w.number })),
-      ...w.flashcards.map((c) => ({ key: c.key, unitId, front: c.front, back: c.back, kind: 'Concept' as const, week: w.number })),
+      ...w.glossary.map((g) => ({ key: g.key, unitId, front: g.term, back: g.definition, kind: 'Definition' as const, week: w.number, weekLabel: w.label })),
+      ...w.flashcards.map((c) => ({ key: c.key, unitId, front: c.front, back: c.back, kind: 'Concept' as const, week: w.number, weekLabel: w.label })),
     ])
 }
 

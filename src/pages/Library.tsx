@@ -1,3 +1,4 @@
+import { periodNameOf } from '@/content/period'
 import { useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Badge, EmptyState, ErrorState, LoadingState, PageHeader } from '@/components/ui'
@@ -285,7 +286,7 @@ function NotesByUnit({ items, units, searching }: { items: LibItem[]; units: Uni
   for (const i of items) {
     const u = i.unitCode ?? 'General'
     const unit = units.find((x) => x.unit.code === i.unitCode)
-    const w = i.week ? `${unit?.unit.periodLabel ?? 'Week'} ${i.week}: ${unit?.weeks.find((x) => x.number === i.week)?.shortTitle ?? ''}` : 'Whole unit'
+    const w = i.week ? `${unit ? periodNameOf(unit.unit, unit.weeks, i.week) : `Week ${i.week}`}: ${unit?.weeks.find((x) => x.number === i.week)?.shortTitle ?? ''}` : 'Whole unit'
     const g = groups.get(u) ?? new Map<string, LibItem[]>()
     g.set(w, [...(g.get(w) ?? []), i])
     groups.set(u, g)

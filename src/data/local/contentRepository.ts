@@ -34,6 +34,7 @@ const toWeek = (w: WeekFile): Week => ({
   id: `${w.unitId}.w${w.number}`,
   unitId: w.unitId,
   number: w.number,
+  ...(w.label ? { label: w.label } : {}),
   title: w.title,
   shortTitle: w.shortTitle,
   description: w.description,

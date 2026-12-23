@@ -1,3 +1,4 @@
+import { periodNameOf } from '@/content/period'
 import { useDeferredValue, useMemo, useState } from 'react'
 import { Link, useOutletContext } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
@@ -75,7 +76,7 @@ export function Search() {
             <Link to={h.to} className="card block p-4 transition hover:border-accent-300 dark:hover:border-accent-700">
               <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500">
                 <span className="rounded bg-slate-100 px-1.5 py-0.5 dark:bg-slate-800">{h.kind}</span>
-                {unit.periodLabel} {h.week}
+                {periodNameOf(unit, materials.data, h.week)}
               </div>
               <div className="mt-1 font-semibold">{h.title}</div>
               <div className="mt-0.5 text-sm text-slate-600 dark:text-slate-400">{h.snippet}</div>

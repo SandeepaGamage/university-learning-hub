@@ -50,6 +50,8 @@ export const WeekFileSchema = z
   .object({
     unitId: z.string(),
     number: z.number().int().positive(),
+    /** Shown instead of "Topic 20" for material that is not a teaching week, e.g. "Assessment 2". Such weeks use numbers from 20 up. */
+    label: z.string().min(1).max(30).optional(),
     title: z.string(),
     shortTitle: z.string(),
     description: z.string(),

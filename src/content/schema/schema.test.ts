@@ -16,15 +16,18 @@ describe('bundled content matches the structure schemas', () => {
     }
   })
 
-  it('has the audited structure: 4 units (GBU100 has 8 topics), HRM200 Quiz 2 is cumulative', async () => {
+  it('has the audited structure: 4 units (GBU100 has 8 topics, ECO100 has 5 and an assessment), HRM200 Quiz 2 is cumulative', async () => {
     const units = await repo.listUnits()
     expect(units.map((u) => u.code)).toEqual(['ECO100', 'GBU100', 'ACC100', 'HRM200'])
-    const weekCount: Record<string, number> = { gbu100: 8 }
+    const weekCount: Record<string, number> = { eco100: 6, gbu100: 8 }
     for (const u of units) expect(await repo.listWeeks(u.id)).toHaveLength(weekCount[u.id] ?? 5)
+    expect((await repo.listWeeks('eco100')).at(-1)).toMatchObject({ number: 20, label: 'Assessment 2' })
+    // Assignment material never leaks into the quizzes.
+    for (const q of await repo.listQuizzes('eco100')) expect(q.weekNumbers).not.toContain(20)
     expect((await repo.listQuizzes('gbu100')).find((q) => q.id === 'gbu100.q3')?.weekNumbers).toEqual([6, 7, 8])
     expect((await repo.listQuizzes('hrm200')).find((q) => q.id === 'hrm200.q2')?.weekNumbers).toEqual([1, 2, 3, 4, 5])
     expect((await repo.listQuizzes('acc100')).find((q) => q.id === 'acc100.q2')?.weekNumbers).toEqual([3, 4, 5])
-    expect((await repo.listQuestions('eco100')).length).toBe(132)
+    expect((await repo.listQuestions('eco100')).length).toBe(132 + 45)
   })
 })
 
