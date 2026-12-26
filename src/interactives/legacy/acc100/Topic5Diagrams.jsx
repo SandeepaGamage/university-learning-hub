@@ -140,7 +140,7 @@ export function InventoryCard() {
               <th colSpan={3}>Sales (at cost)</th>
               <th colSpan={3}>Balance</th>
             </tr>
-            <tr className="text-[10px] text-slate-500">
+            <tr className="text-[11px] text-slate-500">
               {['Units', 'Unit cost', 'Total', 'Units', 'Unit cost', 'Total', 'Units', 'Unit cost', 'Total'].map((h, i) => (
                 <th key={i} className="px-2 text-right">
                   {h}

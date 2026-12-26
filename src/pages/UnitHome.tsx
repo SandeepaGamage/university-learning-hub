@@ -61,7 +61,7 @@ export function UnitHome() {
                       to={`${base}/practice?quiz=${q.id}&mode=random&n=10`}
                       className={`group flex max-w-md items-center gap-4 rounded-2xl p-2 transition hover:bg-black/5 dark:hover:bg-white/5 ${s.total ? '' : 'pointer-events-none opacity-60'}`}
                     >
-                      <span className="sk-knob grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-sm font-bold">{step.label}</span>
+                      <span className="glass-knob grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-sm font-bold">{step.label}</span>
                       <span className="min-w-0 flex-1">
                         <span className="block font-semibold">{q.title} checkpoint</span>
                         <span className="block text-sm text-slate-600 dark:text-slate-400">Covers {q.description}</span>
@@ -80,10 +80,10 @@ export function UnitHome() {
               const complete = items.length > 0 && wDone === items.length
               const current = !!nextUp && nextUp.weekId === w.id
               const node = complete
-                ? 'sk-knob-dark h-14 w-14'
+                ? 'glass-knob-dark h-14 w-14'
                 : current
-                  ? 'sk-knob-dark h-16 w-16 text-xl outline outline-4 outline-offset-4 outline-neutral-400 dark:outline-neutral-600'
-                  : 'sk-knob h-14 w-14 text-slate-600 dark:text-slate-300'
+                  ? 'glass-knob-dark h-16 w-16 text-xl outline outline-4 outline-offset-4 outline-neutral-400 dark:outline-neutral-600'
+                  : 'glass-knob h-14 w-14 text-slate-600 dark:text-slate-300'
               return (
                 <li key={w.id} className={offset}>
                   <Link to={`${base}/weeks/${w.number}`} className="group flex max-w-md items-center gap-4 rounded-2xl p-2 transition hover:bg-black/5 dark:hover:bg-white/5">

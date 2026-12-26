@@ -31,7 +31,7 @@ export function AppShell() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:shadow">
         Skip to content
       </a>
-      <header data-chrome className="sk-bar sticky top-0 z-30">
+      <header data-chrome className="glass-bar sticky top-0 z-30">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-3 px-4 sm:px-6">
           <Link to="/" className="flex min-w-0 items-center gap-2 font-extrabold tracking-tight">
             <img src="/favicon.svg" alt="" className="h-7 w-7 shrink-0 dark:invert" />
@@ -45,7 +45,7 @@ export function AppShell() {
                 to={`/units/${u.slug}`}
                 style={accentVars(u.accent)}
                 className={({ isActive }) =>
-                  `rounded-lg px-3 py-1.5 text-sm font-semibold transition ${isActive ? 'bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'}`
+                  `rounded-lg px-3 py-1.5 text-sm font-semibold transition ${isActive ? 'bg-accent-50 text-accent-700 dark:bg-white/15 dark:text-white' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'}`
                 }
               >
                 {u.code}

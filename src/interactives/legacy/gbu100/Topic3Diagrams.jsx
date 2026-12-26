@@ -116,7 +116,7 @@ export function HallContinuum() {
         <div className="absolute left-0 right-0 top-16 h-1.5 rounded bg-gradient-to-r from-sky-500 to-rose-500" />
         {groups.map(([g, x]) => (
           <div key={g} className="absolute w-24 -translate-x-1/2 text-center text-[11px] font-semibold leading-tight sm:w-32 sm:text-xs" style={{ left: `${x}%`, top: 0 }}>
-            <div className="rounded-md border border-slate-300 bg-white px-1 py-1 dark:border-slate-600 dark:bg-slate-900">{g}</div>
+            <div className="rounded-md border border-slate-300 bg-white/80 px-1 py-1 dark:border-slate-600 dark:bg-slate-900">{g}</div>
           </div>
         ))}
       </div>

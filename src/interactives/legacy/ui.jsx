@@ -146,7 +146,7 @@ export function Concept({ title, source, meaning, why, identify, everyday, busin
     ['In everyday language', meaning, 'bg-brand-600'],
     ['Why it exists / why it matters', why, 'bg-sky-600'],
     ['How to spot it', identify, 'bg-teal-600'],
-    ['Everyday example', everyday, 'bg-emerald-600'],
+    ['Everyday example', everyday, 'bg-emerald-700'],
     ['Business example', business, 'bg-amber-600'],
   ].filter((p) => p[1])
   return (

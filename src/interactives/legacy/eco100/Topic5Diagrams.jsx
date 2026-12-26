@@ -248,7 +248,7 @@ export function PayoffGame() {
             {[0, 1].map((r) => (
               <tr key={r}>
                 <th className="border border-slate-200 bg-slate-50 px-3 py-2 text-left dark:border-slate-700 dark:bg-slate-800">
-                  <div className="text-[10px] font-bold uppercase" style={{ color: C.demand }}>
+                  <div className="text-[11px] font-bold uppercase" style={{ color: C.demand }}>
                     {G.row}
                   </div>
                   {G.strat[r]}

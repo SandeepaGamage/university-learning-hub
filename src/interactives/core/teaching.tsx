@@ -112,17 +112,17 @@ export function TAccount({ title, dr = [], cr = [], bal, tone }: TAccountProps) 
   const rows = Math.max(dr.length, cr.length, 1)
   const toneCls = (tone && TONE[tone]) || 'border-slate-400'
   return (
-    <div className="my-4 inline-block min-w-[220px] max-w-full rounded-xl border border-slate-200 bg-white p-3 text-sm dark:border-slate-800 dark:bg-slate-900">
+    <div className="my-4 inline-block min-w-[220px] max-w-full rounded-xl border border-slate-200 bg-white/60 p-3 text-sm dark:border-slate-800 dark:bg-slate-900">
       <div className={`border-b-2 pb-1 text-center font-bold ${toneCls}`}>{R(title)}</div>
       <div className="grid grid-cols-2">
         <div className={`border-r-2 pr-2 ${toneCls}`}>
-          <div className="py-0.5 text-center text-[10px] font-bold uppercase tracking-wider text-slate-400">Debit</div>
+          <div className="py-0.5 text-center text-[11px] font-bold uppercase tracking-wider text-slate-400">Debit</div>
           {Array.from({ length: rows }, (_, i) => (
             <TRow key={i} item={dr[i]} />
           ))}
         </div>
         <div className="pl-2">
-          <div className="py-0.5 text-center text-[10px] font-bold uppercase tracking-wider text-slate-400">Credit</div>
+          <div className="py-0.5 text-center text-[11px] font-bold uppercase tracking-wider text-slate-400">Credit</div>
           {Array.from({ length: rows }, (_, i) => (
             <TRow key={i} item={cr[i]} />
           ))}
@@ -141,7 +141,7 @@ export function TAccount({ title, dr = [], cr = [], bal, tone }: TAccountProps) 
 export function Statement({ name, title, period, lines }: StatementProps) {
   return (
     <div className="my-4 overflow-x-auto">
-      <div className="min-w-[340px] max-w-xl rounded-xl border border-slate-200 bg-white text-sm dark:border-slate-800 dark:bg-slate-900">
+      <div className="min-w-[340px] max-w-xl rounded-xl border border-slate-200 bg-white/60 text-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="rounded-t-xl bg-accent-700 px-4 py-2 text-center text-white">
           <div className="font-bold">{R(name)}</div>
           <div>{R(title)}</div>
@@ -228,7 +228,7 @@ export function Flow({ steps, title, source = 'From the lecture', extra = false,
                   : 'border-slate-200 hover:border-accent-400 dark:border-slate-700'
             }`}
           >
-            <div className="font-mono text-[10px] font-bold opacity-75">{st.label ?? (numbered ? `Step ${k + 1}` : '')}</div>
+            <div className="font-mono text-[11px] font-bold opacity-75">{st.label ?? (numbered ? `Step ${k + 1}` : '')}</div>
             <div className="font-semibold leading-tight">{R(st.title)}</div>
           </button>
         ))}

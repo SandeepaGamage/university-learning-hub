@@ -178,7 +178,7 @@ export function LessonAnnotations({ lesson, unit, rootRef }: { lesson: Lesson; u
           <div
             role="toolbar"
             aria-label="Highlight the selected words"
-            className="card fixed inset-x-3 bottom-3 z-50 flex animate-fadeUp flex-wrap items-center gap-2 p-2 shadow-lg sm:absolute sm:inset-x-auto sm:bottom-auto sm:-translate-x-1/2"
+            className="glass-pop rounded-2xl fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 flex animate-fadeUp flex-wrap items-center gap-2 p-2 sm:absolute sm:inset-x-auto sm:bottom-auto sm:-translate-x-1/2"
             style={matchMedia('(min-width: 640px)') ? { top: pending.top, left: clampX(pending.left, 150) } : undefined}
             onPointerDown={(e) => {
               usingToolbar.current = true
@@ -207,7 +207,7 @@ export function LessonAnnotations({ lesson, unit, rootRef }: { lesson: Lesson; u
           <div
             role="dialog"
             aria-label={editing.isNew ? 'New highlight' : 'Edit highlight'}
-            className={`card fixed inset-x-3 bottom-3 z-50 max-h-[80vh] animate-fadeUp overflow-y-auto p-4 shadow-xl sm:inset-x-auto sm:bottom-auto sm:w-96 sm:-translate-x-1/2 ${editing.place ? 'sm:absolute' : 'sm:left-1/2 sm:top-24'}`}
+            className={`glass-pop rounded-2xl fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 max-h-[80vh] animate-fadeUp overflow-y-auto p-4 sm:inset-x-auto sm:bottom-auto sm:w-96 sm:-translate-x-1/2 ${editing.place ? 'sm:absolute' : 'sm:left-1/2 sm:top-24'}`}
             style={editing.place && matchMedia('(min-width: 640px)') ? { top: editing.place.top, left: clampX(editing.place.left, 200) } : undefined}
           >
             <HighlightEditor
