@@ -24,7 +24,8 @@
         "This is a listed feature.",
         "This is a listed feature.",
         null
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.professional"
     },
     {
       "key": "gbu100.t4-2",
@@ -48,7 +49,8 @@
         null,
         "Professional writing is objective.",
         "Ambiguity is a feature of BAD writing."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.four-cs"
     },
     {
       "key": "gbu100.t4-3",
@@ -72,7 +74,8 @@
         null,
         "Coherence is about linking ideas; this is one sentence with repetition.",
         "Visibility (mental pictures) is part of clarity, not the main problem."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.four-cs"
     },
     {
       "key": "gbu100.t4-4",
@@ -96,7 +99,8 @@
         "These describe accuracy.",
         "These describe conciseness.",
         "These describe coherence."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.four-cs"
     },
     {
       "key": "gbu100.t4-5",
@@ -108,7 +112,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w4.four-cs"
     },
     {
       "key": "gbu100.t4-6",
@@ -132,7 +137,8 @@
         null,
         "Editing comes last.",
         "Prewriting comes first."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.process"
     },
     {
       "key": "gbu100.t4-7",
@@ -156,7 +162,8 @@
         null,
         "The conclusion comes last.",
         "Appendices are part of a report, at the end."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.process"
     },
     {
       "key": "gbu100.t4-8",
@@ -180,7 +187,8 @@
         "Drafting is writing the first version from the outline.",
         null,
         "Proofreading checks spelling, punctuation, grammar and formatting."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.process"
     },
     {
       "key": "gbu100.t4-9",
@@ -192,7 +200,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w4.process"
     },
     {
       "key": "gbu100.t4-10",
@@ -216,7 +225,8 @@
         "That is an essay.",
         null,
         "Essays are for a generalised audience; reports are for a specific audience."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.essay-vs-report"
     },
     {
       "key": "gbu100.t4-11",
@@ -240,7 +250,8 @@
         "That describes essays.",
         null,
         "Reports often have collective authorship."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.essay-vs-report"
     },
     {
       "key": "gbu100.t4-12",
@@ -252,7 +263,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w4.essay-vs-report"
     },
     {
       "key": "gbu100.t4-13",
@@ -276,7 +288,8 @@
         "This is closer to the executive summary.",
         "These are the middle sections.",
         "This is essay structure."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.structures"
     },
     {
       "key": "gbu100.t4-14",
@@ -300,7 +313,8 @@
         "The introduction sets up background, purpose and scope.",
         null,
         "Recommendations are the final, usually short, section."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.structures"
     },
     {
       "key": "gbu100.t4-15",
@@ -324,7 +338,8 @@
         "Results present the findings.",
         null,
         "The introduction gives background, purpose and scope."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.structures"
     },
     {
       "key": "gbu100.t4-16",
@@ -348,7 +363,8 @@
         null,
         "Background belongs in the introduction.",
         "References come at the end."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.structures"
     },
     {
       "key": "gbu100.t4-17",
@@ -365,7 +381,8 @@
         "Introduction: topic + thesis/argument + outline of main points",
         "Body: main ideas + supporting evidence",
         "Conclusion: restate argument + sum up + big picture"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.structures"
     },
     {
       "key": "gbu100.t4-18",
@@ -389,7 +406,8 @@
         null,
         "It is two positives and one constructive comment.",
         "Not the technique."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.peer"
     },
     {
       "key": "gbu100.t4-19",
@@ -413,7 +431,8 @@
         "That is the “minus”.",
         null,
         "That is the “plus”."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.peer"
     },
     {
       "key": "gbu100.t4-20",
@@ -425,7 +444,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w4.peer"
     },
     {
       "key": "gbu100.t4-21",
@@ -449,7 +469,8 @@
         null,
         "Being descriptive is a tip for GIVING feedback.",
         "“Don’t compare” is a tip for GIVING feedback."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.peer"
     },
     {
       "key": "gbu100.t4-22",
@@ -466,7 +487,80 @@
         "Two specific positive comments",
         "One specific constructive comment",
         "Names two valid tips (e.g. realistic & specific, descriptive, non-judgmental, positive, direct, don’t compare)"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w4.peer"
+    },
+    {
+      "key": "gbu100.w4-warm-professional",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Professional writing should be based on evidence rather than feelings.",
+      "explanation": "That is what \"objective\" means.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w4.professional"
+    },
+    {
+      "key": "gbu100.w4-warm-four-cs",
+      "week": 4,
+      "type": "tf",
+      "prompt": "\"Free gift\" is not concise, because gifts are always free.",
+      "explanation": "Saying the same thing twice is called tautology.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w4.four-cs"
+    },
+    {
+      "key": "gbu100.w4-warm-process",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Checking spelling belongs to the last step of the writing process.",
+      "explanation": "Editing and proofreading come after revising.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w4.process"
+    },
+    {
+      "key": "gbu100.w4-warm-essay-vs-report",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Reports are divided into sections with headings.",
+      "explanation": "That makes it easy to find what you need.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w4.essay-vs-report"
+    },
+    {
+      "key": "gbu100.w4-warm-structures",
+      "week": 4,
+      "type": "tf",
+      "prompt": "The recommendations in a report say what should be done.",
+      "explanation": "The conclusion says what the findings mean.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w4.structures"
+    },
+    {
+      "key": "gbu100.w4-warm-peer",
+      "week": 4,
+      "type": "tf",
+      "prompt": "\"Good job!\" is less useful than a specific comment.",
+      "explanation": "The writer can't tell what was good or what to improve.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w4.peer"
     }
   ]
 }

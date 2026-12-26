@@ -35,6 +35,76 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At one friend's home you take off your shoes at the door. At another's nobody does. Nobody gives you a rule book. You look around and work it out. Those unwritten rules are culture."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **culture** is the shared way a group of people thinks and behaves. A whole country can have one (**macro**), and so can one office (**micro**)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Macro or micro?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"In Japan, people often bow.\" \"At our company, nobody books meetings on Friday.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Japan:** a whole nation. Macro-culture."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**The company:** one organisation. Micro-culture."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Macro is a big group such as a nation. Micro is a smaller group or an organisation."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"You should be on time\" is an unwritten rule in your workplace. What is it called?",
+            "options": [
+              {
+                "text": "A belief",
+                "feedback": "That is what people think is true."
+              },
+              {
+                "text": "An attitude",
+                "feedback": "That is how people feel about something."
+              },
+              {
+                "text": "A norm",
+                "correct": true,
+                "feedback": "Norms are unwritten rules about how to behave."
+              }
+            ]
+          }
+        },
+        {
           "type": "table",
           "header": [
             "",
@@ -78,6 +148,22 @@
             "**Attitudes**: feelings and opinions towards things (e.g. towards authority or punctuality).",
             "**Norms**: unwritten rules of behaviour (e.g. whether you call your manager by their first name)."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Macro = a nation or community. Micro = one group or organisation.",
+                "Culture rests on beliefs, values, attitudes and norms.",
+                "Intercultural communication = people from different cultures working out a shared meaning."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -88,6 +174,93 @@
       "summary": "Acculturation is the meeting of cultures and the changes it causes; Bennett’s model describes six stages: denial, defense/reversal, minimisation, acceptance, adaptation and integration.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what culture is](/units/gbu100/lessons/gbu100.w3.culture)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You taste a new food. First you say, \"That isn't food.\" Then, \"Ours is better.\" Then, \"It's really just like ours.\" Then, \"It's different, and that's fine.\" In the end you cook it yourself and enjoy both."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **Bennett's model** is a staircase. At the bottom people don't see or like other cultures. At the top they feel at home in more than one."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which step is this person on?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Tom says, \"People here greet each other differently from us. It isn't wrong, just different.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Does he ignore the difference?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Does he say everyone is the same?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Does he accept the difference as equally good?** Yes."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That is acceptance, the fourth step."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"Deep down we are all the same, so culture doesn't matter.\" Which stage is this?",
+            "options": [
+              {
+                "text": "Acceptance",
+                "feedback": "At that stage people see real differences and respect them."
+              },
+              {
+                "text": "Minimisation",
+                "correct": true,
+                "feedback": "Differences are played down."
+              },
+              {
+                "text": "Integration",
+                "feedback": "That is feeling at home in more than one culture."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Acculturation** is “the process of the meeting of cultures and the changes which result from such meetings.” Think of an international student arriving in Melbourne: over time they change how they greet people, what they eat, how they speak in class. **Bennett’s developmental model of intercultural sensitivity** describes how people’s attitudes towards cultural difference develop, step by step."
@@ -170,6 +343,22 @@
               "Integration"
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Denial, defense, minimisation, acceptance, adaptation, integration.",
+                "The first three see everything from your own culture. The last three see it as one of many.",
+                "Acculturation = the changes that happen when cultures meet."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -180,6 +369,55 @@
       "summary": "Hofstede defines culture as “the collective programming of the mind”; his six dimensions are power distance, uncertainty avoidance, individualism–collectivism, masculinity–femininity, long/short-term orientation and restraint–indulgence.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what culture is](/units/gbu100/lessons/gbu100.w3.culture)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In one office you call the boss \"Jack\" and tell him his idea won't work. In another you stand up when the boss walks in. Neither is wrong. They have different settings."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **Hofstede** describes a culture with six **sliders**, like the ones on a music player. One slider is about power, one about rules, one about group or self, and so on. No setting is \"better\"."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "In a company, big decisions are always made by the whole group and nobody wants to stand out. Which slider is this?",
+            "options": [
+              {
+                "text": "Collectivism",
+                "correct": true,
+                "feedback": "The group comes first."
+              },
+              {
+                "text": "High individualism",
+                "feedback": "That puts the single person first."
+              },
+              {
+                "text": "Low power distance",
+                "feedback": "That is about how people see bosses and status."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Your lecture covers three models of culture: **Hofstede**, **House** and **Hall**. Geert Hofstede defines culture as “the **collective programming of the mind** which distinguishes the members of one group or category of people from another.” “Programming” means culture is *learned*, like software installed while we grow up, not something we are born with."
@@ -303,6 +541,22 @@
               "text": "Dimensions describe **national averages**, not individuals. Not every Australian is individualist, and not every Japanese person is long-term oriented. Use the dimensions to anticipate differences, not to stereotype people."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Six dimensions: power distance, uncertainty avoidance, individualism, masculinity, long-term orientation, indulgence.",
+                "Limits: old data, one company, people describing themselves.",
+                "They describe national averages, never one person."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -313,6 +567,93 @@
       "summary": "Developed by House and associates, GLOBE is a larger and more complex study than Hofstede’s, drawing on management and leadership studies; it groups cultures into 10 clusters and uses 9 dimensions.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [Hofstede's dimensions](/units/gbu100/lessons/gbu100.w3.hofstede) to compare with."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Hofstede took a photo of the world with one camera. Later a big team came with many cameras and took more photos. You can recognise the same places, but with more detail."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **GLOBE** is a bigger, newer study than Hofstede's. It puts countries into **10 groups** and uses **nine** dimensions instead of six."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Same or new?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Which of these did Hofstede already have: power distance, performance orientation, uncertainty avoidance, humane orientation?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Power distance:** in both."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Uncertainty avoidance:** in both."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Performance orientation** and **humane orientation:** new in GLOBE."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Two overlap and two are new."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Australia, England and Canada are in the same GLOBE cluster. Which one?",
+            "options": [
+              {
+                "text": "Anglo",
+                "correct": true,
+                "feedback": "It also includes New Zealand, Ireland and the United States."
+              },
+              {
+                "text": "Nordic Europe",
+                "feedback": "That has Finland, Sweden and Denmark."
+              },
+              {
+                "text": "Germanic Europe",
+                "feedback": "That has countries such as Austria and the Netherlands."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The **GLOBE** model was developed by Robert House and his associates. Compared with Hofstede, it is a **larger and more complex** study. Like Hofstede, it draws mainly on **management and leadership** studies."
@@ -421,6 +762,22 @@
         {
           "type": "paragraph",
           "text": "**In short (extra):** grouping whole countries into clusters can hide big differences within and between them."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Robert House, larger and more complex than Hofstede.",
+                "10 clusters, nine dimensions. Collectivism is split into two.",
+                "Limit: some countries don't fit neatly into one cluster."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -431,6 +788,89 @@
       "summary": "Hall shows that most of culture is hidden below the surface (the iceberg) and that cultures range from low context (explicit words, written agreements) to high context (meaning in relationships, nonverbal cues, spoken agreements).",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what culture is](/units/gbu100/lessons/gbu100.w3.culture)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your mum looks at the full sink and says, \"The kitchen is interesting today.\" She means, \"Wash the dishes.\" A stranger would miss it. You know her, so you don't."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** in a **high-context** culture a lot is **not said**, and you're expected to understand from the situation. In a **low-context** culture people **say it directly**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "\"It may be difficult\"",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A supplier answers your request with, \"It may be difficult.\" How do you read that?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Low-context reading:** difficult, but possible."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**High-context reading:** a polite \"no\"."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What should you do?** Ask gently: \"Would another date suit you better?\""
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The words are the same. The culture changes the meaning."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company wants everything in a written contract with clear details. What does this suggest?",
+            "options": [
+              {
+                "text": "Low context",
+                "correct": true,
+                "feedback": "The meaning is in the words, so they are written down clearly."
+              },
+              {
+                "text": "High context",
+                "feedback": "There, trust and relationships count for more than the paper."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -576,6 +1016,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Iceberg: most of culture is hidden, even from ourselves.",
+                "High context: read between the lines. Low context: say it directly.",
+                "Better intercultural communication is necessary, but not enough on its own."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -586,6 +1042,93 @@
       "summary": "Good notes help you organise, focus, record and think critically; capture information as summaries, paraphrases and quotations, always keeping full bibliographic details, notes and your own comments.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know how to [choose good sources](/units/gbu100/lessons/gbu100.w2.evaluate)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You read a great article on Monday. On Friday you need one fact from it, and you can't remember where it was. You search for an hour. One line in a notebook would have saved you."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** good notes answer three questions: **where** did it come from, **what** does it say, and **what do I think** about it?"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One useful note",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You read a 2019 book by Lee about sleep and marks."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Where:** Lee, 2019, title, publisher, page 14."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What it says (own words):** students who sleep longer often get better marks."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What I think:** good for my second point. Does it cover adults too?"
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Now you can find it, use it and reference it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What should you always write down first?",
+            "options": [
+              {
+                "text": "Your opinion",
+                "feedback": "Useful, but it isn't the most urgent thing."
+              },
+              {
+                "text": "Where the information came from",
+                "correct": true,
+                "feedback": "Without it you can't reference the source or find it again."
+              },
+              {
+                "text": "The whole text word for word",
+                "feedback": "That takes long and makes plagiarism more likely."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Note-taking can help you:"
@@ -648,6 +1191,22 @@
             "Is the author saying anything I disagree with, or that contradicts other authors?",
             "What conclusions can I make from the points being made?"
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Three ways to capture ideas: summarise, paraphrase, quote.",
+                "Always write down the source details.",
+                "Add your own comments beside the notes."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -658,6 +1217,93 @@
       "summary": "Paraphrasing is using your own words to express another author’s idea while keeping the same meaning; use several strategies (synonyms, new structure, new order…) and always add a citation.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [good notes](/units/gbu100/lessons/gbu100.w3.notes) first."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A friend asks, \"What did the teacher say?\" You don't repeat every word. You say it **your** way, and your friend understands the same thing. You just paraphrased."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **paraphrasing** is saying the **same idea** in **your own words**, at about the same length, and still telling the reader whose idea it was."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "From original to paraphrase",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Original (made up for practice): \"Regular exercise improves the concentration of students\" (Park, 2020)."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Understand it:** moving often helps students focus."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Change words and structure:** \"Students who are active often find it easier to focus.\""
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Keep the source:** add (Park, 2020)."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"Students who are active often find it easier to focus (Park, 2020).\""
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You swap three words for synonyms and keep everything else. Is that a good paraphrase?",
+            "options": [
+              {
+                "text": "Yes, the words are different",
+                "feedback": "Only three of them. The sentence is still the author's."
+              },
+              {
+                "text": "No, the structure is still copied",
+                "correct": true,
+                "feedback": "This is called patchwriting. Change the structure too."
+              },
+              {
+                "text": "Yes, if you leave out the citation",
+                "feedback": "Leaving out the citation makes it worse."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Why paraphrase or summarise?** To use outside sources to build your argument, avoid plagiarism, understand the text better, and improve your English writing and speaking."
@@ -782,6 +1428,22 @@
           "component": "gbu100.ParaphraseChecker",
           "frame": "card",
           "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Own words, own structure, same meaning, plus a citation.",
+                "About the same length as the original.",
+                "Two classic errors: changing too little, or changing the meaning."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -792,6 +1454,55 @@
       "summary": "A summary identifies only the most important points of a text, is much shorter than the original, uses your own words (but keeps technical terms), uses reporting verbs and includes an in-text citation.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [paraphrasing](/units/gbu100/lessons/gbu100.w3.paraphrase)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You watch a two-hour film and a friend asks what it was about. You tell them in 20 seconds. You leave out the car chase, but not who won."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **summary** is **much shorter** than the original and keeps only the **main points**. A paraphrase keeps everything and stays about the same length."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You turn a whole article into four sentences. What have you written?",
+            "options": [
+              {
+                "text": "A summary",
+                "correct": true,
+                "feedback": "Much shorter, with only the main points."
+              },
+              {
+                "text": "A paraphrase",
+                "feedback": "That stays about as long as the original."
+              },
+              {
+                "text": "A quotation",
+                "feedback": "That copies the exact words."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -896,6 +1607,22 @@
         {
           "type": "paragraph",
           "text": "**Need help?** Resources are in the Study Skills tab on the Student Hub page in Moodle, or contact the Academic Support Officer (acsupport@pia.edu.au). Use a dictionary and thesaurus, and remember that paraphrasing and summarising take practice."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Summary = short, main points only. Paraphrase = same length, all the ideas.",
+                "Both need your own words and a citation.",
+                "Keep technical terms as they are."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -906,6 +1633,93 @@
       "summary": "Referencing credits sources, lets readers find them, strengthens your argument and avoids plagiarism; APA 7th uses author–date in-text citations plus an alphabetical, double-spaced reference list with hanging indents.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [paraphrasing](/units/gbu100/lessons/gbu100.w3.paraphrase) and [academic integrity](/units/gbu100/lessons/gbu100.w1.integrity)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A friend says, \"This café is the best in town!\" You ask, \"Says who?\" If it's a chef with 20 years of experience, you believe it more. A reference answers \"Says who?\" for your reader."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** every source appears **twice**: a **short** note in your text (author, year) and the **full** details in the list at the end. The short one helps the reader find the full one."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One source, two places",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You use an idea from a 2019 book by two authors, Mason and Missingham."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**In your text:** (Mason & Missingham, 2019)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**If you copy the exact words:** add quotation marks and the page number."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**At the end:** the full entry with the title and publisher, in alphabetical order."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Short in the text, complete in the list."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "When do you need a page or paragraph number?",
+            "options": [
+              {
+                "text": "For every citation",
+                "feedback": "For a paraphrase, the author and year are enough."
+              },
+              {
+                "text": "Never in APA 7",
+                "feedback": "Direct quotations need it."
+              },
+              {
+                "text": "When you copy the exact words",
+                "correct": true,
+                "feedback": "The reader must be able to find that exact place."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1089,6 +1903,22 @@
             "Be consistent; record the details of every source; know exactly which ideas come from which source.",
             "Make notes as bullet points rather than complete sentences, and write from your notes rather than directly from the source (this helps you paraphrase).",
             "Check you cited everything you used, and double-check the reference list against your in-text citations."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "In text: author and year. Add the page for a direct quotation.",
+                "Reference list: new page, alphabetical, double-spaced, hanging indent.",
+                "APA 7: three or more authors use \"et al.\" The slide says it differently, so check the note above."
+              ]
+            }
           ]
         }
       ]

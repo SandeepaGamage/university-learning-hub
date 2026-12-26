@@ -25,7 +25,8 @@
         "This IS a feature: products are identical.",
         "This IS a feature: there are no barriers to entry.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.perfect"
     },
     {
       "key": "eco100.t5-t2",
@@ -50,7 +51,8 @@
         "Products are identical in perfect competition.",
         "Each firm has a tiny market share.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.perfect"
     },
     {
       "key": "eco100.t5-t3",
@@ -75,7 +77,8 @@
         "The firms are small, not large.",
         "Products are differentiated, not homogeneous (that is perfect competition).",
         "Few firms describes oligopoly."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopolistic"
     },
     {
       "key": "eco100.t5-t4",
@@ -88,7 +91,8 @@
       "sourceRef": "T5 Market Structure tutorial, MCQ 4",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "eco100.w5.monopolistic"
     },
     {
       "key": "eco100.t5-t5",
@@ -102,7 +106,8 @@
       "kind": "concept",
       "difficulty": "medium",
       "note": "The tutorial answer key says True. Standard economics says False. Ask your tutor.",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w5.monopolistic"
     },
     {
       "key": "eco100.t5-t6",
@@ -127,7 +132,8 @@
         null,
         "That describes perfect or monopolistic competition.",
         "True but incomplete: the best answer also mentions the high concentration ratio."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.oligopoly"
     },
     {
       "key": "eco100.t5-t7",
@@ -152,7 +158,8 @@
         "Many firms describes competitive structures.",
         "That is perfect competition.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.oligopoly"
     },
     {
       "key": "eco100.t5-t8",
@@ -177,7 +184,8 @@
         "Price leadership is when one firm sets the price and others follow.",
         "Collusion is an agreement to fix prices or output.",
         "Coke and Pepsi are an oligopoly, not monopolistic competition."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.oligopoly"
     },
     {
       "key": "eco100.t5-t9",
@@ -202,7 +210,8 @@
         "Some oligopolies sell identical products.",
         "Some oligopolies sell differentiated products.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.oligopoly"
     },
     {
       "key": "eco100.t5-t10",
@@ -227,7 +236,8 @@
         "There is only one producer.",
         null,
         "There is only one supplier."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-t11",
@@ -252,7 +262,8 @@
         null,
         "That is a resource monopoly.",
         "Patents create legal monopolies."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-t12",
@@ -277,7 +288,8 @@
         "That needs many competing firms.",
         null,
         "That needs many sellers of an identical product."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-w1",
@@ -298,7 +310,8 @@
         "TC = 100 + TVC: 220, 300, 390, 530, 690.",
         "Profit = TR − TC: −70, 0, 60, 70, 60.",
         "The highest profit is $70, at Q = 4. (Check: MC of the 4th unit = $140 < $150, MC of the 5th = $160 > $150.)"
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.sr-decisions"
     },
     {
       "key": "eco100.t5-w1b",
@@ -317,7 +330,8 @@
       "steps": [
         "At Q = 2: TR = $300, TC = 100 + 200 = $300.",
         "Profit = 0, so the firm breaks even."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.sr-decisions"
     },
     {
       "key": "eco100.t5-w2",
@@ -342,7 +356,8 @@
         null,
         "In the short run, staying open while P > AVC makes the loss smaller than shutting down.",
         "The rule applies to all firms, and it is about the time period."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.sr-decisions"
     },
     {
       "key": "eco100.t5-w3",
@@ -367,7 +382,8 @@
         null,
         "Industry demand is not vertical.",
         "The individual firm is a price taker, so its curve is flat."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.perfect"
     },
     {
       "key": "eco100.t5-wb1",
@@ -394,7 +410,8 @@
         "This IS true: no barriers to entry.",
         "This IS true: P = MC and P = minimum ATC in the long run.",
         "This IS true: products are identical."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.perfect"
     },
     {
       "key": "eco100.t5-wb3",
@@ -421,7 +438,8 @@
         null,
         "AR = MC is the profit-maximising rule, not break-even.",
         "This has no special meaning."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.sr-decisions"
     },
     {
       "key": "eco100.t5-wb4",
@@ -448,7 +466,8 @@
         "It WILL try to minimise its loss.",
         "It WILL shut down if P < AVC.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.sr-decisions"
     },
     {
       "key": "eco100.t5-wb5",
@@ -475,7 +494,8 @@
         "They ARE productively efficient (minimum ATC).",
         "They DO minimise costs.",
         "The market DOES clear where S = D."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.perfect"
     },
     {
       "key": "eco100.t5-wb6",
@@ -502,7 +522,8 @@
         "This IS a source of monopoly power.",
         "This IS a way monopolies are created.",
         "This IS a barrier to entry."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-wb7",
@@ -529,7 +550,8 @@
         "True according to the workshop.",
         null,
         "True: many are publicly owned or regulated."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-wb8",
@@ -556,7 +578,8 @@
         null,
         "This creates a legal monopoly.",
         "High set-up costs are a barrier to entry."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-wb9",
@@ -583,7 +606,8 @@
         "It usually does not produce at minimum ATC.",
         null,
         "It supplies LESS output."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-wb10",
@@ -610,7 +634,8 @@
         "Correct: substitutes and new entrants appear over time.",
         "Correct: it has strong pricing power.",
         "Correct: regulation is a real threat."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopoly"
     },
     {
       "key": "eco100.t5-g1",
@@ -635,7 +660,8 @@
         null,
         "A’s choice is a best response, but B would also switch to cheating.",
         "Both cheating is a Nash equilibrium: neither wants to change alone."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.game-theory"
     },
     {
       "key": "eco100.t5-g2",
@@ -660,7 +686,8 @@
         null,
         "Both players can be in equilibrium together.",
         "Nash equilibrium is about non-cooperative choices."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.game-theory"
     },
     {
       "key": "eco100.t5-g3",
@@ -685,7 +712,8 @@
         null,
         "Firm size is irrelevant.",
         "Dominant strategies often break collusion."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.game-theory"
     },
     {
       "key": "eco100.t5-l1",
@@ -710,7 +738,8 @@
         null,
         "Maximum revenue is not maximum profit, because costs matter too.",
         "Fixed costs do not affect the output decision."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.sr-decisions"
     },
     {
       "key": "eco100.t5-l2",
@@ -735,7 +764,8 @@
         null,
         "Firms making losses leave, so losses do not last.",
         "Free entry removes profit, unlike a monopoly."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopolistic"
     },
     {
       "key": "eco100.t5-e1",
@@ -759,7 +789,8 @@
         null,
         "There are four main banks, not one.",
         "The banking market is dominated by a few large firms."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.oligopoly"
     },
     {
       "key": "eco100.t5-e2",
@@ -783,7 +814,8 @@
         null,
         "There are many cafés, not a few dominant ones.",
         "There are many sellers."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.monopolistic"
     },
     {
       "key": "eco100.t5-e3",
@@ -801,7 +833,8 @@
       "steps": [
         "Profit per unit = P − ATC = 20 − 16 = $4.",
         "Total profit = 4 × 50 = $200."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w5.sr-decisions"
     },
     {
       "key": "eco100.t5-e4",
@@ -813,7 +846,114 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w5.monopoly"
+    },
+    {
+      "key": "eco100.w5-warm-intro",
+      "week": 5,
+      "type": "mcq",
+      "prompt": "Which market structure has only one seller?",
+      "explanation": "\"Mono\" means one.",
+      "options": [
+        "Oligopoly",
+        "Monopoly",
+        "Monopolistic competition"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "An oligopoly has a few large sellers.",
+        null,
+        "Despite the name, it has many sellers."
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.intro"
+    },
+    {
+      "key": "eco100.w5-warm-perfect",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A firm in perfect competition is a price taker.",
+      "explanation": "It is too small to change the market price.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.perfect"
+    },
+    {
+      "key": "eco100.w5-warm-sr-decisions",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In the short run, a firm may keep operating even while it makes a loss.",
+      "explanation": "If the price covers its variable costs, staying open loses less than closing.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.sr-decisions"
+    },
+    {
+      "key": "eco100.w5-warm-monopolistic",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Firms in monopolistic competition sell products that are similar but not identical.",
+      "explanation": "Cafés and hairdressers are good examples.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.monopolistic"
+    },
+    {
+      "key": "eco100.w5-warm-oligopoly",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In an oligopoly, one firm's decision affects the profits of its rivals.",
+      "explanation": "That is what mutual interdependence means.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.oligopoly"
+    },
+    {
+      "key": "eco100.w5-warm-game-theory",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In a Nash equilibrium, no player can do better by changing their choice alone.",
+      "explanation": "Each player is already doing the best they can, given what the other is doing.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.game-theory"
+    },
+    {
+      "key": "eco100.w5-warm-monopoly",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A monopoly can charge any price and still sell the same amount.",
+      "explanation": "Demand still slopes down. A higher price means fewer sales.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.monopoly"
+    },
+    {
+      "key": "eco100.w5-warm-compare",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Consumers usually get the lowest prices in perfect competition.",
+      "explanation": "Many firms compete, so nobody can charge more than the market price.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w5.compare"
     }
   ]
 }

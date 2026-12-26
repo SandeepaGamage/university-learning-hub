@@ -64,6 +64,51 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the law of demand](/units/eco100/lessons/eco100.w2.demand): when the price goes up, people buy less. This topic asks **how much** less."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Petrol goes up 10%. You sigh and fill the tank anyway. One brand of chocolate goes up 10%. You pick up the brand next to it. The rise was the same, and your reaction was not."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **elasticity** is how much people **react** to a price change. A big reaction is **elastic**, like a rubber band. A small reaction is **inelastic**, like a stiff rope."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The price of a magazine goes up 10% and sales fall 30%. What is demand?",
+            "options": [
+              {
+                "text": "Elastic",
+                "correct": true,
+                "feedback": "Sales changed by much more than the price. 30 ÷ 10 = 3, which is bigger than 1."
+              },
+              {
+                "text": "Inelastic",
+                "feedback": "That would be a fall of less than 10%."
+              }
+            ]
+          }
+        },
+        {
           "type": "concept",
           "title": "Price elasticity of demand",
           "source": "Week 3, slides 3–5",
@@ -165,6 +210,22 @@
               "text": "Q3: hamburger price +25%, quantity demanded −50% → PED = 50 ÷ 25 = **2 → elastic**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "PED = % change in quantity ÷ % change in price. Quantity goes on top.",
+                "Ignore the minus sign. Above 1 is elastic. Below 1 is inelastic.",
+                "Elastic means a strong reaction."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -175,6 +236,55 @@
       "summary": "Midpoint PED = \\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(P2 + P1) ÷ (P2 − P1)\\]. $10→$9 with Q 2→3 gives −3.8 → elastic.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what PED means](/units/eco100/lessons/eco100.w3.ped)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A jacket goes from $40 to $60. The shop says \"up 50%\". Next week it goes back to $40 and the shop says \"down 33%\". The same $20 gives two different answers, because each one started from a different number."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** to avoid that, compare the change with the number **in the middle**. Then going up and coming down give the same answer."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is the middle of $40 and $60, and what is the midpoint change?",
+            "options": [
+              {
+                "text": "Middle $50, change 40%",
+                "correct": true,
+                "feedback": "($40 + $60) ÷ 2 = $50, and $20 ÷ $50 = 40%."
+              },
+              {
+                "text": "Middle $40, change 50%",
+                "feedback": "$40 is the starting price, not the middle."
+              },
+              {
+                "text": "Middle $60, change 33%",
+                "feedback": "$60 is the end price."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "When you’re given actual prices and quantities instead of percentages, you need to work out the percentage changes yourself. The lecture uses the **midpoint (arc) method**."
@@ -310,6 +420,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Use midpoint when you are given prices and quantities, not percentages.",
+                "Quantity part: difference ÷ sum. Price part: sum ÷ difference.",
+                "Do one part at a time, then multiply."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -320,6 +446,99 @@
       "summary": "|PED| > 1 elastic (flat curve); < 1 inelastic (steep); = 1 unit elastic; = 0 perfectly inelastic (vertical); = ∞ perfectly elastic (horizontal).",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [PED](/units/eco100/lessons/eco100.w3.ped)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of three friends when plans change. One always goes along with anything. One won't move at all. Most are somewhere in between. Buyers are the same when a price changes."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **flatter** the demand curve, the more people react. The **steeper** it is, the less they react. A straight-up line means they don't react at all."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Sorting by the number",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "PEDs (without the minus sign): 0.3, 1, 2.5 and 0. Name each one."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**0.3** is below 1, so it is inelastic (steep)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**1** is exactly 1, so it is unit elastic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**2.5** is above 1, so it is elastic (flat)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**0** means no reaction at all, so it is perfectly inelastic (vertical)."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Compare the number with 1 and you have the name."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Someone needs a medicine to stay alive and buys the same amount at any price. What does the demand curve look like?",
+            "options": [
+              {
+                "text": "Flat",
+                "feedback": "A flat curve means people react strongly."
+              },
+              {
+                "text": "Sloping up",
+                "feedback": "Demand curves don't slope up."
+              },
+              {
+                "text": "Straight up",
+                "correct": true,
+                "feedback": "The quantity never changes, so the line is vertical."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "header": [
@@ -388,6 +607,22 @@
               "text": "**I**nelastic curves stand up like the letter **I** (steep/vertical). **E**lastic curves lie flat."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Above 1: elastic, flat. Below 1: inelastic, steep. Equal to 1: unit elastic.",
+                "0 is vertical (no reaction). Infinity is horizontal.",
+                "Memory trick: Inelastic stands up like the letter I."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -398,6 +633,55 @@
       "summary": "1) Necessity (inelastic) vs luxury (elastic). 2) Close substitutes → elastic. 3) Bigger share of income → elastic. 4) Longer time period → more elastic.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know what [elastic and inelastic](/units/eco100/lessons/eco100.w3.classify) mean."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your bus pass goes up $2. You need the bus, so you pay. A new game goes up $20. You wait for a sale. You reacted differently because one is easy to give up and the other isn't."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** every factor here asks the same question: \"**How easy is it for buyers to say no?**\" Easy to say no means elastic. Hard to say no means inelastic."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which has the most elastic demand?",
+            "options": [
+              {
+                "text": "Food in general",
+                "feedback": "Everyone has to eat, so it is hard to say no."
+              },
+              {
+                "text": "One brand of yoghurt",
+                "correct": true,
+                "feedback": "There are many other brands right beside it."
+              },
+              {
+                "text": "Electricity",
+                "feedback": "People need it and can't easily switch to something else."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Slide 9 lists four factors. Each one is really asking: “How easily can buyers react to a price change?”"
@@ -617,6 +901,22 @@
               "text": "Teabags are **more elastic**; the dentist has the **steeper** (inelastic) demand curve."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Needs are inelastic. Luxuries are elastic.",
+                "More substitutes, bigger share of income, more time: more elastic.",
+                "A single brand is more elastic than the whole category."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -627,6 +927,55 @@
       "summary": "TR = P × Q. Elastic: P and TR move in opposite directions (cut price to raise TR). Inelastic: same direction (raise price to raise TR). Unit elastic: TR unchanged and at its maximum.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [PED](/units/eco100/lessons/eco100.w3.ped). Total revenue is just price × quantity."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You sell 10 bracelets at $10 and make $100. You try $8. If 11 people buy, you make $88. If 20 people buy, you make $160. The same price cut can be a bad idea or a great one. It depends on how many extra people come."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** when buyers react **strongly** (elastic), cutting the price brings in **more** money. When they react **weakly** (inelastic), cutting the price brings in **less**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Demand for a train is inelastic. The company wants more revenue. What should it do?",
+            "options": [
+              {
+                "text": "Lower the fare",
+                "feedback": "Few extra people would come, and everyone would pay less."
+              },
+              {
+                "text": "Raise the fare",
+                "correct": true,
+                "feedback": "Most people still travel, and each one pays more."
+              },
+              {
+                "text": "Nothing works",
+                "feedback": "The total revenue test shows that raising the fare works here."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Slide 13 defines three revenue ideas you need for this topic and Topic 5:"
@@ -743,6 +1092,22 @@
               "text": "PED = **−0.75 (inelastic)**. TR rises from $500 to $600, so **yes**, raising fares increases revenue."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Total revenue = price × quantity.",
+                "Price and revenue move the same way: inelastic. Opposite ways: elastic.",
+                "More revenue is not the same as more profit."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -753,6 +1118,93 @@
       "summary": "On a straight-line demand curve, the top part is elastic, the middle is unit elastic (TR is at its maximum) and the bottom part is inelastic. As price goes down, PED decreases.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [PED as a percentage](/units/eco100/lessons/eco100.w3.ped) and [total revenue](/units/eco100/lessons/eco100.w3.tr)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "One more sale is a big deal if you sell 2 a day. It is half as many again. If you sell 200 a day, you hardly notice. The extra sale is the same size, but the **percentage** is very different."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** elasticity uses percentages. So on the same straight line, buyers look very reactive at the **top** (few sales) and hardly reactive at the **bottom** (many sales)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Same step, two places",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A line where every $1 cut brings 1 more sale. Compare $9 → $8 (1 → 2 sales) with $2 → $1 (8 → 9 sales)."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Top:** the price changes by about 12% and sales by about 67%. A big reaction, so elastic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Bottom:** the price changes by about 67% and sales by about 12%. A small reaction, so inelastic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Slope:** the same in both places."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Percentages use the midpoint method. The slope stays the same while the elasticity changes."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Where on a straight demand curve is total revenue highest?",
+            "options": [
+              {
+                "text": "In the middle",
+                "correct": true,
+                "feedback": "That is where PED equals 1, and revenue is at its peak."
+              },
+              {
+                "text": "At the top",
+                "feedback": "Prices are high there, but very little is sold."
+              },
+              {
+                "text": "At the bottom",
+                "feedback": "A lot is sold there, but for almost nothing."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "A common surprise: a straight demand curve has the same *slope* everywhere but **not** the same elasticity. Slide 16 shows that the top half is elastic, the middle point is unit elastic, and the bottom half is inelastic."
@@ -777,6 +1229,22 @@
         {
           "type": "paragraph",
           "text": "This gives the **hill-shaped total revenue curve**: TR rises while demand is elastic, reaches its **maximum where |PED| = 1**, and then falls when demand becomes inelastic. So a firm wanting the most revenue should not cut its price into the inelastic part of its demand curve."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Straight line: same slope, changing elasticity.",
+                "Top half elastic, middle unit elastic, bottom half inelastic.",
+                "Revenue is highest where PED = 1."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -787,6 +1255,55 @@
       "summary": "IED = %ΔQd ÷ %ΔIncome. Positive → normal good; negative → inferior good. Wine: income $600→$800, bottles 7→5, IED = −1.17 → inferior.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [normal and inferior goods](/units/eco100/lessons/eco100.w2.determinants-d)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You get your first full-time job. You start eating out more and stop buying instant noodles. Your income went up. One thing went up with it, and the other went down."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **income elasticity** asks, \"when people earn more, do they buy more or less of this?\" **Plus** means more (normal good). **Minus** means less (inferior good)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The income elasticity of bus travel is −0.5. What does the minus sign tell you?",
+            "options": [
+              {
+                "text": "Buses are badly made",
+                "feedback": "\"Inferior\" says nothing about quality."
+              },
+              {
+                "text": "You should ignore it, as you do for PED",
+                "feedback": "For income elasticity the sign is the answer."
+              },
+              {
+                "text": "When incomes rise, people take the bus less",
+                "correct": true,
+                "feedback": "Minus means the opposite direction, so it is an inferior good."
+              }
+            ]
+          }
+        },
         {
           "type": "formula",
           "expression": "IED = %ΔQd ÷ %ΔIncome = \\[(Q2 − Q1) ÷ (Q2 + Q1)\\] × \\[(Y2 + Y1) ÷ (Y2 − Y1)\\]",
@@ -893,6 +1410,22 @@
         {
           "type": "paragraph",
           "text": "Slide 22’s example works the same way: income $80,000 → $120,000; Good X 12 → 4 gives IED = −2.50 (inferior); Good Y 4 → 5 gives IED = 0.56 (normal)."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "IED = % change in quantity ÷ % change in income.",
+                "Plus = normal good. Minus = inferior good.",
+                "Never drop the sign."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -903,6 +1436,51 @@
       "summary": "CED = %ΔQd of good X ÷ %ΔP of good Y. Positive → substitutes; negative → complements. Mutton price $15→$18, beef 100→150 kg: CED = +2.2 → substitutes.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [substitutes and complements](/units/eco100/lessons/eco100.w2.determinants-d)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Butter gets dear, so you buy more margarine. Phones get dear, so fewer people buy phones, and fewer buy phone cases too. One price changed, and a **different** product's sales moved."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **cross elasticity** asks, \"when the price of **that** changes, what happens to sales of **this**?\" **Plus** means they replace each other. **Minus** means they are used together."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The price of tea rises and coffee sales rise. What sign is the cross elasticity?",
+            "options": [
+              {
+                "text": "Negative",
+                "feedback": "That happens when the two are used together."
+              },
+              {
+                "text": "Positive",
+                "correct": true,
+                "feedback": "Both went up, so they moved the same way. They are substitutes."
+              }
+            ]
+          }
+        },
         {
           "type": "formula",
           "expression": "CED = %ΔQx ÷ %ΔPy = \\[(Qx2 − Qx1) ÷ (Qx2 + Qx1)\\] × \\[(Py2 + Py1) ÷ (Py2 − Py1)\\]",
@@ -1067,6 +1645,22 @@
               "text": "A 14% rise in the price of scallops cuts quantity demanded of scallops by 24% and raises quantity demanded of prawns by 20%. PED of scallops = −24 ÷ 14 = **−1.71 (elastic)**. CED (prawns w.r.t. scallop price) = +20 ÷ 14 = **+1.43 → substitutes**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "CED = % change in quantity of X ÷ % change in price of Y.",
+                "Plus = substitutes. Minus = complements.",
+                "Two different products are always involved."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1077,6 +1671,93 @@
       "summary": "PES = %ΔQs ÷ %ΔP (positive). Supply is elastic when producers have spare capacity, high inventories and time to add inputs; inelastic when at full capacity, low stock, short run.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the law of supply](/units/eco100/lessons/eco100.w2.supply)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A cookie seller gets twice as many orders. She bakes a second tray and is done by lunch. A mango farmer gets twice as many orders. New trees take years to grow. Both would like to sell more. Only one can."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **elasticity of supply** is how easily **sellers** can make more when the price goes up."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fast or slow?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The price rises by 10%. A T-shirt printer makes 25% more. A vineyard makes 1% more."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**T-shirts:** 25 ÷ 10 = 2.5. Above 1, so supply is elastic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Wine:** 1 ÷ 10 = 0.1. Below 1, so supply is inelastic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Why?** The printer has spare machines. Vines need years."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The easier it is to make more, the more elastic the supply."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What makes supply more elastic?",
+            "options": [
+              {
+                "text": "A factory already running day and night",
+                "feedback": "It has no room to make more."
+              },
+              {
+                "text": "A warehouse full of stock",
+                "correct": true,
+                "feedback": "The seller can offer more straight away."
+              },
+              {
+                "text": "Having less time to react",
+                "feedback": "With less time, it is harder to change."
+              }
+            ]
+          }
+        },
         {
           "type": "formula",
           "expression": "PES = %ΔQs ÷ %ΔP",
@@ -1160,6 +1841,22 @@
               "text": "Perfectly inelastic supply (PES = 0) is a vertical line, e.g. the number of seats at a sold-out stadium. Perfectly elastic supply (PES = ∞) is horizontal. In between, a flatter supply curve is more elastic and a steeper one is more inelastic. Slide 41 mentions drawing these, though the curves are not shown in the slides."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "PES = % change in quantity supplied ÷ % change in price. It is positive.",
+                "Spare capacity, stock and time make supply more elastic.",
+                "Full capacity and slow production make it inelastic."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1170,6 +1867,93 @@
       "summary": "PED: use absolute value, > 1 elastic, < 1 inelastic. CED: + substitutes, − complements. IED: + normal, − inferior. PES: + always.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This page puts [PED](/units/eco100/lessons/eco100.w3.ped), [IED](/units/eco100/lessons/eco100.w3.ied), [CED](/units/eco100/lessons/eco100.w3.ced) and [PES](/units/eco100/lessons/eco100.w3.pes) side by side."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Four friends ask you about a café. \"What if you raise your prices?\" \"What if people get richer?\" \"What if the shop next door gets cheaper?\" \"How fast can you make more?\" They are four different questions, and each has its own elasticity."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** before you calculate anything, ask **what changed**. Own price is PED. Income is IED. Another product's price is CED. A seller reacting is PES."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which one do I use?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"Incomes rise 5% and restaurant visits rise 10%.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What changed first?** Income. So it is IED."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Calculate:** 10 ÷ 5 = +2."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Use the right words:** plus means a normal good."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "IED = +2, a normal good. The words \"elastic demand\" or \"substitutes\" don't belong here."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"The price of beef rises and people buy more chicken.\" Which elasticity is this?",
+            "options": [
+              {
+                "text": "CED",
+                "correct": true,
+                "feedback": "The price of one product changed the sales of another."
+              },
+              {
+                "text": "PED",
+                "feedback": "That is about the product's own price."
+              },
+              {
+                "text": "IED",
+                "feedback": "Nobody's income changed."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1257,6 +2041,22 @@
             {
               "type": "paragraph",
               "text": "Your demand for brandy rises when whisky gets dearer → CED is **positive** → brandy and whisky are **substitutes**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Own price: PED (elastic or inelastic).",
+                "Income: IED (normal or inferior). Other product's price: CED (substitutes or complements).",
+                "Sellers: PES (elastic or inelastic)."
+              ]
             }
           ]
         }

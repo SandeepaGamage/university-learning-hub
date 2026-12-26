@@ -25,7 +25,8 @@
         null,
         "Cash is exchanged for equipment.",
         "Business cash leaves the business: recorded as drawings."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m2",
@@ -50,7 +51,8 @@
         "Nothing has been paid, and inventory is an asset, not an expense.",
         "This is what happens when the goods arrive on credit, not when the order is placed.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m3",
@@ -76,7 +78,8 @@
         "“Business event” is not the term used for something recorded in the books.",
         "The insurance itself is personal, but because business money paid it the business must record it (as drawings).",
         "One of the options is correct."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m4",
@@ -101,7 +104,8 @@
         "The company credit card is used, so the business records it (as drawings).",
         "Business wages paid by the business are a business transaction.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m5",
@@ -126,7 +130,8 @@
         null,
         "A meeting is not an exchange.",
         "No work has been done yet."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m6",
@@ -151,7 +156,8 @@
         "Many transactions do not touch the income statement.",
         null,
         "This has no meaning in accounting."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.debit-credit"
     },
     {
       "key": "acc100.t2-m7",
@@ -176,7 +182,8 @@
         "Equipment is not an expense and accounts payable is not an asset.",
         "Accounts payable is a liability; inventory is an asset.",
         "Inventory is an asset until it is sold."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.accounts"
     },
     {
       "key": "acc100.t2-m8",
@@ -201,7 +208,8 @@
         "Not necessarily; if there are no liabilities, assets equal equity.",
         "They are always equal, never less.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m9",
@@ -226,7 +234,8 @@
         "Double underlines mark final totals, not double entry.",
         "Double-counting would be an error.",
         "Checking is good practice but not what “double entry” means."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.debit-credit"
     },
     {
       "key": "acc100.t2-m10",
@@ -251,7 +260,8 @@
         "Inventory is the asset received, not the liability.",
         "Supplies are an asset.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.accounts"
     },
     {
       "key": "acc100.t2-m11",
@@ -276,7 +286,8 @@
         null,
         "That is how LILY records it, not Rose.",
         "Services income goes in the income statement, not the balance sheet."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.accounts"
     },
     {
       "key": "acc100.t2-m12",
@@ -301,7 +312,8 @@
         "Paying reduces cash.",
         null,
         "Expenses reduce profit."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m13",
@@ -326,7 +338,8 @@
         null,
         "The vehicle is bought, so it increases.",
         "Cash is paid out, so it decreases."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m14",
@@ -351,7 +364,8 @@
         null,
         "That is total assets.",
         "Check your addition: equity = 57,200 − 32,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-m15",
@@ -376,7 +390,8 @@
         "Expenses increase with a DEBIT.",
         null,
         "Liabilities increase with a CREDIT."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.rules"
     },
     {
       "key": "acc100.t2-m16",
@@ -401,7 +416,8 @@
         null,
         "It was paid in cash, not bought on credit.",
         "Furniture lasts for years, so it is an asset, not an expense."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.journal"
     },
     {
       "key": "acc100.t2-m17",
@@ -426,7 +442,8 @@
         "Ignores the $7,000 owed; inventory received is $15,000.",
         null,
         "Debits and credits do not balance (8,000 vs 22,000)."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.journal"
     },
     {
       "key": "acc100.t2-m18",
@@ -451,7 +468,8 @@
         "True: it is a check of arithmetic accuracy.",
         "True.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.trial-balance"
     },
     {
       "key": "acc100.t2-m19",
@@ -476,7 +494,8 @@
         "That double-counts some balances.",
         "Recheck the addition of the asset balances.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.trial-balance"
     },
     {
       "key": "acc100.t2-m20",
@@ -501,7 +520,8 @@
         "Only if one side were recorded and the other missed.",
         "Only if one side were recorded on the wrong side.",
         "No."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.trial-balance"
     },
     {
       "key": "acc100.t2-s4-5",
@@ -514,7 +534,8 @@
       "sourceRef": "Tutorial 2 (Ch 4), Ch 4 Q4.5",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "A business transaction is an exchange between the business and another party that changes the business’s financial position and can be measured reliably in dollars. A personal transaction involves the owner’s own money and affairs, so the business does not record it (entity concept).\nBusiness: buying inventory, paying wages, selling services on credit, borrowing from the bank, paying rent for the shop.\nPersonal: owner buying groceries with their own card, paying their home mortgage, buying a family car privately, paying their own phone bill, going on holiday with their own money.\nNote: if business money is used for a personal item, the business records it as drawings."
+      "modelAnswer": "A business transaction is an exchange between the business and another party that changes the business’s financial position and can be measured reliably in dollars. A personal transaction involves the owner’s own money and affairs, so the business does not record it (entity concept).\nBusiness: buying inventory, paying wages, selling services on credit, borrowing from the bank, paying rent for the shop.\nPersonal: owner buying groceries with their own card, paying their home mortgage, buying a family car privately, paying their own phone bill, going on holiday with their own money.\nNote: if business money is used for a personal item, the business records it as drawings.",
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-s4-9",
@@ -527,7 +548,8 @@
       "sourceRef": "Tutorial 2 (Ch 4), Ch 4 Q4.9",
       "kind": "application",
       "difficulty": "medium",
-      "modelAnswer": "Duality means every transaction has at least two effects, which are recorded in at least two accounts so that debits equal credits and the accounting equation stays balanced.\nOffice furniture bought on credit for, say, $3,000: Office furniture (asset) increases by $3,000 → Dr Office furniture 3,000. Accounts payable (liability) increases by $3,000 → Cr Accounts payable 3,000. Assets +3,000 = Liabilities +3,000."
+      "modelAnswer": "Duality means every transaction has at least two effects, which are recorded in at least two accounts so that debits equal credits and the accounting equation stays balanced.\nOffice furniture bought on credit for, say, $3,000: Office furniture (asset) increases by $3,000 → Dr Office furniture 3,000. Accounts payable (liability) increases by $3,000 → Cr Accounts payable 3,000. Assets +3,000 = Liabilities +3,000.",
+      "reviseLessonKey": "acc100.w2.debit-credit"
     },
     {
       "key": "acc100.t2-w1a",
@@ -552,7 +574,8 @@
         "No cash yet: it was on credit.",
         "Nothing is owed BY the business.",
         "Accrual accounting records revenue when earned, not when cash arrives."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-w1b",
@@ -577,7 +600,8 @@
         "Nothing new is owed by the business.",
         "Cash increases, not decreases.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-w1c",
@@ -602,7 +626,8 @@
         "This is the effect of buying on credit, not paying.",
         null,
         "A liability decreases, so total assets do change."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-w2a",
@@ -627,7 +652,8 @@
         "Cash has not been paid yet.",
         "Accrual accounting records the expense when incurred.",
         "No asset increases."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-w2b",
@@ -652,7 +678,8 @@
         null,
         "Both increase.",
         "Cash is not used; the loan pays for it."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.workshop"
     },
     {
       "key": "acc100.t2-w3-cash",
@@ -672,7 +699,8 @@
         "Cash in: 68,000 + 24,000 + 6,000 + 1,260 = 99,260.",
         "Cash out: 550 + 17,000 + 1,700 + 2,000 + 1,000 + 550 + 7,400 = 30,200.",
         "99,260 − 30,200 = $69,060."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.ledger"
     },
     {
       "key": "acc100.t2-w3-tb",
@@ -690,7 +718,8 @@
       "unit": "$",
       "steps": [
         "100 + 290 + 1,260 + 24,000 + 68,000 + 11,500 = $105,150."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.trial-balance"
     },
     {
       "key": "acc100.t2-w3-unearned",
@@ -715,7 +744,8 @@
         null,
         "Cash was received, so there is no receivable.",
         "Cash has been received, so it must be recorded."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.journal"
     },
     {
       "key": "acc100.t2-l1",
@@ -740,7 +770,8 @@
         "Liabilities and revenue are credits.",
         "All three are credit-balance accounts.",
         "Revenue and capital are credits."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.rules"
     },
     {
       "key": "acc100.t2-l2",
@@ -765,7 +796,8 @@
         null,
         "The customer did not owe anything before; this is new revenue.",
         "Cash was received today, not on credit."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.journal"
     },
     {
       "key": "acc100.t2-l3",
@@ -790,7 +822,8 @@
         null,
         "The trial balance is the last step.",
         "The trial balance is prepared from ledger balances."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.ledger"
     },
     {
       "key": "acc100.t2-l4",
@@ -809,7 +842,8 @@
       "steps": [
         "A wrong-side posting creates a difference of TWICE the amount.",
         "2,200 ÷ 2 = $1,100."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.errors"
     },
     {
       "key": "acc100.t2-l5",
@@ -822,7 +856,8 @@
       "sourceRef": "Week 2 lecture, error checks",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w2.errors"
     },
     {
       "key": "acc100.t2-l6",
@@ -835,7 +870,8 @@
       "sourceRef": "Week 2 lecture, ledger",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "acc100.w2.journal"
     },
     {
       "key": "acc100.t2-x1",
@@ -859,7 +895,8 @@
         "Reversed.",
         "Drawings are not an expense.",
         "Drawings are recorded in their own account and closed to capital at year-end."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.journal"
     },
     {
       "key": "acc100.t2-x2",
@@ -883,7 +920,8 @@
         null,
         "Reversed.",
         "Accounts receivable is money owed to the business."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.journal"
     },
     {
       "key": "acc100.t2-x3",
@@ -902,7 +940,8 @@
         "Debits = 12,000 + 3,500 + 900 = 16,400.",
         "Credits = 4,200 + 1,600 = 5,800.",
         "Balance = 16,400 − 5,800 = $10,600 debit."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.debit-credit"
     },
     {
       "key": "acc100.t2-x4",
@@ -914,7 +953,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "acc100.w2.trial-balance"
     },
     {
       "key": "acc100.t2-x5",
@@ -938,7 +978,8 @@
         "An expense: debit balance.",
         null,
         "Drawings: debit balance."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.rules"
     },
     {
       "key": "acc100.t2-x6",
@@ -956,7 +997,104 @@
       "steps": [
         "48,720 − 48,270 = 450.",
         "450 ÷ 9 = 50, so a transposition (e.g. 48,720 copied as 48,270) is a likely cause."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w2.errors"
+    },
+    {
+      "key": "acc100.w2-warm-accounts",
+      "week": 2,
+      "type": "tf",
+      "prompt": "The ledger is the full set of a business's accounts.",
+      "explanation": "Each account is like one folder, and the ledger is the cabinet that holds them.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.accounts"
+    },
+    {
+      "key": "acc100.w2-warm-debit-credit",
+      "week": 2,
+      "type": "tf",
+      "prompt": "\"Debit\" always means that an account goes down.",
+      "explanation": "Debit only means the left side. For some accounts the left side is an increase.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.debit-credit"
+    },
+    {
+      "key": "acc100.w2-warm-rules",
+      "week": 2,
+      "type": "tf",
+      "prompt": "An increase in cash is recorded as a debit.",
+      "explanation": "Cash is an asset. Assets grow on the left, which is the debit side.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.rules"
+    },
+    {
+      "key": "acc100.w2-warm-journal",
+      "week": 2,
+      "type": "tf",
+      "prompt": "In a journal entry, the debit is written first and the credit below it.",
+      "explanation": "The credit line is also indented, so the two are easy to tell apart.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.journal"
+    },
+    {
+      "key": "acc100.w2-warm-ledger",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Posting means copying journal entries into the ledger accounts.",
+      "explanation": "No new decisions are made. The amounts are only moved to the right account.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.ledger"
+    },
+    {
+      "key": "acc100.w2-warm-trial-balance",
+      "week": 2,
+      "type": "tf",
+      "prompt": "If the trial balance balances, there are definitely no mistakes.",
+      "explanation": "Missing entries, repeated entries and wrong accounts can all hide behind equal totals.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.trial-balance"
+    },
+    {
+      "key": "acc100.w2-warm-errors",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Putting an amount on the wrong side makes the totals differ by twice that amount.",
+      "explanation": "One side is too low and the other is too high by the same amount.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.errors"
+    },
+    {
+      "key": "acc100.w2-warm-workshop",
+      "week": 2,
+      "type": "tf",
+      "prompt": "When a customer pays an old bill, the business records new revenue.",
+      "explanation": "The revenue was recorded when the work was done. Now cash replaces the amount owed.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w2.workshop"
     }
   ]
 }

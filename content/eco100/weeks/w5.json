@@ -34,6 +34,93 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It helps to remember [competitive markets and price takers](/units/eco100/lessons/eco100.w2.market) from Topic 2."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of a food market with 40 fruit stalls, a street with 12 different cafés, a town with 3 phone companies, and a city with one water supplier. In which one can the seller charge what it likes? The fewer rivals there are, the more power the seller has."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **market structure** is just a label for **how much competition** there is. There are four labels, from most competition to none."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Three questions, one label",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A city has dozens of hairdressers. Each has its own style, and opening a new one is fairly easy. Which structure is it?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**How many sellers?** Many."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Same product or different?** Different: skill, style and location."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Easy to enter?** Fairly easy."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Many sellers, different products and low barriers: monopolistic competition."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does \"barrier to entry\" mean?",
+            "options": [
+              {
+                "text": "Something that makes it hard for a new firm to start selling",
+                "correct": true,
+                "feedback": "Examples are huge start-up costs, patents and licences."
+              },
+              {
+                "text": "A locked shop door",
+                "feedback": "It isn't a physical door."
+              },
+              {
+                "text": "A high price for customers",
+                "feedback": "That may be a result of barriers, but it isn't the barrier."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Slide 3",
           "blocks": [
@@ -95,6 +182,22 @@
               "The only dentist in an isolated town, a water provider"
             ]
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Ask: how many sellers, same or different products, easy or hard to enter?",
+                "Most to least competition: perfect competition, monopolistic competition, oligopoly, monopoly.",
+                "Fewer rivals means more power over price."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -105,6 +208,93 @@
       "summary": "Many firms, identical products, no barriers. Firms are price takers facing a horizontal demand curve (D = MR = P). Short-run profits are competed away: zero economic profit in the long run.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the three questions](/units/eco100/lessons/eco100.w5.intro) and [how a market sets its price](/units/eco100/lessons/eco100.w2.equilibrium)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Everyone at the market sells the same bananas at $3. You try $3.20 and sell nothing. You could sell at $2.80, but why? You can already sell all your bananas at $3."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** in **perfect competition** you can't choose the price. If the business is making good money, others join in, the price falls, and the extra profit disappears."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Where does the extra profit go?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Strawberry growers are making big profits. Anyone with land can start. What happens next?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**New growers join**, because the profit is attractive and nothing stops them."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**More strawberries** are sold, so supply shifts right."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**The price falls** until the extra profit is gone."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "In the long run, economic profit is zero. Growers still earn as much as in their next-best option."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why does one small wheat farmer face a flat demand curve?",
+            "options": [
+              {
+                "text": "Nobody wants the wheat",
+                "feedback": "They can sell all they have at the market price."
+              },
+              {
+                "text": "The farmer sets the price",
+                "feedback": "It is the other way round. The farmer takes the price."
+              },
+              {
+                "text": "They can sell any amount at the market price, and nothing above it",
+                "correct": true,
+                "feedback": "One farm is too small to change the price."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Perfect competition",
@@ -216,6 +406,22 @@
               "text": "In the long run a perfectly competitive firm produces where P = MR = MC = ATC = minimum ATC (slide 17)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Many sellers, same product, no barriers.",
+                "The firm takes the price: P = AR = MR.",
+                "Profit is possible in the short run, but zero economic profit in the long run."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -226,6 +432,55 @@
       "summary": "Profit-maximising output: where profit (TR − TC) is largest, i.e. where MR (= P) = MC. Break even where P = ATC. In the short run keep producing if P ≥ AVC; shut down if P < AVC. In the long run, P must cover ATC.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [fixed and variable costs](/units/eco100/lessons/eco100.w4.sr-costs) and [marginal thinking](/units/eco100/lessons/eco100.w1.margin)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You have paid $100 for a stall at a rainy market, and you can't get it back. Staying open today brings in $60 and costs $40 in ingredients. Should you pack up? If you leave, you lose $100. If you stay, you lose only $80."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** money you can't get back shouldn't decide today's choice. In the short run, stay open if sales at least cover the **variable** costs. In the long run, you must cover **all** the costs or leave."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The price is $8, average variable cost is $10 and the firm has fixed costs. What should it do now?",
+            "options": [
+              {
+                "text": "Keep producing",
+                "feedback": "Each unit loses $2 on top of the fixed costs."
+              },
+              {
+                "text": "Shut down for now",
+                "correct": true,
+                "feedback": "The price doesn't even cover the variable cost, so producing makes the loss bigger."
+              },
+              {
+                "text": "Raise the price to $12",
+                "feedback": "In perfect competition it can't set the price."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "info",
@@ -349,6 +604,22 @@
               "text": "Perfect competition is generally found in the **agricultural** (farming/commodity) industry. There are **many, small** firms. The **industry** has a **downward-sloping** demand curve while each **firm** has a **perfectly elastic (horizontal)** demand curve. The price (AR) curve is also the **MR (and demand)** curve, and the MC curve (above AVC) is the firm’s **supply** curve."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Best output: keep making units while each one brings in at least what it costs (MR = MC).",
+                "Short run: stay open if P is above AVC.",
+                "Long run: leave if P stays below ATC."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -359,6 +630,93 @@
       "summary": "Many firms, differentiated products, low barriers. Firms have a little pricing power (price makers) and advertise heavily. Short-run profit possible; zero economic profit in the long run. P > MC; excess capacity.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [perfect competition](/units/eco100/lessons/eco100.w5.perfect) to compare with."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your favourite café costs 50 cents more than the one next door. You still go, because you like the music and they know your name. But if it charged $5 more, you'd go next door."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** in **monopolistic competition** there are many sellers, and each one is **a bit different**. That gives each a **little** power over its price, but not much."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A café's first two years",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A new café with a cosy style is full every day and makes a good profit. What happens over time?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Now:** its style is different, so it can charge a bit more."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Others notice.** Opening a café isn't hard, so two more cosy cafés open nearby."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Customers spread out**, and tables stand empty."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Profit in the short run, zero economic profit in the long run."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why do these firms advertise so much?",
+            "options": [
+              {
+                "text": "The law makes them",
+                "feedback": "There is no such law."
+              },
+              {
+                "text": "To show how their product is different",
+                "correct": true,
+                "feedback": "Being different is what lets them charge a little more."
+              },
+              {
+                "text": "Because they have no rivals",
+                "feedback": "They have many rivals. That is why they need to stand out."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Monopolistic competition",
@@ -478,6 +836,22 @@
               "text": "Firms in monopolistic competition make short-run profit by **differentiating** their product (a new menu, better service, clever branding), which lets them charge more. They can’t sustain it because barriers are low: rivals copy the idea and new firms enter, drawing customers away until only normal profit remains."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Many firms, different products, low barriers.",
+                "A little pricing power, because customers have favourites.",
+                "Zero economic profit in the long run, because new firms can enter."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -488,6 +862,93 @@
       "summary": "A few large, mutually interdependent firms; homogeneous or differentiated goods; natural or legal barriers. Price makers. Prices usually higher and output lower than the efficient market; profits possible, especially if firms don’t compete (collusion is illegal in Australia).",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [barriers to entry](/units/eco100/lessons/eco100.w5.intro)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Four friends play cards. Before each move you look at the others: \"If I do this, what will they do?\" In a room with 500 players you wouldn't bother. With four, you have to."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **oligopoly** is a market with a **few big firms**. Each one watches the others, because one firm's move changes everybody's sales."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One airline cuts its fares",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Two airlines fly the same route. One cuts its fares by 20%. What does the other one think about?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**If it does nothing**, many passengers switch to the cheaper airline."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**If it matches the cut**, it keeps its passengers but earns less from each."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Either way**, its profit changed because of a rival's choice."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That is called mutual interdependence."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which market is an oligopoly?",
+            "options": [
+              {
+                "text": "Supermarkets in Australia",
+                "correct": true,
+                "feedback": "A few very large chains have most of the sales."
+              },
+              {
+                "text": "Hairdressers in a big city",
+                "feedback": "There are many of them, and it is fairly easy to start."
+              },
+              {
+                "text": "Wheat farmers",
+                "feedback": "There are thousands, all selling the same thing."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Oligopoly",
@@ -580,6 +1041,22 @@
               "text": "Because of **mutual interdependence**: outcomes are less certain than in other market models, since each firm’s best move depends on what the others do (answer C). That is why economists use **game theory**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A few large firms, high barriers.",
+                "Mutual interdependence: each firm must think about how rivals will react.",
+                "Agreeing with rivals to keep prices high (collusion) is illegal in Australia."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -590,6 +1067,93 @@
       "summary": "Game theory studies strategic interaction. In a payoff matrix, a dominant strategy is best whatever the rival does; a Nash equilibrium is where nobody gains by changing alone. A prisoner’s dilemma ends in an outcome worse for both than cooperation.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know why firms in an [oligopoly](/units/eco100/lessons/eco100.w5.oligopoly) watch each other."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You and a friend share a group project. If you both work, you both get a good mark. If you relax while your friend works, you get the mark for free. Your friend is thinking the same thing. So you both relax, and you both do badly."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **game theory** looks at choices where the result depends on **what the other person does too**. To solve one, cover up half the table and ask, \"If they do **this**, what is best for me?\" Then ask again for the other half."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Two petrol stations",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Both keep prices high: $10 each. Both cut: $6 each. One cuts alone: $12 for the cutter and $3 for the other. What will station A do?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**If B stays high:** A gets $10 by staying high or $12 by cutting. Cutting is better."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**If B cuts:** A gets $3 by staying high or $6 by cutting. Cutting is better again."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**B thinks the same way**, so both cut."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Both earn $6, although both could have earned $10. That is a prisoner's dilemma."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is a dominant strategy?",
+            "options": [
+              {
+                "text": "The choice that gives the largest number in the table",
+                "feedback": "The largest number may depend on the other player's choice."
+              },
+              {
+                "text": "The choice that is best for both players together",
+                "feedback": "That would be cooperation, which is hard to keep up."
+              },
+              {
+                "text": "The choice that is best for you whatever the other player does",
+                "correct": true,
+                "feedback": "At the petrol stations, cutting was best in both cases."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -691,6 +1255,22 @@
               "text": "If Firm A cheats while Firm B complies, Firm A’s profit is **$3** and Firm B’s is **−$1**. If the game is played once, both firms will **cheat** (cheating is each firm’s dominant strategy), giving (0, 0). That equilibrium is called a **Nash equilibrium**. Both would have earned $2 by conforming, which is another prisoner’s dilemma."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Look at one player at a time. Fix the rival's choice and compare only your own numbers.",
+                "Dominant strategy: best whatever the rival does.",
+                "Nash equilibrium: nobody can do better by changing alone."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -701,6 +1281,93 @@
       "summary": "One supplier, no close substitutes, high barriers (natural, ownership, legal). Produces where MR = MC, charges the price on the demand curve. Higher price, lower output than competition; economic profit even in the long run.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [barriers to entry](/units/eco100/lessons/eco100.w5.intro) and [the downward-sloping demand curve](/units/eco100/lessons/eco100.w2.demand)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "There is one shop on a small island, and the next one is a two-hour boat ride away. Water costs $6 a bottle. You can buy it or go thirsty. But at $60, even you would take the boat."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **monopoly** is the **only** seller. It can choose its price, but it still can't make people buy. If it charges more, it sells less."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Why the next sale brings in less",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A monopoly sells 4 units at $10. To sell 5 it must drop the price to $9 for everyone. What does the fifth sale really add?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Before:** 4 × $10 = $40."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**After:** 5 × $9 = $45."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Extra revenue:** 45 − 40 = $5, not $9."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Marginal revenue ($5) is below the price ($9), because the first four buyers now pay less too."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "How does a monopoly find its price?",
+            "options": [
+              {
+                "text": "It reads it where MC meets MR",
+                "feedback": "That crossing gives the quantity, not the price."
+              },
+              {
+                "text": "It picks the highest price it can think of",
+                "feedback": "At a very high price it would sell almost nothing."
+              },
+              {
+                "text": "It finds the quantity where MR = MC, then goes up to the demand curve",
+                "correct": true,
+                "feedback": "The demand curve shows the most people will pay for that quantity."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Monopoly",
@@ -800,6 +1467,22 @@
               "text": "Reading the monopoly price off the MC or MR curve. The quantity comes from **MR = MC**, but the price comes from going **up to the demand curve** at that quantity (point B)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "One seller, no close substitutes, high barriers.",
+                "Quantity from MR = MC. Price from the demand curve above it.",
+                "It can keep making economic profit in the long run, because rivals can't enter."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -810,6 +1493,55 @@
       "summary": "More firms → more competition → lower prices. Perfect competition is best for consumers (lowest price); monopoly is best for producers (long-run economic profit).",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This page joins the four structures: [perfect competition](/units/eco100/lessons/eco100.w5.perfect), [monopolistic competition](/units/eco100/lessons/eco100.w5.monopolistic), [oligopoly](/units/eco100/lessons/eco100.w5.oligopoly) and [monopoly](/units/eco100/lessons/eco100.w5.monopoly)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Imagine a volume dial for competition. Fully up is the fruit market, with rivals everywhere. Turn it down and you pass the cafés, then the big supermarkets. At zero there is one water company and nobody else."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** as competition goes **down**, prices usually go **up**, and it gets easier for the seller to keep its profit."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which two structures end up with zero economic profit in the long run?",
+            "options": [
+              {
+                "text": "Oligopoly and monopoly",
+                "feedback": "Their high barriers keep new firms out, so profit can last."
+              },
+              {
+                "text": "Perfect competition and monopolistic competition",
+                "correct": true,
+                "feedback": "New firms can enter easily, so extra profit gets competed away."
+              },
+              {
+                "text": "Monopoly and perfect competition",
+                "feedback": "A monopoly can keep its profit."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Slide 32**: the number of firms determines how competitive a market is, and the more competitive the market, the lower the market price."
@@ -925,6 +1657,22 @@
             {
               "type": "paragraph",
               "text": "**Perfect competition** and **monopolistic competition**, because both have no/low barriers to entry, so new firms enter until economic profit disappears."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "More competition usually means lower prices.",
+                "Low barriers: zero economic profit in the long run. High barriers: profit can last.",
+                "Advertising matters most where products differ: monopolistic competition and oligopoly."
+              ]
             }
           ]
         }

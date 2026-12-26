@@ -35,6 +35,32 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No economics needed yet. You only need to be able to multiply and divide. A calculator is fine."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your class sells lemonade at $2 a cup. Next door someone starts selling it for $1. Do you sell less? Probably. Do you earn less? That depends on two things: your price, and how many cups you still sell."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the case is the lemonade stand with phones. A cheap new brand arrives, the old brands cut prices, and you work out what happened to their **sales** and their **revenue**."
+            }
+          ]
+        },
+        {
           "type": "paragraph",
           "text": "{{slate:Slides 1 to 4}}"
         },
@@ -171,7 +197,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -192,6 +218,32 @@
       "summary": "Explain why a new seller pushes the market price down.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the five words from the case](/units/eco100/lessons/eco100.w20.case)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "On Monday there are 10 umbrellas for sale and 30 people in the rain. The seller asks for a high price. On Tuesday there are 60 umbrellas. The price drops. Nobody planned it."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **demand** is what buyers want. **Supply** is what sellers offer. When supply grows, the price usually falls."
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": "{{slate:Slide 5}} New to this, or a bit rusty? [Topic 2: Market equilibrium](/units/eco100/lessons/eco100.w2.equilibrium) teaches the graph from the beginning."
@@ -294,7 +346,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -315,6 +367,51 @@
       "summary": "Tell a movement along a curve from a shift of the whole curve.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the demand curve](/units/eco100/lessons/eco100.w20.supply-demand)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A shop cuts the price of its umbrellas and more people buy them. That is one kind of change. Another day the price stays the same, but it rains and everyone wants one. That is a different kind of change, even though sales went up both times."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** ask what changed first. If it was the product's **own price**, you **move along** the curve. If it was **anything else**, the curve **shifts**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Samsung keeps its price the same, but a rival launches a cheap phone and Samsung sells fewer. What is this?",
+            "options": [
+              {
+                "text": "A movement along Samsung's curve",
+                "feedback": "Samsung's own price did not change."
+              },
+              {
+                "text": "A shift of Samsung's curve to the left",
+                "correct": true,
+                "feedback": "Something other than its own price changed."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "{{slate:Slides 6 and 7}} The full lesson on this is [Topic 2: Movement along vs shift](/units/eco100/lessons/eco100.w2.move-shift-d). Here you use it on the phone brands."
@@ -460,7 +557,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -481,6 +578,32 @@
       "summary": "Say what elastic and inelastic mean, and why each phone brand is one or the other.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what a movement along the curve is](/units/eco100/lessons/eco100.w20.move-or-shift)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pull a rubber band and it stretches a lot. Pull a rope and it hardly moves. Buyers are like that when a price changes."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **elastic** buyers react a lot, like the rubber band. **Inelastic** buyers hardly react, like the rope."
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": "{{slate:Slide 8}} {{accent:Your section}} This applies [Topic 3: Price elasticity of demand](/units/eco100/lessons/eco100.w3.ped) to the case. Read that first if the word is new."
@@ -681,7 +804,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -702,6 +825,55 @@
       "summary": "Rebuild the first two number columns of slide 9 yourself.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [percentage change](/units/eco100/lessons/eco100.w20.case) and [PED](/units/eco100/lessons/eco100.w20.elasticity)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You walk from step 4 to step 5 on a ladder, and back down again. It's the same step. But if you say \"up 25%\" and \"down 20%\", it sounds like two different steps."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **midpoint method** compares the change with the number **in the middle**, so that up and down give the same answer."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A price goes from $80 to $120. What number does the midpoint method divide by?",
+            "options": [
+              {
+                "text": "$100",
+                "correct": true,
+                "feedback": "The average of 80 and 120 is 100."
+              },
+              {
+                "text": "$80",
+                "feedback": "That is the ordinary method, which divides by the old price."
+              },
+              {
+                "text": "$40",
+                "feedback": "That is the size of the change, which goes on top."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "{{slate:Slide 9}} {{accent:Your section}} [Topic 3: Calculating PED with the midpoint formula](/units/eco100/lessons/eco100.w3.midpoint) teaches the lecture’s version of this formula."
@@ -809,7 +981,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -830,6 +1002,32 @@
       "summary": "Explain slide 9, and why Apple’s elasticity is not 2.5.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [PED](/units/eco100/lessons/eco100.w20.elasticity), [the midpoint numbers](/units/eco100/lessons/eco100.w20.midpoint) and [movement or shift](/units/eco100/lessons/eco100.w20.move-or-shift)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You start eating better, and in the same week you catch a cold. You feel worse. Was it the food? No. Two things happened at once, and the cold was stronger."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** Apple also had two things at once: a **price cut** (a small push up) and a **new rival** (a big push down). This lesson shows how to separate them."
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": "{{slate:Slide 9}} {{accent:Your section}}"
@@ -952,7 +1150,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -973,6 +1171,32 @@
       "summary": "Decide whether a brand should cut its price, and defend the decision.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [elastic and inelastic](/units/eco100/lessons/eco100.w20.elasticity)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You sell lemonade at $2 and cut it to $1.80. If only one extra person comes, you lose money on everyone who would have paid $2. If a crowd comes, you win. The cut is the same, but the crowd decides."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a price cut is a good idea only when buyers **react strongly**. When they hardly react, you just earn less from each of them."
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": "{{slate:Slide 10}} {{accent:Your section}} This uses the total revenue test from [Topic 3: Total revenue](/units/eco100/lessons/eco100.w3.tr)."
@@ -1147,7 +1371,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -1168,6 +1392,32 @@
       "summary": "Follow the last part, so you can hand over to it smoothly.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [how elasticity affects pricing](/units/eco100/lessons/eco100.w20.pricing)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your bike breaks on the way to school. Today you walk, because there is nothing else you can do. By next month you've repaired it, bought another, or found a bus."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** in the **short run** you're stuck with what you have. In the **long run** you can change everything. Firms are the same."
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": "{{slate:Slides 11 to 15}} For the full picture, see [Topic 5: Oligopoly](/units/eco100/lessons/eco100.w5.oligopoly) and [Topic 3: Income elasticity](/units/eco100/lessons/eco100.w3.ied)."
@@ -1275,7 +1525,7 @@
         {
           "type": "callout",
           "variant": "tip",
-          "title": "Remember this",
+          "title": "In short",
           "blocks": [
             {
               "type": "list",
@@ -1296,6 +1546,44 @@
       "summary": "See how your three slides fit together, and set up your handovers.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A good relay runner needs to know three things: who hands them the baton, how far they run, and who they pass it to. Your part of the talk is the same."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** you get the story from speaker two, explain **why price cuts work for some brands and not others**, and hand over to speaker four."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "If the audience remembers only one thing from your part, what should it be?",
+            "options": [
+              {
+                "text": "All the numbers in the slide 9 table",
+                "feedback": "Nobody will remember a table."
+              },
+              {
+                "text": "The formula for PED",
+                "feedback": "The formula supports the message. It isn't the message."
+              },
+              {
+                "text": "Luxury brands should stand out, and budget brands can use price with care",
+                "correct": true,
+                "feedback": "That is what all three slides lead to."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Show why the same price cut is a bad idea for one brand and a reasonable one for another."
@@ -1417,6 +1705,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Slide 8: who reacts to price. Slide 9: why sales still fell. Slide 10: what to do.",
+                "One message for each slide.",
+                "Know the weak points before a lecturer asks."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1426,6 +1730,55 @@
       "summary": "Define elasticity in one breath, then show that luxury and budget buyers react to price very differently.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what elasticity means](/units/eco100/lessons/eco100.w20.elasticity)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some people buy the same coffee every morning, whatever it costs. Others check every café for the cheapest cup. Slide 8 shows that phone buyers come in the same two kinds."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** this slide says **who reacts to price**. Luxury buyers hardly react. Budget buyers react a lot."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is the main message of slide 8?",
+            "options": [
+              {
+                "text": "Apple is the best phone",
+                "feedback": "The slide isn't about quality."
+              },
+              {
+                "text": "Luxury buyers react little to price, budget buyers react a lot",
+                "correct": true,
+                "feedback": "That is what the bars show."
+              },
+              {
+                "text": "Everyone reacts the same way",
+                "feedback": "The bars have very different heights."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "eco100.CaseSlide",
@@ -1519,6 +1872,22 @@
         {
           "type": "paragraph",
           "text": "Need the ideas behind it? Go back to [lesson 4: What elasticity means](/units/eco100/lessons/eco100.w20.elasticity)."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Say what elasticity is before you give any number.",
+                "Luxury: 0.4 and 0.6, a weak reaction. Budget: above 1, a strong reaction.",
+                "The values were given in the case."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1528,6 +1897,55 @@
       "summary": "Prove with numbers that demand shifted, and show why the obvious calculation is a trap.",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [price effect or demand shift](/units/eco100/lessons/eco100.w20.demand-split)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You row a boat forward, but the river pulls you back. You end up further back than you started. Your rowing worked. The river was just stronger."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the price cut is the **rowing** and the new rival is the **river**. This slide shows how strong each one was."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Apple cut its price and still sold less. What explains it best?",
+            "options": [
+              {
+                "text": "Lower prices make people buy less",
+                "feedback": "That goes against the law of demand."
+              },
+              {
+                "text": "Demand shifted left by more than the price cut could win back",
+                "correct": true,
+                "feedback": "The river was stronger than the rowing."
+              },
+              {
+                "text": "The numbers must be wrong",
+                "feedback": "They are fine. Two things happened at once."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "eco100.CaseSlide",
@@ -1621,6 +2039,22 @@
         {
           "type": "paragraph",
           "text": "Need the ideas behind it? Go back to [lesson 5: Calculating it](/units/eco100/lessons/eco100.w20.midpoint) or [lesson 6: Price effect or demand shift?](/units/eco100/lessons/eco100.w20.demand-split)."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The price cuts should have raised sales a little.",
+                "Sales fell, so demand must have shifted left.",
+                "Shift = what happened − what the price cut alone would do."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1630,6 +2064,55 @@
       "summary": "Turn the numbers into advice: who should cut prices, and who should not.",
       "displayOrder": 12,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [elasticity and pricing](/units/eco100/lessons/eco100.w20.pricing)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A famous singer doesn't sell more tickets by making them $2 cheaper. A small band might. Slide 10 gives this kind of advice to phone brands."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** if buyers **don't** care much about price, be **different**. If they **do**, use **price**, but remember that rivals can copy it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which advice fits a luxury brand?",
+            "options": [
+              {
+                "text": "Offer something others don't have",
+                "correct": true,
+                "feedback": "That is differentiation."
+              },
+              {
+                "text": "Cut the price every month",
+                "feedback": "Its buyers hardly react, so it would mostly lose money."
+              },
+              {
+                "text": "Stop selling",
+                "feedback": "Its buyers are still there."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "eco100.CaseSlide",
@@ -1723,6 +2206,22 @@
         {
           "type": "paragraph",
           "text": "Need the ideas behind it? Go back to [lesson 7: Elasticity and pricing](/units/eco100/lessons/eco100.w20.pricing)."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Inelastic: stand out, don't discount.",
+                "Elastic: a discount can work, but rivals may copy it.",
+                "Say which brand and which cut each number belongs to."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1732,6 +2231,44 @@
       "summary": "Practise out loud: first with the script, then keywords, then no notes.",
       "displayOrder": 13,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The first time you ride a bike without training wheels, you wobble. The fifth time, you don't think about it. Speaking is the same: it gets easier by doing it aloud, not by reading it again."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** do three rounds. Read the script, then use keywords only, then use nothing. Stumbling in round two is normal."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which way of practising helps most?",
+            "options": [
+              {
+                "text": "Reading the script silently ten times",
+                "feedback": "It feels easy, but speaking is a different skill."
+              },
+              {
+                "text": "Not practising, so that it sounds natural",
+                "feedback": "People sound natural because they have practised."
+              },
+              {
+                "text": "Saying it aloud, first with the script and then without",
+                "correct": true,
+                "feedback": "You practise what you'll really do."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Speak out loud. Start with the full script, then use keywords only, then nothing."
@@ -1883,6 +2420,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Practise aloud, not in your head.",
+                "Script, then keywords, then nothing.",
+                "If you forget a line, say what the slide **means** in your own words."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1892,6 +2445,44 @@
       "summary": "Answer twelve likely questions out loud, then compare with a model answer.",
       "displayOrder": 14,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Someone asks you a hard question. You don't have to answer in one second. A breath and \"Good question\" give you time to think."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** answer in **one sentence first**, then add an example. If you don't know, say what you do know."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You don't know the answer to a question. What do you say?",
+            "options": [
+              {
+                "text": "Make up a number",
+                "feedback": "Someone may ask where it comes from."
+              },
+              {
+                "text": "Nothing",
+                "feedback": "Silence makes it look worse."
+              },
+              {
+                "text": "\"The case doesn't tell us that. What we do know is...\"",
+                "correct": true,
+                "feedback": "It is honest, and it takes you back to something you can explain."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Answer out loud before you open the model answer. These questions were written by Claude from your slides. They are not from your lecturer."
@@ -2034,6 +2625,22 @@
               "text": "The same twelve questions are in your [daily flashcard review](/review?unit=eco100), so the hard ones return until you know them."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Short answer first, then an example.",
+                "It is fine to say, \"The case doesn't give us that data.\"",
+                "Never invent a number."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2043,6 +2650,55 @@
       "summary": "Fix the weak points in the assignment, then test yourself.",
       "displayOrder": 15,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Do this page last, when you know [slide 8](/units/eco100/lessons/eco100.w20.slide-8), [slide 9](/units/eco100/lessons/eco100.w20.slide-9) and [slide 10](/units/eco100/lessons/eco100.w20.slide-10)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before a long trip you walk around the car. Tyres, lights, petrol. Most things are fine. You only fix what isn't."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** this page is your walk around the car. It lists **small things to fix** in the report and the slides, starting with the ones in your part."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You find a mistake on a slide you can't change any more. What is best?",
+            "options": [
+              {
+                "text": "Hope nobody notices",
+                "feedback": "Someone might, and then you'd have no answer."
+              },
+              {
+                "text": "Say the better wording aloud",
+                "correct": true,
+                "feedback": "Your listeners get the right idea."
+              },
+              {
+                "text": "Skip the slide",
+                "feedback": "You would lose an important point."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "These points were found when checking the report, slides and notes. The calculations in the slide 9 table are correct. Your own files have not been changed."
@@ -2203,6 +2859,22 @@
                 "[Saylor Academy, Principles of Microeconomics, section 5.2](https://saylordotorg.github.io/text_principles-of-microeconomics-v2.0/s08-02-responsiveness-of-demand-to-ot.html): Substitutes have positive cross-price elasticity (lesson 3).",
                 "[EconPapers record for Ackland (1991)](https://econpapers.repec.org/RePEc:bla:ausecr:v:24:y:1991:i:3:p:28-37): Publication date and abstract, used to check the reference list.",
                 "[Emerald record for Quantifying Consumer Preferences (2009)](https://www.emerald.com/insight/content/doi/10.1108/S0573-8555%282009%290000288019): Shows that Slottje is the editor, used to check the reference list."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Fix the points that affect your own slides first.",
+                "The numbers in the slide 9 table are correct.",
+                "If you can't change a slide, say the better wording aloud."
               ]
             }
           ]

@@ -35,6 +35,82 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You wash cars at the weekend. Soap, water and sponges go in. Clean cars come out. People pay you $100, and the soap cost $15. You have just run a firm."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **firm** turns **inputs** (what goes in) into **outputs** (what comes out), and tries to keep as much money as possible after paying for it."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "The car wash",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You earn $100, spend $15 on soap and pay a friend $30 to help. What is your profit?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Money in:** $100."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Money out:** 15 + 30 = $45."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is left:** 100 − 45 = $55."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Profit = $55. The next lesson asks if anything is missing from this answer."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "For a pizza shop, which one is an output?",
+            "options": [
+              {
+                "text": "The finished pizza",
+                "correct": true,
+                "feedback": "Outputs are what the firm makes and sells."
+              },
+              {
+                "text": "Flour",
+                "feedback": "Flour goes in, so it is an input."
+              },
+              {
+                "text": "The oven",
+                "feedback": "The oven helps make pizza. It is an input too."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Slide 3",
           "blocks": [
@@ -51,6 +127,22 @@
         {
           "type": "paragraph",
           "text": "Profit = what comes in (revenue) minus what goes out (cost). But economists and accountants disagree about what counts as a “cost”. That disagreement is the next section, and it’s a favourite exam question."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Inputs go in, outputs come out.",
+                "Profit = revenue − costs.",
+                "The firm's goal is to make the most profit it can."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -61,6 +153,55 @@
       "summary": "Accounting profit = TR − explicit costs. Economic profit = TR − (explicit + implicit costs). Implicit costs are opportunity costs such as the owner’s forgone salary. Economic profit ≤ accounting profit.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [opportunity cost](/units/eco100/lessons/eco100.w1.opportunity-cost)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your cousin opens a stall and says, \"I made $200 this week!\" But to do it they gave up a job that paid $300 a week. Did they really come out ahead? They'd have $100 more if they had kept the job."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **accountant** counts only the money that was paid out. An **economist** also counts **what you gave up**. That is why the two get different profits from the same business."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You use your own savings of $10,000 to start a shop. It could have earned $400 in the bank. What is that $400?",
+            "options": [
+              {
+                "text": "An explicit cost",
+                "feedback": "Nobody was paid. There is no receipt."
+              },
+              {
+                "text": "Not a cost",
+                "feedback": "Economists count it, because you lost it."
+              },
+              {
+                "text": "An implicit cost",
+                "correct": true,
+                "feedback": "You gave it up, even though no money was paid out."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Explicit vs implicit costs",
@@ -199,6 +340,22 @@
               "text": "When TR − (explicit cost + implicit cost) = 0, the firm earns **normal profit**. It covers every cost, including the owner’s opportunity cost, so the owner is doing exactly as well as in their next-best option. That is enough to stay in business. Economic profits are **never higher** than accounting profits, because they subtract extra (implicit) costs."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Explicit cost = paid out. Implicit cost = given up.",
+                "Accounting profit = revenue − explicit costs.",
+                "Economic profit = revenue − explicit − implicit. Zero means you do just as well as in your next-best option."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -209,6 +366,93 @@
       "summary": "Production function Q = f(x1, x2, …, xn): output depends on inputs. Output usually increases at a decreasing rate as inputs are added.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need the words [input and output](/units/eco100/lessons/eco100.w4.firm-profit)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A pancake recipe says: 1 cup of flour, 1 egg and some milk make 6 pancakes. Double everything and you get about 12. The recipe tells you what comes out for what you put in."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **production function** is a recipe for a business. The formula looks scary, but Q = f(…) only says \"how much you make depends on what you use\"."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reading the scary formula",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A juice stall uses oranges and workers. Read \"Q = f(oranges, workers)\" aloud."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Q** is the amount of juice made."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**f(…)** means \"depends on\"."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Inside the brackets** are the things that go in."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"The amount of juice depends on the oranges and the workers.\""
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does \"output increases at a decreasing rate\" mean?",
+            "options": [
+              {
+                "text": "Output is falling",
+                "feedback": "It is still going up."
+              },
+              {
+                "text": "Output still rises, but by a smaller amount each time",
+                "correct": true,
+                "feedback": "Each extra input adds something, just less than the one before."
+              },
+              {
+                "text": "Output stays the same",
+                "feedback": "It keeps rising."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Production** is the act of manufacturing goods or services. The **production function** describes the relationship between the quantity of **inputs** used and the quantity of **output** produced."
@@ -225,6 +469,22 @@
         {
           "type": "paragraph",
           "text": "Slide 10’s graph shows that output **increases at a decreasing rate** as more inputs are added. Each extra input still adds output, but less than the one before. The next section explains why."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Production = turning inputs into outputs.",
+                "Q = f(inputs) means \"output depends on inputs\".",
+                "More input gives more output, but each extra bit usually adds less."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -235,6 +495,93 @@
       "summary": "TP = total output. AP = TP ÷ input. MP = ΔTP ÷ Δinput. When MP > AP, AP rises; when MP < AP, AP falls.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [production](/units/eco100/lessons/eco100.w4.production)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You bake cookies alone and make 10. A friend joins and together you make 24. A third friend comes and you make 30. How many did the **third friend** add? 6. How many did each person make **on average**? 10."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **total** product is everything made. **Marginal** product is what the **last** person added. **Average** product is the total shared by everyone."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "The three numbers",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Workers 1, 2, 3 give totals of 10, 24, 30. Find the marginal and average product of worker 3."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Total product:** 30."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Marginal product:** 30 − 24 = 6."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Average product:** 30 ÷ 3 = 10."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The third worker added 6, less than the average of the first two (12). That is why the average fell from 12 to 10."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Your average mark is 70. Your next mark is 85. What happens to your average?",
+            "options": [
+              {
+                "text": "It goes down",
+                "feedback": "That happens when the new mark is below 70."
+              },
+              {
+                "text": "It goes up",
+                "correct": true,
+                "feedback": "A new mark above the average pulls the average up. Marginal and average product work the same way."
+              },
+              {
+                "text": "It becomes 85",
+                "feedback": "One mark moves the average, but doesn't replace it."
+              }
+            ]
+          }
+        },
         {
           "type": "formula",
           "expression": "Average product AP = Total output (Q) ÷ Variable input"
@@ -299,6 +646,22 @@
               "text": "Curve 3 (the tallest hump) is total product, curve 2 is average product and curve 1 (which falls fastest and goes below the axis) is marginal product, so the answer is **C: total, average and marginal**. For the second question, the answer is **B**: when MP is above AP, AP is rising. (A is wrong: when MP = 0, TP is at its *maximum*.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "TP = everything made. MP = what the last worker added. AP = TP ÷ workers.",
+                "MP above AP: the average rises. MP below AP: the average falls.",
+                "When MP is zero, TP is at its highest."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -309,6 +672,89 @@
       "summary": "With at least one input fixed, adding more of a variable input eventually makes MP fall. It is a SHORT-RUN idea, and it is why MC eventually rises.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [marginal product](/units/eco100/lessons/eco100.w4.tp-ap-mp)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two people in a small kitchen cook faster than one. Three can manage. By the sixth, everyone is waiting for the stove and bumping elbows. The sixth person isn't lazy. There is just no space."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** if you keep adding workers but **not** more space or machines, each new worker adds **less** than the one before."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Spot the moment",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "One coffee machine. Baristas 1 to 4 add 20, 30, 15 and 5 cups an hour. When do diminishing returns start?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What each one adds:** 20, 30, 15, 5."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it rising or falling?** It rises to 30, then drops to 15."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is fixed?** The one coffee machine."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Diminishing returns start with the third barista. Total cups still go up, but more slowly."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Do diminishing returns mean total output is falling?",
+            "options": [
+              {
+                "text": "Yes",
+                "feedback": "The total can still go up. Only the extra amount is getting smaller."
+              },
+              {
+                "text": "No, each new worker just adds less than the one before",
+                "correct": true,
+                "feedback": "20, 30, 15 and 5 are all still added to the total."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -377,6 +823,22 @@
               "text": "If each extra worker adds fewer units, but you pay every worker the same wage, then each extra *unit of output* costs more. So **falling MP causes rising MC**. That is why the MC curve eventually slopes upward and the short-run ATC curve is U-shaped."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Something has to be fixed, such as space or machines.",
+                "Each extra worker adds less.",
+                "Less extra output for the same wage means marginal cost rises."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -387,6 +849,83 @@
       "summary": "Short run: at least one input fixed (diminishing returns apply). Long run: all inputs variable (returns to scale / economies of scale apply).",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [diminishing returns](/units/eco100/lessons/eco100.w4.diminishing) and the idea of a fixed input."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your café is packed today. You can call in another worker, but you can't make the room bigger by tonight. Next year you could move somewhere larger."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **short run** is when **something can't be changed yet**. The **long run** is when **everything** can be changed. It is not about a number of months."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Short run or long run?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A restaurant hires two extra waiters. Another restaurant builds a second kitchen."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Waiters:** the building stays the same, so something is fixed. Short run."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Second kitchen:** even the building has changed, so nothing is fixed. Long run."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask \"is anything still fixed?\" Yes is short run. No is long run."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A food truck owner can change everything in three weeks. What is three weeks for this business?",
+            "options": [
+              {
+                "text": "The short run, because it is less than a year",
+                "feedback": "The length of time is not what matters."
+              },
+              {
+                "text": "The long run, because nothing is fixed",
+                "correct": true,
+                "feedback": "Once every input can change, it is the long run."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "header": [
@@ -433,6 +972,22 @@
               "text": "Diminishing returns are used in the **short run** (some inputs fixed). Diseconomies of scale are used in the **long run** (all inputs variable, and the firm has grown too big)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Short run: at least one input is fixed.",
+                "Long run: every input can change.",
+                "Diminishing returns belong to the short run. Economies of scale belong to the long run."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -443,6 +998,99 @@
       "summary": "TC = TFC + TVC. ATC = AFC + AVC = TC ÷ Q. AFC = TFC ÷ Q. AVC = TVC ÷ Q. MC = ΔTC ÷ ΔQ.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the short run](/units/eco100/lessons/eco100.w4.sr-lr) and the idea of [marginal = one more](/units/eco100/lessons/eco100.w4.tp-ap-mp)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You rent a stall for $50 a day and make burgers. Even if nobody comes, the $50 is gone. Each burger also needs $3 of ingredients. No burgers means no ingredients to pay for."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the rent is a **fixed** cost (you pay it whatever happens). The ingredients are a **variable** cost (they grow with every burger). **Marginal cost** is what **one more** burger costs."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Ten burgers",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Stall $50, ingredients $3 each, 10 burgers. Find the total cost, average cost and marginal cost."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Variable cost:** 10 × $3 = $30."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Total cost:** 50 + 30 = $80."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Average total cost:** 80 ÷ 10 = $8 a burger."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Marginal cost** of one more burger: $3."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "TC = $80, ATC = $8, MC = $3."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A shop is closed for a week. Which cost does it still have?",
+            "options": [
+              {
+                "text": "Ingredients",
+                "feedback": "No sales, so no ingredients are used."
+              },
+              {
+                "text": "Casual wages",
+                "feedback": "Casual staff aren't called in when the shop is closed."
+              },
+              {
+                "text": "Rent",
+                "correct": true,
+                "feedback": "Fixed costs are paid even when nothing is sold."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -576,6 +1224,22 @@
           "component": "eco100.CostExplorer",
           "frame": "card",
           "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Total cost = fixed + variable.",
+                "Average = divide by the quantity. Marginal = the change from one more.",
+                "The A in AFC, AVC and ATC stands for average."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -586,6 +1250,55 @@
       "summary": "MC < AC → AC falls; MC > AC → AC rises; MC = AC at the minimum of AC. MC cuts AVC and ATC at their lowest points. AFC always falls. ATC is U-shaped because of increasing then diminishing returns.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the average and marginal costs](/units/eco100/lessons/eco100.w4.sr-costs). The key idea is the same as marks and averages in [this lesson](/units/eco100/lessons/eco100.w4.tp-ap-mp)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Five friends are on average 170 cm tall. A 190 cm friend joins and the average goes up. A 150 cm friend joins and it goes down. The newcomer pulls the average towards themselves."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** marginal cost is the newcomer. When it is **below** the average, it pulls the average **down**. When it is **above**, it pulls it **up**. So they cross at the average's **lowest point**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Average total cost is $10 and the next unit costs $14 to make. What happens to the average?",
+            "options": [
+              {
+                "text": "It falls",
+                "feedback": "That needs a next unit cheaper than $10."
+              },
+              {
+                "text": "It rises",
+                "correct": true,
+                "feedback": "$14 is above the average, so it pulls the average up."
+              },
+              {
+                "text": "It stays at $10",
+                "feedback": "Only a next unit costing exactly $10 would keep it there."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -776,6 +1489,22 @@
               "text": "Maximum profit **$300** at **150–200 units** (P = $6 or $5). This previews Topic 5’s rule: produce where **MR = MC**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "MC below the average: the average falls. MC above: it rises.",
+                "MC crosses AVC and ATC at their lowest points.",
+                "AFC only ever falls, because the same cost is spread over more units."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -786,6 +1515,55 @@
       "summary": "In the long run all inputs vary. Economies of scale: LRAC falls with output. Constant returns: LRAC flat. Diseconomies: LRAC rises. LRAC is the lowest-cost envelope of the short-run ATC curves.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the long run](/units/eco100/lessons/eco100.w4.sr-lr) and [average cost](/units/eco100/lessons/eco100.w4.sr-costs)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Cooking curry for one costs you $12. Cooking for ten costs $40, only $4 each. But feeding 500 people? Now you need a hall, a team, and someone to manage the team. Bigger is cheaper, up to a point."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **economies of scale** means getting bigger makes each unit **cheaper**. **Diseconomies of scale** means getting **too** big makes each unit **dearer** again."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company grows so large that decisions take weeks and each product costs more to make. What is this?",
+            "options": [
+              {
+                "text": "Diseconomies of scale",
+                "correct": true,
+                "feedback": "Being too big has pushed up the average cost."
+              },
+              {
+                "text": "Economies of scale",
+                "feedback": "That is when each unit gets cheaper."
+              },
+              {
+                "text": "Diminishing returns",
+                "feedback": "That is a short-run idea, with something fixed."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The **long run** allows greater planning: a firm can build a larger factory or expand onto new land. Each possible factory size has its own short-run ATC curve. In the long run the firm chooses the plant that gives the lowest average cost for the output it expects, and that set of lowest points forms the **long-run average cost (LRAC)** curve."
@@ -893,6 +1671,22 @@
             {
               "type": "paragraph",
               "text": "Mixing up the two U-shapes. Short-run ATC: U-shaped because of **increasing then diminishing returns**. Long-run LRAC: U-shaped because of **economies then diseconomies of scale**."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Long-run average cost falls (economies), stays flat (constant), then rises (diseconomies).",
+                "The short-run U comes from increasing, then diminishing returns. The long-run U comes from scale.",
+                "A big factory is only cheap if you make enough to fill it."
+              ]
             }
           ]
         }

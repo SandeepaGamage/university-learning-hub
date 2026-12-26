@@ -42,6 +42,76 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Imagine a football match with no rules and no referee. The strongest player wins every time. Work without laws would be the same, and the strongest player is usually the employer."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **employment law** is the rule book for work. The rules come from four places: **Parliament**, **judges**, **agreements** for an industry or workplace, and your own **contract**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which layer wins?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The law gives four weeks of leave. Your contract offers five. Another worker's contract offers two."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Five weeks:** better than the law. Allowed, so you get five."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Two weeks:** less than the law. Not allowed, so they get four."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "A lower layer may give more, but never less."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Where does the Fair Work Act come from?",
+            "options": [
+              {
+                "text": "Judges",
+                "feedback": "Rules made by judges are called common law."
+              },
+              {
+                "text": "Your employer",
+                "feedback": "An employer can't make laws."
+              },
+              {
+                "text": "Parliament",
+                "correct": true,
+                "feedback": "It is legislation, the main source of employment law."
+              }
+            ]
+          }
+        },
+        {
           "type": "heading",
           "level": 4,
           "text": "Why law matters (slide 4)"
@@ -105,6 +175,22 @@
               "text": "The NES is the floor. An Award or Enterprise Agreement sits on top for a particular industry or workplace. The employment contract sits on top of that. Each layer can give **more** than the one below, but never **less**. Common law fills the gaps, especially about contracts."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Four sources: legislation, common law, industrial instruments (Awards and Agreements), contracts.",
+                "Each layer can give more, never less.",
+                "Good policies made early prevent trouble."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -115,6 +201,93 @@
       "summary": "Four laws matter most: the Fair Work Act 2009, federal and state anti-discrimination laws, WHS laws (duty of care on PCBUs) and the Privacy Act 1988 with the Australian Privacy Principles.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [where employment law comes from](/units/hrm200/lessons/hrm200.w3.why-law)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In your kitchen there is a drawer for forks, one for spoons and one for knives. The laws are sorted the same way: one for pay and hours, one for safety, one for privacy, some for fairness."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** you don't have to learn every section. Learn **which law protects what**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Open the right drawer",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Three problems: a wet floor with no sign, a boss who posts your medical details, and pay below the minimum."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Wet floor:** safety. WHS law."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Medical details:** private information. Privacy Act."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Low pay:** minimum standards. Fair Work Act."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask what is being harmed, and you'll find the law."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company loses a file with its staff's bank details. Which law matters most?",
+            "options": [
+              {
+                "text": "Fair Work Act",
+                "feedback": "That is about pay, hours and conditions."
+              },
+              {
+                "text": "Work health and safety law",
+                "feedback": "That is about injuries and health."
+              },
+              {
+                "text": "Privacy Act 1988",
+                "correct": true,
+                "feedback": "It covers how personal information is kept safe."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.InfoGrid",
@@ -144,6 +317,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Fair Work Act: minimum conditions.",
+                "WHS: safety. Privacy Act: personal information.",
+                "Anti-discrimination laws: sex, race, age, disability."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -154,6 +343,89 @@
       "summary": "Hiring must be merit-based and free from discrimination; questions about family plans, religion or age are unlawful unless a genuine occupational requirement applies; discrimination can be direct or indirect.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [which law protects what](/units/hrm200/lessons/hrm200.w3.legislation)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A sign on a door says, \"No women.\" That is clearly unfair. Another sign says, \"Only people over 180 cm.\" It never mentions women, but most women can't enter. The second door is just quieter."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **direct** discrimination says it openly. **Indirect** discrimination is a rule that is **the same for everyone** but **hurts one group more**, with no good reason."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Direct, indirect or fine?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Job ads: \"Young people only\", \"Must work every Saturday\" for an office job that is closed on Saturdays, and \"Must have a driver licence\" for a taxi driver."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Young people only:** openly about age. Direct."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Every Saturday:** hurts some religious groups and isn't needed. Indirect."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Licence for a taxi driver:** really needed for the job. Fine."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask: does it name a group? If not, does it hurt one, and is it really needed?"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Does indirect discrimination have to be on purpose?",
+            "options": [
+              {
+                "text": "No",
+                "correct": true,
+                "feedback": "What counts is its effect on people, not the intention."
+              },
+              {
+                "text": "Yes",
+                "feedback": "A rule can be unfair even when nobody meant it."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -287,6 +559,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Hire on merit. Only ask what the job needs.",
+                "Direct = openly about a personal feature. Indirect = same rule, unfair effect.",
+                "\"We didn't mean it\" is no defence."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -297,6 +585,93 @@
       "summary": "HR handles sensitive data governed by the Privacy Act 1988 and APPs; monitoring of email, internet and vehicles is allowed for legitimate purposes but state laws (e.g. NSW Workplace Surveillance Act 2005) require written notice.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the Privacy Act](/units/hrm200/lessons/hrm200.w3.legislation)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A shop has cameras with a clear sign at the door. You don't mind. Then you find a hidden camera in the staff kitchen. Both are cameras. Only one was honest."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an employer **may** check work emails or vehicles for a **good reason**, but has to **tell people**. Private information has to stay private."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Is this monitoring OK?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A NSW company wants to track its delivery vans."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is there a business reason?** Yes, routes and safety."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Are they the company's vans?** Yes."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Has it told the drivers in writing?** Not yet."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "It has to give written notice first. Secret tracking isn't allowed."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A colleague asks HR, \"Why was Sam away last week?\" What should HR say?",
+            "options": [
+              {
+                "text": "\"I can't share that.\"",
+                "correct": true,
+                "feedback": "Medical details stay confidential."
+              },
+              {
+                "text": "\"Sam had an operation.\"",
+                "feedback": "That is private medical information."
+              },
+              {
+                "text": "\"Ask Sam's doctor.\"",
+                "feedback": "The doctor can't tell you either."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -352,6 +727,22 @@
               "text": "A logistics company installs GPS trackers in delivery vans. In NSW it must give drivers written notice of the tracking in advance and explain it in a policy. Secretly tracking them, or tracking their personal cars, would breach the law and destroy trust."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Keep sensitive data safe and share it only when you must.",
+                "Monitoring needs a real reason and notice. In NSW it must be in writing.",
+                "GDPR = the strict European privacy law."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -362,6 +753,93 @@
       "summary": "WHS training is mandatory, anti-harassment and anti-bullying training reduces vicarious liability, courts check that training was adequate, current and enforced, and HR must keep training records.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [why the law matters for HR](/units/hrm200/lessons/hrm200.w3.why-law)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A lifeguard school gave one lesson in 2015 and never again. If something goes wrong today, \"We trained them\" won't sound very convincing."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** some training is **required by law**, such as safety. It also **protects the employer**: it shows that the company really tried to prevent harm."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Did they do enough?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A worker harasses a colleague. The company has a policy, but nobody has ever seen it."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is there a policy?** Yes, on paper."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Were people trained?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it kept up to date and enforced?** No."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The company probably can't show that it took all reasonable steps."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does vicarious liability mean?",
+            "options": [
+              {
+                "text": "The employer can be responsible for what its staff do at work",
+                "correct": true,
+                "feedback": "That is why training and policies matter so much."
+              },
+              {
+                "text": "An employee always pays",
+                "feedback": "It is about the employer."
+              },
+              {
+                "text": "Nobody is responsible",
+                "feedback": "Someone is, and it can be both of them."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -415,6 +893,22 @@
               "text": "Two companies each have a harassment complaint. Company A trained all staff last year, refreshes the training annually and keeps attendance records. Company B ran a training session once in 2015. A court is far more likely to find Company B liable."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Safety training is required.",
+                "Vicarious liability = the employer can answer for its staff's behaviour.",
+                "Training must be good, up to date, repeated and recorded."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -425,6 +919,93 @@
       "summary": "Employment contracts contain express terms (written or stated) and implied terms (added by law), and can never undercut the NES or an applicable Award.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the layers of employment law](/units/hrm200/lessons/hrm200.w3.why-law)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You lend a friend your bike. You say, \"Bring it back on Sunday.\" You don't say, \"And don't throw it in the river.\" Some things don't need saying."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **contract** has **express** terms (said or written, like your pay) and **implied** terms (not written but still there, like being honest with each other)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Express or implied?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A contract says \"$30 an hour\" and \"Monday to Friday\". It doesn't say \"Don't steal from the till.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**$30 an hour:** written. Express."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Monday to Friday:** written. Express."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Don't steal:** never written, but everyone is bound by it. Implied."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "If you can point to it on the page, it is express."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You signed a contract that says \"no paid sick leave\" for your full-time job. What happens?",
+            "options": [
+              {
+                "text": "You signed, so you get none",
+                "feedback": "A signature can't remove a legal minimum."
+              },
+              {
+                "text": "The whole job is cancelled",
+                "feedback": "Only the unlawful part has no effect."
+              },
+              {
+                "text": "You still get the leave the law gives you",
+                "correct": true,
+                "feedback": "Contracts can't go below the National Employment Standards."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.VS",
@@ -461,6 +1042,22 @@
               "text": "Australian contracts **cannot legally undercut** the National Employment Standards or an applicable Award. They form a mandatory safety net. A clause saying “no annual leave” is unenforceable; the employee still gets the NES entitlement."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Express = written or spoken. Implied = there without being written.",
+                "A contract can't go below the NES or the Award.",
+                "Signing doesn't take away your minimum rights."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -471,6 +1068,93 @@
       "summary": "The NES are the minimum entitlements every national system employee gets, including maximum weekly hours, parental, annual, personal/carer’s, community service and long service leave, public holidays, notice, redundancy pay and the Fair Work Information Statement.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [why a contract can't go below the minimum](/units/hrm200/lessons/hrm200.w3.contracts)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At a playground there is soft ground under the climbing frame. You hope nobody needs it, but it is there under every child. The NES is that soft ground for workers."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **NES** is a list of **minimum rights** such as maximum weekly hours, leave, notice and redundancy pay. No employer may offer less."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Below the floor?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Full-time offer: 38 hours a week, two weeks of annual leave, public holidays off."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**38 hours:** matches the NES."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Two weeks of leave:** the NES gives four. Not allowed."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Public holidays:** matches the NES."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "One of the three breaks the NES, so that part has to change."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "How many ordinary hours a week is the maximum for a full-time worker, before reasonable extra hours?",
+            "options": [
+              {
+                "text": "35",
+                "feedback": "Some agreements offer this, but it isn't the NES maximum."
+              },
+              {
+                "text": "38",
+                "correct": true,
+                "feedback": "Extra hours are only allowed if they are reasonable."
+              },
+              {
+                "text": "45",
+                "feedback": "That is above the NES maximum."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -552,6 +1236,22 @@
               "text": "**H**ours · **P**arental · **A**nnual · **P**ersonal/carer’s · **P**ublic holidays · **C**ommunity service · **L**ong service · **N**otice · **R**edundancy · **FWIS**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "NES = the legal minimum.",
+                "38 hours plus reasonable extra hours. Several kinds of leave, notice and redundancy pay.",
+                "The slides say ten, and the Fair Work Ombudsman now lists 11. Use the lecture's number in the quiz."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -562,6 +1262,93 @@
       "summary": "The PCBU has a primary, non-delegable duty to ensure health and safety so far as is reasonably practicable, covering physical and psychosocial hazards, and officers must exercise due diligence.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [which law covers safety](/units/hrm200/lessons/hrm200.w3.legislation)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A wet floor can break your leg. A boss who shouts every day can break something you can't see. Both come from work, and both can be prevented."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the employer has to keep people **safe**, in **body and mind**, as far as is **reasonable**. **Psychosocial hazards** are the things that harm the mind, such as too much pressure or no support."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reasonable or not?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "In a warehouse people lift heavy boxes and get back pain."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**How likely is harm?** Very."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**How serious is it?** Quite serious."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is there an easy fix?** Yes: trolleys and a short training session."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The fix is cheap and works, so the employer must do it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which is a psychosocial hazard?",
+            "options": [
+              {
+                "text": "A broken ladder",
+                "feedback": "That is a physical hazard."
+              },
+              {
+                "text": "Impossible targets every day",
+                "correct": true,
+                "feedback": "They cause stress and can harm mental health."
+              },
+              {
+                "text": "Loud machines",
+                "feedback": "That is mainly a physical hazard for your hearing."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -645,6 +1432,22 @@
               "text": "A call centre has unrealistic call targets, constant abusive customers and no breaks. HR assesses the risk, introduces realistic targets, rotation off the phones, debriefing after abusive calls and manager training. That is managing psychosocial hazards."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The PCBU (the business) has the main duty and can't hand it to someone else.",
+                "\"So far as is reasonably practicable\" = do what is reasonable.",
+                "Mental health counts too."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -655,6 +1458,93 @@
       "summary": "Bullying is repeated, unreasonable behaviour creating a health and safety risk (reasonable management action is not bullying); sexual harassment is prohibited under the Sex Discrimination Act and Fair Work Act, and employers are vicariously liable unless they took all reasonable steps.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the employer's duty to keep people safe](/units/hrm200/lessons/hrm200.w3.whs)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your boss says once, \"This report has mistakes. Please fix it.\" That isn't nice to hear, but it is fair. If your boss laughs at you in front of everyone, every week, that is something else."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **bullying** is **repeated** and **unreasonable** and can harm someone. **Sexual harassment** is sexual behaviour that is **unwelcome**. It can happen just once."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Bullying or not?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A supervisor leaves one worker out of every meeting for two months and makes jokes about them."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it repeated?** Yes, for two months."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it unreasonable?** Yes, there is no work reason."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Could it harm them?** Yes."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "All three are there. This is workplace bullying."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"I was only joking,\" says someone after an unwelcome sexual comment. Does that make it OK?",
+            "options": [
+              {
+                "text": "No, what matters is that it was unwelcome",
+                "correct": true,
+                "feedback": "Intention is not a defence."
+              },
+              {
+                "text": "Yes, no harm was meant",
+                "feedback": "What the person meant doesn't decide it."
+              },
+              {
+                "text": "Yes, if it was only once",
+                "feedback": "Harassment can be a single event."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -772,6 +1662,22 @@
               "text": "What matters is how the conduct is received, not what the person intended. “I was just being romantic / joking” is not a defence."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Bullying: repeated, unreasonable, risk to health and safety.",
+                "Fair feedback, done reasonably, is not bullying.",
+                "Harassment: the key word is \"unwelcome\"."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -782,6 +1688,99 @@
       "summary": "Before discipline, follow procedural fairness (notify, chance to respond, support person); manage poor performance with documentation, warnings and time to improve; run accessible, confidential grievance procedures without victimisation; investigate impartially; and know protected vs unprotected industrial action.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [why process matters in law](/units/hrm200/lessons/hrm200.w3.why-law)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A teacher says, \"You cheated. Zero marks.\" You didn't, but nobody asks you. Even if you had cheated, you should have had the chance to speak."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** before punishing someone, **tell** them what the problem is, **listen** to them, and **decide afterwards**. This is **procedural fairness**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fix the process",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A manager wants to dismiss Lee for being late."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Tell:** show Lee the dates and times in writing."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Listen:** Lee says a parent is ill."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Help and give time:** agree on later starts for a month."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Check and decide:** look again after a month."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Often the problem is solved. If it isn't, the decision will be fair."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A worker complains about her manager, and then gets the worst shifts. What is this called?",
+            "options": [
+              {
+                "text": "Reasonable management action",
+                "feedback": "It punishes her for complaining."
+              },
+              {
+                "text": "Mediation",
+                "feedback": "That is a talk that helps people solve a conflict."
+              },
+              {
+                "text": "Victimisation",
+                "correct": true,
+                "feedback": "Punishing someone for making a complaint isn't allowed."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -919,6 +1918,22 @@
         {
           "type": "paragraph",
           "text": "During industrial action, HR manages operations for safety and compliance with FWC orders, using communication, risk management and contingency planning to minimise disruption."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Tell, listen, consider, then decide.",
+                "Poor performance: write it down, give clear feedback, warnings and time.",
+                "Never punish someone for complaining."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -929,6 +1944,55 @@
       "summary": "Terminations need notice (or pay in lieu) and correct final pay; unfair dismissal claims need the minimum employment period and are judged on valid reason and procedural fairness; serious misconduct allows instant dismissal; genuine redundancy is a complete defence, with NES redundancy pay unless an exception applies.",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [procedural fairness](/units/hrm200/lessons/hrm200.w3.discipline) and [the NES](/units/hrm200/lessons/hrm200.w3.nes)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A theatre stops its shows forever and no longer needs an actor. That is redundancy: the **job** is gone. A theatre throws out an actor without a word after ten good years and one bad night. That is probably unfair."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** ending a job needs a **good reason** and a **fair process**. In a **redundancy** the job disappears. The person did nothing wrong."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"We made Priya redundant\" and a week later they hire someone for the same job. Is it a genuine redundancy?",
+            "options": [
+              {
+                "text": "Yes, the company decided",
+                "feedback": "A decision isn't enough."
+              },
+              {
+                "text": "Yes, if Priya got her pay",
+                "feedback": "Pay doesn't change the fact that the job still exists."
+              },
+              {
+                "text": "No, the job still exists",
+                "correct": true,
+                "feedback": "Redundancy means nobody is needed to do that job any more."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1116,6 +2180,22 @@
             {
               "type": "paragraph",
               "text": "The lecture slides do not set out casual employees’ rights in detail. The points above about casual conversion and roster changes come from general Fair Work guidance (supplementary), so check the FWO portal for the exact Award rules, as the activity asks."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Dismissal must not be harsh, unjust or unreasonable.",
+                "A good reason with a bad process can still be unfair.",
+                "Redundancy is about the job, not the person. Serious misconduct still needs a fair process."
+              ]
             }
           ]
         }

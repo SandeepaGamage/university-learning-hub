@@ -33,6 +33,86 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It's Friday night. You have $30 and four free hours. You could see a film, eat out with friends, or save the money and sleep. You can't do all of it, so you pick."
+            },
+            {
+              "type": "paragraph",
+              "text": "A business does the same with its money, and a government does the same with its taxes. Everyone has to pick."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **economics** is the study of how people choose when they can't have everything."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One choice, seen by an economist",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A student has $30. A film costs $20 and a meal costs $25. What is economic about this?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is limited?** The money: $30."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is wanted?** Both, which would cost $45."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What must happen?** A choice. One of them has to wait."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Limited money and bigger wants force a choice. That is economics."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which of these is an economic question?",
+            "options": [
+              {
+                "text": "Only questions about banks and shares",
+                "feedback": "Banks are part of it, but economics is much wider."
+              },
+              {
+                "text": "Should a café hire a third worker or buy a better oven?",
+                "correct": true,
+                "feedback": "The café can't afford everything, so it has to choose."
+              },
+              {
+                "text": "What year was money invented?",
+                "feedback": "That is history. No choice is being made."
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
           "text": "Your lecture gives two definitions. They say the same thing in different words:"
         },
@@ -76,6 +156,22 @@
         {
           "type": "paragraph",
           "text": "Every business decision is an economic decision: what price to charge, how many workers to hire, whether to open a second shop, how a competitor will react. ECO100 gives you the tools to think about these decisions clearly. That is why the unit is called *Economics for Business*."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "We want more than we can have, so we must choose.",
+                "Economics studies those choices.",
+                "Every business decision about price, staff or growth is an economic one."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -86,6 +182,44 @@
       "summary": "Unlimited wants + limited resources (land, labour, capital, entrepreneurship) = scarcity, so we must make choices and face opportunity costs.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A phone at 5% battery changes how you act. You stop watching videos and save it for the bus ticket and one call. Nothing is broken. There is just less than you would like."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **scarcity** means there isn't enough to do everything you want. Even rich people face it, because a day has only 24 hours."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which person faces scarcity?",
+            "options": [
+              {
+                "text": "Everyone, including a billionaire",
+                "correct": true,
+                "feedback": "A billionaire still has 24 hours a day and has to choose how to use them."
+              },
+              {
+                "text": "Only someone with very little money",
+                "feedback": "Money is one limit. Time is another."
+              },
+              {
+                "text": "Nobody in a rich country",
+                "feedback": "People in rich countries still want more than they can have."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Scarcity",
@@ -194,6 +328,22 @@
         {
           "type": "paragraph",
           "text": "The lecture then links scarcity to the rest of the topic: “Given limited resources and unlimited wants, society (and individuals) must make **choices or trade-offs**, which is the concept of **opportunity cost**.”"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Scarcity = limited resources and unlimited wants.",
+                "It forces people to choose.",
+                "Resources are land, raw materials, capital (tools and machines), labour and entrepreneurs."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -204,6 +354,72 @@
       "summary": "Micro = individual households, firms and markets. Macro = the whole national economy (inflation, unemployment, growth).",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Open a map app. Zoom in and you see one street: a shop, a house, a bus stop. Zoom out and you see the whole country. It is the same map at a different distance."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **micro**economics is zoomed in on one person, one business or one market. **Macro**economics is zoomed out on the whole country."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Zoom in or zoom out?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Sort these: \"Why did my café raise its coffee price?\" and \"Why are prices rising across Australia?\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**The café:** one business and one price. Zoomed in, so it is micro."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Prices across Australia:** the whole country. Zoomed out, so it is macro."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "One shop or market is micro. The whole economy is macro."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"How will a new tax on petrol change how much one family drives?\" Which branch is this?",
+            "options": [
+              {
+                "text": "Microeconomics",
+                "correct": true,
+                "feedback": "It looks at the choices of one household."
+              },
+              {
+                "text": "Macroeconomics",
+                "feedback": "That would ask about the whole economy, such as total jobs or growth."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Economics has two branches. Think of a camera lens: micro zooms in, macro zooms out."
@@ -243,6 +459,22 @@
               "text": "“The branch of economics that studies the choices of individuals and businesses is…” → **microeconomics**. Watch for distractors like *positive* or *normative economics*; those are different ideas (facts vs opinions) and are not branches by size."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Micro = individuals, firms and single markets.",
+                "Macro = the whole economy: inflation, unemployment, growth.",
+                "ECO100 is mostly micro."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -253,6 +485,93 @@
       "summary": "To get something we like, we give up something else. A key trade-off for society is efficiency (biggest pie) vs equity (fair slices).",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [scarcity](/units/eco100/lessons/eco100.w1.scarcity)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A cake has eight slices. If you take two, someone else gets less. You can also argue for an hour about the fairest way to cut it, and by then the cake is stale."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **trade-off** means getting more of one thing by accepting less of another. Countries face a big one: making the cake as **large** as possible (efficiency), or sharing it more **fairly** (equity)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A choice for a small town",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A town has $1 million. It can build a road that helps business, or give $1,000 to each of its 1,000 poorest residents."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What does the road aim at?** More trade and more output. That leans towards efficiency."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What does the payment aim at?** A fairer share. That leans towards equity."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Can it do both in full?** No, the money can only be used once."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That is a trade-off between efficiency and equity."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why do people disagree more about equity than about efficiency?",
+            "options": [
+              {
+                "text": "Equity is harder to spell",
+                "feedback": "That is not the reason."
+              },
+              {
+                "text": "Efficiency is always more important",
+                "feedback": "Economists do not say that. Societies choose."
+              },
+              {
+                "text": "There is no single measure of what is \"fair\"",
+                "correct": true,
+                "feedback": "Efficiency can be measured. Fairness is a matter of opinion."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Your lecture lists “Ten lessons from economics”: lessons 1–4 are about how people make decisions, 5–7 about how people interact, and 8–10 about how the whole economy works. ECO100 focuses on the **first four** because they are used throughout the course."
@@ -315,6 +634,22 @@
               "text": "Think of the economy as baking a pie. **Efficiency** is about the *size of the pie*. **Equity** is about *how the slices are shared*. Policies that share the pie more equally (for example, high taxes to fund welfare) can sometimes reduce incentives and shrink the pie a little. That is the trade-off."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "More of one thing means less of another.",
+                "Efficiency = getting the most from what we have. It can be measured.",
+                "Equity = sharing it fairly. People see it differently."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -325,6 +660,55 @@
       "summary": "The opportunity cost of a choice is the value of the NEXT-BEST alternative given up, not all alternatives added together.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [scarcity](/units/eco100/lessons/eco100.w1.scarcity) and [trade-offs](/units/eco100/lessons/eco100.w1.tradeoffs)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A friend offers you a free concert ticket for Saturday. Is it really free? You had planned to work a shift and earn $120. If you go, you lose that $120. The ticket cost nothing, but **going** cost you $120."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **opportunity cost** of a choice is the **one best thing you gave up**. It is not everything you gave up, just the thing you would have done instead."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You can study, work or sleep. You choose to study. Your second choice was sleep and your third was work. What is the opportunity cost?",
+            "options": [
+              {
+                "text": "Sleep and work together",
+                "feedback": "You could only have done one of them in that time."
+              },
+              {
+                "text": "Sleep",
+                "correct": true,
+                "feedback": "It is the next-best option, the one you would have picked instead."
+              },
+              {
+                "text": "Work",
+                "feedback": "That was your third choice, so you wouldn't have done it anyway."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Opportunity cost",
@@ -406,6 +790,22 @@
         {
           "type": "paragraph",
           "text": "Opportunity cost isn’t always money. Time, enjoyment and alternative uses of resources all count. Decisions, the lecture says, “require comparing the costs and benefits of alternatives.”"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Opportunity cost = the next-best option you gave up.",
+                "Only one option counts, not all of them.",
+                "It can be time or enjoyment, not only money."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -416,6 +816,55 @@
       "summary": "Rational decision makers compare marginal benefit (MB) with marginal cost (MC) of one more unit. Keep going while MB > MC; the best quantity is where MB = MC.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [opportunity cost](/units/eco100/lessons/eco100.w1.opportunity-cost)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You're at an all-you-can-eat buffet. You don't ask, \"Is food good?\" You ask, \"Do I want **one more** plate?\" The first plate was great. The second was nice. The fourth would make you feel sick, so you stop at three."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **marginal** means \"one more\". Good decisions compare what **one more** gives you with what **one more** costs you. Keep going while it gives more than it costs."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "One more hour of work would earn you $30, but it would cost you $40 worth of rest. Should you work it?",
+            "options": [
+              {
+                "text": "Yes, because $30 is still money",
+                "feedback": "You would give up something worth more to you."
+              },
+              {
+                "text": "No, because the extra cost is bigger than the extra benefit",
+                "correct": true,
+                "feedback": "$40 is more than $30, so that hour makes you worse off."
+              },
+              {
+                "text": "You need to know your total pay first",
+                "feedback": "Only the next hour matters for this decision."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Thinking at the margin",
@@ -521,6 +970,22 @@
               "text": "Consume **4 beers**, because that is where MB = MC (both $3). That is where the two curves cross on the graph."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Marginal = one more.",
+                "Extra benefit bigger than extra cost? Do it. Smaller? Stop.",
+                "The best amount is where MB = MC."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -531,6 +996,93 @@
       "summary": "Incentives are rewards or punishments that change the costs and benefits of a choice, so they change behaviour. Governments use taxes to discourage and subsidies to encourage.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It helps to know [how people compare benefits and costs](/units/eco100/lessons/eco100.w1.margin)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A teacher says, \"Anyone who hands in early gets a bonus mark.\" Suddenly half the class is early. Nobody was forced. The teacher only changed the reward."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **incentive** is something that makes a choice more attractive (a reward) or less attractive (a penalty). Change the incentive and people change what they do."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Plastic bags",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Shops used to give plastic bags away. Then they began charging 15 cents each. What happens?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What changed?** The cost of taking a bag went up."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**How do people react?** Many bring their own bags."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Was anyone forced?** No. The choice is still there."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Even a small charge changes behaviour, because people respond to incentives."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A city wants more people to ride bikes. Which is a positive incentive?",
+            "options": [
+              {
+                "text": "A $200 refund when you buy a bike",
+                "correct": true,
+                "feedback": "A reward makes the choice more attractive."
+              },
+              {
+                "text": "A fine for parking on a bike path",
+                "feedback": "That is a penalty, which is a negative incentive."
+              },
+              {
+                "text": "A sign saying \"Bikes are good\"",
+                "feedback": "It changes neither the reward nor the cost."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Incentives",
@@ -577,6 +1129,22 @@
               "text": "A **tax** raises the cost of a behaviour, so it **discourages** it (e.g. tax on alcohol or cigarettes). A **subsidy** lowers the cost, so it **encourages** it (e.g. subsidies for vaccination). The lecture says government policies largely consist of “a set of incentives to encourage or discourage certain behaviours”."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "People respond to rewards and penalties.",
+                "A tax or fine discourages. A subsidy or bonus encourages.",
+                "To predict behaviour, ask what changed in the cost or the benefit."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -587,6 +1155,83 @@
       "summary": "Productive efficiency = lowest cost, any point ON the PPF. Allocative efficiency = the mix society wants most, where MB = MC (market equilibrium).",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [trade-offs](/units/eco100/lessons/eco100.w1.tradeoffs), where you first met the word efficiency."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your aunt knits wool jumpers. She is fast, wastes no wool, and they are cheap to make. But you live where it is always hot, and everyone wants T-shirts. She is doing the wrong thing very well."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **productive** efficiency means making things **without waste**. **Allocative** efficiency means making **the things people want most**. A good economy needs both."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Two bakeries",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Bakery A makes bread at the lowest possible cost, and people want bread. Bakery B makes fruitcake at the lowest possible cost, and people want bread."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is A wasting anything?** No. Productively efficient. **Do people want it?** Yes. Allocatively efficient too."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is B wasting anything?** No. Productively efficient. **Do people want it?** No."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "A has both kinds. B has only one."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A factory makes exactly what people want, but wastes half its materials. What is missing?",
+            "options": [
+              {
+                "text": "Allocative efficiency",
+                "feedback": "It is making the right thing. The waste is the problem."
+              },
+              {
+                "text": "Productive efficiency",
+                "correct": true,
+                "feedback": "Waste means it is not using the lowest-cost method."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Your lecture (slides 16 and 20) describes two types of economic efficiency. Students often mix them up, so let’s separate them carefully."
@@ -630,6 +1275,22 @@
         {
           "type": "paragraph",
           "text": "So every allocatively efficient point is also productively efficient, but not the other way round."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Productive = made at the lowest cost, with no waste.",
+                "Allocative = the mix people value most.",
+                "You can be productively efficient and still be making the wrong thing."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -640,6 +1301,93 @@
       "summary": "A PPF shows all combinations of two goods an economy can produce with its resources and technology. On = efficient; inside = inefficient; outside = unattainable; outward shift = growth.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [scarcity](/units/eco100/lessons/eco100.w1.scarcity) and [opportunity cost](/units/eco100/lessons/eco100.w1.opportunity-cost)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You have 10 hours to split between two exams. Put 10 into maths and you get none for English. Put 5 into each and both do fairly well. Waste 3 hours on your phone and both do worse than they could. And you can't have 14 hours, however much you want them."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **PPF** is a line showing the **most** you can make with what you have. On the line means no waste. Inside means waste. Outside is impossible for now."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Placing three plans",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You have 10 hours. Plan A: 6 maths and 4 English. Plan B: 4 and 3. Plan C: 8 and 6."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Plan A** uses 10 hours, exactly the limit. It is **on** the line."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Plan B** uses 7 hours. Some time is wasted, so it is **inside**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Plan C** needs 14 hours. It is **outside** and can't be done."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "On = efficient. Inside = possible but wasteful. Outside = impossible."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Many workers in a country lose their jobs and factories sit empty. Where is the country now?",
+            "options": [
+              {
+                "text": "On its PPF",
+                "feedback": "Being on the line needs every resource to be used."
+              },
+              {
+                "text": "Outside its PPF",
+                "feedback": "Outside means making more than is possible."
+              },
+              {
+                "text": "Inside its PPF",
+                "correct": true,
+                "feedback": "Workers and factories are idle, so it makes less than it could."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The PPF is your first **economic model**. A model is a simplified picture of reality that helps us think clearly, like a map that leaves out every tree but still gets you where you need to go."
@@ -740,6 +1488,22 @@
               "text": "Unattainable, because it is outside the PPF. (Point E, inside the curve, would be attainable but inefficient.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "On the curve: possible, no waste. Inside: possible, but wasteful. Outside: not possible yet.",
+                "Moving along the curve means giving up one good for the other.",
+                "The curve moves out when there are more resources or better technology."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -750,6 +1514,55 @@
       "summary": "Opportunity cost = quantity of the good given up ÷ quantity of the good gained. On a bowed-out PPF it rises as you specialise (law of diminishing returns); a straight-line PPF means constant opportunity cost.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the PPF](/units/eco100/lessons/eco100.w1.ppf) and [opportunity cost](/units/eco100/lessons/eco100.w1.opportunity-cost)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You swap football cards with a friend. You hand over 6 cards and get 3 back. So each card you got cost you 2. That is all the maths in this lesson."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** divide what you **gave up** by what you **got**. The answer is the price of **one** of the things you got."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Making 4 more cakes means making 12 fewer pies. What does one cake cost?",
+            "options": [
+              {
+                "text": "One third of a pie",
+                "feedback": "That is 4 ÷ 12, which is upside down. It is the cost of one pie in cakes."
+              },
+              {
+                "text": "3 pies",
+                "correct": true,
+                "feedback": "12 given up ÷ 4 gained = 3."
+              },
+              {
+                "text": "12 pies",
+                "feedback": "That is the cost of all 4 cakes, not one."
+              }
+            ]
+          }
+        },
         {
           "type": "formula",
           "expression": "Opportunity cost (of 1 unit gained) = amount GIVEN UP ÷ amount GAINED",
@@ -910,6 +1723,22 @@
             {
               "type": "paragraph",
               "text": "Dividing the wrong way round. Always put the good you **give up** on top and the good you **gain** underneath. Then say the answer as a sentence: “1 \\[gained good\\] costs ___ \\[given-up good\\].”"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Opportunity cost of one = given up ÷ gained.",
+                "Straight line: the cost stays the same. Bowed out: the cost keeps rising.",
+                "It rises because the best-suited workers are moved first."
+              ]
             }
           ]
         }

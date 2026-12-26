@@ -34,6 +34,82 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You babysit on Saturday 30 June and get paid on Tuesday 3 July. When did you **earn** the money? On Saturday, when you did the work. The cash just came later."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **accrual** accounting counts things when they **happen**. **Cash** accounting counts them when the **money moves**. Most businesses use accrual, because it shows which month the work really belonged to."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Babysitting, two ways",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You did $60 of babysitting on 30 June and were paid on 3 July. How much did you earn in June?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Accrual:** the work was done in June, so June income is $60."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Cash:** no money arrived in June, so June income is $0."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**July** is the reverse: accrual $0, cash $60."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The total is the same over time. The two methods only disagree about **when**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A shop uses $100 of electricity in June and pays the bill in July. Using accrual accounting, which month has the expense?",
+            "options": [
+              {
+                "text": "July",
+                "feedback": "That is when the cash moved, so it would be the cash basis answer."
+              },
+              {
+                "text": "June",
+                "correct": true,
+                "feedback": "The electricity was used in June, so the expense belongs to June."
+              },
+              {
+                "text": "Half in each",
+                "feedback": "All of the electricity was used in June."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Slide 4",
           "blocks": [
@@ -119,6 +195,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Accrual: count it when it is earned or used.",
+                "Cash: count it when the money moves.",
+                "The gap between the two is why adjusting entries are needed."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -129,6 +221,93 @@
       "summary": "At period end some balances are out of date. Adjusting entries assign revenues and expenses to the right period and update assets and liabilities, so profit and the balance sheet are correct.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [accrual vs cash](/units/acc100/lessons/acc100.w3.accrual-cash)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You buy a big bag of rice on the 1st. Each night you cook a little. You don't write \"used 100 grams\" in a diary every evening. At the end of the month you look in the bag and say, \"About half is gone.\""
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **adjusting entry** is that look in the bag. At the end of the period you bring the accounts up to date for things that changed quietly, a little every day."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "The bag of rice, in accounts",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Supplies in the books: $100. At the end of June only $40 is left on the shelf. What needs updating?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**How much was used?** 100 − 40 = $60."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is an expense now?** The $60 that was used."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is still an asset?** The $40 on the shelf."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The adjustment moves $60 from the asset to an expense."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which account will you never see in an adjusting entry?",
+            "options": [
+              {
+                "text": "Cash",
+                "correct": true,
+                "feedback": "Adjustments fix timing. No money moves when you make them."
+              },
+              {
+                "text": "Supplies",
+                "feedback": "Supplies are often adjusted, because they get used up."
+              },
+              {
+                "text": "Rent expense",
+                "feedback": "Rent paid in advance turns into an expense through an adjustment."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -181,6 +360,22 @@
               "text": "Tutorial MCQ 9 tests rule 1: adjustments have at least one effect on the statement of financial performance *and* one on the statement of financial position. MCQ 12: they are necessary **to calculate profit or loss as accurately as possible** (not to correct errors and not to close the accounts)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Adjusting entries bring the accounts up to date at the end of a period.",
+                "Each one touches one income statement account and one balance sheet account.",
+                "Cash is never part of an adjusting entry."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -191,6 +386,83 @@
       "summary": "Prepayments (cash first): prepaid expenses, depreciation, unearned revenues. Accruals (cash later): accrued expenses, accrued revenues.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know [why accounts are adjusted](/units/acc100/lessons/acc100.w3.why-adjust)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two kinds of deals happen every day. At the cinema you pay **first** and watch the film after. At a restaurant you eat **first** and pay after."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** when cash moves first, it is a **prepayment** (like the cinema). When cash moves later, it is an **accrual** (like the restaurant). Every adjustment is one or the other."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Cinema or restaurant?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Sort these: insurance paid for the year ahead, wages earned by staff but not yet paid."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Insurance:** has the cash moved? Yes, already. It is a prepayment."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Wages:** has the cash moved? No, it comes later. It is an accrual."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask \"has the cash already moved?\" and you have your answer."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A gym takes $600 today for a membership that starts next month. For the gym, this is...",
+            "options": [
+              {
+                "text": "An accrual",
+                "feedback": "In an accrual, the cash comes later than the work."
+              },
+              {
+                "text": "A prepayment",
+                "correct": true,
+                "feedback": "Cash came first and the service comes later."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -242,6 +514,22 @@
           "component": "acc100.AdjustmentExplorer",
           "frame": "card",
           "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Cash first = prepayment (deferral). Cash later = accrual.",
+                "The five types: prepaid expenses, depreciation, accrued expenses, accrued revenues, unearned revenues.",
+                "One question sorts them: has the cash already moved?"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -252,6 +540,55 @@
       "summary": "Advance payments are assets. At period end, the used-up part becomes an expense: Dr Expense, Cr Prepaid asset.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the two kinds of adjustment](/units/acc100/lessons/acc100.w3.categories)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You buy a 10-trip bus card for $30. Right after paying, have you \"spent\" $30 on travel? Not yet. You own ten trips. After two trips, $6 has been used and $24 is still yours."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **prepaid expense** is something paid for but not yet used. The unused part is an **asset**. The used part is an **expense**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A business pays $1,200 for 12 months of insurance. After 3 months, how much is still an asset?",
+            "options": [
+              {
+                "text": "$300",
+                "feedback": "That is the part used up: 3 months at $100."
+              },
+              {
+                "text": "$1,200",
+                "feedback": "Three months have been used, so some of it is now an expense."
+              },
+              {
+                "text": "$900",
+                "correct": true,
+                "feedback": "9 months are left at $100 each."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -491,6 +828,22 @@
               "text": "Answer **(d)**. Always ask: “Where is the amount now, and where should it be?”"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Paid but not used = asset. Used = expense.",
+                "Used = what you had − what is left.",
+                "Entry: debit the expense, credit the asset."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -501,6 +854,93 @@
       "summary": "The cost of a non-current asset is spread over its useful life: Dr Depreciation expense, Cr Accumulated depreciation (a contra asset). Carrying amount = cost − accumulated depreciation.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It helps to read [prepaid expenses](/units/acc100/lessons/acc100.w3.prepaid) first, because the idea is similar."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You buy a phone for $1,000 and expect to use it for four years. It would be strange to say, \"This month cost me $1,000 and the next 47 cost nothing.\" It is fairer to say it costs about $250 a year."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **depreciation** spreads the cost of something big over the years you use it. It is a way of sharing out the cost. No cash moves, and it is not about what you could sell the item for."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "The phone",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Cost $1,000, used for 4 years, worth nothing at the end. What is the yearly depreciation, and what is the carrying amount after 1 year?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Share the cost:** 1,000 ÷ 4 = $250 a year."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**After one year** the total so far (accumulated depreciation) is $250."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is left:** 1,000 − 250 = $750."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "$250 of expense each year, and a carrying amount of $750 after year one."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A van cost $20,000 and its accumulated depreciation is $5,000. What is its carrying amount?",
+            "options": [
+              {
+                "text": "$25,000",
+                "feedback": "Accumulated depreciation is taken away, not added."
+              },
+              {
+                "text": "$15,000",
+                "correct": true,
+                "feedback": "Cost minus what has been used up so far."
+              },
+              {
+                "text": "$5,000",
+                "feedback": "That is the part already counted as an expense."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -622,6 +1062,22 @@
               "text": "The slides give depreciation amounts directly. The tutorial asks you to calculate them, usually as: **(Cost − Residual value) ÷ Useful life** per year, then pro-rated for months owned. E.g. shelving costing $12,000 with a $2,000 residual value and a 10-year life → $1,000 per year; bought 1 January, at 30 June → 6/12 × $1,000 = $500."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Depreciation spreads an asset's cost over the years it is used.",
+                "Carrying amount = cost − accumulated depreciation.",
+                "Land is not depreciated."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -632,6 +1088,55 @@
       "summary": "Expenses incurred but not yet paid (salaries, interest). Dr Expense, Cr … Payable. Next period, pay: Dr Payable (and any new expense), Cr Cash.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know that in an [accrual](/units/acc100/lessons/acc100.w3.categories), cash moves later."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You eat dinner at a restaurant. The plates are empty but the bill hasn't come yet. Do you owe the money? Of course. You have already eaten."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **accrued expense** is a cost you have already used up but not yet paid. It is an expense now, and a debt (liability) now."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Staff earned $800 in the last days of June and will be paid in July. What is the June adjustment?",
+            "options": [
+              {
+                "text": "Debit Salaries expense, credit Salaries payable",
+                "correct": true,
+                "feedback": "The cost belongs to June, and the business owes the staff."
+              },
+              {
+                "text": "Debit Salaries expense, credit Cash",
+                "feedback": "No cash has been paid yet."
+              },
+              {
+                "text": "No entry until July",
+                "feedback": "Then June's costs would look too low."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -846,6 +1351,22 @@
               "text": "$400 expense this year, $500 next year, $900 cash on 15 July."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Used but not paid = expense now and liability now.",
+                "Entry: debit the expense, credit a payable.",
+                "When you pay later, only the new period's part is a new expense."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -856,6 +1377,93 @@
       "summary": "Revenue earned but not yet received or billed. Dr Accounts receivable, Cr Revenue. Next period: Dr Cash, Cr Accounts receivable.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This is the mirror image of [accrued expenses](/units/acc100/lessons/acc100.w3.accrued-exp)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You wash a neighbour's car on Friday. They say, \"I'll pay you on Monday.\" On Friday night you don't have the cash, but you have earned it, and they owe you."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **accrued revenue** is money you have earned but not yet been paid. It counts as revenue now, and the amount owed to you is an asset."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "The car wash",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You washed a $25 car on 30 June and get paid on 3 July. What goes in June?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Did you earn it in June?** Yes, the work is done. Revenue goes up by $25."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Do you have the cash?** No, but someone owes you. Accounts receivable goes up by $25."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**In July** cash goes up by $25 and accounts receivable goes down by $25. No new revenue."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "June: debit Accounts receivable $25, credit Service revenue $25."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What happens if a business forgets this adjustment?",
+            "options": [
+              {
+                "text": "Profit looks too low",
+                "correct": true,
+                "feedback": "The work was done, but its revenue is missing. The asset is missing too."
+              },
+              {
+                "text": "Profit looks too high",
+                "feedback": "Missing revenue makes profit smaller, not bigger."
+              },
+              {
+                "text": "Nothing changes",
+                "feedback": "Both revenue and assets are wrong."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "An **accrued revenue** is the mirror image of an accrued expense: the business has **done the work** (earned the revenue) but has **not yet received the cash**, and often not even sent the bill. Accrual accounting says the revenue belongs to the period in which it was earned."
@@ -921,6 +1529,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Earned but not paid yet = revenue now and asset now.",
+                "Entry: debit Accounts receivable, credit revenue.",
+                "When the cash arrives, it is not new revenue."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -931,6 +1555,55 @@
       "summary": "Cash received before the work is done is a liability (Unearned revenue). As the work is done: Dr Unearned revenue, Cr Revenue.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [prepayments](/units/acc100/lessons/acc100.w3.categories). Here you are the one who gets paid first."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A friend gives you $50 today to bake a cake for next week. The money is in your pocket, but is it yours? If you never bake the cake, you have to give it back. For now, you **owe** a cake."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **unearned revenue** is money received for work not done yet. Despite its name it is a **liability**, because you owe the work. It becomes revenue bit by bit as you do the job."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A client pays $1,000 in advance. You have done half the work. What do you show?",
+            "options": [
+              {
+                "text": "$1,000 of revenue",
+                "feedback": "Only half has been earned."
+              },
+              {
+                "text": "$1,000 of liability",
+                "feedback": "Half of the work is done, so half is no longer owed."
+              },
+              {
+                "text": "$500 of revenue and $500 of liability",
+                "correct": true,
+                "feedback": "The half you did is earned. You still owe the other half."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1035,6 +1708,22 @@
               "text": "*Family Road Trip* receives cash for a 3-year subscription and credits Unearned subscriptions revenue. The year-end adjustment is a **deferral** (prepayment), affecting a **liability** (Unearned subscriptions revenue) and a **revenue** account. If omitted, **profit is understated** and **liabilities are overstated**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Cash received before the work = liability.",
+                "As the work is done, the liability goes down and revenue goes up.",
+                "Don't be fooled by the name: unearned revenue is not revenue yet."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1045,6 +1734,93 @@
       "summary": "After posting the adjustments, list every account with its adjusted balance. Totals must still agree. It is the source for the financial statements.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the trial balance](/units/acc100/lessons/acc100.w2.trial-balance) and the five kinds of [adjustment](/units/acc100/lessons/acc100.w3.categories)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You weigh your suitcase before a flight. Then you add a jacket and take out some shoes. You wouldn't trust the first number any more, so you weigh it again."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **adjusted trial balance** is the second weighing. After the adjustments, you list all the balances again and check that debits still equal credits."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Weighing again",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Before: Supplies $100 and Supplies expense $0. The adjustment moves $60 to expense. What are the new balances?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Supplies:** 100 − 60 = $40 (debit)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Supplies expense:** 0 + 60 = $60 (debit)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Check:** the debits were $100 and are still 40 + 60 = $100."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The list still balances, and now it is up to date."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why not prepare the statements from the first trial balance?",
+            "options": [
+              {
+                "text": "Because it never balances",
+                "feedback": "It may balance perfectly well."
+              },
+              {
+                "text": "Because some of its balances are out of date",
+                "correct": true,
+                "feedback": "Used supplies, unpaid wages and depreciation are not in it yet."
+              },
+              {
+                "text": "Because it has no asset accounts",
+                "feedback": "It lists every account, including assets."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1072,6 +1848,22 @@
               "text": "Manual recording order: **record in the journal → post to the ledger → record adjusting entries → prepare financial statements**. The last step before preparing the financial statements is to **prepare an adjusted trial balance**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Adjust first, then list all the balances again.",
+                "Debits must still equal credits.",
+                "The statements are prepared from this list."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1082,6 +1874,93 @@
       "summary": "Order: income statement (profit) → statement of changes in equity (ending capital) → balance sheet (balances using ending capital).",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the four statements](/units/acc100/lessons/acc100.w1.statements) and [the adjusted trial balance](/units/acc100/lessons/acc100.w3.atb)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Making a sandwich has an order: slice the bread, add the filling, close it. You can't close it before the filling goes in."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** each statement needs a number from the one before. First find the **profit**. Use the profit to find the **owner's closing capital**. Put that capital in the **balance sheet**, and it balances."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A very small set",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Revenue $500, expenses $300. Opening capital $1,000, no drawings. What are the profit and closing capital?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Income statement:** 500 − 300 = $200 profit."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Statement of changes in equity:** 1,000 + 200 = $1,200."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Balance sheet:** capital is shown as $1,200."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "$200 flows into $1,200, and $1,200 flows into the balance sheet."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Your balance sheet is out by exactly the amount of the profit. What did you probably do?",
+            "options": [
+              {
+                "text": "Added the assets wrongly",
+                "feedback": "Possible, but the gap would rarely match the profit exactly."
+              },
+              {
+                "text": "Used the opening capital instead of the closing capital",
+                "correct": true,
+                "feedback": "Closing capital includes the profit. Opening capital does not."
+              },
+              {
+                "text": "Left out revenue in the balance sheet",
+                "feedback": "Revenue never appears there by itself. It arrives through capital."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1361,6 +2240,22 @@
               "text": "These match the totals printed on the workshop answer template."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Order: income statement, changes in equity, balance sheet.",
+                "Closing capital = opening capital + investment + profit − drawings.",
+                "Accumulated depreciation is shown as a deduction from its asset."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1371,6 +2266,93 @@
       "summary": "Adjustments involve judgement, so they can be abused, e.g. leaving out depreciation to overstate profit. Accountants must be honest.",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need the five kinds of [adjustment](/units/acc100/lessons/acc100.w3.categories)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You tell your parents, \"I only spent $50 this week!\" You leave out the $80 that you put on your card and haven't paid yet. Every word was true, but the picture was false."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** leaving out an adjustment gives a false picture in the same way. Forgetting an expense makes profit look **too high**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "What if we just forget?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A business forgets to record $1,000 of wages its staff have earned. What goes wrong?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Expenses** are $1,000 too low."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Profit** is $1,000 too high."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Liabilities** are $1,000 too low, because the business still owes the staff."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The business looks richer and safer than it really is."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A manager \"forgets\" depreciation to impress a bank. What does the bank see?",
+            "options": [
+              {
+                "text": "Profit that is too high and assets that are too high",
+                "correct": true,
+                "feedback": "With no depreciation, the expense is missing and the asset looks unused."
+              },
+              {
+                "text": "Profit that is too low",
+                "feedback": "A missing expense raises profit."
+              },
+              {
+                "text": "No difference",
+                "feedback": "The cost is left out of the profit and the asset is overstated."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1435,6 +2417,22 @@
             {
               "type": "paragraph",
               "text": "Respond: without adjustments, profit and the balance sheet are wrong, sometimes by large amounts (missing wages, depreciation, unearned revenue). Users would make decisions on misleading figures. Also, errors don’t just “wash out”: they distort each period’s comparisons and ratios. Accounting systems now make adjustments quick, so the small delay is worth the reliability."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Missing expense = profit too high.",
+                "Missing revenue = profit too low.",
+                "Leaving out an adjustment on purpose is dishonest, because people rely on the numbers."
+              ]
             }
           ]
         }

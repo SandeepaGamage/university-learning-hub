@@ -25,7 +25,8 @@
         null,
         "It is a planned question asked of every candidate.",
         "Psychometric tests are written/online tests of aptitude or personality."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-a2",
@@ -50,7 +51,8 @@
         null,
         "Reference checks speak to previous supervisors.",
         "A work sample has the candidate do real work."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-a3",
@@ -63,7 +65,8 @@
       "sourceRef": "Topic 5 activity (mock interview), Reflection",
       "kind": "application",
       "difficulty": "medium",
-      "modelAnswer": "Example:\n• Situation: In my second-year group assignment, four of us had to present a marketing plan, and one member stopped responding a week before the deadline.\n• Task: As the person who set up our schedule, I needed to keep us on track.\n• Action: I called a meeting, re-divided the missing work, set mini-deadlines in a shared document and checked in every two days.\n• Result: We submitted on time and received a distinction; our tutor praised our coordination."
+      "modelAnswer": "Example:\n• Situation: In my second-year group assignment, four of us had to present a marketing plan, and one member stopped responding a week before the deadline.\n• Task: As the person who set up our schedule, I needed to keep us on track.\n• Action: I called a meeting, re-divided the missing work, set mini-deadlines in a shared document and checked in every two days.\n• Result: We submitted on time and received a distinction; our tutor praised our coordination.",
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-a4",
@@ -76,7 +79,8 @@
       "sourceRef": "Topic 5 activity (mock interview), Key learning",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m1",
@@ -101,7 +105,8 @@
         null,
         "Not what “two-way” means.",
         "Not what “two-way” means."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.strategic"
     },
     {
       "key": "hrm200.t5-m2",
@@ -126,7 +131,8 @@
         null,
         "Gamification uses game elements in recruitment.",
         "Affirmative action supports disadvantaged groups."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.strategic"
     },
     {
       "key": "hrm200.t5-m3",
@@ -151,7 +157,8 @@
         "A recruitment metric.",
         "A trial period after hiring.",
         "Not related."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.evp"
     },
     {
       "key": "hrm200.t5-m4",
@@ -176,7 +183,8 @@
         null,
         "A decision rule, not this.",
         "Blind recruitment removes names and photos."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.legal"
     },
     {
       "key": "hrm200.t5-t1",
@@ -189,7 +197,8 @@
       "sourceRef": "Tests Topic 5 lecture, slide 9",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w5.legal"
     },
     {
       "key": "hrm200.t5-m5",
@@ -214,7 +223,8 @@
         null,
         "Only for senior roles.",
         "Only for certain industries and later in selection."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.legal"
     },
     {
       "key": "hrm200.t5-m6",
@@ -239,7 +249,8 @@
         "New ideas are an advantage of EXTERNAL recruitment.",
         null,
         "A disadvantage of external recruitment."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.internal-external"
     },
     {
       "key": "hrm200.t5-m7",
@@ -264,7 +275,8 @@
         null,
         "Rotation does not create skills the bank lacks.",
         "Referrals may bring similar people and less fresh thinking."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.internal-external"
     },
     {
       "key": "hrm200.t5-m8",
@@ -289,7 +301,8 @@
         null,
         "That is recruiting through educational institutions.",
         "That is digital recruitment."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.methods"
     },
     {
       "key": "hrm200.t5-m9",
@@ -314,7 +327,8 @@
         null,
         "Referrals usually improve fit.",
         "Referrals usually speed up hiring."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.methods"
     },
     {
       "key": "hrm200.t5-m10",
@@ -339,7 +353,8 @@
         "The employer pays.",
         "Not what the lecture says.",
         "They charge fees."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.methods"
     },
     {
       "key": "hrm200.t5-t2",
@@ -352,7 +367,8 @@
       "sourceRef": "Tests Topic 5 lecture, slide 14",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w5.methods"
     },
     {
       "key": "hrm200.t5-n1",
@@ -371,7 +387,8 @@
       "steps": [
         "Cost per hire = total recruiting costs ÷ number of hires.",
         "75,000 ÷ 15 = $5,000."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.metrics"
     },
     {
       "key": "hrm200.t5-n2",
@@ -390,7 +407,8 @@
       "steps": [
         "Yield ratio = progressing ÷ applicants at the stage × 100.",
         "90 ÷ 600 × 100 = 15%."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.metrics"
     },
     {
       "key": "hrm200.t5-n3",
@@ -409,7 +427,8 @@
         "June has 30 days: 3 June → 30 June = 27 days.",
         "30 June → 15 July = 15 days.",
         "27 + 15 = 42 days."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.metrics"
     },
     {
       "key": "hrm200.t5-m11",
@@ -434,7 +453,8 @@
         "Measures speed.",
         null,
         "Measures stage progression."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.metrics"
     },
     {
       "key": "hrm200.t5-m12",
@@ -459,7 +479,8 @@
         null,
         "Cost is unrelated.",
         "Not the definition."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
     },
     {
       "key": "hrm200.t5-m13",
@@ -484,7 +505,8 @@
         null,
         "Reliability is consistency, not prediction.",
         "It does have validity."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
     },
     {
       "key": "hrm200.t5-m14",
@@ -509,7 +531,8 @@
         "Structured interviews have higher validity and reliability.",
         null,
         "Reference checks are a legitimate step."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
     },
     {
       "key": "hrm200.t5-t3",
@@ -522,7 +545,8 @@
       "sourceRef": "Tests Topic 5 lecture, slide 22",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
     },
     {
       "key": "hrm200.t5-t4",
@@ -535,7 +559,8 @@
       "sourceRef": "Tests Topic 5 lecture, slides 22–23",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
     },
     {
       "key": "hrm200.t5-m15",
@@ -560,7 +585,8 @@
         null,
         "A job analysis questionnaire (Week 4).",
         "Employee value proposition."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
     },
     {
       "key": "hrm200.t5-m16",
@@ -585,7 +611,8 @@
         null,
         "They need preparation.",
         "Personal questions risk discrimination."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m17",
@@ -610,7 +637,8 @@
         "Not the premise.",
         "Behavioural answers are harder to fake than hypothetical ones.",
         "They must give specific examples."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m18",
@@ -635,7 +663,8 @@
         null,
         "No.",
         "No."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m19",
@@ -660,7 +689,8 @@
         null,
         "Not a sound selection method.",
         "Unlawful (Week 3)."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m20",
@@ -685,7 +715,8 @@
         null,
         "Similar-to-me is preferring people like yourself.",
         "The Hawthorne effect is about being observed (Week 4)."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m21",
@@ -710,7 +741,8 @@
         "Stereotyping uses group assumptions.",
         "Halo is one trait overshadowing others.",
         "Not a bias."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m22",
@@ -735,7 +767,8 @@
         "Contrast: comparison with previous applicant.",
         null,
         "Stereotyping: group assumptions."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m23",
@@ -760,7 +793,8 @@
         null,
         "They facilitate remote hiring.",
         "They speed up screening."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-t5",
@@ -773,7 +807,8 @@
       "sourceRef": "Tests Topic 5 lecture, slide 30",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w5.interviews"
     },
     {
       "key": "hrm200.t5-m24",
@@ -798,7 +833,8 @@
         null,
         "Police checks show criminal history.",
         "Reference checks contact past supervisors."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.tests-checks"
     },
     {
       "key": "hrm200.t5-m25",
@@ -823,7 +859,8 @@
         null,
         "Not banned; they must be relevant and properly administered.",
         "They supplement, not replace, interviews."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.tests-checks"
     },
     {
       "key": "hrm200.t5-m26",
@@ -848,7 +885,8 @@
         null,
         "Not what the lecture says.",
         "Not related."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.tests-checks"
     },
     {
       "key": "hrm200.t5-m27",
@@ -873,7 +911,8 @@
         null,
         "Candidates must know and consent.",
         "Not relevant for office jobs."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.tests-checks"
     },
     {
       "key": "hrm200.t5-m28",
@@ -898,7 +937,8 @@
         null,
         "Not required.",
         "Not required."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.tests-checks"
     },
     {
       "key": "hrm200.t5-m29",
@@ -923,7 +963,8 @@
         null,
         "Never appropriate.",
         "Not the lecture’s recommendation."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.tests-checks"
     },
     {
       "key": "hrm200.t5-t6",
@@ -936,7 +977,8 @@
       "sourceRef": "Tests Topic 5 lecture, slide 38",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w5.tests-checks"
     },
     {
       "key": "hrm200.t5-m30",
@@ -961,7 +1003,8 @@
         null,
         "An interview bias.",
         "Removes names and photos."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.decision"
     },
     {
       "key": "hrm200.t5-m31",
@@ -986,7 +1029,8 @@
         null,
         "All data is used.",
         "Not a strategy."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.decision"
     },
     {
       "key": "hrm200.t5-m32",
@@ -1011,7 +1055,8 @@
         "A job analysis tool.",
         "An analytics framework.",
         "An interview answer method."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.decision"
     },
     {
       "key": "hrm200.t5-m33",
@@ -1036,7 +1081,8 @@
         "It matters.",
         "Not true.",
         "Not true."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.decision"
     },
     {
       "key": "hrm200.t5-m34",
@@ -1061,7 +1107,8 @@
         null,
         "Too long.",
         "The lecture gives 3–6 months."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.decision"
     },
     {
       "key": "hrm200.t5-m35",
@@ -1086,7 +1133,8 @@
         null,
         "It handles high volumes well.",
         "Not illegal."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.contemporary"
     },
     {
       "key": "hrm200.t5-m36",
@@ -1111,7 +1159,8 @@
         "A recruitment method for senior roles.",
         "Building an attractive image.",
         "A job design technique."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w5.contemporary"
     },
     {
       "key": "hrm200.t5-t7",
@@ -1124,7 +1173,8 @@
       "sourceRef": "Tests Topic 5 lecture, slide 41",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w5.decision"
     },
     {
       "key": "hrm200.t5-s1",
@@ -1137,7 +1187,8 @@
       "sourceRef": "Tests Topic 5 lecture, slides 12–13",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "• Internal pros: morale boost and career path for baristas/supervisors; lower cost; faster induction (they know systems and culture); known performance history.\n• Internal cons: inbreeding of ideas; internal politics; creates new vacancies (chain reaction); less diversity.\n• External pros: new ideas and experience from other businesses; wider talent pool; useful when growing rapidly.\n• External cons: higher cost; longer adjustment; risk of cultural mismatch.\n• Recommendation: a mix, e.g. promote three ready internal supervisors (supported by a replacement chart/succession plan) and recruit two experienced external managers to bring fresh ideas, backfilling the supervisor roles."
+      "modelAnswer": "• Internal pros: morale boost and career path for baristas/supervisors; lower cost; faster induction (they know systems and culture); known performance history.\n• Internal cons: inbreeding of ideas; internal politics; creates new vacancies (chain reaction); less diversity.\n• External pros: new ideas and experience from other businesses; wider talent pool; useful when growing rapidly.\n• External cons: higher cost; longer adjustment; risk of cultural mismatch.\n• Recommendation: a mix, e.g. promote three ready internal supervisors (supported by a replacement chart/succession plan) and recruit two experienced external managers to bring fresh ideas, backfilling the supervisor roles.",
+      "reviseLessonKey": "hrm200.w5.internal-external"
     },
     {
       "key": "hrm200.t5-s2",
@@ -1150,7 +1201,140 @@
       "sourceRef": "Tests Topic 5 lecture, slides 22–23, 26",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "• Reliability: consistency; a candidate would get a similar score if assessed again or by another interviewer.\n• Validity: the tool measures what it claims and predicts job performance (predictive validity) or reflects real job situations (content validity).\n• Structured interviews ask every candidate the same job-related questions (from job analysis) and use standard scoring, so results are consistent (reliability) and focused on job criteria (validity). They also reduce interviewer bias and are more legally defensible."
+      "modelAnswer": "• Reliability: consistency; a candidate would get a similar score if assessed again or by another interviewer.\n• Validity: the tool measures what it claims and predicts job performance (predictive validity) or reflects real job situations (content validity).\n• Structured interviews ask every candidate the same job-related questions (from job analysis) and use standard scoring, so results are consistent (reliability) and focused on job criteria (validity). They also reduce interviewer bias and are more legally defensible.",
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
+    },
+    {
+      "key": "hrm200.w5-warm-strategic",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In recruitment, candidates also decide whether they want the employer.",
+      "explanation": "That is why it is called a two-way process.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.strategic"
+    },
+    {
+      "key": "hrm200.w5-warm-legal",
+      "week": 5,
+      "type": "tf",
+      "prompt": "EEO means everyone gets a fair chance based on merit.",
+      "explanation": "Background should not decide who gets the job.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.legal"
+    },
+    {
+      "key": "hrm200.w5-warm-evp",
+      "week": 5,
+      "type": "tf",
+      "prompt": "An EVP includes more than pay.",
+      "explanation": "Culture, training, flexibility and purpose are part of the deal.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.evp"
+    },
+    {
+      "key": "hrm200.w5-warm-internal-external",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Promoting someone from inside leaves their old job empty.",
+      "explanation": "Then you have to fill that one too.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.internal-external"
+    },
+    {
+      "key": "hrm200.w5-warm-methods",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Executive search firms look for people for senior jobs.",
+      "explanation": "They often contact people who already have a job.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.methods"
+    },
+    {
+      "key": "hrm200.w5-warm-metrics",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Cost per hire is the total recruiting cost divided by the number of people hired.",
+      "explanation": "Spend $10,000 to hire 5 people and it is $2,000 each.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.metrics"
+    },
+    {
+      "key": "hrm200.w5-warm-reliability-validity",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A test can be reliable but not valid.",
+      "explanation": "It can give the same wrong result every time.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.reliability-validity"
+    },
+    {
+      "key": "hrm200.w5-warm-interviews",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In a structured interview, all candidates get the same questions.",
+      "explanation": "That makes it easier to compare them fairly.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.interviews"
+    },
+    {
+      "key": "hrm200.w5-warm-tests-checks",
+      "week": 5,
+      "type": "tf",
+      "prompt": "You need the candidate's consent before you contact a referee.",
+      "explanation": "Australian privacy law requires it.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.tests-checks"
+    },
+    {
+      "key": "hrm200.w5-warm-decision",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In a hurdle process, failing one step means you are out.",
+      "explanation": "Every step has to be passed.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.decision"
+    },
+    {
+      "key": "hrm200.w5-warm-contemporary",
+      "week": 5,
+      "type": "tf",
+      "prompt": "An AI tool can be biased if it learned from biased hiring data.",
+      "explanation": "It repeats the patterns it was shown.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w5.contemporary"
     }
   ]
 }

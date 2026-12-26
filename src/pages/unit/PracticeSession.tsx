@@ -123,9 +123,17 @@ function Run({ unit, all, quizzes, weeks, params }: { unit: Unit; all: UnitQuest
           progress.recordAnswer(q.key, ok, { attemptId, mode: savedMode, title, response })
         }}
         footer={
-          <button type="button" className="btn-primary" onClick={() => (last ? finish() : setIndex(index + 1))}>
-            {last ? 'See results' : 'Next question'} <Icon name="chevron" className="h-4 w-4" />
-          </button>
+          <div className="flex flex-wrap gap-2">
+            <button type="button" className="btn-primary" onClick={() => (last ? finish() : setIndex(index + 1))}>
+              {last ? 'See results' : 'Next question'} <Icon name="chevron" className="h-4 w-4" />
+            </button>
+            {results[q.key] === false && q.reviseLessonKey && (
+              // A new tab, so the practice run is not lost.
+              <a href={`/units/${unit.slug}/lessons/${q.reviseLessonKey}`} target="_blank" rel="noopener" className="btn-soft">
+                <Icon name="book" className="h-4 w-4" /> Reread the lesson
+              </a>
+            )}
+          </div>
         }
       />
     </div>
@@ -199,6 +207,11 @@ function Results({ unit, nameOf, list, results, title, onRetry }: { unit: Unit; 
                 <div className="mb-1 text-xs font-semibold text-slate-500">{nameOf(q.week)}</div>
                 <div className="font-medium">{renderInline(q.prompt)}</div>
                 <div className="mt-1 text-slate-600 dark:text-slate-400">{renderInline(q.explanation)}</div>
+                {q.reviseLessonKey && (
+                  <Link to={`/units/${unit.slug}/lessons/${q.reviseLessonKey}`} className="mt-1 inline-block font-semibold underline underline-offset-2">
+                    Reread the lesson
+                  </Link>
+                )}
               </li>
             ))}
           </ol>

@@ -33,6 +33,82 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You get into a taxi and the driver asks, \"Where to?\" You say, \"I don't know, just drive.\" You'll pay a lot and end up somewhere. A career without a plan is a bit like that."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **career plan** says **where** you want to go and **what to do next**. You can change it later. You just can't follow a plan you don't have."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A first small plan",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Noor likes numbers and helping people, and isn't sure about a career."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Reflect:** enjoys numbers, explaining things and working in teams."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Ideas:** accountant, bank adviser, maths tutor."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Small first step:** talk to one person who does each job."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Noor doesn't have the final answer yet, but knows what to do this week."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What comes first in career planning?",
+            "options": [
+              {
+                "text": "Sending out 100 applications",
+                "feedback": "To which jobs? You need a direction first."
+              },
+              {
+                "text": "Writing an action plan",
+                "feedback": "That comes after you have goals."
+              },
+              {
+                "text": "Thinking about what you like and what you're good at",
+                "correct": true,
+                "feedback": "Step 1 is to reflect and brainstorm."
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
           "text": "A **career plan** is a written map of where you want your working life to go and the steps you will take to get there. Topic 8 shows you how to build one, how to get a job even without experience, and how to write a cover letter."
         },
@@ -150,6 +226,22 @@
             }
           ],
           "title": "Use the results as a starting point"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A plan lowers stress and shows you the big picture.",
+                "Skills take time, so start early.",
+                "Step 1: reflect. Self-tests give ideas, not answers."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -159,6 +251,55 @@
       "summary": "Find advertised jobs on general and graduate job sites; reach the hidden job market through networking, approaching employers directly and information interviews; use key search terms to get targeted results and match applicant tracking systems.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [step 1: reflect](/units/gbu100/lessons/gbu100.w8.career-plan)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The best flat in town was never advertised. The owner told a friend, the friend told you, and you got the key. Many jobs are filled the same way."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **hidden job market** is all the jobs that are **never advertised**. You find them through **people**, not through job sites."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What do you ask for in an information interview?",
+            "options": [
+              {
+                "text": "A job",
+                "feedback": "It is meant for learning about the work, not for asking for a job."
+              },
+              {
+                "text": "Their salary",
+                "feedback": "That is too personal for a first chat."
+              },
+              {
+                "text": "What the person's work is really like",
+                "correct": true,
+                "feedback": "You learn about the job and make a contact."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -319,6 +460,22 @@
               "text": "Search: “marketing intern” OR “social media coordinator”, Brisbane, part-time. She also adds “Canva” and “SEO” to her resume so an ATS can match them."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Look at job sites, company websites and your own contacts.",
+                "Hidden job market: networking, direct contact, information interviews, social media.",
+                "Use the words from the job ad, because software (an ATS) may scan your resume."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -328,6 +485,51 @@
       "summary": "Set SMART goals (specific, measurable, achievable, relevant, time-bound), using the lecture’s customer-service example, then create an action plan with development activities and a timeline, as in the CPA example.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [a direction](/units/gbu100/lessons/gbu100.w8.career-plan). You first met SMART goals in [Topic 1](/units/gbu100/lessons/gbu100.w1.time)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "\"I'll get fit one day,\" you say every January. This year you say, \"I'll walk 30 minutes every weekday until the end of March.\" This time it might happen."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **SMART** goal says **exactly what**, **how much** and **by when**. An **action plan** then lists the small steps."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"I will read more books.\" What is missing?",
+            "options": [
+              {
+                "text": "Nothing, it is a good goal",
+                "feedback": "You couldn't tell whether you had done it."
+              },
+              {
+                "text": "A number and a deadline",
+                "correct": true,
+                "feedback": "\"Two books a month until June\" is measurable and time-bound."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -546,6 +748,22 @@
             }
           ],
           "title": "Activity Worksheet 3"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Specific, Measurable, Attainable, Relevant, Time-bound.",
+                "Long-term goal, then short-term goals, then activities.",
+                "Give every activity a date."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -555,6 +773,55 @@
       "summary": "Employers want experience to narrow the applicant pool, so highlight relevant skills: education first, transferable skills, volunteering/internships/placements, networking, freelance work, further courses and certifications, and confidence.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [soft skills](/units/gbu100/lessons/gbu100.w7.skills). They are what you already have."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You say you have no experience. But you looked after three younger cousins every weekend. You planned, cooked, solved fights and stayed calm. That is experience. It just didn't come with a job title."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** when you have no work experience, show the **skills** you built **somewhere else**: study, volunteering, sport, family or a part-time job."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why do employers ask for experience?",
+            "options": [
+              {
+                "text": "To have fewer applicants, who already know a little",
+                "correct": true,
+                "feedback": "So show them that you already know something useful."
+              },
+              {
+                "text": "To be unkind to young people",
+                "feedback": "That isn't the reason the lecture gives."
+              },
+              {
+                "text": "Because the law says so",
+                "feedback": "There is no such general law."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -791,6 +1058,22 @@
               "text": "The job title is different, but the skills transfer. That is the whole point of transferable skills."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Employers ask for experience to narrow the pool.",
+                "Show transferable skills with proof.",
+                "Volunteering, internships and contacts all count."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -800,6 +1083,51 @@
       "summary": "A cover letter accompanies your resume to show strong interest, how you meet the selection criteria, and excellent written communication. Tailor it to each job, keep it to one A4 page, include the right parts and avoid four mistakes.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [a resume](/units/gbu100/lessons/gbu100.w7.resume-cv) and [tailoring](/units/gbu100/lessons/gbu100.w7.audience)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You give a friend a present. The box says what is inside. The card says why you chose it for **them**. The resume is the box. The cover letter is the card."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **cover letter** is one page that says **why you fit this job**. It doesn't repeat your resume. It explains it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Can you send the same cover letter to ten companies?",
+            "options": [
+              {
+                "text": "No, each letter should fit the job",
+                "correct": true,
+                "feedback": "Show that you know the job and the company."
+              },
+              {
+                "text": "Yes, it saves time",
+                "feedback": "Employers notice, and it won't match what they asked for."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Cover letter",
@@ -968,6 +1296,22 @@
             }
           ],
           "title": "Templates and examples (lecture)"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "One A4 page, a different letter for each job.",
+                "Say which job, why them and why you, and ask for contact.",
+                "No typos, no copied resume, not too many \"I\"s."
+              ]
+            }
+          ]
         }
       ]
     }

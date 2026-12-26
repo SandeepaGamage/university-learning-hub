@@ -25,7 +25,8 @@
         "Ordering is not even a transaction.",
         "When received, unused supplies are an ASSET.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m2",
@@ -50,7 +51,8 @@
         "Debits always equal credits, so this would be zero.",
         null,
         "That is owner’s equity."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m3",
@@ -75,7 +77,8 @@
         "Historical cost is not one of the two.",
         null,
         "The entity concept is about separating owner and business."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m4",
@@ -100,7 +103,8 @@
         "Accrual is the better measure for most businesses.",
         "That describes cash accounting; accrual recognises income when earned.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m5",
@@ -125,7 +129,8 @@
         "These are account types used in closing.",
         "Tempting, but the question is about the accounting BASIS.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m6",
@@ -150,7 +155,8 @@
         "An overdraft is just a form of financing.",
         "Not relevant to the timing of income and expenses.",
         "Not relevant to the timing of income and expenses."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m7",
@@ -175,7 +181,8 @@
         "Some cash was paid.",
         null,
         "That is the unpaid part."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m8",
@@ -200,7 +207,8 @@
         "This is true of the cash basis.",
         "This is how the cash basis works.",
         "This is how the cash basis works."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-m9",
@@ -225,7 +233,8 @@
         null,
         "They always affect BOTH.",
         "Adjusting entries never touch cash."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.why-adjust"
     },
     {
       "key": "acc100.t3-m10",
@@ -250,7 +259,8 @@
         "Adjustments come at the end of the period.",
         null,
         "Journal comes before ledger; adjustments come before statements."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.atb"
     },
     {
       "key": "acc100.t3-m11",
@@ -275,7 +285,8 @@
         "That comes before the adjusted trial balance.",
         "Adjusting entries are journalised then POSTED to the ledger, before the adjusted trial balance.",
         "That happens during the period."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.atb"
     },
     {
       "key": "acc100.t3-m12",
@@ -300,7 +311,8 @@
         null,
         "That is what closing entries do.",
         "Closing entries close the accounts."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.why-adjust"
     },
     {
       "key": "acc100.t3-m13",
@@ -325,7 +337,8 @@
         "Profit is closed to capital: credit.",
         null,
         "Contributing an asset increases capital: credit."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.why-adjust"
     },
     {
       "key": "acc100.t3-m14",
@@ -350,7 +363,8 @@
         "Not a standard term.",
         "Not a standard term.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.categories"
     },
     {
       "key": "acc100.t3-m15",
@@ -376,7 +390,8 @@
         "Wrong direction, and only one month.",
         "That would be 6 months.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.prepaid"
     },
     {
       "key": "acc100.t3-m16",
@@ -401,7 +416,8 @@
         "Never credit the asset account directly.",
         null,
         "Reversed."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.depreciation"
     },
     {
       "key": "acc100.t3-m17",
@@ -426,7 +442,8 @@
         "The cash received is the asset; unearned income is the obligation.",
         "It is not income until earned.",
         "Not an expense."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.unearned"
     },
     {
       "key": "acc100.t3-m18",
@@ -451,7 +468,8 @@
         "Not income.",
         "Only the USED supplies are an expense.",
         "Not owed to anyone."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.prepaid"
     },
     {
       "key": "acc100.t3-m19",
@@ -476,7 +494,8 @@
         "Accumulated depreciation is the contra-asset.",
         "Not equity.",
         "The business owes it; it does not own it."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrued-exp"
     },
     {
       "key": "acc100.t3-m20",
@@ -501,7 +520,8 @@
         "This is the official term.",
         "This is another name for carrying amount.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.depreciation"
     },
     {
       "key": "acc100.t3-s1",
@@ -514,7 +534,8 @@
       "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q1",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "(a) Cash basis: profit = cash received from customers − cash paid for expenses in the period. Revenue is recorded when cash comes in; expenses when cash goes out.\n(b) Accrual basis: profit = revenue EARNED in the period − expenses INCURRED in the period, regardless of when cash moves. This needs adjusting entries for prepaid expenses, unearned revenue, accrued expenses, accrued revenue and depreciation."
+      "modelAnswer": "(a) Cash basis: profit = cash received from customers − cash paid for expenses in the period. Revenue is recorded when cash comes in; expenses when cash goes out.\n(b) Accrual basis: profit = revenue EARNED in the period − expenses INCURRED in the period, regardless of when cash moves. This needs adjusting entries for prepaid expenses, unearned revenue, accrued expenses, accrued revenue and depreciation.",
+      "reviseLessonKey": "acc100.w3.accrual-cash"
     },
     {
       "key": "acc100.t3-s2",
@@ -527,7 +548,8 @@
       "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q2",
       "kind": "application",
       "difficulty": "medium",
-      "modelAnswer": "Supplies are bought to be used in the future, so when bought they are a future benefit: an asset. Only the part used up becomes an expense (via an adjusting entry).\nIf they were expensed when bought, at period end: Dr Supplies (asset) with the amount ON HAND; Cr Supplies expense with the same amount. This removes the unused part from expense."
+      "modelAnswer": "Supplies are bought to be used in the future, so when bought they are a future benefit: an asset. Only the part used up becomes an expense (via an adjusting entry).\nIf they were expensed when bought, at period end: Dr Supplies (asset) with the amount ON HAND; Cr Supplies expense with the same amount. This removes the unused part from expense.",
+      "reviseLessonKey": "acc100.w3.prepaid"
     },
     {
       "key": "acc100.t3-s3",
@@ -540,7 +562,8 @@
       "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q3 (Family Road Trip)",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "(a) A deferral: cash was received before the revenue was earned.\n(b) A liability (Unearned subscriptions revenue, debited) and a revenue account (Subscriptions revenue, credited) for the magazines delivered this year.\n(c) Profit is UNDERSTATED (revenue too low) and liabilities are OVERSTATED (and so equity is understated) on the balance sheet."
+      "modelAnswer": "(a) A deferral: cash was received before the revenue was earned.\n(b) A liability (Unearned subscriptions revenue, debited) and a revenue account (Subscriptions revenue, credited) for the magazines delivered this year.\n(c) Profit is UNDERSTATED (revenue too low) and liabilities are OVERSTATED (and so equity is understated) on the balance sheet.",
+      "reviseLessonKey": "acc100.w3.unearned"
     },
     {
       "key": "acc100.t3-s4",
@@ -553,7 +576,8 @@
       "sourceRef": "Tutorial 3 (Ch 4 adjusting), Discussion Q4",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "Users make decisions each period, not “in the long run”. Without adjustments, revenue and expenses land in the wrong period, so profit, assets and liabilities are misstated, and comparisons between years are misleading. Accounting standards (accrual basis, accounting period assumption) require it. Many adjustments are material, e.g. depreciation on large assets or wages crossing year end. Modern systems make adjustments quick, and some immaterial items can be simplified, so the delay is small compared with the benefit of faithful, relevant information."
+      "modelAnswer": "Users make decisions each period, not “in the long run”. Without adjustments, revenue and expenses land in the wrong period, so profit, assets and liabilities are misstated, and comparisons between years are misleading. Accounting standards (accrual basis, accounting period assumption) require it. Many adjustments are material, e.g. depreciation on large assets or wages crossing year end. Modern systems make adjustments quick, and some immaterial items can be simplified, so the delay is small compared with the benefit of faithful, relevant information.",
+      "reviseLessonKey": "acc100.w3.why-adjust"
     },
     {
       "key": "acc100.t3-w-a",
@@ -573,7 +597,8 @@
         "Daily pay = 7,500 ÷ 5 = 1,500.",
         "Days worked but unpaid (Mon–Wed) = 3.",
         "3 × 1,500 = $4,500."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrued-exp"
     },
     {
       "key": "acc100.t3-w-a2",
@@ -592,7 +617,8 @@
       "steps": [
         "Thursday and Friday belong to the new year: 2 × 1,500 = 3,000.",
         "Entry: Dr Salaries expense 3,000; Dr Salaries payable 4,500; Cr Cash 7,500."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrued-exp"
     },
     {
       "key": "acc100.t3-w-b",
@@ -610,7 +636,8 @@
       "unit": "$",
       "steps": [
         "2,500 ÷ 2 years = $1,250 per year."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.prepaid"
     },
     {
       "key": "acc100.t3-w-c",
@@ -629,7 +656,8 @@
       "steps": [
         "Available = 3,900 + 5,400 = 9,300.",
         "Used = 9,300 − 2,600 = $6,700."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.prepaid"
     },
     {
       "key": "acc100.t3-w-d",
@@ -647,7 +675,8 @@
       "unit": "$",
       "steps": [
         "5,000 × 60% = $3,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.unearned"
     },
     {
       "key": "acc100.t3-w-f",
@@ -665,7 +694,8 @@
       "unit": "$",
       "steps": [
         "3,300 + 2,100 = $5,400."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.depreciation"
     },
     {
       "key": "acc100.t3-w-g",
@@ -684,7 +714,8 @@
       "steps": [
         "900 − 400 already accrued = $500.",
         "Entry: Dr Interest expense 500; Dr Interest payable 400; Cr Cash 900."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrued-exp"
     },
     {
       "key": "acc100.t3-w-e",
@@ -709,7 +740,8 @@
         null,
         "Unearned revenue is for cash received BEFORE the work.",
         "Accrual accounting records revenue when earned."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrued-rev"
     },
     {
       "key": "acc100.t3-l1",
@@ -734,7 +766,8 @@
         "Reversed.",
         "The payment was already recorded on 1 June; adjustments never touch cash.",
         "Adjusting entries never touch cash."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.prepaid"
     },
     {
       "key": "acc100.t3-l2",
@@ -747,7 +780,8 @@
       "sourceRef": "Week 3 lecture, adjusting entries",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w3.why-adjust"
     },
     {
       "key": "acc100.t3-l3",
@@ -772,7 +806,8 @@
         null,
         "Depreciation and prepaid insurance are deferrals.",
         "Both are deferrals."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.categories"
     },
     {
       "key": "acc100.t3-l4",
@@ -790,7 +825,8 @@
       "unit": "$",
       "steps": [
         "18,000 − 300 = $17,700."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.depreciation"
     },
     {
       "key": "acc100.t3-l5",
@@ -803,7 +839,8 @@
       "sourceRef": "Week 3 lecture, effects of omitting adjustments",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w3.accrued-exp"
     },
     {
       "key": "acc100.t3-x1",
@@ -822,7 +859,8 @@
         "Monthly cost = 4,800 ÷ 12 = 400.",
         "Used Mar–Jun = 4 months × 400 = 1,600.",
         "Remaining = 4,800 − 1,600 = $3,200."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.prepaid"
     },
     {
       "key": "acc100.t3-x2",
@@ -839,7 +877,8 @@
       "unit": "$",
       "steps": [
         "(30,000 − 6,000) ÷ 4 = 24,000 ÷ 4 = $6,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.depreciation"
     },
     {
       "key": "acc100.t3-x3",
@@ -863,7 +902,8 @@
         "Reversed.",
         "900 is the part NOT yet earned.",
         "Adjustments do not touch cash."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.unearned"
     },
     {
       "key": "acc100.t3-x4",
@@ -875,7 +915,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "acc100.w3.depreciation"
     },
     {
       "key": "acc100.t3-x5",
@@ -893,7 +934,8 @@
       "steps": [
         "Annual interest = 60,000 × 8% = 4,800.",
         "6 months (Jan–Jun) = 4,800 × 6/12 = $2,400."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrued-exp"
     },
     {
       "key": "acc100.t3-x6",
@@ -917,7 +959,150 @@
         "That is the effect of a missing accrued expense.",
         "That is the effect of a missed unearned-revenue adjustment.",
         "Revenue earned in June belongs in June."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w3.accrued-rev"
+    },
+    {
+      "key": "acc100.w3-warm-accrual-cash",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Under accrual accounting, work done in June is June revenue even if the customer pays in August.",
+      "explanation": "Accrual follows when the work was done, not when the cash arrived.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.accrual-cash"
+    },
+    {
+      "key": "acc100.w3-warm-why-adjust",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Adjusting entries are made at the end of the period.",
+      "explanation": "They catch up on changes that happened little by little during the period.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.why-adjust"
+    },
+    {
+      "key": "acc100.w3-warm-categories",
+      "week": 3,
+      "type": "tf",
+      "prompt": "In an accrual, the cash moves before the work is done.",
+      "explanation": "That describes a prepayment. In an accrual, the cash comes later.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.categories"
+    },
+    {
+      "key": "acc100.w3-warm-prepaid",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Rent paid in advance is an asset until it is used.",
+      "explanation": "The business still has the right to use the building, and that has value.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.prepaid"
+    },
+    {
+      "key": "acc100.w3-warm-depreciation",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Recording depreciation means paying cash.",
+      "explanation": "The cash was paid when the asset was bought. Depreciation only shares out that cost.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.depreciation"
+    },
+    {
+      "key": "acc100.w3-warm-accrued-exp",
+      "week": 3,
+      "type": "tf",
+      "prompt": "An accrued expense always creates a liability.",
+      "explanation": "The cost has been used up but not paid, so the business owes someone.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.accrued-exp"
+    },
+    {
+      "key": "acc100.w3-warm-accrued-rev",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Accrued revenue has been earned even though the cash has not arrived.",
+      "explanation": "Doing the work is what earns the revenue.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.accrued-rev"
+    },
+    {
+      "key": "acc100.w3-warm-unearned",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Unearned revenue is a revenue account.",
+      "explanation": "It is a liability. The business still owes the work.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.unearned"
+    },
+    {
+      "key": "acc100.w3-warm-atb",
+      "week": 3,
+      "type": "tf",
+      "prompt": "The adjusted trial balance is prepared after the adjusting entries are posted.",
+      "explanation": "That is why its balances are up to date.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.atb"
+    },
+    {
+      "key": "acc100.w3-warm-statements",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which statement is prepared first?",
+      "explanation": "It gives the profit that the next statement needs.",
+      "options": [
+        "Balance sheet",
+        "Statement of changes in equity",
+        "Income statement"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "It needs the closing capital, which comes later.",
+        "It needs the profit first.",
+        null
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.statements"
+    },
+    {
+      "key": "acc100.w3-warm-ethics",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Leaving out depreciation makes profit look higher than it really is.",
+      "explanation": "An expense is missing, so profit is too high.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w3.ethics"
     }
   ]
 }

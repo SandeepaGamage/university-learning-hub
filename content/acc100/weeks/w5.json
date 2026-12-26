@@ -46,6 +46,82 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A hairdresser sells time and skill. A shoe shop buys shoes for $40 and sells them for $90. The hairdresser has nothing to unpack in the morning. The shoe shop has shelves full of things waiting to be sold."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **retailer** buys goods and sells them for more. The goods waiting on the shelf are **inventory** (an asset). Once sold, what they cost is an expense called **cost of sales**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One pair of shoes",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The shop buys a pair for $40 and sells it for $90. Follow the $40."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**On the shelf:** the shoes are inventory, an asset of $40."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Sold:** the shoes leave, so inventory drops by $40 and cost of sales rises by $40."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is left from the sale:** 90 − 40 = $50."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That $50 is gross profit. Rent, wages and other costs still have to come out of it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A shop bought 10 bags and sold 6 this month. Which bags are in cost of sales?",
+            "options": [
+              {
+                "text": "Only the 6 sold",
+                "correct": true,
+                "feedback": "Cost of sales counts only goods that have been sold."
+              },
+              {
+                "text": "All 10",
+                "feedback": "The 4 unsold bags are still inventory."
+              },
+              {
+                "text": "Only the 4 left",
+                "feedback": "Those are an asset, not an expense."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Slide 4",
           "blocks": [
@@ -100,6 +176,22 @@
               "text": "A retailer buys on 30 days’ credit and takes about 14 days to sell inventory. Order: **IV purchase goods → I sell goods (day 14) → III pay supplier (day 30) → II collect cash from the customer** (option c). Other quick ones: inventory is a **current** asset (MCQ 3); the statement that inventory is a non-current asset is **not correct** (MCQ 4); the largest expense is usually **cost of sales** (MCQ 5)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Not sold yet = inventory (asset). Sold = cost of sales (expense).",
+                "Sales − cost of sales = gross profit.",
+                "The operating cycle is buy, sell, collect the cash."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -110,6 +202,82 @@
       "summary": "GST is 10% in Australia. Registered firms collect GST on sales and pay GST on purchases, and remit the difference to the ATO. Revenues and expenses are shown net of GST; GST goes to a GST clearing account.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You buy a sandwich for $11. The shop keeps $10. The other $1 is tax that the shop is holding for the government. The shop is a bit like a friend who collects money for a group gift: the money passes through their hands, but it isn't theirs."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **GST** is a 10% tax added to most things you buy. A shop collects it, takes off the GST it paid on its own purchases, and sends the rest to the tax office."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "What does the shop send?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A shop sells goods for $220 including GST. It bought them for $110 including GST."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**GST collected:** 220 ÷ 11 = $20."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**GST it paid:** 110 ÷ 11 = $10."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Difference:** 20 − 10 = $10."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "It sends $10 to the ATO."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A price is $55 including GST. How much of it is GST?",
+            "options": [
+              {
+                "text": "$5.50",
+                "feedback": "That is 10% of $55, but $55 already has the tax in it."
+              },
+              {
+                "text": "$50",
+                "feedback": "That is the price without the tax."
+              },
+              {
+                "text": "$5",
+                "correct": true,
+                "feedback": "$55 ÷ 11 = $5. The other $50 is the price."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -195,6 +363,22 @@
               "text": "A tax invoice is required for GST-inclusive sales over **$82.50**. A tax invoice must show the words “tax invoice”, the seller’s ABN and the GST amount; a **signature is not required**. Returns or price adjustments over $50 need an **adjustment note**. (These details come from the tutorial sheet, not the lecture slides.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Price includes GST? Divide by 11 to find the tax.",
+                "Price excludes GST? Multiply by 10%.",
+                "GST is not the shop's income. It is money held for the tax office."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -205,6 +389,83 @@
       "summary": "Perpetual: a running record updated with every purchase and sale (units, cost, quantity on hand). Periodic: count goods periodically; normally for inexpensive goods.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what inventory is](/units/acc100/lessons/acc100.w5.retail)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "There are two ways to know how much milk is in your fridge. You can write it down each time you pour a glass. Or you can open the door once a week and look. The first always gives the answer. The second is less work."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **perpetual** system updates the stock records at every sale (scan, beep, done). A **periodic** system counts the shelves now and then."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which one fits?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Choose a system for a jewellery shop and for a stall selling pencils."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Jewellery:** each item is expensive, so losing track of one is a big problem. Perpetual."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Pencils:** each one is cheap, so recording every sale costs more effort than it is worth. Periodic."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The more valuable each item is, the more it is worth tracking."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A supermarket scans every item at the checkout and the stock level drops straight away. Which system is this?",
+            "options": [
+              {
+                "text": "Perpetual",
+                "correct": true,
+                "feedback": "The records are updated all the time."
+              },
+              {
+                "text": "Periodic",
+                "feedback": "In a periodic system the shop only knows its stock after a count."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -235,6 +496,22 @@
               "text": "The shop keeps a card for each type of jewellery and updates it every time an item is bought or sold, then counts once a year to correct differences. That is a **perpetual** system (kept manually). For expensive, limited-edition items, a **computerised perpetual** system is the sensible recommendation: it shows exactly what is on hand and what each sale cost at any moment, helps detect theft, and removes the manual card-keeping. A periodic system suits cheap, high-volume goods where tracking each item is not worth the effort."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Perpetual = always up to date.",
+                "Periodic = found by counting.",
+                "Even with a perpetual system, shops count at least once a year to catch theft and mistakes."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -245,6 +522,93 @@
       "summary": "Dr Inventory (net), Dr GST clearing, Cr Accounts payable. Discounts and returns reduce Inventory and GST. Freight in adds to the cost of inventory.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [how to split GST](/units/acc100/lessons/acc100.w5.gst) and [how a journal entry works](/units/acc100/lessons/acc100.w2.journal)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You order a $100 jacket. The website says, \"Pay within 7 days and get $5 off.\" You pay on day 3, so the jacket cost you $95. If it had arrived torn and you sent it back, it would have cost you nothing."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** what a shop pays for its stock can change after it orders. **Returns** and **early payment discounts** make the goods cheaper. **Freight in** makes them dearer."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reading \"2/10, n/30\"",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "An invoice of $500 is dated 1 March with terms 2/10, n/30. You pay on 8 March. How much?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Read the terms:** 2% off if you pay within 10 days. Otherwise pay it all within 30 days."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Count the days:** 1 to 8 March is 7 days, so you get the discount."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Work it out:** 2% of $500 is $10."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "You pay $490."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Terms are 5/7, n/30 and you pay after 12 days. How much do you pay?",
+            "options": [
+              {
+                "text": "5% less",
+                "feedback": "The 5% offer ended after 7 days."
+              },
+              {
+                "text": "The full amount",
+                "correct": true,
+                "feedback": "The discount has gone, but you are still inside the 30 days."
+              },
+              {
+                "text": "The full amount plus a penalty",
+                "feedback": "You are not late until day 30 has passed."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The supplier ships the goods and issues an **invoice** (Exhibit 3). The invoice shows the seller and buyer, the date (which starts the clock for any discount), the **credit terms**, what was bought, and the total including GST. The Inventory account is used **only** for goods bought for resale; other purchases (supplies, equipment) go to their own accounts."
@@ -460,6 +824,22 @@
               "text": "When the seller pays freight outward, it is classified as a **selling** expense in the seller’s income statement."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "\"2/10, n/30\" = 2% off within 10 days, or the full amount within 30.",
+                "Returns and discounts lower the cost of inventory.",
+                "Freight in is added to inventory. Freight out is a selling expense."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -470,6 +850,93 @@
       "summary": "Two entries for every sale: (1) Dr Cash/AR, Cr Sales revenue, Cr GST clearing at selling price; (2) Dr Cost of sales, Cr Inventory at cost.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [cost of sales](/units/acc100/lessons/acc100.w5.retail) and [GST](/units/acc100/lessons/acc100.w5.gst)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When you sell your old bike, two things happen at the same moment. You **get** $150, and you **lose** a bike. If you only wrote down the $150, your list of things would still say you own a bike."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** every sale is recorded **twice**: once for the money coming in, and once for the goods going out."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One sale, two entries",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A shop sells a lamp for $110 including GST. The lamp cost the shop $60."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Money in:** debit Cash $110, credit Sales revenue $100, credit GST $10."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Goods out:** debit Cost of sales $60, credit Inventory $60."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What did it make?** 100 − 60 = $40."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The $10 of GST is left out of the profit, because it belongs to the tax office."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A shop records the cash from a sale but forgets the second entry. What is wrong?",
+            "options": [
+              {
+                "text": "Inventory looks too high and profit looks too high",
+                "correct": true,
+                "feedback": "The goods have gone, but the books still show them, and their cost is missing."
+              },
+              {
+                "text": "Revenue is missing",
+                "feedback": "The first entry recorded the revenue."
+              },
+              {
+                "text": "Cash is wrong",
+                "feedback": "Cash was recorded correctly."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -605,6 +1072,22 @@
               "text": "Credit sale of $1,100 including GST: **Dr Accounts receivable 1,100; Cr Sales 1,000; Cr GST payable 100**. Ignoring GST, a $2,500 credit sale is Dr Accounts receivable, Cr Sales; the later receipt is Dr Cash at bank, Cr Accounts receivable."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Entry 1: the selling price (cash or receivable, revenue, GST).",
+                "Entry 2: the cost (cost of sales up, inventory down).",
+                "Revenue is recorded without GST."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -615,6 +1098,55 @@
       "summary": "All three reduce net revenue and use contra-revenue accounts (debit balances). Returns also put goods back into inventory at cost.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the two entries for a sale](/units/acc100/lessons/acc100.w5.sales)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A teacher gives you 80 marks and takes off 5 for being late. If the report only said \"75\", you would never know about the late penalty. Showing \"80 − 5\" tells the whole story."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** returns, allowances and discounts all make sales **smaller**. They are kept in their own accounts, so managers can see how much is being given back."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why does a shop keep a separate account for sales returns?",
+            "options": [
+              {
+                "text": "To see if too many goods are coming back",
+                "correct": true,
+                "feedback": "A rising number can be a warning about quality."
+              },
+              {
+                "text": "To hide them",
+                "feedback": "It is the opposite. A separate account makes them easy to see."
+              },
+              {
+                "text": "Because returns are an expense",
+                "feedback": "They reduce revenue. They are a contra account to sales."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -820,6 +1352,22 @@
               "text": "$2,200 incl GST, 2% discount: discount $44 = $40 + $4 GST. Entry: **Dr Bank 2,156; Dr Discount allowed 40; Dr GST payable 4; Cr Accounts receivable 2,200** (option a). “Discount allowed” is the tutorial textbook’s name for Sales discounts."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Return: goods come back. Allowance: the customer keeps the goods at a lower price. Discount: a reward for paying early.",
+                "All three reduce sales and have debit balances.",
+                "Net sales = sales − returns and allowances − discounts."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -830,6 +1378,89 @@
       "summary": "Purchases, returns, sales, discounts and freight with GST in a perpetual system, all in one worked example.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This is a full practice problem. Read [purchases](/units/acc100/lessons/acc100.w5.purchases), [sales](/units/acc100/lessons/acc100.w5.sales) and [returns and discounts](/units/acc100/lessons/acc100.w5.returns-discounts) first."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In a driving lesson you practise turning, then parking, then changing lanes. One day you drive across town and need all of them. It feels hard, but every part is something you have already done."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** don't look at the whole month. Cover the page and take **one date at a time**. Ask, \"Is the shop buying, selling, returning or paying?\""
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A warm-up date",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"Nov 1: bought supplies for cash, $770 including GST.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Buying, selling, returning or paying?** Buying, and paying cash at once."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it inventory?** No. Supplies are used by the business, not resold."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Split the GST:** 770 ÷ 11 = $70, so the supplies cost $700."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Debit Supplies $700, debit GST $70, credit Cash $770."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A purchase on 4 Nov has terms 3/10. You pay on 14 Nov. Do you get the discount?",
+            "options": [
+              {
+                "text": "No",
+                "feedback": "Day 10 still counts."
+              },
+              {
+                "text": "Yes",
+                "correct": true,
+                "feedback": "14 Nov is exactly 10 days after 4 Nov, so you are just in time."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Try each date in your own notebook before revealing the next step. All amounts in the question include 10% GST."
@@ -1200,6 +1831,22 @@
               "text": "Answers worked out for this site (the sheet only gives the 1 November line). Assumption: because the question says all amounts include GST, the cost figures were divided by 1.1 too. If your tutor treats the costs as already GST-exclusive, the cost-of-sales entries use $770, $5,830 and $495 instead; every other step is the same."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Take one date at a time.",
+                "Take out the GST first by dividing by 11.",
+                "Take off returns before you work out a discount."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1210,6 +1857,93 @@
       "summary": "A physical count is taken at least yearly; shortfalls are adjusted (Dr Cost of sales or Dr Inventory losses, Cr Inventory). Closing adds the contra-revenue accounts and cost of sales to the usual four steps.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the perpetual system](/units/acc100/lessons/acc100.w5.systems) and [closing entries](/units/acc100/lessons/acc100.w4.closing)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your notes say you have 12 cans of drink. You look in the fridge and find 10. Someone took two, or you forgot to write it down. Either way, the fridge is right and the notes are wrong."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** once a year a shop counts its stock. If the count is different from the books, the **books** are changed to match."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Two cans missing",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The books show $500 of stock. The count finds $480. Damage explains the difference."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Difference:** 500 − 480 = $20."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Inventory** must go down by $20, so credit it."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**The reason is damage**, so the cost goes to Inventory losses."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Debit Inventory losses $20, credit Inventory $20. For a counting or recording mistake, debit Cost of sales instead."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which number does the shop trust when they differ?",
+            "options": [
+              {
+                "text": "The computer record",
+                "feedback": "The record can miss theft, damage and mistakes."
+              },
+              {
+                "text": "The physical count",
+                "correct": true,
+                "feedback": "It is what is really there."
+              },
+              {
+                "text": "The average of both",
+                "feedback": "Averages do not make goods appear on a shelf."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1275,6 +2009,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Count at least once a year and change the books to match.",
+                "Mistake: debit Cost of sales. Theft or damage: debit Inventory losses.",
+                "Closing works as in Week 4, plus returns, discounts and cost of sales."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1285,6 +2035,55 @@
       "summary": "The functional format income statement: Net sales − Cost of sales = Gross profit − Operating expenses − Finance costs = Profit. Inventory appears under current assets.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the order of the statements](/units/acc100/lessons/acc100.w3.statements) and [gross profit](/units/acc100/lessons/acc100.w5.retail)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You sell $100 of cupcakes. The ingredients cost $40, so you think, \"I made $60!\" Then you remember the $25 market stall fee. What you really made is $35."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a retailer's income statement has the same **two stops**. Sales minus the cost of the goods is **gross profit**. Gross profit minus the other expenses is **profit**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Net sales are $1,000, cost of sales is $600 and rent is $150. What is gross profit?",
+            "options": [
+              {
+                "text": "$250",
+                "feedback": "That is the profit after rent too."
+              },
+              {
+                "text": "$400",
+                "correct": true,
+                "feedback": "1,000 − 600. Rent comes out later."
+              },
+              {
+                "text": "$850",
+                "feedback": "Rent is not part of gross profit."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1679,6 +2478,22 @@
               "text": "Storage and advertising costs → **selling and distribution**. Sales salaries and commissions → selling and distribution. A retailer’s statement format: **Sales revenue − cost of sales = gross profit − expenses = profit**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Net sales − cost of sales = gross profit.",
+                "Gross profit − other expenses = profit.",
+                "The balance sheet has one new line: inventory, under current assets."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1689,6 +2504,51 @@
       "summary": "Gross profit % = gross profit ÷ net sales (aim to increase). Inventory turnover = cost of sales ÷ average inventory (higher is better). Days in inventory = 365 ÷ turnover (lower is better).",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [gross profit](/units/acc100/lessons/acc100.w5.statements) and cost of sales."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A bakery throws out bread that isn't sold today. A furniture shop may keep a sofa for months. If the bakery kept bread for months, you would know something was wrong. How fast stock moves tells you a lot about a shop."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** these ratios answer three questions. How much of each sales dollar is left after paying for the goods? How many times is the stock sold in a year? How many days does it sit on the shelf?"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "One shop has an inventory turnover of 12 and a similar shop has 3. Which one sells its stock faster?",
+            "options": [
+              {
+                "text": "The shop with 12",
+                "correct": true,
+                "feedback": "It sells through its stock about once a month."
+              },
+              {
+                "text": "The shop with 3",
+                "feedback": "It sells its stock only three times a year, about every four months."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1761,6 +2621,22 @@
               "text": "A good gross margin, but stock sits on the shelf about five months on average."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Gross profit % = gross profit ÷ net sales. Higher is better.",
+                "Inventory turnover = cost of sales ÷ average inventory. Higher usually means faster sales.",
+                "Days in inventory = 365 ÷ turnover. Lower is better."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1771,6 +2647,55 @@
       "summary": "Purchases go to a Purchases account; sales get only ONE entry (no cost of sales entry). Cost of sales is worked out at period end: opening inventory + net purchases − closing inventory (from the count).",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [perpetual vs periodic](/units/acc100/lessons/acc100.w5.systems)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You had 5 eggs on Monday and bought 12 more. On Sunday 4 are left. Nobody wrote down who ate eggs, but you can work it out: 5 + 12 − 4 = 13 eggs were eaten."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **periodic** system works in the same way. Start with what you had, add what you bought, take away what is left. The answer is what was sold."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Opening stock is $1,000, purchases are $4,000 and closing stock is $1,500. What is cost of sales?",
+            "options": [
+              {
+                "text": "$5,000",
+                "feedback": "That is everything available to sell. Some of it is still there."
+              },
+              {
+                "text": "$6,500",
+                "feedback": "Closing stock is taken away, not added."
+              },
+              {
+                "text": "$3,500",
+                "correct": true,
+                "feedback": "1,000 + 4,000 − 1,500 = 3,500."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "info",
@@ -1867,6 +2792,22 @@
               "text": "Under the periodic system this figure is only known after the count. (The original tutorial problem is a GST version with more transactions; the closing count here is assumed.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Cost of sales = opening inventory + net purchases − closing inventory.",
+                "Purchases go into a Purchases account, not Inventory.",
+                "You only know cost of sales after the count."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1877,6 +2818,55 @@
       "summary": "Classify each cash flow as operating (day-to-day trading), investing (buying/selling long-term assets and investments) or financing (owners and lenders). Net change + opening cash = closing cash.",
       "displayOrder": 12,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [accrual vs cash](/units/acc100/lessons/acc100.w3.accrual-cash). This statement is only about cash."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You check your bank account and it went from $500 to $700. Why? You got $400 in wages, spent $300 on a second-hand bike, and borrowed $100 from your brother. Three different reasons sit behind one number."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **cash flow statement** sorts all the cash movements into three groups: daily business (**operating**), buying and selling long-lasting things (**investing**), and money from or to owners and lenders (**financing**)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A café takes out a bank loan. Which group is the cash in?",
+            "options": [
+              {
+                "text": "Operating",
+                "feedback": "It didn't come from selling coffee."
+              },
+              {
+                "text": "Investing",
+                "feedback": "That is for buying or selling long-lasting assets."
+              },
+              {
+                "text": "Financing",
+                "correct": true,
+                "feedback": "The money came from a lender."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The Week 5 slides end with activities on the fourth financial statement: the **cash flow statement** (slides 36–44). It answers “where did our cash come from and where did it go?” and sorts every cash movement into three groups."
@@ -1975,6 +2965,22 @@
             {
               "type": "paragraph",
               "text": "Net increase $209,000m; closing cash $317,000m (classified as in the slide 36 template; worked out for this site)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Operating = daily trading. Investing = long-lasting assets. Financing = owners and lenders.",
+                "Opening cash + net change = closing cash.",
+                "Profit and cash are different. A business can make a profit and still run out of cash."
+              ]
             }
           ]
         }

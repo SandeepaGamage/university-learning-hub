@@ -3,6 +3,7 @@ import type { Block, ListItem, TableCell } from '@/content/schema/blocks'
 import { renderInline } from '@/content/inline'
 import { Callout, Collapsible, Source } from '@/components/ui'
 import { Icon } from '@/components/Icon'
+import { LessonText } from '@/features/glossary/LessonText'
 import { InteractiveBlock } from '@/interactives/InteractiveBlock'
 
 /** Renders validated lesson blocks with trusted components only. */
@@ -28,10 +29,12 @@ function ListItems({ items }: { items: ListItem[] }) {
     <>
       {items.map((item, i) =>
         typeof item === 'string' ? (
-          <li key={i}>{renderInline(item)}</li>
+          <li key={i}>
+            <LessonText text={item} />
+          </li>
         ) : (
           <li key={i}>
-            {renderInline(item.text)}
+            <LessonText text={item.text} />
             <ul>
               <ListItems items={item.items} />
             </ul>
@@ -53,7 +56,11 @@ const CONCEPT_PARTS = [
 function BlockView({ block }: { block: Block }): ReactNode {
   switch (block.type) {
     case 'paragraph':
-      return <p>{renderInline(block.text)}</p>
+      return (
+        <p>
+          <LessonText text={block.text} />
+        </p>
+      )
     case 'heading':
       return block.level === 3 ? <h3>{renderInline(block.text)}</h3> : <h4>{renderInline(block.text)}</h4>
     case 'list':

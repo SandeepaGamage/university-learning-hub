@@ -33,6 +33,82 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You wear a T-shirt to the beach and a neat shirt to an interview. You're the same person. You just know where you are going. Writing has \"clothes\" too."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **professional writing** is writing dressed for work: polite, clear, based on **facts** instead of feelings, with everything the reader needs."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Dress up a message",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"hey the thing broke again, so annoying, can u fix it??\" Rewrite it for the IT team."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**More formal:** full words and a greeting."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Objective:** drop \"so annoying\" and give facts."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Explicit:** say what broke, where and when."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"Hello, the printer on level 2 stopped working at 9 am today and shows error 41. Could you please have a look at it? Thank you.\""
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which sentence is the most objective?",
+            "options": [
+              {
+                "text": "The new system is awful.",
+                "feedback": "That is a feeling, with no evidence."
+              },
+              {
+                "text": "Everyone hates the new system.",
+                "feedback": "\"Everyone\" is an exaggeration with no evidence."
+              },
+              {
+                "text": "Support calls rose by 20% after the new system started.",
+                "correct": true,
+                "feedback": "A fact that can be checked."
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
           "text": "Compare these two messages about the same thing:"
         },
@@ -65,6 +141,22 @@
             "It allows you to build arguments and communicate ideas effectively.",
             "The style of professional and academic writing may differ, but certain writing skills overlap."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Formal, objective, explicit, and technical where needed.",
+                "Facts, not feelings.",
+                "Give readers everything they need, so they don't have to ask."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -75,6 +167,93 @@
       "summary": "Good writing is clear, accurate, concise and coherent, so readers understand the writer’s thoughts; bad writing is ambiguous, vague, confusing and wordy.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what makes writing professional](/units/gbu100/lessons/gbu100.w4.professional)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Someone gives you directions: \"Go down there, past the thing, then sort of left, I think.\" You're still lost. \"Turn left at the bank. It's the second door.\" Now you're there."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** good writing is **clear** (easy to understand), **accurate** (correct), **concise** (no extra words) and **coherent** (it flows in a sensible order)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fix one sentence",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"At this point in time we are currently in the process of reviewing your application.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it clear?** Yes, but slow."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it accurate?** Yes."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it concise?** No. \"At this point in time\", \"currently\" and \"in the process of\" all say the same."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"We are reviewing your application.\""
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"She told her manager that she was late.\" Who was late? What does this sentence lack?",
+            "options": [
+              {
+                "text": "Conciseness",
+                "feedback": "It is short enough."
+              },
+              {
+                "text": "Clarity",
+                "correct": true,
+                "feedback": "\"She\" could be either person, so the reader has to guess."
+              },
+              {
+                "text": "Nothing",
+                "feedback": "It has two possible meanings."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Writers and readers communicate through texts. **Good writing** is clear, accurate, concise and coherent, so readers can understand the writer’s thoughts. **Bad writing** has ambiguity, vagueness, confusion and wordiness, which prevent readers from understanding the writer’s point of view."
@@ -222,6 +401,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Clarity: one meaning. Accuracy: correct.",
+                "Conciseness: no wasted words.",
+                "Coherence: ideas in a logical order that connect."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -232,6 +427,87 @@
       "summary": "Step 1 prewriting (develop topic, research, evaluate sources, outline); Step 2 drafting from the outline; Step 3 revising content and organisation; Step 4 editing and proofreading.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the four Cs](/units/gbu100/lessons/gbu100.w4.four-cs), which you'll check in the last two steps."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Nobody builds a house by starting with the paint. First a plan, then walls, then you move a door that is in the wrong place, and only then you paint. Writing works the same way."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **plan** it (prewriting), **write** it badly (drafting), **move things around** (revising), then **fix the small mistakes** (editing). Don't fix commas in a paragraph you may delete."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which step is it?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Sam moves a paragraph to the start. Then Sam corrects two spelling mistakes."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Moving a paragraph:** changes the order of ideas. Revising."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Correcting spelling:** small surface errors. Editing and proofreading."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Big changes are revising. Small corrections are editing."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Your first draft is messy. What should you do?",
+            "options": [
+              {
+                "text": "Keep going and improve it later",
+                "correct": true,
+                "feedback": "Drafting is for getting ideas down. Revising comes next."
+              },
+              {
+                "text": "Start again",
+                "feedback": "A messy draft is normal."
+              },
+              {
+                "text": "Fix every comma now",
+                "feedback": "You may delete that sentence later."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.OrderGame",
@@ -378,6 +654,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Prewriting, drafting, revising, editing and proofreading.",
+                "Write the thesis statement first in your outline.",
+                "Revise the ideas and the order before you correct the spelling."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -388,6 +680,83 @@
       "summary": "Essays present a writer’s argument in paragraphs for marks in the academic world; reports present objective information in headed sections for a specific audience in the world of work, usually with a summary and recommendations.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the writing process](/units/gbu100/lessons/gbu100.w4.process)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your friend asks, \"Is this phone worth it?\" You could give a passionate speech about why you think so. Or you could hand over a page with headings: price, battery, camera, advice. The speech is an essay. The page is a report."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **essay** argues **one point of view** in flowing paragraphs. A **report** gives **facts under headings**, so that somebody can make a decision."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Essay or report?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Task 1: \"Discuss whether social media harms friendships.\" Task 2: \"Find out why sales fell and recommend actions.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Task 1** asks for an argument, so it is an essay."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Task 2** asks for facts, findings and actions, so it is a report."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"Discuss\" and \"argue\" point to an essay. \"Investigate\" and \"recommend\" point to a report."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A busy manager wants to jump straight to the recommendations. Which format suits them?",
+            "options": [
+              {
+                "text": "An essay",
+                "feedback": "It is written to be read from beginning to end."
+              },
+              {
+                "text": "A report",
+                "correct": true,
+                "feedback": "Headings let readers go straight to the part they need."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "This is a very likely quiz area, because the lecture gives a detailed comparison. Learn the pattern: essays are about an **argument**; reports are about **facts that help someone decide**."
@@ -543,6 +912,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Essay = one argument, flowing paragraphs, read from start to end.",
+                "Report = facts, sections with headings, easy to scan.",
+                "Reports often have a summary and recommendations."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -553,6 +938,55 @@
       "summary": "Essay: introduction (topic, thesis, outline), body (main ideas, evidence), conclusion (restate, sum up, big picture). Report: title page, executive summary, contents, introduction, method, results, discussion, conclusion, recommendations, references, appendices.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the difference between essays and reports](/units/gbu100/lessons/gbu100.w4.essay-vs-report)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You go to the doctor. They say why you're there, run tests, tell you what the tests show, explain what it means, and then say what to do. That is a report, in the right order."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **essay** has three parts: say what you'll argue, argue it, wrap it up. A **report** has more parts, and each one has **one job**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"Open one hour earlier on Mondays.\" In which report section does this belong?",
+            "options": [
+              {
+                "text": "Results",
+                "feedback": "That section says what was found."
+              },
+              {
+                "text": "Conclusion",
+                "feedback": "That says what the findings mean, not what to do."
+              },
+              {
+                "text": "Recommendations",
+                "correct": true,
+                "feedback": "It tells the reader what to do."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -711,6 +1145,22 @@
               "text": "Notice how each section has a different job. A good report puts each piece of information in the right place."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Essay: introduction with thesis, body, conclusion.",
+                "Report: summary, introduction, method, results, discussion, conclusion, recommendations.",
+                "Conclusion = what it means. Recommendations = what to do."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -721,6 +1171,93 @@
       "summary": "Peer feedback is students exchanging information about performance against learning intentions and success criteria; it is not about grades. Use 2 Stars & 1 Wish or Plus/Minus/What’s next, follow the tips for giving, and be Explicit, Attentive, Aware and Silent when receiving.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It helps to know [the four Cs](/units/gbu100/lessons/gbu100.w4.four-cs), so you have something to look for."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You show a friend your drawing. One says, \"It's bad.\" Another says, \"I love the colours. The hand looks a bit big. Could you make it smaller?\" Only the second one helps you draw better."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** good **feedback** is **kind and specific**. Say what works, and say **one thing to improve** and how. You're helping, not giving a mark."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Turn a poor comment into a good one",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Poor: \"Your report is confusing.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Find something good:** the introduction is clear."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Be specific:** the results and the discussion are mixed together in section 3."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Suggest a next step:** put them under two headings."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"Your introduction is really clear. In section 3 the results and discussion are mixed. Two headings would make it easier to follow.\""
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Someone is giving you feedback you don't agree with. What should you do first?",
+            "options": [
+              {
+                "text": "Explain why they're wrong",
+                "feedback": "You may miss something useful."
+              },
+              {
+                "text": "Listen without interrupting",
+                "correct": true,
+                "feedback": "\"Silent\" in E-A-A-S means listen first and respond later."
+              },
+              {
+                "text": "Stop listening",
+                "feedback": "You asked for feedback to improve."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Peer feedback",
@@ -867,6 +1404,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "2 Stars & 1 Wish: two good things, one thing to improve.",
+                "Be specific and kind. Never give a grade.",
+                "Receiving: Explicit, Attentive, Aware, Silent."
+              ]
+            }
+          ]
         }
       ]
     }

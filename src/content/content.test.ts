@@ -47,6 +47,23 @@ describe.skipIf(units.length === 0)('content files', () => {
         })
       }
 
+      it('every lesson follows the beginner pattern and ends with its own questions', () => {
+        const lessons = weekFiles.flatMap((f) => WeekFileSchema.parse(read(join(root, unit, 'weeks', f))).lessons)
+        const questions = jsonIn(join(root, unit, 'questions')).flatMap((f) => QuestionFileSchema.parse(read(join(root, unit, 'questions', f))).questions)
+        const known = new Set(lessons.map((l) => l.key))
+        const linked = new Set(questions.map((q) => q.reviseLessonKey))
+        const missing: string[] = []
+        for (const l of lessons) {
+          const titles = l.blocks.flatMap((b) => (b.type === 'callout' ? [b.title] : []))
+          if (!titles.includes('Start here: the easy version (not from the slides)')) missing.push(`${l.key}: Start here`)
+          if (!l.blocks.some((b) => b.type === 'interactive' && b.component === 'core.Predict')) missing.push(`${l.key}: quick question`)
+          if (!titles.includes('In short')) missing.push(`${l.key}: In short`)
+          if (!linked.has(l.key)) missing.push(`${l.key}: linked question`)
+        }
+        for (const q of questions) if (!q.reviseLessonKey || !known.has(q.reviseLessonKey)) missing.push(`${q.key}: lesson to reread`)
+        expect(missing).toEqual([])
+      })
+
       for (const f of jsonIn(join(root, unit, 'questions'))) {
         it(`questions/${f} is valid with unique keys`, () => {
           const r = QuestionFileSchema.safeParse(read(join(root, unit, 'questions', f)))

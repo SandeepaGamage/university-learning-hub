@@ -38,6 +38,93 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This page joins up [the steps you met in Week 1](/units/acc100/lessons/acc100.w1.cycle). Nothing here is completely new."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At the end of a school year you hand in your last work, get your report, and clear out your locker. Next year you start with an empty locker, but you keep what you learned."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the accounting year ends in the same way. Finish the records, prepare the reports, then **clear out** the accounts that only belong to this year. What the business owns and owes carries on."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Where are we now?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A business has finished its adjusting entries and its statements. What is left?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Closing entries:** set revenue, expenses and drawings back to zero."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Post-closing trial balance:** check that what is left still balances."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Reversing entries:** optional, on the first day of the new year."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Then the cycle starts again with the first transaction of the new year."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "When are closing entries made?",
+            "options": [
+              {
+                "text": "Before the financial statements",
+                "feedback": "The statements need the revenue and expense balances, so they come first."
+              },
+              {
+                "text": "Every day",
+                "feedback": "Closing happens at the end of the accounting year."
+              },
+              {
+                "text": "After the financial statements",
+                "correct": true,
+                "feedback": "Once the reports are done, the year's accounts can be set to zero."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Slide 6",
           "blocks": [
@@ -86,6 +173,22 @@
               "text": "Heads-up: on the tutorial sheet none of the four options lists exactly this order (option (d) puts closing entries before the financial statements). If you meet this in a quiz, choose the option that matches the order above. For MCQ 1 the correct sequence is: adjusting entries → adjusted trial balance → financial statements → closing entries → reversing entries."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Record, post, adjust, report, close.",
+                "Closing comes after the statements.",
+                "Assets, liabilities and capital carry into the new year."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -96,6 +199,99 @@
       "summary": "A 10-column internal summary: Trial balance, Adjustments, Adjusted TB, Income statement, Balance sheet. Five steps to complete it; profit is the balancing figure.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the adjusted trial balance](/units/acc100/lessons/acc100.w3.atb)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before cooking a big dinner, some people spread everything out on the bench: ingredients, half-chopped vegetables, notes. Guests never see it. It just stops you forgetting something."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **worksheet** is the accountant's bench. It is one wide table with the balances, the adjustments and the results side by side. Outsiders never see it."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One row across the page",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Supplies start at $100 and $60 has been used. Follow the row."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Trial balance column:** $100 debit."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Adjustments column:** $60 credit."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Adjusted column:** 100 − 60 = $40 debit."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it an asset or an expense?** An asset, so $40 goes to the balance sheet column."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Every account travels across the page in the same way."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "In the income statement columns, credits total $90,000 and debits total $70,000. What does this mean?",
+            "options": [
+              {
+                "text": "A loss of $20,000",
+                "feedback": "A loss happens when debits (expenses) are bigger."
+              },
+              {
+                "text": "There is a mistake",
+                "feedback": "These two columns are not supposed to match until profit is added."
+              },
+              {
+                "text": "A profit of $20,000",
+                "correct": true,
+                "feedback": "Credits are revenue and debits are expenses. Revenue is $20,000 bigger."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -184,6 +380,22 @@
               "text": "**Closing entries.** The worksheet contains the trial balance, adjustments, profit and drawings, but closing happens afterwards in the journal."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A worksheet is a private working table, not a financial statement.",
+                "Read each row from left to right: balance, adjustment, new balance, destination.",
+                "Revenue columns bigger = profit. Expense columns bigger = loss."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -194,6 +406,88 @@
       "summary": "Temporary (nominal) accounts (revenues, expenses, drawings) are closed to zero each period. Permanent (real) accounts (assets, liabilities, capital) carry forward.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your phone shows two numbers: today's steps and your phone's storage used. At midnight the steps go back to zero, because they belong to one day. The storage does not reset, because it describes what is there right now."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **temporary** accounts are like steps. They count one year and then go back to zero (revenue, expenses, drawings). **Permanent** accounts are like storage. They carry on (assets, liabilities, capital)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Steps or storage?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Sort these: Cash, Rent expense, Loan payable, Sales revenue."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Cash:** still there tomorrow, so it is permanent."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Rent expense:** counts this year's rent, so it is temporary."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Loan payable:** still owed tomorrow, so it is permanent."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Sales revenue:** counts this year's sales, so it is temporary."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "If it is on the balance sheet, it is permanent. Drawings is the one to watch: it is temporary."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "On 1 July, the first day of a new year, which account starts at zero?",
+            "options": [
+              {
+                "text": "Cash",
+                "feedback": "The money in the bank does not vanish overnight."
+              },
+              {
+                "text": "Advertising expense",
+                "correct": true,
+                "feedback": "It counts one year's advertising, so it starts again."
+              },
+              {
+                "text": "Equipment",
+                "feedback": "The business still owns its equipment."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -247,6 +541,22 @@
               "text": "Not temporary: **Cash at bank**. Permanent: **Prepaid rent**. Prince Ltd’s accounts (Cash, Sales revenue, Accounts receivable, Owner’s capital, Interest expense, Interest payable, Prepayments): the temporary ones are **Sales revenue and Interest expense only** (option a)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Temporary: revenue, expenses, drawings. They go back to zero.",
+                "Permanent: assets, liabilities, capital. They carry on.",
+                "On the balance sheet = permanent."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -257,6 +567,55 @@
       "summary": "Four steps: (1) close revenues to Income summary, (2) close expenses to Income summary, (3) close Income summary (profit) to Capital, (4) close Drawings to Capital.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know which accounts are [temporary](/units/acc100/lessons/acc100.w4.temp-perm)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At the end of a board game you count each player's points, write the result down, and set the counters back to zero for the next game. If you forgot the reset, the next game would start with old points."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **closing** sets the year's counters (revenue, expenses, drawings) back to zero and moves the result into the owner's capital."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why is revenue debited when it is closed?",
+            "options": [
+              {
+                "text": "Because it has a credit balance, and a debit cancels it",
+                "correct": true,
+                "feedback": "Writing the same amount on the opposite side leaves zero."
+              },
+              {
+                "text": "Because revenue is going up",
+                "feedback": "Closing brings it down to zero."
+              },
+              {
+                "text": "Because cash was received",
+                "feedback": "No cash moves in a closing entry."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -482,6 +841,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "To make an account zero, write its balance on the opposite side.",
+                "Revenue and expenses go to Income summary, then to Capital.",
+                "Drawings go straight to Capital, never through Income summary."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -492,6 +867,55 @@
       "summary": "Optional final step: lists only permanent accounts after closing, to check debits = credits before the new period starts.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [closing entries](/units/acc100/lessons/acc100.w4.closing)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "After packing up a holiday house you walk through one last time. The things that should be gone are gone, and the things that should stay are there. Now the next people can move in."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **post-closing trial balance** is the last walk-through. Only things that carry on (assets, liabilities, capital) should be left, and debits should still equal credits."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You see \"Salaries expense $4,000\" in a post-closing trial balance. What does that tell you?",
+            "options": [
+              {
+                "text": "A closing entry was missed",
+                "correct": true,
+                "feedback": "All expense accounts should have been closed to zero."
+              },
+              {
+                "text": "Everything is fine",
+                "feedback": "Expenses should be zero by now."
+              },
+              {
+                "text": "The business has not paid its staff",
+                "feedback": "Unpaid wages would be Salaries payable, which is a liability."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -752,6 +1176,22 @@
               "text": "Profit $41,880; closing capital $45,480; post-closing trial balance $92,760 = $92,760. (Worked out for this site; no answer key provided.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Only assets, liabilities and capital appear.",
+                "No revenue, expenses or drawings.",
+                "It checks that the new year starts in balance."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -762,6 +1202,55 @@
       "summary": "When the cash for an accrual is paid next period, you either split the payment (subsequent entry) or first reverse the accrual on day 1 (reversing entry) and then record the payment normally.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [accrued expenses](/units/acc100/lessons/acc100.w3.accrued-exp). This lesson is about paying them in the new year."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "On 30 June you and a flatmate agree you owe $42 for part of the power bill. In September the whole bill of $160 arrives and you pay it. Your new cost since June is not $160. It is $118, because $42 already belonged to last year."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** when you pay a bill that covers **two years**, only part of it is a new expense. You can split it when you pay, or use a **reversing entry** on day one so that the split happens by itself."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "$300 of wages was accrued on 30 June. On 5 July, $1,000 is paid. How much is the new year's expense?",
+            "options": [
+              {
+                "text": "$1,000",
+                "feedback": "$300 of that was already counted last year."
+              },
+              {
+                "text": "$300",
+                "feedback": "That is last year's share."
+              },
+              {
+                "text": "$700",
+                "correct": true,
+                "feedback": "$1,000 − $300 = $700."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Your accounting cycle slide lists **reversing/subsequent entries** as the last part of step 8. The lecture doesn’t go into detail, but the workshop (Laroche, Week 3) and the tutorial (Exercise 5.8) test it, so here is the idea."
@@ -917,6 +1406,22 @@
               "text": "Salaries expense on the worksheet starts at $15,000. A reversing entry for $1,800 of salaries *prepaid* last year adds $1,800 to the expense (the prepaid asset becomes expense), and $1,400 is accrued this year. Balance transferred = 15,000 + 1,800 + 1,400 = **$18,200**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Part of the payment may belong to last year.",
+                "Subsequent entry: split the payment when you pay.",
+                "Reversing entry: swap last year's adjustment on day one, then record the payment normally. Both give the same answer."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -927,6 +1432,99 @@
       "summary": "Assets and liabilities are split into current (within 12 months or the operating cycle) and non-current, and listed in order of decreasing liquidity.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the balance sheet](/units/acc100/lessons/acc100.w3.statements)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Open your wallet: the cash can buy lunch right now. Your bike could be sold for cash, but it would take a few days. Your parents' house could take months. All have value, but some become cash much faster."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **classified** balance sheet splits things into **current** (cash, or used, or due within about 12 months) and **non-current** (longer). It helps readers see if the business can pay its bills soon."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which group?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Sort these: money customers owe (due in 30 days), a delivery van, a supplier bill due next month, a loan due in 5 years."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Customers' debts:** cash within 12 months, so a current asset."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Van:** used for years, so a non-current asset."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Supplier bill:** due soon, so a current liability."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Loan:** due in 5 years, so a non-current liability."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask \"within the next 12 months?\" Yes is current. No is non-current."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A $50,000 loan has $5,000 due this year and the rest later. How is it shown?",
+            "options": [
+              {
+                "text": "All current",
+                "feedback": "Most of it is not due for more than a year."
+              },
+              {
+                "text": "$5,000 current and $45,000 non-current",
+                "correct": true,
+                "feedback": "The loan is split by when each part is due."
+              },
+              {
+                "text": "All non-current",
+                "feedback": "$5,000 is due within 12 months."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1090,6 +1688,22 @@
         {
           "type": "paragraph",
           "text": "**Account format** (Exhibit 12) puts assets on the left and liabilities and equity on the right, like the accounting equation. **Report format** (Exhibit 13) lists assets first, then liabilities and equity underneath. Same numbers, different layout."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Current = within about 12 months. Non-current = longer.",
+                "Liquid means \"quick to turn into cash\". The most liquid items come first.",
+                "One loan can be split between both groups."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1100,6 +1714,55 @@
       "summary": "Current ratio = current assets ÷ current liabilities (1.5 strong, 1.0 risky). Debt ratio = total liabilities ÷ total assets (below 60% safe, above 80% high risk).",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know the difference between [current and non-current](/units/acc100/lessons/acc100.w4.classified)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two friends each owe $100 this week. One has $300 in the bank. The other has $50. They owe the same amount, but you know who will have trouble. You just compared what they have with what they owe."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **current ratio** compares what a business has soon with what it owes soon. The **debt ratio** asks how much of everything it has was paid for by borrowing."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Current assets are $20,000 and current liabilities are $10,000. What does the current ratio of 2 mean?",
+            "options": [
+              {
+                "text": "It owes twice as much as it has",
+                "feedback": "That is upside down."
+              },
+              {
+                "text": "It has $2 for every $1 due soon",
+                "correct": true,
+                "feedback": "$20,000 ÷ $10,000 = 2. That is a comfortable position."
+              },
+              {
+                "text": "It made a profit of $2",
+                "feedback": "Ratios like this say nothing about profit."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1141,7 +1804,7 @@
             [
               {
                 "type": "paragraph",
-                "text": "Debt ratio = 39,600 ÷ 75,500 = 0.524 = **52.4%**. Below 60%, so overall debt is at a safe level."
+                "text": "Debt ratio = 39,600 ÷ 75,500 = 0.5245 = **52.5%**. Below 60%, so overall debt is at a safe level."
               }
             ]
           ],
@@ -1162,6 +1825,22 @@
             {
               "type": "paragraph",
               "text": "Current ratio = 86,000 ÷ 19,900 = **4.32** (very strong). Debt ratio = 42,900 ÷ 89,000 = **48.2%** (safe)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Current ratio = current assets ÷ current liabilities. Around 1.5 or more is strong.",
+                "Debt ratio = total liabilities ÷ total assets. Below 60% is considered safe.",
+                "A business can be safe on one and in trouble on the other."
+              ]
             }
           ]
         }

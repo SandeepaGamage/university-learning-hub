@@ -1,12 +1,14 @@
 import { periodName } from '@/content/period'
-import { useEffect, useRef } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import { Link, useOutletContext, useParams } from 'react-router-dom'
 import type { Unit } from '@/content/schema/structure'
-import { useLesson, useLessons, useWeeks } from '@/data/hooks'
+import { useLesson, useLessons, useWeekMaterials, useWeeks } from '@/data/hooks'
 import { renderInline } from '@/content/inline'
 import { ErrorState, LoadingState } from '@/components/ui'
 import { Icon } from '@/components/Icon'
 import { Blocks } from '@/features/lesson/BlockRenderer'
+import { TermsContext } from '@/features/glossary/context'
+import { markTerms } from '@/features/glossary/terms'
 import { LessonAnnotations } from '@/features/notes/LessonAnnotations'
 import { progress, useProgress } from '@/features/progress/store'
 import { LessonCheck } from '@/features/quiz/LessonCheck'
@@ -21,7 +23,14 @@ export function LessonPage() {
   const lesson = useLesson(unit.id, lessonKey)
   const lessons = useLessons(unit.id)
   const weeks = useWeeks(unit.id)
+  const materials = useWeekMaterials(unit.id)
   const state = useProgress()
+  const terms = useMemo(() => {
+    const week = weeks.data?.find((w) => w.id === lesson.data?.weekId)?.number
+    if (!lesson.data || !week) return new Map()
+    const glossary = (materials.data ?? []).flatMap((m) => m.glossary.map((g) => ({ ...g, week: m.number })))
+    return markTerms(lesson.data.blocks, glossary, week)
+  }, [lesson.data, weeks.data, materials.data])
   const found = !!lesson.data
   const body = useRef<HTMLDivElement>(null)
   const reading = useFocusReading()
@@ -112,10 +121,12 @@ export function LessonPage() {
         </section>
       )}
       <div className="prose-lesson" ref={body}>
-        <Blocks blocks={l.blocks} marked />
+        <TermsContext.Provider value={terms}>
+          <Blocks blocks={l.blocks} marked />
+        </TermsContext.Provider>
       </div>
       <LessonAnnotations lesson={l} unit={unit} rootRef={body} />
-      <LessonCheck key={l.key} unit={unit} lessonKey={l.key} period={week && periodName(unit, week)} />
+      <LessonCheck key={l.key} unit={unit} lesson={l} bodyRef={body} period={week && periodName(unit, week)} />
 
       <section className="card mt-4 p-5" aria-label="Finish this lesson">
         <div className="flex flex-wrap items-center justify-between gap-3">

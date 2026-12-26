@@ -26,7 +26,8 @@
         null,
         "Closing entries come after the statements.",
         "The adjusted trial balance must come before the statements."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.cycle"
     },
     {
       "key": "acc100.t4-m2",
@@ -52,7 +53,8 @@
         "Transactions are journalised first, not adjustments.",
         "You journalise before posting.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.cycle"
     },
     {
       "key": "acc100.t4-m3",
@@ -77,7 +79,8 @@
         "Expenses are temporary.",
         null,
         "Revenue is temporary."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.temp-perm"
     },
     {
       "key": "acc100.t4-m4",
@@ -103,7 +106,8 @@
         "Drawings must be closed before capital is balanced.",
         null,
         "The profit is transferred before drawings in the textbook order."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m5",
@@ -128,7 +132,8 @@
         "Revenue is temporary.",
         null,
         "Expenses are temporary."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.temp-perm"
     },
     {
       "key": "acc100.t4-m6",
@@ -153,7 +158,8 @@
         "Not a standard term.",
         "Not a standard term.",
         "Permanent accounts are balance sheet accounts."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.temp-perm"
     },
     {
       "key": "acc100.t4-m7",
@@ -178,7 +184,8 @@
         null,
         "Reversing entries undo certain adjustments at the start of the next period.",
         "Correcting entries fix errors."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m8",
@@ -203,7 +210,8 @@
         "“Current” refers to the balance sheet classification.",
         "Not a standard term.",
         "Not a standard term."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.temp-perm"
     },
     {
       "key": "acc100.t4-m9",
@@ -228,7 +236,8 @@
         null,
         "Not a category used in closing.",
         "Balance sheet accounts are permanent."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m10",
@@ -253,7 +262,8 @@
         "Listing in a trial balance does not change the balance.",
         "The balance moves to the profit or loss summary, not straight to the balance sheet.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m11",
@@ -278,7 +288,8 @@
         "They update balances, not zero them.",
         "Too vague: adjusting entries are also end-of-period.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m12",
@@ -303,7 +314,8 @@
         "These are an asset and a liability.",
         "These are balance sheet accounts.",
         "Prepayments (VII) are an asset."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.temp-perm"
     },
     {
       "key": "acc100.t4-m13",
@@ -328,7 +340,8 @@
         null,
         "The summary account is used only at closing.",
         "Interim periods are not closed; only the year end is."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m14",
@@ -353,7 +366,8 @@
         null,
         "Partly right but incomplete: it does not say where the balances go.",
         "Permanent accounts are not closed."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m15",
@@ -378,7 +392,8 @@
         "Not a classification of accounts.",
         "It is not an asset.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m16",
@@ -403,7 +418,8 @@
         "Not the term used.",
         "Descriptive, but not the term used.",
         "Long-term refers to non-current items."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.temp-perm"
     },
     {
       "key": "acc100.t4-m17",
@@ -428,7 +444,8 @@
         null,
         "That subtracts the accrual instead of adding it.",
         "Both items should be ADDED to the expense."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.worksheet"
     },
     {
       "key": "acc100.t4-m18",
@@ -453,7 +470,8 @@
         "That is just the revenue total.",
         "Expenses are bigger than revenue, so it is a loss.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.worksheet"
     },
     {
       "key": "acc100.t4-m19",
@@ -478,7 +496,8 @@
         null,
         "Managers use them too.",
         "They are full statements for a shorter period."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.cycle"
     },
     {
       "key": "acc100.t4-m20",
@@ -503,7 +522,8 @@
         "The worksheet has an adjustments column.",
         "Drawings appear in the trial balance and balance sheet columns.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.worksheet"
     },
     {
       "key": "acc100.t4-m21",
@@ -528,7 +548,8 @@
         null,
         "Interim statements still need adjustments to be accurate.",
         "Often they are not journalised for interim periods."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.worksheet"
     },
     {
       "key": "acc100.t4-m22",
@@ -553,7 +574,8 @@
         "Depreciation expense is an income statement item and is a debit in the adjustments.",
         "Adjustments never touch cash.",
         "GST payable is a liability, only in the balance sheet columns."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.worksheet"
     },
     {
       "key": "acc100.t4-m23",
@@ -578,7 +600,8 @@
         "An asset: not closed.",
         "Drawings are closed DIRECTLY to capital, not to the summary.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-m24",
@@ -603,7 +626,8 @@
         "Adjustments are done before closing.",
         "It cannot reveal missed adjustments.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.post-closing"
     },
     {
       "key": "acc100.t4-m25",
@@ -628,7 +652,8 @@
         "That ignores the accrual.",
         "That is only the accrual.",
         "Expenses are always closed."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-s1",
@@ -641,7 +666,8 @@
       "sourceRef": "Tutorial 4 (Ch 5), Discussion Q2",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "• Adjusting entries (end of period, before statements): update balances so revenue earned and expenses incurred are in the right period. Always one income statement and one balance sheet account; never cash. Required.\n• Closing entries (after statements): reduce revenue, expense and drawings accounts to zero and transfer profit and drawings into capital, ready for the next period. Required.\n• Reversing entries (first day of the next period): the exact opposite of certain adjusting entries (usually accruals) so the later payment or receipt can be recorded normally. Optional."
+      "modelAnswer": "• Adjusting entries (end of period, before statements): update balances so revenue earned and expenses incurred are in the right period. Always one income statement and one balance sheet account; never cash. Required.\n• Closing entries (after statements): reduce revenue, expense and drawings accounts to zero and transfer profit and drawings into capital, ready for the next period. Required.\n• Reversing entries (first day of the next period): the exact opposite of certain adjusting entries (usually accruals) so the later payment or receipt can be recorded normally. Optional.",
+      "reviseLessonKey": "acc100.w4.reversing"
     },
     {
       "key": "acc100.t4-s2",
@@ -654,7 +680,8 @@
       "sourceRef": "Tutorial 4 (Ch 5), Discussion Q3",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "Revenue accounts, expense accounts, the profit or loss summary (income summary) account, drawings and the owner’s capital account. Revenue, expenses and drawings are temporary: they measure one period only. Closing them to zero lets next year’s figures start fresh, and moves the year’s profit and drawings into capital so capital shows the correct ending balance."
+      "modelAnswer": "Revenue accounts, expense accounts, the profit or loss summary (income summary) account, drawings and the owner’s capital account. Revenue, expenses and drawings are temporary: they measure one period only. Closing them to zero lets next year’s figures start fresh, and moves the year’s profit and drawings into capital so capital shows the correct ending balance.",
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-s3",
@@ -667,7 +694,8 @@
       "sourceRef": "Tutorial 4 (Ch 5), Ex 5.8 (Nigel the Maintenance Man)",
       "kind": "application",
       "difficulty": "medium",
-      "modelAnswer": "30 Jun (adjusting): Dr Interest expense 420; Cr Interest payable 420.\n30 Jun (closing): Dr Profit or loss summary 420 (with other expenses); Cr Interest expense 420.\n1 Jul (reversing): Dr Interest payable 420; Cr Interest expense 420.\n30 Sep (payment): Dr Interest expense 1,600; Cr Cash 1,600.\nResult: interest expense for the new year = 1,600 − 420 = $1,180 and interest payable is back to zero."
+      "modelAnswer": "30 Jun (adjusting): Dr Interest expense 420; Cr Interest payable 420.\n30 Jun (closing): Dr Profit or loss summary 420 (with other expenses); Cr Interest expense 420.\n1 Jul (reversing): Dr Interest payable 420; Cr Interest expense 420.\n30 Sep (payment): Dr Interest expense 1,600; Cr Cash 1,600.\nResult: interest expense for the new year = 1,600 − 420 = $1,180 and interest payable is back to zero.",
+      "reviseLessonKey": "acc100.w4.reversing"
     },
     {
       "key": "acc100.t4-w-frank-p",
@@ -686,7 +714,8 @@
       "steps": [
         "Profit = 102,100 − 60,000 = 42,100.",
         "Capital = 31,000 + 0 + 42,100 − 27,000 = $46,100."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-w-frank-ca",
@@ -704,7 +733,8 @@
       "unit": "$",
       "steps": [
         "29,000 + 53,000 + 4,000 = $86,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.classified"
     },
     {
       "key": "acc100.t4-w-frank-cl",
@@ -722,7 +752,8 @@
       "steps": [
         "Current liabilities = 16,000 + 2,000 + 1,900 = 19,900.",
         "Current ratio = 86,000 ÷ 19,900 = 4.32."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.ratios"
     },
     {
       "key": "acc100.t4-w-fred-p",
@@ -741,7 +772,8 @@
       "steps": [
         "Expenses = 14,040 + 1,080 + 600 + 4,200 + 2,040 + 4,800 = 26,760.",
         "Profit = 68,640 − 26,760 = $41,880."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-w-fred-cap",
@@ -759,7 +791,8 @@
       "unit": "$",
       "steps": [
         "18,000 + 41,880 − 14,400 = $45,480."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-w-fred-tb",
@@ -777,7 +810,8 @@
       "unit": "$",
       "steps": [
         "20,400 + 25,200 + 2,160 + 6,000 + 3,000 + 36,000 = $92,760."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.post-closing"
     },
     {
       "key": "acc100.t4-l1",
@@ -802,7 +836,8 @@
         null,
         "Drawings are not an expense, so they bypass the income summary.",
         "Drawings bypass the income summary."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-l2",
@@ -827,7 +862,8 @@
         "Only the next 12 months’ portion is current.",
         null,
         "A loan is a liability."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.classified"
     },
     {
       "key": "acc100.t4-l3",
@@ -846,7 +882,8 @@
       "steps": [
         "39,600 ÷ 75,500 = 0.5245.",
         "× 100 = 52.5%."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.ratios"
     },
     {
       "key": "acc100.t4-l4",
@@ -859,7 +896,8 @@
       "sourceRef": "Week 4 lecture, reversing entries",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "acc100.w4.reversing"
     },
     {
       "key": "acc100.t4-l5",
@@ -872,7 +910,8 @@
       "sourceRef": "Week 4 lecture, worksheet",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w4.worksheet"
     },
     {
       "key": "acc100.t4-x1",
@@ -888,7 +927,8 @@
       "tolerance": 0.01,
       "steps": [
         "45,000 ÷ 30,000 = 1.50."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.ratios"
     },
     {
       "key": "acc100.t4-x2",
@@ -912,7 +952,8 @@
         null,
         "Drawings do not go through the income summary.",
         "A credit balance is normal when there is a profit."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-x3",
@@ -936,7 +977,8 @@
         "Closed to zero.",
         null,
         "Closed to capital."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.post-closing"
     },
     {
       "key": "acc100.t4-x4",
@@ -954,7 +996,8 @@
       "steps": [
         "Profit = 90,000 − 65,000 = 25,000.",
         "50,000 + 25,000 − 18,000 = $57,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w4.closing"
     },
     {
       "key": "acc100.t4-x5",
@@ -966,7 +1009,114 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w4.classified"
+    },
+    {
+      "key": "acc100.w4-warm-cycle",
+      "week": 4,
+      "type": "mcq",
+      "prompt": "Which of these happens last?",
+      "explanation": "It checks what is left after closing.",
+      "options": [
+        "Adjusting entries",
+        "Posting to the ledger",
+        "The post-closing trial balance"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "They come before the statements.",
+        "This is one of the early steps.",
+        null
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.cycle"
+    },
+    {
+      "key": "acc100.w4-warm-worksheet",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A worksheet is given to investors with the annual report.",
+      "explanation": "It is an internal document that helps prepare the statements.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.worksheet"
+    },
+    {
+      "key": "acc100.w4-warm-temp-perm",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Cash is a permanent account.",
+      "explanation": "The balance on the last day is still there on the first day of the new year.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.temp-perm"
+    },
+    {
+      "key": "acc100.w4-warm-closing",
+      "week": 4,
+      "type": "tf",
+      "prompt": "After closing, every revenue account has a zero balance.",
+      "explanation": "It is ready to start counting the new year's revenue.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.closing"
+    },
+    {
+      "key": "acc100.w4-warm-post-closing",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A post-closing trial balance lists revenue and expense accounts.",
+      "explanation": "They were closed to zero, so they no longer appear.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.post-closing"
+    },
+    {
+      "key": "acc100.w4-warm-reversing",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Reversing entries are optional.",
+      "explanation": "You can get the same result by splitting the payment when you make it.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.reversing"
+    },
+    {
+      "key": "acc100.w4-warm-classified",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Inventory that will be sold within a few months is a current asset.",
+      "explanation": "It is expected to turn into cash within 12 months.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.classified"
+    },
+    {
+      "key": "acc100.w4-warm-ratios",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A current ratio below 1 means the business owes more soon than it has available soon.",
+      "explanation": "Its current assets are smaller than its current liabilities.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w4.ratios"
     }
   ]
 }
