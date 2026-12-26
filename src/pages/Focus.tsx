@@ -147,7 +147,7 @@ export function Focus() {
               {days.map((d) => (
                 <div key={d.key} className="flex flex-1 flex-col items-center gap-1">
                   <div className="w-full rounded-t bg-accent-500/80" style={{ height: `${Math.max(2, (d.mins / maxMins) * 72)}px` }} title={`${d.mins} min`} />
-                  <span className="text-[10px] text-slate-500">{weekdayLetter(d.key)}</span>
+                  <span className="text-[11px] text-slate-500">{weekdayLetter(d.key)}</span>
                 </div>
               ))}
             </div>

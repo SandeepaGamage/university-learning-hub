@@ -52,7 +52,7 @@ export function MainMenu({ units }: { units?: Unit[] }) {
   }, [open])
 
   const link = ({ isActive }: { isActive: boolean }) =>
-    `flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition ${isActive ? 'bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200' : 'hover:bg-slate-100 dark:hover:bg-slate-800'}`
+    `flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition ${isActive ? 'bg-accent-50 text-accent-700 dark:bg-white/15 dark:text-white' : 'hover:bg-slate-100 dark:hover:bg-slate-800'}`
 
   return (
     <div ref={box} className="relative">
@@ -63,7 +63,7 @@ export function MainMenu({ units }: { units?: Unit[] }) {
         </span>
       </button>
       {open && (
-        <nav id={id} aria-label="Main menu" className="card absolute right-0 top-full z-40 mt-2 max-h-[calc(100vh-5rem)] w-80 max-w-[calc(100vw-2rem)] animate-fadeUp overflow-y-auto p-2 shadow-lg">
+        <nav id={id} aria-label="Main menu" className="glass-pop absolute right-0 top-full z-40 mt-2 max-h-[calc(100dvh-5rem)] w-80 max-w-[calc(100vw-2rem)] animate-fadeUp overflow-y-auto rounded-2xl p-2">
           <ul>
             {SECTIONS.map((s) => (
               <li key={s.to}>

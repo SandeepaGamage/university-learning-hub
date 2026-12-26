@@ -49,7 +49,7 @@ const CONCEPT_PARTS = [
   ['meaning', 'In everyday language', 'bg-accent-600'],
   ['why', 'Why it exists / why it matters', 'bg-sky-600'],
   ['identify', 'How to spot it', 'bg-teal-600'],
-  ['everyday', 'Everyday example', 'bg-emerald-600'],
+  ['everyday', 'Everyday example', 'bg-emerald-700'],
   ['business', 'Business example', 'bg-amber-600'],
 ] as const
 
@@ -219,7 +219,7 @@ function WorkedExample({ block }: { block: Extract<Block, { type: 'example' }> }
       <ol className="!my-3 !list-none space-y-2 !pl-0" aria-live="polite">
         {block.steps.slice(0, shown).map((s, i) => (
           <li key={i} className="animate-fadeUp flex gap-3 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
-            <span className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-600 text-[11px] font-bold text-white">{i + 1}</span>
+            <span className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-700 text-[11px] font-bold text-white">{i + 1}</span>
             <div className="min-w-0 flex-1 [&>p]:my-0.5">
               <Blocks blocks={s} />
             </div>

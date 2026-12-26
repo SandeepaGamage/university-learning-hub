@@ -75,7 +75,7 @@ function Term({ term, text }: { term: GlossaryTerm; text: string }) {
           <div
             role="status"
             style={{ position: 'absolute', top: place.top, left: place.left, width: `min(${WIDTH}px, calc(100vw - 16px))` }}
-            className="animate-fadeUp z-50 rounded-xl border border-slate-300 bg-white p-4 text-[15px] leading-6 text-slate-800 shadow-xl dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
+            className="animate-fadeUp z-50 glass-pop rounded-xl p-4 text-[15px] leading-6 text-slate-800 dark:text-slate-100"
           >
             <div className="font-bold">{renderInline(term.term)}</div>
             <div className="mt-1">{renderInline(term.definition)}</div>

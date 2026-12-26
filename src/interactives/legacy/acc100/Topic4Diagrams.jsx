@@ -60,7 +60,7 @@ export function WorksheetStepper() {
               <th colSpan={2} className="bg-emerald-100 dark:bg-emerald-900/40">Income statement</th>
               <th colSpan={2} className="bg-sky-100 dark:bg-sky-900/40">Balance sheet</th>
             </tr>
-            <tr className="text-[10px] text-slate-500">
+            <tr className="text-[11px] text-slate-500">
               <th />
               {Array.from({ length: 5 }).flatMap((_, i) => [
                 <th key={`d${i}`} className="px-2 text-right">Dr</th>,

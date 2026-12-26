@@ -204,7 +204,7 @@ export function Revision() {
               <h3 className="mb-2 flex items-center gap-2 font-bold">
                 <Icon name="check" className="h-4 w-4 text-emerald-600" /> Key takeaways
               </h3>
-              <ul className="list-disc space-y-1.5 pl-5 text-[15px] leading-7">
+              <ul className="list-disc space-y-1.5 pl-5 text-[15px] leading-7 [overflow-wrap:anywhere]">
                 {w.keyTakeaways.map((t, i) => (
                   <li key={i}>{R(t)}</li>
                 ))}
@@ -216,7 +216,7 @@ export function Revision() {
               </h3>
               <ul className="space-y-2 text-[15px] leading-7">
                 {w.commonMistakes.map((m, i) => (
-                  <li key={i}>
+                  <li key={i} className="[overflow-wrap:anywhere]">
                     <span className="text-rose-700 line-through decoration-rose-300 dark:text-rose-300">{R(m.wrong)}</span>
                     <br />
                     <span className="text-emerald-700 dark:text-emerald-300">{R(m.right)}</span>

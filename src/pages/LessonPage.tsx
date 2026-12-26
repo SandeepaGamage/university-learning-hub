@@ -65,7 +65,7 @@ export function LessonPage() {
   return (
     <article data-reading style={{ maxWidth: 'var(--read-width, 48rem)' }}>
       {reading && (
-        <button type="button" className="btn-primary fixed bottom-4 right-4 z-40 shadow-lg" onClick={() => focusReadingMode.set(false)}>
+        <button type="button" className="btn-primary fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 shadow-lg" onClick={() => focusReadingMode.set(false)}>
           <Icon name="x" className="h-4 w-4" /> Exit focus reading
         </button>
       )}

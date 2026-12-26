@@ -63,7 +63,7 @@ export function ReviewCard({ card, schedule, label, now, tz, onRate }: { card: S
           <p className="mb-2 text-center text-sm text-slate-600 dark:text-slate-400">How well did you remember it?</p>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
             {RATINGS.map((r, i) => (
-              <button key={r} type="button" onClick={() => onRate(r)} className={`rounded-xl border-2 bg-white px-3 py-2.5 text-center transition dark:bg-slate-900 ${LABEL[r].cls}`}>
+              <button key={r} type="button" onClick={() => onRate(r)} className={`rounded-xl border-2 bg-white/60 px-3 py-2.5 text-center transition dark:bg-slate-900 ${LABEL[r].cls}`}>
                 <span className="block font-bold">{LABEL[r].name}</span>
                 <span className="block text-xs opacity-80">{LABEL[r].hint}</span>
                 <span className="mt-1 block text-xs font-semibold">
