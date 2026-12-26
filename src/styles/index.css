@@ -163,6 +163,9 @@ html.focus-reading [data-reading] { margin-left: auto; margin-right: auto; }
   .prose-lesson td.num, .prose-lesson th.num { @apply text-right font-mono tabular-nums; }
 }
 
+/* The part of the lesson to reread after a missed question. */
+.reread-flash { outline: 3px solid rgb(251 146 60); outline-offset: 6px; border-radius: 8px; }
+
 /* Lesson highlights, drawn by the browser without changing the page (CSS Custom Highlight API). */
 ::highlight(ulh-yellow) { background-color: rgb(253 224 71 / 0.6); color: inherit; }
 ::highlight(ulh-green) { background-color: rgb(110 231 183 / 0.55); color: inherit; }

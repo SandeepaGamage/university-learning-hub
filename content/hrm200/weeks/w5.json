@@ -43,6 +43,87 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [HR planning](/units/hrm200/lessons/hrm200.w2.hrp) and [job descriptions](/units/hrm200/lessons/hrm200.w4.documents). They tell you who to look for."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You go on a first date, and the other person is late, looks at their phone and forgets your name. You're being chosen, but you're choosing too. A job interview is the same."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **recruitment** means **attracting** good people to apply. **Selection** means **choosing** one of them. An **employer brand** is what people think it's like to work for you."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Recruitment or selection?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A bakery posts a job on Instagram, gets 30 replies, and tests the best three on baking bread."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Posting the job:** attracting people. Recruitment."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Testing three people:** choosing. Selection."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Recruitment fills the room. Selection picks one person from it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company says it is \"green\" in job ads, but it isn't. What is this called?",
+            "options": [
+              {
+                "text": "Greenwashing",
+                "correct": true,
+                "feedback": "Pretending to be more environmentally friendly than you are."
+              },
+              {
+                "text": "Employer branding",
+                "feedback": "A brand should be honest."
+              },
+              {
+                "text": "Social recruiting",
+                "feedback": "That means using social media to find people."
+              }
+            ]
+          }
+        },
+        {
           "type": "table",
           "rows": [
             [
@@ -118,6 +199,22 @@
         {
           "type": "paragraph",
           "text": "A framework for consistency and legal compliance; decides the focus on internal promotion vs external hiring; sets standards for diversity, merit-based selection and candidate care; aligns hiring with strategy and culture (many large retailers prioritise internal mobility to grow leaders)."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Recruitment attracts, selection chooses.",
+                "It is a two-way process: candidates judge you too.",
+                "A policy keeps hiring fair and consistent."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -128,6 +225,93 @@
       "summary": "Recruitment must comply with the Fair Work Act and anti-discrimination law, provide reasonable adjustments for disability, follow EEO (merit, affirmative action, bias training, gender targets) and start from an up-to-date job description and specification.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [discrimination law](/units/hrm200/lessons/hrm200.w3.recruitment-law) and [job analysis](/units/hrm200/lessons/hrm200.w4.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two people run a race. One uses a wheelchair and there are three steps before the start line. Putting in a ramp doesn't give that person a head start. It lets them begin."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **EEO** (equal employment opportunity) means everyone gets a **fair chance**. A **reasonable adjustment** is the ramp: a small change so that someone can show what they can do."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "What is fair here?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A deaf applicant is invited to a phone interview."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Can they show their skills on the phone?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Does the job need phone calls?** No, it is a lab job."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What small change helps?** A written chat or a sign language interpreter."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That is a reasonable adjustment. Everyone is still judged on the same skills."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What do you need before you write a job ad?",
+            "options": [
+              {
+                "text": "An up-to-date job description and specification",
+                "correct": true,
+                "feedback": "They tell you what to look for."
+              },
+              {
+                "text": "A nice photo",
+                "feedback": "That can come later."
+              },
+              {
+                "text": "A list of candidates",
+                "feedback": "You don't have any yet."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -172,6 +356,22 @@
         {
           "type": "paragraph",
           "text": "Recruitment cannot start without an up-to-date job description and specification. Job analysis identifies essential and desirable criteria, makes sure ads reflect real duties and conditions, prevents the “**square peg in a round hole**” hiring error, and gives a defensible framework for decisions (Week 4)."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Hire on merit. Don't discriminate on age, race, sex or disability.",
+                "Offer reasonable adjustments.",
+                "No recruitment without job analysis."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -182,6 +382,55 @@
       "summary": "The EVP is the balance of rewards and benefits offered in return for performance (culture, salary, development, flexibility); a strong EVP attracts passive candidates and improves retention.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [employer branding](/units/hrm200/lessons/hrm200.w5.strategic)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two shops offer you a job. One pays $1 more. The other lets you choose your shifts, trains you, and the people are kind. You add everything up, not just the pay."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **EVP** (employee value proposition) is the **whole deal**: everything you **get** for the work you **give**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A small company can't pay the highest salaries. How can it still attract people?",
+            "options": [
+              {
+                "text": "It can't",
+                "feedback": "Pay is only part of the deal."
+              },
+              {
+                "text": "Hide the pay until the last day",
+                "feedback": "That damages trust."
+              },
+              {
+                "text": "Offer flexibility, training and a good team",
+                "correct": true,
+                "feedback": "Those are part of the EVP too."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Employee value proposition (EVP)",
@@ -228,6 +477,22 @@
               "text": "Its EVP (and employer brand). Passive candidates are not looking, so they will only move for a clearly better overall deal: culture, pay, development and flexibility."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "EVP = pay + culture + growth + flexibility + purpose.",
+                "It attracts people who aren't even looking (passive candidates).",
+                "It must be true, or people leave."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -238,6 +503,55 @@
       "summary": "Internal recruitment boosts morale, costs less, is faster and less risky but limits new ideas and diversity and creates a chain of vacancies; external recruitment brings new ideas and wider talent but costs more, takes longer and risks cultural mismatch.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what recruitment is](/units/hrm200/lessons/hrm200.w5.strategic)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The team needs a new captain. You can choose a player everybody knows, but then you need someone for their old place. Or you can bring in someone new with fresh ideas, who doesn't know anyone yet."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **internal** means choosing someone **you already have**. **External** means bringing in someone **new**. Both have good and bad sides."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Your company needs a skill that nobody inside has. What do you do?",
+            "options": [
+              {
+                "text": "Promote someone anyway",
+                "feedback": "They would be missing the skill."
+              },
+              {
+                "text": "Recruit externally",
+                "correct": true,
+                "feedback": "New skills come from outside."
+              },
+              {
+                "text": "Leave the job empty",
+                "feedback": "Then the work doesn't get done."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.VS",
@@ -296,6 +610,22 @@
               "text": "Most organisations mix internal and external recruitment according to the role and the skills available."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Internal: quick, cheaper, good for morale, but few new ideas and another empty job.",
+                "External: new ideas and skills, but slower and riskier.",
+                "Most companies use both."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -306,6 +636,93 @@
       "summary": "Main methods: digital and social media, private and temporary employment agencies, executive search, educational institutions, employee referrals and gig platforms, each suited to different roles and costs.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [internal and external recruitment](/units/hrm200/lessons/hrm200.w5.internal-external)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "To catch small fish you use a net. For one special big fish you need a patient fisher with the right rod. You don't use the same thing for both."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** match the **method** to the **job**. Many simple jobs: online job boards. One top boss: a **headhunter** (executive search). Friends of staff: **referrals**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Pick the method",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A bank needs (a) 40 call-centre staff, (b) one new finance director, (c) graduates."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**(a) 40 staff:** many people quickly. Job boards."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**(b) Director:** a rare person who already has a job. Executive search."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**(c) Graduates:** go where they are. Universities."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask where these people are, and whether they're looking for a job."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is a risk when staff keep recommending their friends?",
+            "options": [
+              {
+                "text": "It costs too much",
+                "feedback": "Referrals are usually cheap."
+              },
+              {
+                "text": "Everybody ends up alike",
+                "correct": true,
+                "feedback": "Friends are often similar, so diversity can fall."
+              },
+              {
+                "text": "Nobody applies",
+                "feedback": "Referrals often bring good applicants."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.InfoGrid",
@@ -409,6 +826,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Job boards for many people, headhunters for top jobs, universities for graduates.",
+                "Referrals are cheap and good, but can lower diversity.",
+                "Social media can reach people who aren't looking."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -419,6 +852,55 @@
       "summary": "Recruitment is measured by cost per hire (total costs ÷ hires), time to fill (days open), yield ratio (% progressing between stages) and quality of hire (performance and retention of new hires).",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need division and percentages."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You try three ways to sell old toys. One costs $20 and sells ten toys. One is free and sells one. Which was better? You need a few numbers to say."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **metrics** are numbers that tell you if your recruitment **worked**: how much it **cost**, how **long** it took, and how **good** the new people are."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "200 people applied and 30 got through to the next step. What is the yield ratio?",
+            "options": [
+              {
+                "text": "15%",
+                "correct": true,
+                "feedback": "30 ÷ 200 × 100 = 15."
+              },
+              {
+                "text": "30%",
+                "feedback": "That is just the number of people, not a share of 200."
+              },
+              {
+                "text": "6.7%",
+                "feedback": "That is 200 ÷ 30, which is upside down."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -492,6 +974,22 @@
           "component": "hrm200.RecruitMetrics",
           "frame": "card",
           "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Cost per hire = total cost ÷ number hired.",
+                "Yield ratio = passed ÷ started × 100. Time to fill = days open.",
+                "Quality of hire is checked later: performance and staying."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -502,6 +1000,93 @@
       "summary": "Selection is a systematic hurdle process from screening to job offer; good selection tools are reliable (consistent) and valid (measure what they claim, e.g. predictive and content validity), so avoid tools like handwriting analysis.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the job specification](/units/hrm200/lessons/hrm200.w4.documents). It says what you're testing for."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your bathroom scale says 60 kg every single time. You weigh 72 kg. It is perfectly steady and perfectly wrong."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **reliable** means you get **the same result again**. **Valid** means it measures **the right thing**. The scale is reliable but not valid. A good test needs both."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reliable, valid, both?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A cook is hired by (a) handwriting style and (b) cooking three dishes scored by a checklist."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**(a) Handwriting:** has nothing to do with cooking. Not valid."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**(b) Cooking:** the real job. Valid."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**With a checklist:** two judges give similar scores. Reliable."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Option (b) is both."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "People who scored high on a test later did very well in the job. What does the test have?",
+            "options": [
+              {
+                "text": "Content validity",
+                "feedback": "That means the test looks like the real job."
+              },
+              {
+                "text": "No validity",
+                "feedback": "It clearly predicted something useful."
+              },
+              {
+                "text": "Predictive validity",
+                "correct": true,
+                "feedback": "Its scores predicted later performance."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -595,6 +1180,22 @@
         {
           "type": "paragraph",
           "text": "Review résumés and cover letters against **essential criteria**; shortlist a manageable pool; **ATS** software scans résumés for keywords; large employers use AI screening for thousands of applications."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Reliable = consistent. Valid = measures the right thing.",
+                "Reliable doesn't mean valid.",
+                "Predictive: forecasts performance. Content: looks like the job."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -605,6 +1206,55 @@
       "summary": "Interviews are the most common selection tool in Australia but prone to bias; structured interviews are more reliable, valid and defensible; behavioural questions ask about past behaviour (STAR), situational ones ask hypothetical questions; watch for halo, contrast, stereotyping and similar-to-me biases.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [reliability and validity](/units/hrm200/lessons/hrm200.w5.reliability-validity)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The teacher asks you, \"What is 2 + 2?\" and your friend, \"What is 17 × 23?\" and then compares your marks. That isn't fair. In an unstructured interview, exactly this happens."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** in a **structured** interview **everyone** gets the **same questions**, so you can compare. **Behavioural** questions ask what you **did**. **Situational** questions ask what you **would do**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"What would you do if two customers were shouting at each other?\" What type is it?",
+            "options": [
+              {
+                "text": "Behavioural",
+                "feedback": "That would ask about something you really did."
+              },
+              {
+                "text": "Unstructured",
+                "feedback": "That describes the whole interview, not one question."
+              },
+              {
+                "text": "Situational",
+                "correct": true,
+                "feedback": "\"Would\" shows that it is an imagined situation."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The employment interview is the **most common selection tool in Australia** (slide 25): two-way communication and cultural fit; face-to-face, phone or video; susceptible to bias if not structured."
@@ -852,6 +1502,22 @@
               ]
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Structured = same questions for all, so fairer and more valid.",
+                "Behavioural: \"Tell me about a time\". Situational: \"What would you do\".",
+                "STAR: Situation, Task, Action, Result. Watch out for biases such as the halo effect."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -862,6 +1528,93 @@
       "summary": "Psychometric tests (aptitude and personality) must be job-relevant; work samples have high predictive validity; cultural fit must not be a cover for discrimination; medicals must relate to inherent requirements; reference checks need consent; social media and police checks have strict limits and uses.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [validity](/units/hrm200/lessons/hrm200.w5.reliability-validity) and [privacy](/units/hrm200/lessons/hrm200.w3.privacy)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Would you hire a singer without hearing them sing? A CV can say \"great voice\". One song tells you more."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **work sample** lets people **do a bit of the job**. **Checks** (referees, police, medical) make sure that what they told you is **true** and that they can do the job safely."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which test or check?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You're hiring (a) a web designer and (b) someone to work with children."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**(a) Designer:** ask for a small design task. A work sample."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**(b) With children:** a Working with Children Check is required."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Both:** ask before you call a referee."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Choose what fits the job, and always get consent first."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"She's good, but she isn't like us.\" Why is that a dangerous reason to say no?",
+            "options": [
+              {
+                "text": "It takes too long",
+                "feedback": "Time isn't the problem."
+              },
+              {
+                "text": "\"Cultural fit\" can hide discrimination",
+                "correct": true,
+                "feedback": "It must be about shared work values, not background."
+              },
+              {
+                "text": "It isn't dangerous",
+                "feedback": "It can shut people out unfairly."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.VS",
@@ -951,6 +1704,22 @@
             "Check",
             "Key points"
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Work samples predict performance well.",
+                "Get consent before you call referees. Medical tests only for what the job really needs.",
+                "Cultural fit must never hide discrimination."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -961,6 +1730,87 @@
       "summary": "Decisions use a compensatory strategy or successive hurdles, with HR and line managers collaborating; the offer (verbal then written) must comply with the NES; candidate experience protects the employer brand; the process is evaluated; probation (3–6 months) is the final step.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [interviews](/units/hrm200/lessons/hrm200.w5.interviews) and [tests and checks](/units/hrm200/lessons/hrm200.w5.tests-checks)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In a hurdle race, you hit one hurdle and you're out. In a school report, a bad mark in art can be balanced by a good one in maths. You can choose people in both ways."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **successive hurdles**: fail **one** step and you're out. **Compensatory**: **add everything up**, so a strength can balance a weakness."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Two candidates, two ways",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Scores out of 10. Ana: test 4, interview 10. Ben: test 7, interview 6. The pass mark is 5 for each."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Hurdles:** Ana fails the test and is out. Ben gets the job."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Compensatory:** Ana 14, Ben 13. Ana gets the job."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The same people, but a different way of deciding gives a different result."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "For which job are hurdles the better choice?",
+            "options": [
+              {
+                "text": "A pilot who must pass a medical test",
+                "correct": true,
+                "feedback": "No interview can make up for failing it."
+              },
+              {
+                "text": "A shop assistant",
+                "feedback": "A friendly manner can balance little experience."
+              },
+              {
+                "text": "A designer",
+                "feedback": "A strong portfolio can balance a weaker interview."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.VS",
@@ -1052,6 +1902,22 @@
               "text": "Probation is separate from the unfair dismissal *minimum employment period* (6 months, or 12 for small business), but they often overlap, which is why unfair dismissal protection is limited early in employment."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Hurdles: every step must be passed. Compensatory: strengths balance weaknesses.",
+                "The offer must follow the NES.",
+                "Treat everyone well, also those you reject. Probation is usually 3 to 6 months."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1062,6 +1928,93 @@
       "summary": "AI ranks candidates and speeds high-volume hiring but can bake in historical bias, so it must be audited; diversity hiring uses blind recruitment, targeted sourcing, diverse panels and aligning the workforce with the customer base.",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [validity](/units/hrm200/lessons/hrm200.w5.reliability-validity) and [discrimination](/units/hrm200/lessons/hrm200.w3.recruitment-law)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A child learns to cook only from an uncle who puts chilli in everything. Now the child does too, and thinks it's normal. AI learns from what it's shown, and it doesn't know what is fair."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **AI** learns from **past** hiring. If the past was **unfair**, the AI repeats it, faster. So people have to **check** it regularly."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Is the tool fair?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "An AI tool picks 40 of 100 men and 10 of 100 women with the same qualifications."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Men:** 40%. **Women:** 10%."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Same qualifications?** Yes."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What does this suggest?** The tool learned a bias from old data."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Stop, look into it, and fix it. Check again regularly."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does blind recruitment hide?",
+            "options": [
+              {
+                "text": "Names and photos on applications",
+                "correct": true,
+                "feedback": "So that people are judged on their skills."
+              },
+              {
+                "text": "The job from the candidates",
+                "feedback": "Candidates have to know the job."
+              },
+              {
+                "text": "The pay",
+                "feedback": "That isn't what the term means."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.VS",
@@ -1125,6 +2078,22 @@
             {
               "type": "paragraph",
               "text": "Recruitment attracts talent; selection identifies the best fit. Processes must be legally compliant, valid and reliable. Technology (including AI) is transforming hiring. Strategic alignment ensures hiring supports goals and culture. Effective selection balances objective data with cultural and soft-skills considerations."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "AI is fast, but it can repeat old bias. Audit it.",
+                "Blind recruitment hides names and photos.",
+                "People, not machines, stay responsible for the decision."
+              ]
             }
           ]
         }

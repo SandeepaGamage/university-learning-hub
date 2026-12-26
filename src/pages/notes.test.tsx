@@ -49,12 +49,14 @@ describe('lesson highlights', () => {
   it('select words, highlight them, then add a note from the list', async () => {
     renderAt(LESSON)
     const intro = await screen.findByText(/They say the same thing in different words/)
+    // The quick question above loads on its own; wait for it so the words do not move while selecting.
+    await screen.findByText('Which of these is an economic question?')
     await select(intro, 'two definitions')
     fireEvent.click(screen.getByRole('button', { name: 'Highlight green' }))
 
     const saved = Object.values(progress.get().highlights)
     expect(saved).toHaveLength(1)
-    expect(saved[0]).toMatchObject({ lesson: 'eco100.w1.what', quote: 'two definitions', color: 'green', block: 0, note: '' })
+    expect(saved[0]).toMatchObject({ lesson: 'eco100.w1.what', quote: 'two definitions', color: 'green', block: 3, note: '' })
     expect(saved[0].prefix.endsWith('Your lecture gives ')).toBe(true)
     expect(progressOutbox.get().filter((o) => o.type === 'highlight')).toHaveLength(1)
 

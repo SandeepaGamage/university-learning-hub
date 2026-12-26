@@ -1017,6 +1017,206 @@
         "Offers a safer option"
       ],
       "explanation": "If you can say it simply, you understand it. Compare your answer with the key points and practise the ones you missed."
+    },
+    {
+      "key": "eco100.w20-warm-case",
+      "week": 20,
+      "type": "tf",
+      "prompt": "Revenue is price multiplied by the number of units sold.",
+      "explanation": "It is all the money coming in, before any costs are taken off.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.case"
+    },
+    {
+      "key": "eco100.w20-warm-supply-demand",
+      "week": 20,
+      "type": "tf",
+      "prompt": "A new seller entering a market shifts supply to the right.",
+      "explanation": "More is offered at every price.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.supply-demand"
+    },
+    {
+      "key": "eco100.w20-warm-move-or-shift",
+      "week": 20,
+      "type": "tf",
+      "prompt": "A rival's new product causes a movement along Apple's demand curve.",
+      "explanation": "Only Apple's own price does that. A rival shifts the whole curve.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.move-or-shift"
+    },
+    {
+      "key": "eco100.w20-warm-elasticity",
+      "week": 20,
+      "type": "tf",
+      "prompt": "Elasticity measures how strongly buyers react to a price change.",
+      "explanation": "A strong reaction is elastic. A weak one is inelastic.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.elasticity"
+    },
+    {
+      "key": "eco100.w20-warm-midpoint",
+      "week": 20,
+      "type": "tf",
+      "prompt": "The midpoint method divides the change by the average of the old and new numbers.",
+      "explanation": "That is why it gives the same size of answer in both directions.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.midpoint"
+    },
+    {
+      "key": "eco100.w20-warm-demand-split",
+      "week": 20,
+      "type": "tf",
+      "prompt": "Apple's sales fell even though it cut its price.",
+      "explanation": "That is why its demand curve must have shifted left.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.demand-split"
+    },
+    {
+      "key": "eco100.w20-warm-pricing",
+      "week": 20,
+      "type": "tf",
+      "prompt": "When demand is inelastic, a price cut lowers revenue.",
+      "explanation": "Few extra people buy, and everyone pays less.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.pricing"
+    },
+    {
+      "key": "eco100.w20-warm-long-run",
+      "week": 20,
+      "type": "tf",
+      "prompt": "In the short run, some things, such as factories, can't be changed yet.",
+      "explanation": "In the long run, everything can change.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.long-run"
+    },
+    {
+      "key": "eco100.w20-warm-section",
+      "week": 20,
+      "type": "mcq",
+      "prompt": "Which slides are in your section?",
+      "explanation": "They cover elasticity, the demand shift and what firms should do.",
+      "options": [
+        "Slides 1 to 4",
+        "Slides 8, 9 and 10",
+        "Slides 11 to 15"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "They tell the story of the case.",
+        null,
+        "They cover the long run and income."
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.section"
+    },
+    {
+      "key": "eco100.w20-warm-slide-8",
+      "week": 20,
+      "type": "tf",
+      "prompt": "On slide 8, a PED of 0.4 means Apple's buyers hardly react to price.",
+      "explanation": "0.4 is below 1, so demand is inelastic.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.slide-8"
+    },
+    {
+      "key": "eco100.w20-warm-slide-9",
+      "week": 20,
+      "type": "tf",
+      "prompt": "Slide 9 shows that Apple's price cut caused its sales to fall.",
+      "explanation": "The cut alone would have raised sales a little. Demand shifted left and outweighed it.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.slide-9"
+    },
+    {
+      "key": "eco100.w20-warm-slide-10",
+      "week": 20,
+      "type": "tf",
+      "prompt": "Slide 10 recommends that luxury brands differentiate instead of cutting prices.",
+      "explanation": "Their buyers hardly react to price, so a cut mostly loses revenue.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.slide-10"
+    },
+    {
+      "key": "eco100.w20-warm-rehearse",
+      "week": 20,
+      "type": "mcq",
+      "prompt": "What should you do if you forget a line while presenting?",
+      "explanation": "The audience doesn't know your script, so they won't notice.",
+      "options": [
+        "Stop and start the slide again",
+        "Say the slide's main message in your own words",
+        "Read the slide aloud"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "That uses up time and makes the slip more obvious.",
+        null,
+        "The audience can read it. They need you to explain it."
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.rehearse"
+    },
+    {
+      "key": "eco100.w20-warm-lecturer",
+      "week": 20,
+      "type": "tf",
+      "prompt": "It is fine to say that the case gives no cost data, so you can't prove anything about profit.",
+      "explanation": "That is honest and correct. The case only gives prices, units and shares.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.lecturer"
+    },
+    {
+      "key": "eco100.w20-warm-check",
+      "week": 20,
+      "type": "tf",
+      "prompt": "The report's conclusion has the revenue rule the wrong way round.",
+      "explanation": "With inelastic demand, higher prices raise revenue. Slide 10 has it right.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w20.check"
     }
   ]
 }

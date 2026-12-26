@@ -620,6 +620,78 @@
       "keyPoints": [
         "Any four of the lecture’s listed reasons"
       ]
+    },
+    {
+      "key": "gbu100.w7-warm-profile",
+      "week": 7,
+      "type": "tf",
+      "prompt": "A professional profile should show what you can offer an employer.",
+      "explanation": "The lecture calls these your assets.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.profile"
+    },
+    {
+      "key": "gbu100.w7-warm-audience",
+      "week": 7,
+      "type": "tf",
+      "prompt": "You should change your profile to suit each job.",
+      "explanation": "This is called tailoring, and all the facts stay true.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.audience"
+    },
+    {
+      "key": "gbu100.w7-warm-skills",
+      "week": 7,
+      "type": "tf",
+      "prompt": "Teamwork is a soft skill.",
+      "explanation": "You can use it in almost any job.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.skills"
+    },
+    {
+      "key": "gbu100.w7-warm-identify-skills",
+      "week": 7,
+      "type": "tf",
+      "prompt": "A real example makes a skill more believable.",
+      "explanation": "Naming the skill alone proves nothing.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.identify-skills"
+    },
+    {
+      "key": "gbu100.w7-warm-resume-cv",
+      "week": 7,
+      "type": "tf",
+      "prompt": "On a resume, your most recent job comes first.",
+      "explanation": "This is called reverse-chronological order.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.resume-cv"
+    },
+    {
+      "key": "gbu100.w7-warm-online-profile",
+      "week": 7,
+      "type": "tf",
+      "prompt": "Employers may look at your public social media.",
+      "explanation": "What you post can help or harm your chances.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w7.online-profile"
     }
   ]
 }

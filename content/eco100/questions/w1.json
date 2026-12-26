@@ -25,7 +25,8 @@
         null,
         "Unemployment is a macroeconomic issue that only exists because resources must be allocated in the first place.",
         "Debt is a policy issue, not the fundamental problem."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.scarcity"
     },
     {
       "key": "eco100.t1-w2",
@@ -50,7 +51,8 @@
         "Scarce goods have a price because they are limited; free goods would mean no scarcity.",
         "Scarcity means every choice has an opportunity cost greater than zero.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.scarcity"
     },
     {
       "key": "eco100.t1-w3",
@@ -75,7 +77,8 @@
         "This only covers consumers.",
         "This only covers one government decision.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.what"
     },
     {
       "key": "eco100.t1-w4",
@@ -100,7 +103,8 @@
         "Positive economics is about factual “what is” statements, not a level of study.",
         null,
         "Normative economics is about value judgements (“what should be”)."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.micro-macro"
     },
     {
       "key": "eco100.t1-w5",
@@ -125,7 +129,8 @@
         "There is no reason it must be “less”. Opportunity cost is simply the alternative given up.",
         null,
         "Opportunity costs are always comparable: that is how rational choices are made."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.opportunity-cost"
     },
     {
       "key": "eco100.t1-w6",
@@ -150,7 +155,8 @@
         "Human capital is the skills and knowledge of workers.",
         null,
         "Marginal benefit is the extra benefit of one more unit, not what is sacrificed."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.opportunity-cost"
     },
     {
       "key": "eco100.t1-w7",
@@ -163,7 +169,8 @@
       "sourceRef": "Week 1 workshop, Q7",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w1.opportunity-cost"
     },
     {
       "key": "eco100.t1-w8",
@@ -188,7 +195,8 @@
         "This was not her next-best choice: she says she would have slept in.",
         "Opportunity cost counts only the next-best alternative, not all of them.",
         "Opportunity cost is not just money; she gives up her time."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.opportunity-cost"
     },
     {
       "key": "eco100.t1-w9",
@@ -209,7 +217,8 @@
         "Unit 3: MB 4 > MC 2.5, so worth it.",
         "Unit 4: MB 3 = MC 3, so this is the optimum.",
         "Unit 5: MB 2 < MC 3.5, so it would make you worse off."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.margin"
     },
     {
       "key": "eco100.t1-w10b",
@@ -229,7 +238,8 @@
         "Butter gained: 20 → 40, so +20.",
         "Cheese given up: 55 → 35, so −20.",
         "Opportunity cost = given up ÷ gained = 20 ÷ 20 = 1."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf-oc"
     },
     {
       "key": "eco100.t1-w10c",
@@ -252,7 +262,8 @@
         "Inefficient points are INSIDE the PPF.",
         "Efficient points are ON the PPF.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf"
     },
     {
       "key": "eco100.t1-w10d",
@@ -275,7 +286,8 @@
         "It would fall only if the PPF bowed inwards.",
         "It is constant only for a straight-line PPF.",
         null
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf-oc"
     },
     {
       "key": "eco100.t1-w11c",
@@ -295,7 +307,8 @@
         "Mangos given up: 10 → 8, so 2.",
         "Coffee gained: 0 → 1, so 1.",
         "Opportunity cost = 2 ÷ 1 = 2 mangos per coffee."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf-oc"
     },
     {
       "key": "eco100.t1-w11d",
@@ -315,7 +328,8 @@
         "Coffee given up: 4 → 2, so 2.",
         "Mangos gained: 2 → 6, so 4.",
         "Opportunity cost = 2 ÷ 4 = 0.5 coffee per mango."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf-oc"
     },
     {
       "key": "eco100.t1-w12",
@@ -340,7 +354,8 @@
         "A decreasing cost would bow inwards, which is not this shape.",
         null,
         "Shape says nothing about efficiency; points ON any PPF are efficient."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf-oc"
     },
     {
       "key": "eco100.t1-l1",
@@ -360,7 +375,8 @@
         "Pizzas given up: 50.",
         "Beers gained: 25.",
         "Opportunity cost = 50 ÷ 25 = 2 pizzas per beer."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf-oc"
     },
     {
       "key": "eco100.t1-l2",
@@ -385,7 +401,8 @@
         null,
         "One firm’s hiring decision is micro.",
         "One consumer’s choice is micro."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.micro-macro"
     },
     {
       "key": "eco100.t1-l3",
@@ -410,7 +427,8 @@
         null,
         "That is equity, not efficiency.",
         "Points inside the PPF are inefficient."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.efficiency"
     },
     {
       "key": "eco100.t1-l4",
@@ -435,7 +453,8 @@
         null,
         "The whole point of the principle is that incentives DO change behaviour.",
         "A tax lowers what producers receive, which discourages production."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.incentives"
     },
     {
       "key": "eco100.t1-e1",
@@ -459,7 +478,8 @@
         null,
         "Skills are labour (sometimes called human capital), not physical capital.",
         "Land is its own factor of production."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.scarcity"
     },
     {
       "key": "eco100.t1-e2",
@@ -483,7 +503,8 @@
         null,
         "An inward shift happens when resources are lost (war, disaster).",
         "Moving inside means resources are being wasted, such as unemployment."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.ppf"
     },
     {
       "key": "eco100.t1-e3",
@@ -495,7 +516,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "eco100.w1.ppf"
     },
     {
       "key": "eco100.t1-e4",
@@ -519,7 +541,8 @@
         "Past profit is irrelevant; only the extra benefit and extra cost of this decision matter.",
         "Every choice has a cost; the question is whether the benefit is bigger.",
         "Total profit is not the test; the marginal comparison is."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.margin"
     },
     {
       "key": "eco100.t1-e5",
@@ -538,7 +561,8 @@
         "Money spent: $15,000 in fees and books.",
         "Income given up: $25,000 of wages (the next-best use of your time).",
         "Total opportunity cost = 15,000 + 25,000 = $40,000."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w1.opportunity-cost"
     },
     {
       "key": "eco100.t1-e6",
@@ -550,7 +574,128 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w1.tradeoffs"
+    },
+    {
+      "key": "eco100.w1-warm-what",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Economics is only about money and banks.",
+      "explanation": "It is about any choice people make when something is limited, including time.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.what"
+    },
+    {
+      "key": "eco100.w1-warm-scarcity",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Scarcity forces people to make choices.",
+      "explanation": "If nothing were limited, you could have everything and would not need to choose.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.scarcity"
+    },
+    {
+      "key": "eco100.w1-warm-micro-macro",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Unemployment across the whole country is a macroeconomic topic.",
+      "explanation": "It is about the whole economy, not one person or firm.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.micro-macro"
+    },
+    {
+      "key": "eco100.w1-warm-tradeoffs",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Choosing to study on Sunday instead of meeting friends is a trade-off.",
+      "explanation": "You get more study time by accepting less social time.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.tradeoffs"
+    },
+    {
+      "key": "eco100.w1-warm-opportunity-cost",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Something that costs $0 has no opportunity cost.",
+      "explanation": "You still give up your time and whatever else you could have done.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.opportunity-cost"
+    },
+    {
+      "key": "eco100.w1-warm-margin",
+      "week": 1,
+      "type": "tf",
+      "prompt": "\"Should I study one more hour?\" is a marginal decision.",
+      "explanation": "It compares the extra benefit and extra cost of just one more hour.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.margin"
+    },
+    {
+      "key": "eco100.w1-warm-incentives",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A tax on cigarettes is an incentive to smoke less.",
+      "explanation": "The tax raises the cost of smoking, which discourages it.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.incentives"
+    },
+    {
+      "key": "eco100.w1-warm-efficiency",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Making goods at the lowest possible cost is productive efficiency.",
+      "explanation": "Allocative efficiency is about making the right mix of goods.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.efficiency"
+    },
+    {
+      "key": "eco100.w1-warm-ppf",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A point outside the PPF can't be reached with the resources available now.",
+      "explanation": "The PPF shows the most that can be made today.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.ppf"
+    },
+    {
+      "key": "eco100.w1-warm-ppf-oc",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A straight-line PPF means the opportunity cost is the same all the way along.",
+      "explanation": "A bowed-out curve means the cost rises as you make more.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w1.ppf-oc"
     }
   ]
 }

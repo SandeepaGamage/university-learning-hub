@@ -33,6 +33,44 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Picture a street with 30 stalls all selling the same tomatoes at $3 a kilo. You own one stall. You try $4. People look, shrug, and buy from the next stall. You sell nothing. So you go back to $3, like everyone else."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **market** is all the buyers and sellers of one thing. When there are many of them and the product is the same, nobody can choose their own price. They have to **take** the price that is there."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which seller is a price taker?",
+            "options": [
+              {
+                "text": "One of thousands of wheat farmers",
+                "correct": true,
+                "feedback": "The wheat is the same everywhere, so the farmer has to accept the market price."
+              },
+              {
+                "text": "The only cinema in a town",
+                "feedback": "With no rivals nearby, it can set its own price."
+              },
+              {
+                "text": "A famous shoe brand",
+                "feedback": "Its shoes are different, so it has some control over the price."
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
           "text": "A **market** is simply **a group of buyers and sellers of a particular good or service**. It doesn’t need a building: the market for Australian dollars exists across banks and apps worldwide. Economists believe markets are generally **a good way to organise economic activity**."
         },
@@ -90,6 +128,22 @@
         {
           "type": "paragraph",
           "text": "Buyers determine **demand**; sellers determine **supply**. Their interaction decides the **price (P)** and **quantity (Q)**."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A market is a group of buyers and sellers. It doesn't have to be a place.",
+                "Competitive market: many sellers, the same product, easy entry.",
+                "In a competitive market, everyone is a price taker."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -100,6 +154,78 @@
       "summary": "Demand is what consumers are willing AND able to buy. Law of demand: ceteris paribus, price up → quantity demanded down, because of the substitution and income effects.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A bubble tea costs $6 and you buy one a week. The shop drops the price to $3, and now you buy one most days. Nothing about you changed. It got cheaper, so you bought more."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** when the price goes **down**, people buy **more**. When it goes **up**, they buy **less**. That is the whole law of demand. It has the long phrase \"ceteris paribus\" in front, which means \"if nothing else changes\"."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reading a demand schedule",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "At $6 you buy 1 a week, at $4 you buy 3, at $3 you buy 5. What does the graph look like?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Put price up the side** and quantity along the bottom."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Mark the points:** high price with a small quantity, low price with a large quantity."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Join them:** the line slopes **down** from left to right."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That downward line is your demand curve."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You love a $3,000 bike but have only $200. Are you part of the demand for it?",
+            "options": [
+              {
+                "text": "Yes, because I want it",
+                "feedback": "Wanting is only half of it."
+              },
+              {
+                "text": "No, because I can't pay for it",
+                "correct": true,
+                "feedback": "Demand means willing and able to buy."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -213,6 +339,22 @@
               "text": "The lecture points out **needs**, essential products such as **water and medicine**. For a life-saving medicine, people buy the same quantity whatever the price, so the demand curve is **vertical** (“perfectly inelastic”). You’ll study this properly in Topic 3 (elasticity)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Price up, quantity demanded down. Price down, quantity demanded up.",
+                "Demand means willing **and** able to pay.",
+                "Two reasons: people switch to something else, and their money buys less."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -223,6 +365,51 @@
       "summary": "A change in the good’s OWN price → movement along the curve (change in quantity demanded). A change in anything else → the whole curve shifts (change in demand).",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the law of demand](/units/eco100/lessons/eco100.w2.demand)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You're on an escalator. You can walk up and down its steps. Or someone could pick up the whole escalator and move it across the room. Walking on the steps and moving the escalator are two very different things."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** if the product's **own price** changes, you walk **along** the curve. If **anything else** changes, such as income or fashion, the **whole curve** moves."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Umbrellas stay at $15, but it rains all month and sales double. What happened?",
+            "options": [
+              {
+                "text": "A movement along the curve",
+                "feedback": "That needs a change in the price of umbrellas. The price stayed the same."
+              },
+              {
+                "text": "The demand curve shifted right",
+                "correct": true,
+                "feedback": "Something other than price (the weather) made people want more at the same price."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "This is the idea most students get wrong, so read slowly."
@@ -299,6 +486,22 @@
               "text": "Quantity demanded **rises from 20 to 30**: a movement down along the existing demand curve."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Own price changes: move along the curve.",
+                "Anything else changes: the curve shifts.",
+                "\"Quantity demanded\" means a movement. \"Demand\" means a shift."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -309,6 +512,93 @@
       "summary": "Income (normal vs inferior goods), prices of related goods (substitutes and complements), tastes and preferences, expectations (future prices, income), number of buyers (population).",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know that [anything except the own price shifts the curve](/units/eco100/lessons/eco100.w2.move-shift-d)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ice cream costs the same all year. Yet in summer the queue goes out the door, and in winter the shop is empty. The price didn't change the queue. The weather did."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** these are the things that change how much people want **at the same price**: their income, the price of related products, their tastes, what they expect, and how many buyers there are."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which reason is it?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The price of coffee jumps. What happens to the demand for tea?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**How are they related?** People drink one instead of the other, so they are substitutes."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What do coffee drinkers do?** Some switch to tea."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Did the price of tea change?** No. More people want it at the same price."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The demand for tea shifts to the right."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The price of printers falls a lot. What happens to the demand for ink?",
+            "options": [
+              {
+                "text": "It falls",
+                "feedback": "That would happen if they replaced each other."
+              },
+              {
+                "text": "It rises",
+                "correct": true,
+                "feedback": "Printers and ink are used together. More printers means more ink."
+              },
+              {
+                "text": "Nothing",
+                "feedback": "They are complements, so they affect each other."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Slide 13 lists the factors that shift the demand curve. A handy memory aid (supplementary): **“I-R-T-E-N”**: Income, Related goods, Tastes, Expectations, Number of buyers."
@@ -438,6 +728,22 @@
               "text": "Saying “the price of Coke changes, so the demand for Coke shifts”. No: a change in Coke’s own price is a movement *along* Coke’s demand curve. It is the **other** good’s demand curve that shifts."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "I-R-T-E-N: Income, Related goods, Tastes, Expectations, Number of buyers.",
+                "Substitutes replace each other. Complements are used together.",
+                "Normal goods: more income, buy more. Inferior goods: more income, buy less."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -448,6 +754,51 @@
       "summary": "Supply is what sellers are willing AND able to sell. Law of supply: ceteris paribus, price up → quantity supplied up. The supply curve slopes upwards.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You have seen [the buyers' side](/units/eco100/lessons/eco100.w2.demand). Now look at the sellers."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A neighbour offers $5 to have their lawn mowed. You say, \"Maybe later.\" They offer $50. You're already getting the mower. The higher the pay, the more lawns you're willing to do."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** sellers offer **more** when the price is **higher**, because it's more worth their while. So the supply curve goes **up**, the opposite of demand."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The price of eggs falls. What do egg farmers do, if nothing else changes?",
+            "options": [
+              {
+                "text": "Offer fewer eggs",
+                "correct": true,
+                "feedback": "Price down, quantity supplied down. They move along the supply curve."
+              },
+              {
+                "text": "Offer more eggs",
+                "feedback": "A lower price makes selling less rewarding."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -569,6 +920,22 @@
               "text": "False: Qs **increases by 10** (20 → 30), a movement along the supply curve."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Price up, quantity supplied up. Price down, quantity supplied down.",
+                "The supply curve slopes upwards.",
+                "A change in the product's own price is a movement along the curve."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -579,6 +946,93 @@
       "summary": "Prices of factors of production (inputs), prices of related goods, future price expectations, number of suppliers, technology, nature and environment.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the law of supply](/units/eco100/lessons/eco100.w2.supply) and the idea of a [shift](/units/eco100/lessons/eco100.w2.move-shift-d)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You sell homemade cookies. Then butter doubles in price. Your cookies still sell for $2, but each one earns you less, so you make fewer. The price of cookies did not change. The cost of making them did."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** anything that makes producing **easier or cheaper** moves supply to the **right**. Anything that makes it **harder or dearer** moves it to the **left**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Two news stories",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "News 1: a new machine makes bread twice as fast. News 2: a flood destroys half the wheat crop. What happens to the supply of bread?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**News 1:** baking is easier and cheaper, so supply shifts **right**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**News 2:** flour is scarce and dear, so supply shifts **left**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Did the price of bread cause it?** No. In both stories something else changed first."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Easier = right. Harder = left."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Wages for café staff go up. What happens to the supply of café meals?",
+            "options": [
+              {
+                "text": "Shifts left",
+                "correct": true,
+                "feedback": "Costs are higher, so cafés offer fewer meals at every price."
+              },
+              {
+                "text": "Shifts right",
+                "feedback": "That needs lower costs."
+              },
+              {
+                "text": "A movement along the curve",
+                "feedback": "That needs a change in the price of the meals themselves."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "A change in price moves us **along** the supply curve. Anything else shifts the **whole** curve (slides 22–23):"
@@ -630,6 +1084,22 @@
         {
           "type": "paragraph",
           "text": "Slide 23’s notes stress the key point: for a shift, “while the quantity has changed, the **price has not**”. At the same $3, the firm now offers a different amount."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Cheaper or easier to make: right. Dearer or harder: left.",
+                "Think left and right, not up and down.",
+                "The product's own price never shifts its own supply curve."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -640,6 +1110,55 @@
       "summary": "Equilibrium is where demand and supply intersect (Qd = Qs). Solve by table, graph or algebra: 6 − 0.1Q = −3 + 0.2Q → Q = 30, P = $3. Equilibrium is efficient.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [demand](/units/eco100/lessons/eco100.w2.demand) and [supply](/units/eco100/lessons/eco100.w2.supply)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You sell your old desk. At $200 nobody replies. At $20 you get fifteen messages in an hour. At about $80 one person says yes, and you're happy too. That is the price where buyers and sellers agree."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **equilibrium** is the price where the amount people want to buy equals the amount sellers want to sell. On a graph, it is where the two lines cross."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "At $10, buyers want 50 and sellers offer 50. At $12, buyers want 40 and sellers offer 60. What is the equilibrium price?",
+            "options": [
+              {
+                "text": "$12",
+                "feedback": "Sellers offer 20 more than people want, so it doesn't match."
+              },
+              {
+                "text": "$11",
+                "feedback": "Halfway is only a guess. Look for where the two amounts are the same."
+              },
+              {
+                "text": "$10",
+                "correct": true,
+                "feedback": "Both sides want 50."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -795,6 +1314,22 @@
               "text": "Pe = **$55**, Qe = **600**. At $50 there is a **shortage of 100 kg** because the price is below equilibrium."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Equilibrium: quantity demanded = quantity supplied.",
+                "In a table, find the matching row. On a graph, find the crossing. With equations, set them equal.",
+                "Check your answer in both equations."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -805,6 +1340,93 @@
       "summary": "Price too high → surplus (Qs > Qd), sellers cut prices. Price too low → shortage (Qd > Qs), buyers bid prices up. Either way the market moves back to equilibrium.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [equilibrium](/units/eco100/lessons/eco100.w2.equilibrium)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A bakery has 40 loaves left at closing time, so it puts up a \"half price\" sign. A phone shop has 10 phones and 200 people in line, so it doesn't need a sale at all. Too many goods push the price down. Too many buyers push it up."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** price **too high** = goods left over (**surplus**). Price **too low** = not enough to go around (**shortage**). Either way, the price is pushed back to the middle."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "How big is the gap?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The equilibrium price is $10. At $14, sellers offer 70 and buyers want 45. What happens?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Compare the price:** $14 is above $10, so expect a surplus."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Size of the gap:** 70 − 45 = 25 left over."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What do sellers do?** They cut the price to clear the extra goods."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "A surplus of 25, and the price falls towards $10."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Concert tickets sell out in two minutes and thousands of people miss out. What does this suggest?",
+            "options": [
+              {
+                "text": "The price was above equilibrium",
+                "feedback": "Then there would be empty seats."
+              },
+              {
+                "text": "The market was in equilibrium",
+                "feedback": "Then everyone willing to pay that price would have a ticket."
+              },
+              {
+                "text": "The price was below equilibrium",
+                "correct": true,
+                "feedback": "More people wanted tickets than there were seats. That is a shortage."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Surplus and shortage",
@@ -869,6 +1491,22 @@
         {
           "type": "paragraph",
           "text": "Slide 29 asks the same with a market where equilibrium is $50 and 125 units: at $75 or $62 (above) → **surplus**; at $25 (below) → **shortage**; at $50 → equilibrium."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Above equilibrium: surplus, so the price falls.",
+                "Below equilibrium: shortage, so the price rises.",
+                "Size of the gap = the difference between the two quantities."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -879,6 +1517,55 @@
       "summary": "Ask: is it a demand or supply change? Which way does the curve shift? Then read the new Pe and Qe. D right → P↑ Q↑. D left → P↓ Q↓. S right → P↓ Q↑. S left → P↑ Q↓.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need the things that shift [demand](/units/eco100/lessons/eco100.w2.determinants-d) and [supply](/units/eco100/lessons/eco100.w2.determinants-s), and [equilibrium](/units/eco100/lessons/eco100.w2.equilibrium)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You read the news: \"Frost destroys strawberry crop.\" You already know strawberries will cost more next week. You just did comparative statics. This lesson gives you steps, so you also get the harder ones right."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** ask three things in order. Does the news affect **buyers or sellers**? Does the curve move **left or right**? What happens to **price and quantity**?"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A famous chef says mushrooms are the healthiest food. What happens to price and quantity?",
+            "options": [
+              {
+                "text": "Price up, quantity down",
+                "feedback": "That is what happens when supply falls. Here buyers changed."
+              },
+              {
+                "text": "Price up, quantity up",
+                "correct": true,
+                "feedback": "More people want mushrooms. Demand shifts right, and both rise."
+              },
+              {
+                "text": "Price down, quantity up",
+                "feedback": "That is what happens when supply rises."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Comparative statics** means comparing the old equilibrium with the new one. Slide 30 gives a three-step method:"
@@ -1078,6 +1765,22 @@
             {
               "type": "paragraph",
               "text": "Never use the result as the cause. In (b) above, price rises *because* supply decreased. The price rise then causes a movement along the demand curve (people buy fewer masks), not a shift of demand."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Demand shifts: price and quantity move the same way.",
+                "Supply shifts: price and quantity move in opposite ways.",
+                "Start from the cause, never from the price change."
+              ]
             }
           ]
         }

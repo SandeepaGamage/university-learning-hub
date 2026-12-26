@@ -16,15 +16,18 @@ const TAG_CLASS: Record<TagTone, string> = {
   slate: 'bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-200',
 }
 
-function render(nodes: InlineNode[]): ReactNode[] {
+/** Draws a run of plain text. Not used inside links, code or chips. */
+export type RenderText = (text: string) => ReactNode
+
+function render(nodes: InlineNode[], text?: RenderText): ReactNode[] {
   return nodes.map((n, k) => {
     switch (n.t) {
       case 'text':
-        return <Fragment key={k}>{n.v}</Fragment>
+        return <Fragment key={k}>{text ? text(n.v) : n.v}</Fragment>
       case 'b':
-        return <strong key={k}>{render(n.c)}</strong>
+        return <strong key={k}>{render(n.c, text)}</strong>
       case 'i':
-        return <em key={k}>{render(n.c)}</em>
+        return <em key={k}>{render(n.c, text)}</em>
       case 'sup':
         return <sup key={k}>{render(n.c)}</sup>
       case 'sub':
@@ -57,6 +60,6 @@ function render(nodes: InlineNode[]): ReactNode[] {
 }
 
 /** Renders the safe inline markup used in lesson content. Never uses innerHTML. */
-export function renderInline(text: string): ReactNode {
-  return render(parseInline(text))
+export function renderInline(text: string, renderText?: RenderText): ReactNode {
+  return render(parseInline(text), renderText)
 }

@@ -25,7 +25,8 @@
         "A retailer must buy before it sells.",
         null,
         "The goods are sold (day 14) before the supplier is paid (day 30)."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m2",
@@ -50,7 +51,8 @@
         "That describes a manufacturer.",
         null,
         "That describes a wholesaler."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m3",
@@ -75,7 +77,8 @@
         "It is owned, not owed.",
         "It is sold within the operating cycle.",
         "PPE is used in the business, not sold."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m4",
@@ -100,7 +103,8 @@
         "True.",
         "True.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m5",
@@ -125,7 +129,8 @@
         null,
         "Usually much smaller than cost of sales.",
         "Usually much smaller than cost of sales."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m6",
@@ -150,7 +155,8 @@
         "Turnover measures how many times inventory is sold in a year.",
         null,
         "The accounting cycle is the recording process."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m7",
@@ -175,7 +181,8 @@
         "Not wrong, but (d) is the complete textbook list.",
         "Work-in-process belongs to a manufacturer.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m8",
@@ -200,7 +207,8 @@
         "Cost of sales is the cost of the goods themselves.",
         "Administrative expenses are office costs.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-m9",
@@ -225,7 +233,8 @@
         "That result is profit, not gross profit.",
         "Too simple: a retailer shows gross profit.",
         "Stops at gross profit."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-m10",
@@ -250,7 +259,8 @@
         "GST applies.",
         "That is 10% of the INCLUSIVE price, a common mistake.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-m11",
@@ -275,7 +285,8 @@
         "Discounts are financial items.",
         "Office items are administrative.",
         "Usually administrative or financial."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-m12",
@@ -300,7 +311,8 @@
         "$50 is the threshold for adjustment notes in MCQ 19.",
         "Not the threshold.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-m13",
@@ -325,7 +337,8 @@
         "Arguably it offsets GST payable, but it is classified as an asset.",
         null,
         "Not an expense."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-m14",
@@ -350,7 +363,8 @@
         "Required.",
         "Required.",
         "Required."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-m15",
@@ -375,7 +389,8 @@
         "They apply to credit customers paying early.",
         "They reward early payment, not buying on credit.",
         "That is a trade (quantity) discount."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.purchases"
     },
     {
       "key": "acc100.t5-m16",
@@ -400,7 +415,8 @@
         "That would record the sale twice.",
         "That is the entry for the original sale.",
         "Meaningless entry."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.sales"
     },
     {
       "key": "acc100.t5-m17",
@@ -425,7 +441,8 @@
         "GST is adjusted, not avoided.",
         null,
         "The sale has already happened."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.purchases"
     },
     {
       "key": "acc100.t5-m18",
@@ -450,7 +467,8 @@
         "Cash would be 2,156, and the GST adjustment is missing.",
         "The $4 GST part of the discount must reduce GST payable.",
         "Does not balance; AR is only 2,200."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.returns-discounts"
     },
     {
       "key": "acc100.t5-m19",
@@ -475,7 +493,8 @@
         "Not the legal term.",
         "An invoice is for the original sale.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-m20",
@@ -500,7 +519,8 @@
         "GST receivable relates to purchases.",
         null,
         "Not related to sales."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-m21",
@@ -525,7 +545,8 @@
         "Professional services.",
         null,
         "Too general: all businesses have revenue."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.retail"
     },
     {
       "key": "acc100.t5-m22",
@@ -550,7 +571,8 @@
         "It was on credit, not cash.",
         "Meaningless entry.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.sales"
     },
     {
       "key": "acc100.t5-m23",
@@ -575,7 +597,8 @@
         "They are not dates.",
         null,
         "Not a date."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.purchases"
     },
     {
       "key": "acc100.t5-m24",
@@ -600,7 +623,8 @@
         "Not interest-related.",
         "Not an office cost.",
         "Freight IN is part of the cost of inventory; freight OUT is a selling expense."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-m25",
@@ -625,7 +649,8 @@
         "GST collected is a credit to GST payable.",
         "The customer owes 1,100 including GST.",
         "Sales must be recorded net of GST."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.sales"
     },
     {
       "key": "acc100.t5-s1",
@@ -638,7 +663,8 @@
       "sourceRef": "Tutorial 5 (Ch 6), Decision analysis (Glistening Gold)",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "• Perpetual system: inventory and cost of sales are updated after EVERY purchase and sale, so the records always show what should be on hand. A yearly count checks for loss or theft.\n• Periodic system: purchases are recorded in a Purchases account; inventory and cost of sales are only worked out at the end of the period after a physical count (COS = opening inventory + net purchases − closing inventory).\n• The shop has been using a PERPETUAL system (manual cards updated for every purchase and sale).\n• Recommendation: keep a perpetual system on the computer. The items are expensive and limited, so the shop needs up-to-date, item-by-item records to control theft, know exactly what is on hand and reorder. Computers make perpetual records cheap to maintain."
+      "modelAnswer": "• Perpetual system: inventory and cost of sales are updated after EVERY purchase and sale, so the records always show what should be on hand. A yearly count checks for loss or theft.\n• Periodic system: purchases are recorded in a Purchases account; inventory and cost of sales are only worked out at the end of the period after a physical count (COS = opening inventory + net purchases − closing inventory).\n• The shop has been using a PERPETUAL system (manual cards updated for every purchase and sale).\n• Recommendation: keep a perpetual system on the computer. The items are expensive and limited, so the shop needs up-to-date, item-by-item records to control theft, know exactly what is on hand and reorder. Computers make perpetual records cheap to maintain.",
+      "reviseLessonKey": "acc100.w5.systems"
     },
     {
       "key": "acc100.t5-w-mcg1",
@@ -657,7 +683,8 @@
       "steps": [
         "770 ÷ 1.1 = $700.",
         "GST = 770 ÷ 11 = $70 (debited to GST clearing)."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-w-mcg14",
@@ -677,7 +704,8 @@
         "Owed after return = 10,560 ÷ 2 = 5,280.",
         "Discount = 5,280 × 3% = 158.40.",
         "Cash = 5,280 − 158.40 = $5,121.60."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.purchases"
     },
     {
       "key": "acc100.t5-w-mcg26",
@@ -697,7 +725,8 @@
         "26 Nov is within 10 days, so the discount applies.",
         "Discount = 4,510 × 2% = 90.20.",
         "Cash = 4,510 − 90.20 = $4,419.80."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.purchases"
     },
     {
       "key": "acc100.t5-w-mcg28",
@@ -717,7 +746,8 @@
         "Amount owing = 10,890 − 660 = 10,230.",
         "28 Nov is within 15 days of 13 Nov, so the 2% discount applies: 10,230 × 2% = 204.60.",
         "Cash = 10,230 − 204.60 = $10,025.40."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.returns-discounts"
     },
     {
       "key": "acc100.t5-w-geel-ns",
@@ -735,7 +765,8 @@
       "unit": "$",
       "steps": [
         "114,200 − 3,000 − 2,400 = $108,800."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-w-geel-gp",
@@ -754,7 +785,8 @@
       "steps": [
         "Gross profit = 108,800 − 53,000 = 55,800.",
         "Profit = 55,800 − 18,100 − 9,300 = $28,400."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-w-geel-ta",
@@ -774,7 +806,8 @@
         "Current = 36,100 + 44,000 = 80,100.",
         "Furniture carrying amount = 37,300 − 23,100 = 14,200.",
         "Total = 80,100 + 14,200 = $94,300."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-w-geel-cap",
@@ -792,7 +825,8 @@
       "unit": "$",
       "steps": [
         "0 + 29,400 + 28,400 − 0 = $57,800."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.statements"
     },
     {
       "key": "acc100.t5-l1",
@@ -811,7 +845,8 @@
       "steps": [
         "Gross profit = 165,900 − 90,800 = 75,100.",
         "75,100 ÷ 165,900 = 0.4527 → 45.3%."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.ratios"
     },
     {
       "key": "acc100.t5-l2",
@@ -828,7 +863,8 @@
       "tolerance": 0.01,
       "steps": [
         "90,800 ÷ 37,600 = 2.41 times."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.ratios"
     },
     {
       "key": "acc100.t5-l3",
@@ -853,7 +889,8 @@
         null,
         "It becomes cost of sales only when the goods are sold.",
         "Freight out is a selling expense."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.purchases"
     },
     {
       "key": "acc100.t5-l4",
@@ -878,7 +915,8 @@
         null,
         "Financing covers loans and owner contributions/drawings.",
         "Cash moved, so it is shown."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.cashflow"
     },
     {
       "key": "acc100.t5-l5",
@@ -897,7 +935,8 @@
       "steps": [
         "Net change = 192 − 71 − 95 = 26.",
         "Closing = 100 + 26 = $126m."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.cashflow"
     },
     {
       "key": "acc100.t5-l6",
@@ -910,7 +949,8 @@
       "sourceRef": "Week 5 lecture, perpetual sales",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w5.sales"
     },
     {
       "key": "acc100.t5-x1",
@@ -927,7 +967,8 @@
       "unit": "$",
       "steps": [
         "5,500 ÷ 11 = $500."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.gst"
     },
     {
       "key": "acc100.t5-x2",
@@ -945,7 +986,8 @@
       "steps": [
         "Goods available = 20,000 + 65,000 = 85,000.",
         "COS = 85,000 − 18,000 = $67,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.periodic"
     },
     {
       "key": "acc100.t5-x3",
@@ -969,7 +1011,8 @@
         "Reversed: that would increase inventory.",
         "No cash is involved.",
         "The physical count is the more reliable figure."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.count-close"
     },
     {
       "key": "acc100.t5-x4",
@@ -981,7 +1024,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w5.returns-discounts"
     },
     {
       "key": "acc100.t5-x5",
@@ -1005,7 +1049,152 @@
         "Not related to long-term assets.",
         null,
         "Cash left the business, so it appears."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w5.cashflow"
+    },
+    {
+      "key": "acc100.w5-warm-retail",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Unsold goods on a shop's shelf are an asset.",
+      "explanation": "They are inventory, and the shop expects to sell them for cash.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.retail"
+    },
+    {
+      "key": "acc100.w5-warm-gst",
+      "week": 5,
+      "type": "tf",
+      "prompt": "The GST a shop collects is part of its revenue.",
+      "explanation": "The shop collects it for the government, so it is owed to the tax office.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.gst"
+    },
+    {
+      "key": "acc100.w5-warm-systems",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In a periodic system, stock on hand is worked out by counting it.",
+      "explanation": "The records are not updated at each sale.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.systems"
+    },
+    {
+      "key": "acc100.w5-warm-purchases",
+      "week": 5,
+      "type": "tf",
+      "prompt": "\"3/15, n/30\" means 3% off if you pay within 15 days.",
+      "explanation": "After 15 days the full amount is due, and it must be paid within 30 days.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.purchases"
+    },
+    {
+      "key": "acc100.w5-warm-sales",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In a perpetual system, a sale also reduces inventory.",
+      "explanation": "The goods have left the shop, so the asset goes down by what they cost.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.sales"
+    },
+    {
+      "key": "acc100.w5-warm-returns-discounts",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A sales discount reduces the revenue a shop earns.",
+      "explanation": "It is a contra account to sales, so it is taken away from sales revenue.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.returns-discounts"
+    },
+    {
+      "key": "acc100.w5-warm-mcg",
+      "week": 5,
+      "type": "tf",
+      "prompt": "You work out an early payment discount before taking off returned goods.",
+      "explanation": "You only pay for what you kept, so take off the returns first.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.mcg"
+    },
+    {
+      "key": "acc100.w5-warm-count-close",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A perpetual system still needs a physical count at least once a year.",
+      "explanation": "Theft, damage and mistakes do not show up in the records.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.count-close"
+    },
+    {
+      "key": "acc100.w5-warm-statements",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Rent is taken off before gross profit is worked out.",
+      "explanation": "Only the cost of the goods sold comes off first. Rent comes off after gross profit.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.statements"
+    },
+    {
+      "key": "acc100.w5-warm-ratios",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A shop with fewer days in inventory sells its goods faster.",
+      "explanation": "Days in inventory is how long goods sit before they are sold.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.ratios"
+    },
+    {
+      "key": "acc100.w5-warm-periodic",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In the periodic system, cost of sales is worked out after counting the closing stock.",
+      "explanation": "Without the count you don't know how much is left, so you can't tell how much was sold.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.periodic"
+    },
+    {
+      "key": "acc100.w5-warm-cashflow",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Cash received from customers is an operating cash flow.",
+      "explanation": "Selling to customers is the day-to-day business.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w5.cashflow"
     }
   ]
 }

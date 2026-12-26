@@ -583,6 +583,66 @@
         "Explains why this makes them right for the job",
         "Doesn’t overuse ‘I’ or repeat the whole resume"
       ]
+    },
+    {
+      "key": "gbu100.w8-warm-career-plan",
+      "week": 8,
+      "type": "tf",
+      "prompt": "You can change your career plan later.",
+      "explanation": "Long-term goals give you flexibility.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.career-plan"
+    },
+    {
+      "key": "gbu100.w8-warm-research",
+      "week": 8,
+      "type": "tf",
+      "prompt": "Some jobs are never advertised.",
+      "explanation": "They are filled through contacts and direct approaches.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.research"
+    },
+    {
+      "key": "gbu100.w8-warm-goals",
+      "week": 8,
+      "type": "tf",
+      "prompt": "\"By the end of June\" makes a goal time-bound.",
+      "explanation": "It gives the goal a deadline.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.goals"
+    },
+    {
+      "key": "gbu100.w8-warm-no-experience",
+      "week": 8,
+      "type": "tf",
+      "prompt": "Volunteer work can give you skills to put on a resume.",
+      "explanation": "Skills count wherever you learned them.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.no-experience"
+    },
+    {
+      "key": "gbu100.w8-warm-cover-letter",
+      "week": 8,
+      "type": "tf",
+      "prompt": "A cover letter should be no longer than one A4 page.",
+      "explanation": "The lecture says to keep it to one page.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w8.cover-letter"
     }
   ]
 }

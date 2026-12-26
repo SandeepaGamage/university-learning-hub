@@ -35,6 +35,78 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your grandparents sent a letter and waited two weeks for an answer. You send a message and get annoyed after two minutes. The tools have changed, and so has what we expect."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** technology makes communicating **faster and easier**, but you still have to **choose the right tool**. **Adaptability** means learning new tools quickly."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Pick the tool",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You have to tell a client that their order is two weeks late."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it urgent?** Yes."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it sensitive?** Yes, they may be upset."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Do you need a record?** Yes, afterwards."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Phone them first, then send an email that confirms what you said."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does adaptability mean here?",
+            "options": [
+              {
+                "text": "Learning new technology quickly",
+                "correct": true,
+                "feedback": "Tools keep changing, so this skill lasts longer than any one tool."
+              },
+              {
+                "text": "Buying the newest phone",
+                "feedback": "Owning a tool isn't the same as being able to use it well."
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
           "text": "Think about how a manager in 1980 sent an urgent message to a supplier overseas: a letter (a week or more), a fax, or an expensive international phone call. Today the same manager types a message on a phone and it arrives in seconds, for almost nothing. Topic 6 is about that change: **how technology has reshaped business communication**, and how to choose the right tool for each job."
         },
@@ -152,6 +224,22 @@
             }
           ],
           "title": "Choosing the right tool: a quick test"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Technology is fast and useful, and we depend on it.",
+                "Adaptability = learning new tools quickly.",
+                "Urgent, complex, sensitive or needs a record? Then choose the tool."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -161,6 +249,93 @@
       "summary": "Asynchronous tools let people read and reply when convenient (email, voicemail, SMS, social media, websites, blogs); synchronous tools happen in real time (phone, IM, video, web conferences).",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need the idea of [choosing the right tool](/units/gbu100/lessons/gbu100.w6.technology)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A phone call is like throwing a ball. Someone has to be there to catch it. An email is like a note on the fridge. They can read it whenever they come home."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **synchronous** means **at the same time** (a call). **Asynchronous** means **not at the same time** (an email). The \"a\" at the front means \"not\"."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which kind suits best?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Your team is in Sydney, London and New York. You need to share a 10-page plan."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Same time?** Someone would have to be up at night."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Do they need time to think?** Yes, it is 10 pages."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is a record useful?** Yes."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Asynchronous. Send it by email and give a date for comments."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which one is synchronous?",
+            "options": [
+              {
+                "text": "A voicemail",
+                "feedback": "The other person listens later."
+              },
+              {
+                "text": "A blog",
+                "feedback": "People read it whenever they like."
+              },
+              {
+                "text": "A live video call",
+                "correct": true,
+                "feedback": "Both people are there at the same time."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The lecture sorts communication tools into two big groups. The difference is all about **time**: do the people have to be there at the same moment, or not?"
@@ -344,6 +519,22 @@
             ]
           ],
           "caption": "Comparison (last row is Claude’s addition)"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Synchronous = same time: phone, video, instant messaging.",
+                "Asynchronous = any time: email, voicemail, SMS, blogs.",
+                "Sync for urgent or sensitive talks. Async for different time zones and records."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -353,6 +544,82 @@
       "summary": "Mobile devices and other hardware, what the Internet is and how it helps business, its four advantages, cloud computing, its everyday uses and its four issues.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You leave your laptop on the train. If your essay was only on the laptop, it is gone. If it was in the cloud, you open it on your phone and keep writing."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** \"**the cloud**\" just means **someone else's computers** that you reach over the Internet. Your files are kept there, not only on your own machine."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Should a small shop use the cloud?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A shop keeps its price list on one old computer."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Good side:** every staff member can open it anywhere, and nobody has to look after a server."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Bad side:** a monthly fee, and no access when the Internet is down."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What to do:** use it, keep a backup copy, and set strong passwords."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The cloud helps, but it isn't free of risks."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Where are files \"in the cloud\" really kept?",
+            "options": [
+              {
+                "text": "Nowhere, they are only signals",
+                "feedback": "They have to be stored somewhere."
+              },
+              {
+                "text": "On a company's computers in data centres",
+                "correct": true,
+                "feedback": "You reach them through the Internet."
+              },
+              {
+                "text": "Only on your phone",
+                "feedback": "Then you would lose them with the phone."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -520,6 +787,22 @@
             }
           ],
           "title": "Common mistake"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Mobile devices let you work anywhere.",
+                "The Internet = networks of computers connected worldwide.",
+                "Cloud: easy access and less maintenance, but think about backups, cost, security and Internet access."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -529,6 +812,55 @@
       "summary": "Email is the most basic and relied-upon form of mediated communication and the standard business correspondence. Learn its four components and the lecture’s dos and don’ts.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It helps to know [professional writing](/units/gbu100/lessons/gbu100.w4.professional)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "An email arrives with no subject. It starts \"Hey\", asks for \"that thing\", and has no name at the end. You don't know who it is or what they want. You close it."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a good email has four parts: a clear **subject**, a **greeting**, a short **message** with one clear request, and a **sign-off** with your name."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which subject line is best?",
+            "options": [
+              {
+                "text": "Hi",
+                "feedback": "It says nothing about the email."
+              },
+              {
+                "text": "Request to move Tuesday's meeting to 2 pm",
+                "correct": true,
+                "feedback": "The reader knows the topic before opening it."
+              },
+              {
+                "text": "URGENT!!!",
+                "feedback": "It sounds alarming and still doesn't say what it is about."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -833,6 +1165,22 @@
             }
           ],
           "tone": "answer"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Subject, greeting, message, sign-off.",
+                "One clear request, politely asked.",
+                "Check who it goes to before you click Send. Don't forward without permission."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -842,6 +1190,55 @@
       "summary": "SMS for brief business texts, what makes a useful website (concise, inverted pyramid, good search and site map), instant messaging, and voice/video communication in business.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [synchronous and asynchronous](/units/gbu100/lessons/gbu100.w6.sync-async)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your dentist texts, \"ur appt 2moro @3 dnt b l8.\" Would you trust them with your teeth? The message is clear enough, but it doesn't sound like a professional."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** every channel has its own manners. Business texts use **full words**. Websites put the **main point first**. Video brings back **faces and voices**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does \"inverted pyramid\" mean?",
+            "options": [
+              {
+                "text": "Put the most important thing first",
+                "correct": true,
+                "feedback": "Readers often leave early, so give them the main point straight away."
+              },
+              {
+                "text": "Start with the background and end with the main point",
+                "feedback": "That is the other way round."
+              },
+              {
+                "text": "Use a triangle picture",
+                "feedback": "It is about the order of the information."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1020,6 +1417,22 @@
         {
           "type": "paragraph",
           "text": "Why video is powerful: it brings back **nonverbal communication** (facial expressions, gestures, tone of voice) that text loses. Remember from Topic 1 that much of meaning is carried by nonverbal signals, so video is the closest thing to face-to-face when people are far apart."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "SMS: short, but professional.",
+                "Websites: concise, conclusion first, easy to scan.",
+                "IM and video are real time. Video also shows nonverbal signs."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1029,6 +1442,78 @@
       "summary": "Social media as an online community hub supported by smartphones, free access and Web 2.0, and the ten key differences between old (traditional) and new (social) media.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In 1990 you read the newspaper, and that was that. Today you read a post, like it, argue with it, make a joke video about it, and a thousand people see your video."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **old media** talk **to** you. **Social media** let you **talk back** and make your own content. That is what **Web 2.0** means."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Old or social?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A printed magazine and a video app with comments."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Who makes the content?** Magazine: paid staff. App: anyone."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Can people answer?** Magazine: hardly. App: straight away."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Can it change later?** Magazine: no. App: yes."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The magazine is old media. The app is social media."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is the main difference between old media and social media?",
+            "options": [
+              {
+                "text": "Old media are always wrong",
+                "feedback": "Many are very reliable."
+              },
+              {
+                "text": "Old media are mostly one-way and social media are two-way",
+                "correct": true,
+                "feedback": "On social media, users create, share and comment."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Media** are the channels that carry information to large audiences. **Old (traditional) media** are newspapers, magazines, radio and television. **New (social) media** are online platforms where ordinary users create and share content themselves."
@@ -1221,6 +1706,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Old media: one-way, costly, controlled, finished.",
+                "Social media: two-way, cheap, open, always changing.",
+                "Web 2.0 = users create content, not just read it."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1230,6 +1731,55 @@
       "summary": "Twitter (microblogging), Facebook, blogs and citizen journalism, wikis/Wikipedia/WikiLeaks, YouTube and viral marketing, podcasting, and QR codes: what each is and how business uses it.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what social media is](/units/gbu100/lessons/gbu100.w6.social-media)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You wouldn't advertise a rock concert in a gardening magazine. Each platform is a different place, with different people and different habits."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** for every platform learn three things: **what it is**, **how a business uses it**, and **what can go wrong**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company makes a funny video and people share it with thousands of others. What is this called?",
+            "options": [
+              {
+                "text": "A paywall",
+                "feedback": "That makes people pay to read something."
+              },
+              {
+                "text": "Cloud computing",
+                "feedback": "That is storing and running things online."
+              },
+              {
+                "text": "Viral marketing",
+                "correct": true,
+                "feedback": "People spread the message for the company, like a virus."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The lecture describes several platforms (based on Eunson, 2016). For each one, learn **what it is**, **how business uses it**, and **its problems**."
@@ -1447,6 +1997,22 @@
               "text": "Matching the tool to the goal is exactly the “select effective tools” skill from Video 1."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Match the tool to the goal: events, videos, quick news or links.",
+                "Know what each one is, its business use and its problems.",
+                "The slides use older facts, such as 140 characters. Learn them for the quiz."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1456,6 +2022,93 @@
       "summary": "How business makes money from online content (News Limited’s paywall), and the three main social media issues: privacy, copyright and plagiarism, and cyberbullying.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what social media is](/units/gbu100/lessons/gbu100.w6.social-media)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You tell a \"secret\" in a group chat of twelve people. One takes a screenshot. By lunch your boss has seen it. Nothing online is really secret."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** three big problems online are **privacy** (others can see and share it), **copyright** (a picture you can copy still belongs to someone) and **cyberbullying** (hurting someone on purpose, again and again)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Three quick cases",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A shop uses a photo from the web without asking. A manager reads an old public post. A group mocks one person every day."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Photo:** the creator owns it. Copyright."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Old post:** what is public can be found. Privacy."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Daily mocking:** deliberate, repeated, hostile and meant to hurt. Cyberbullying."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Name the problem by asking what was taken, seen or done."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You find a photo on an image search. May you use it in an advert?",
+            "options": [
+              {
+                "text": "Yes, it's on the Internet",
+                "feedback": "Being easy to copy doesn't make it free to use."
+              },
+              {
+                "text": "Only with permission or a licence",
+                "correct": true,
+                "feedback": "The person who made it still owns the rights."
+              },
+              {
+                "text": "Yes, if you make it smaller",
+                "feedback": "Changing the size doesn't change who owns it."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1640,6 +2293,22 @@
             }
           ],
           "title": "The four strategies (summary of Wilson et al., 2011, by Claude)"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Treat anything you post as public.",
+                "Easy to copy doesn't mean free to use.",
+                "Cyberbullying = deliberate, repeated, hostile, meant to harm."
+              ]
+            }
+          ]
         }
       ]
     }

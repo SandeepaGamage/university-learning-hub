@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { render, screen, fireEvent } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
@@ -54,8 +56,8 @@ describe('navigation', () => {
     progress.reset()
     renderAt('/units/eco100/lessons/eco100.w20.long-run')
     fireEvent.click(await screen.findByRole('button', { name: 'Start' }))
-    for (let i = 1; i <= 4; i++) {
-      expect(await screen.findByText(`Question ${i} of 4`)).toBeInTheDocument()
+    for (let i = 1; i <= 5; i++) {
+      expect(await screen.findByText(`Question ${i} of 5`)).toBeInTheDocument()
       const form = screen.getByRole('radiogroup')
       const right = form.querySelectorAll('[role=radio]')
       const wanted = /prices and promotions|A few large firms|shift left|True/
@@ -63,9 +65,31 @@ describe('navigation', () => {
       fireEvent.click(screen.getByRole('button', { name: 'Check answer' }))
       fireEvent.click(screen.getByRole('button', { name: /Next question|See result/ }))
     }
-    expect(await screen.findByText('4 of 4 correct')).toBeInTheDocument()
+    expect(await screen.findByText('5 of 5 correct')).toBeInTheDocument()
     // The account's database only accepts known modes.
-    expect(progress.get().attempts[0]).toMatchObject({ unitId: 'eco100', mode: 'practice', score: 4, total: 4 })
+    expect(progress.get().attempts[0]).toMatchObject({ unitId: 'eco100', mode: 'practice', score: 5, total: 5 })
+  })
+
+  it('a missed question in the lesson check leads back to the part to reread', async () => {
+    progress.reset()
+    renderAt('/units/acc100/lessons/acc100.w1.what')
+    fireEvent.click(await screen.findByRole('button', { name: 'Start' }))
+    const answers = JSON.parse(readFileSync(join(__dirname, '../content/acc100/questions/w1.json'), 'utf8')).questions as { key: string; answer: boolean }[]
+    const warmUp = answers.find((q) => q.key === 'acc100.w1-warm-what')!
+    fireEvent.click(screen.getByRole('radio', { name: warmUp.answer ? /False/ : /True/ }))
+    fireEvent.click(screen.getByRole('button', { name: 'Check answer' }))
+    fireEvent.click(await screen.findByRole('button', { name: /Show me the part to reread/ }))
+    expect(document.querySelector('.prose-lesson .reread-flash')).toBeInTheDocument()
+  })
+
+  it('a glossary word in a lesson shows its meaning when tapped', async () => {
+    renderAt('/units/acc100/lessons/acc100.w1.what')
+    const word = (await screen.findAllByRole('button', { name: /: show meaning$/ }))[0]
+    expect(word).toHaveAttribute('aria-expanded', 'false')
+    fireEvent.click(word)
+    expect(word).toHaveAttribute('aria-expanded', 'true')
+    fireEvent.keyDown(document, { key: 'Escape' })
+    expect(word).toHaveAttribute('aria-expanded', 'false')
   })
 
   it('lesson page tracks completion and bookmarks', async () => {

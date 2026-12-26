@@ -34,6 +34,88 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You wouldn't start cooking dinner without knowing who is coming, whether they eat meat, and how many plates you need. A presentation is the same. The talking is the last part."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** decide **why** you're speaking, **who** is listening, and **what** one thing they should remember. Only then make slides. Then practise aloud."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Plan a two-minute talk",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You want your class to join a beach clean-up."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Objective:** persuade them to sign up."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Audience:** students who are busy and like free food."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Key message:** two hours, new friends, a clean beach and free lunch."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Visual:** one photo and the date. **Rehearse** twice aloud."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Every choice came from the objective and the audience."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What should you do before making slides?",
+            "options": [
+              {
+                "text": "Choose colours",
+                "feedback": "That is a detail for later."
+              },
+              {
+                "text": "Decide your objective and learn about your audience",
+                "correct": true,
+                "feedback": "Those are the first two steps, and everything else depends on them."
+              },
+              {
+                "text": "Rehearse",
+                "feedback": "You need something to rehearse first."
+              }
+            ]
+          }
+        },
+        {
           "type": "interactive",
           "component": "core.OrderGame",
           "frame": "card",
@@ -135,6 +217,22 @@
             "Go back over the rough spots.",
             "Do a dress rehearsal in front of peers."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Six steps: objectives, audience, what to say, get organised, visuals, rehearse.",
+                "Objectives: inform, persuade or sell.",
+                "Keep visuals few, clear and simple."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -145,6 +243,99 @@
       "summary": "A professional presentation follows Introduction → Problem/need → Solution → Action step; an academic presentation follows Introduction → Body (main points + evidence) → Conclusion/recommendations.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the six steps](/units/gbu100/lessons/gbu100.w5.prepare). This is step 4."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of a TV ad. \"Tired of cold coffee?\" Then, \"This cup keeps it hot for six hours.\" Then, \"Order now.\" A problem, a solution, and what to do. That is a professional presentation in ten seconds."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **professional** talk goes: hello, here is a **problem**, here is the **solution**, here is **what to do now**. An **academic** talk goes: introduction, body, conclusion."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Sort a pitch",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"I've run this café for five years. Customers wait 12 minutes. A second machine cuts that to five. Can we order it today?\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**\"I've run this café...\"** builds trust. Introduction."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**\"Customers wait...\"** is the problem or need."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**\"A second machine...\"** is the solution."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**\"Can we order it today?\"** is the action step."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Introduction, problem, solution, action."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which part is missing? \"Our staff are tired. A new roster would fix that. Thank you, goodbye.\"",
+            "options": [
+              {
+                "text": "The action step",
+                "correct": true,
+                "feedback": "Nobody was asked to do anything."
+              },
+              {
+                "text": "The problem",
+                "feedback": "Tired staff is the problem."
+              },
+              {
+                "text": "The solution",
+                "feedback": "The new roster is the solution."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "header": [
@@ -304,6 +495,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Professional: introduction, problem or need, solution, action step.",
+                "Academic: introduction, body, conclusion or recommendations.",
+                "Always end a pitch by asking for something."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -314,6 +521,93 @@
       "summary": "Speak effectively (no script, no jargon, face and move around the audience, natural gestures, pauses), project a positive image (dress, expressions, eye contact, posture, no defensive body language), keep the audience engaged, and handle questions well.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [a prepared presentation](/units/gbu100/lessons/gbu100.w5.prepare)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two people say, \"I'm really excited about this.\" One smiles and looks at you. The other stares at the floor with crossed arms. You believe only the first one. The words were the same."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **how** you say it matters as much as **what** you say. Look at people, stand well, pause, move a little, and don't read aloud."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Help Ben",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Ben reads every word from his notes, stands behind the desk and speaks fast."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Notes:** use a few keywords instead of a script."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Position:** step out and face different parts of the room."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Speed:** pause and take a breath after each main point."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Three small changes, and the audience can see and follow him."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Someone asks you a long, confusing question after your talk. What is a good first step?",
+            "options": [
+              {
+                "text": "Answer quickly",
+                "feedback": "You may answer the wrong question."
+              },
+              {
+                "text": "Say there is no time",
+                "feedback": "Questions are a chance to engage the audience."
+              },
+              {
+                "text": "Say the question again in your own words",
+                "correct": true,
+                "feedback": "You check that you understood, and everyone hears it."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -459,6 +753,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Don't read a script. Avoid jargon. Pause.",
+                "Body language: eye contact, good posture, no crossed arms.",
+                "Tell the audience when you'll take questions."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -469,6 +779,82 @@
       "summary": "A debate is a structured contest of argumentation where two sides argue for or against a motion; it is bilateral, fair and rational, builds critical thinking and leadership skills, and is judged by a neutral third party.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two friends argue about pizza toppings by shouting. That isn't a debate. Now each gets one minute, must give reasons, must answer the other, and a third friend decides. That is."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **debate** is an argument **with rules**. Two sides get the same time and must use **reasons**. You may have to argue for a side you don't agree with."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A tiny debate",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Topic: \"Homework should be banned.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Affirmative:** \"Yes. Students need rest, and tired students learn less.\""
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Negative:** \"No. Practice at home helps students remember.\""
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Rebuttal by the affirmative:** \"Practice helps, but it can be done in class.\""
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Two sides, reasons and a reply to the other side. That is a debate."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is a rebuttal?",
+            "options": [
+              {
+                "text": "The final vote",
+                "feedback": "That is how the winner is decided."
+              },
+              {
+                "text": "The topic of the debate",
+                "feedback": "That is called the topic or motion."
+              },
+              {
+                "text": "Your answer to the other side's argument",
+                "correct": true,
+                "feedback": "You show why their point is weak."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -582,6 +968,22 @@
             "source": "Lecture: Week 5 Video 3",
             "extra": false
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Bilateral, fair, rational.",
+                "Affirmative against negative.",
+                "Introduction, reasons, rebuttal, conclusion. Your personal opinion doesn't matter."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -592,6 +994,55 @@
       "summary": "Persuasion is a process that changes or reinforces others’ attitudes, opinions or behaviours by combining a rational case with emotional appeal; it matters because managers can no longer just command; its elements are credibility, understanding the audience, a solid argument and effective communication.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "It helps to know how to [understand an audience](/units/gbu100/lessons/gbu100.w5.prepare)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You want your friends to see a film with you. \"It's rated 9 out of 10 and tickets are half price,\" you say. \"And remember how much we laughed last time?\" You used facts **and** feelings."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **persuasion** is helping people **choose** to agree, with good reasons and with emotion. It isn't giving orders."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which one is persuasion?",
+            "options": [
+              {
+                "text": "\"Use the new system from Monday. That's an order.\"",
+                "feedback": "That is command and control."
+              },
+              {
+                "text": "\"It saves you three hours a week, so you'll get home on time.\"",
+                "correct": true,
+                "feedback": "It gives a reason and appeals to a feeling."
+              },
+              {
+                "text": "\"The new system starts on Monday.\"",
+                "feedback": "That only informs."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Persuasion",
@@ -662,6 +1113,22 @@
             "Analyse your audience’s likely receptivity (how open they will be).",
             "Determine how the people you want to persuade will make the decision."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Persuasion can change attitudes or make them stronger.",
+                "It mixes a rational case with emotion.",
+                "Four elements: credibility, audience, solid argument, effective communication."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -672,6 +1139,51 @@
       "summary": "Credibility = Trust + Expertise. Earn trust by telling both sides, delivering on promises, keeping confidences, being consistent, encouraging ideas and putting others first; build expertise through research, first-hand experience, trusted sources, mastering the language, showing credentials, credible allies and endorsements.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the four elements of persuasion](/units/gbu100/lessons/gbu100.w5.persuasion)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your car makes a strange noise. One friend is honest but knows nothing about cars. A mechanic knows everything but has cheated you before. You want someone who is honest **and** knows cars."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **credibility** is why people believe you. It takes both: **trust** (you are honest) and **expertise** (you know the subject)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You tell your boss about the risks of your plan as well as its benefits. What do you build?",
+            "options": [
+              {
+                "text": "Expertise",
+                "feedback": "That comes from knowledge and experience."
+              },
+              {
+                "text": "Trust",
+                "correct": true,
+                "feedback": "Telling both sides shows you are honest."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Credibility = Trust + Expertise"
@@ -833,6 +1345,22 @@
             {
               "type": "paragraph",
               "text": "Each element answers a different question: Why believe me? Who decides and what do they care about? Why is this right? How do I say it?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Credibility = trust + expertise.",
+                "Trust: tell both sides, keep promises, keep secrets.",
+                "Expertise: research, experience, trusted sources, support from respected people."
+              ]
             }
           ]
         }

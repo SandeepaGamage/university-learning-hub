@@ -25,7 +25,8 @@
         null,
         "Buying inventory exchanges business cash (or a promise to pay) for goods: a business transaction.",
         "Receiving cash for services is revenue: a business transaction."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.transactions"
     },
     {
       "key": "acc100.t1-m2",
@@ -50,7 +51,8 @@
         "The balance sheet is one of the core financial statements.",
         "The income statement is one of the core financial statements.",
         "The statement of cash flows is one of the core financial statements."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.what"
     },
     {
       "key": "acc100.t1-m3",
@@ -75,7 +77,8 @@
         null,
         "You must measure (put a dollar value on) an event before you can report it.",
         "Decisions are made by users after the information has been communicated."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.what"
     },
     {
       "key": "acc100.t1-m4",
@@ -100,7 +103,8 @@
         "Dividends matter to shareholders, not suppliers.",
         "Taxable income matters to the ATO.",
         "Useful, but it does not directly tell the supplier whether they will be paid."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.users"
     },
     {
       "key": "acc100.t1-m5",
@@ -125,7 +129,8 @@
         null,
         "A manager inside the business: internal user.",
         "An employee inside the business: internal user."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.users"
     },
     {
       "key": "acc100.t1-m6",
@@ -150,7 +155,8 @@
         "A council is a government body outside the business.",
         "The ATO is a government body outside the business, even when its auditor visits.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.users"
     },
     {
       "key": "acc100.t1-m7",
@@ -175,7 +181,8 @@
         "The types of report also differ.",
         "Format and frequency also differ.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.what"
     },
     {
       "key": "acc100.t1-m8",
@@ -200,7 +207,8 @@
         "The Corporations Act covers external financial reports of companies.",
         "Professional bodies set ethics and training rules, not the content of internal reports.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.what"
     },
     {
       "key": "acc100.t1-m9",
@@ -225,7 +233,8 @@
         "Australia replaced its old local GAAP with IFRS-based standards.",
         null,
         "FASB sets US standards, not Australian ones."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.govern"
     },
     {
       "key": "acc100.t1-m10",
@@ -250,7 +259,8 @@
         null,
         "CPA Australia and CA ANZ do not issue legally binding standards.",
         "ASIC enforces the law, but does not write the standards."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.govern"
     },
     {
       "key": "acc100.t1-m11",
@@ -275,7 +285,8 @@
         null,
         "Joint venture is not one of the four; sole trader is missing.",
         "“Consolidated” is not a business structure."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m12",
@@ -300,7 +311,8 @@
         "Two or more owners would make it a partnership.",
         "The entity concept still applies: the business keeps its own records, separate from the owner’s.",
         "A sole trader is NOT a separate legal entity; the owner and business are the same in law."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m13",
@@ -325,7 +337,8 @@
         "Being limited to one person’s skills and money is a disadvantage.",
         "Not being a separate legal entity is why the owner is personally liable: a disadvantage.",
         "Unlimited liability is the biggest disadvantage: personal assets can be taken to pay business debts."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m14",
@@ -350,7 +363,8 @@
         "Full control by one owner describes a sole trader.",
         null,
         "Those describe a company. Partnership profits are taxed in each partner’s hands."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m15",
@@ -375,7 +389,8 @@
         "Partners can contribute different amounts.",
         null,
         "Every partner can bind the partnership, not just the biggest investor."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m16",
@@ -400,7 +415,8 @@
         "Companies are costly and complex to set up (registration with ASIC, reporting rules).",
         "A company IS a separate legal entity.",
         "The company pays company tax on its profits."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m17",
@@ -425,7 +441,8 @@
         "CPA Australia is a professional body for accountants.",
         null,
         "The ASX is a stock exchange. Only listed companies deal with it, and it does not register companies."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.govern"
     },
     {
       "key": "acc100.t1-m18",
@@ -450,7 +467,8 @@
         "Shareholders usually do not run the business; directors and managers do.",
         null,
         "Companies are expensive and complex to establish."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m19",
@@ -475,7 +493,8 @@
         null,
         "A sole trader holds assets for themselves.",
         "Partners hold assets for the partnership."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m20",
@@ -501,7 +520,8 @@
         "Also arguably true: trusts can be costly to set up. If your tutor accepts (b), that is fine. (c) is the textbook’s main disadvantage.",
         null,
         "Tax minimisation is a reason people USE trusts: an advantage."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m3-16",
@@ -526,7 +546,8 @@
         null,
         "One owner, not shareholders, and not a separate legal entity.",
         "Still a partnership: no shareholders."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m3-18",
@@ -551,7 +572,8 @@
         null,
         "GST is collected for the government and is a liability, not equity.",
         "A call on capital asks shareholders for more share capital; it is unrelated."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m3-20",
@@ -576,7 +598,8 @@
         "True, but so are the others.",
         "True, but so are the others.",
         null
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-m3-25",
@@ -601,7 +624,8 @@
         "Capital gains are a separate issue and not the normal tax rate on business profit.",
         null,
         "(b) is not right, so (d) cannot be right."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-s1-2",
@@ -614,7 +638,8 @@
       "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.2",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "• Financial accounting: general-purpose reports (income statement, balance sheet, cash flow statement) for EXTERNAL users such as investors, lenders and the ATO. Must follow accounting standards. Usually prepared yearly (or half-yearly) and about the past.\n• Management accounting: special-purpose reports for INTERNAL users (managers). No required format, prepared as often as needed, often about the future (budgets, forecasts, product costs).\n• Example: a management report that works out the cost of making each product (cost of production) is used to value inventory and cost of goods sold, which then appear in the balance sheet and income statement."
+      "modelAnswer": "• Financial accounting: general-purpose reports (income statement, balance sheet, cash flow statement) for EXTERNAL users such as investors, lenders and the ATO. Must follow accounting standards. Usually prepared yearly (or half-yearly) and about the past.\n• Management accounting: special-purpose reports for INTERNAL users (managers). No required format, prepared as often as needed, often about the future (budgets, forecasts, product costs).\n• Example: a management report that works out the cost of making each product (cost of production) is used to value inventory and cost of goods sold, which then appear in the balance sheet and income statement.",
+      "reviseLessonKey": "acc100.w1.what"
     },
     {
       "key": "acc100.t1-s1-6",
@@ -627,7 +652,8 @@
       "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.6",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "1. Owners/investors: profitability and growth, return on their investment.\n2. Lenders (banks): ability to repay the loan and pay interest (cash flow, debt levels).\n3. Suppliers: ability to pay accounts on time (liquidity).\n4. Employees and unions: job security, profitability (can wages rise?).\n5. Government / ATO: taxable income, GST, compliance.\nOthers: customers (will the business survive to honour warranties?), managers (costs, budgets, performance)."
+      "modelAnswer": "1. Owners/investors: profitability and growth, return on their investment.\n2. Lenders (banks): ability to repay the loan and pay interest (cash flow, debt levels).\n3. Suppliers: ability to pay accounts on time (liquidity).\n4. Employees and unions: job security, profitability (can wages rise?).\n5. Government / ATO: taxable income, GST, compliance.\nOthers: customers (will the business survive to honour warranties?), managers (costs, budgets, performance).",
+      "reviseLessonKey": "acc100.w1.users"
     },
     {
       "key": "acc100.t1-s1-13",
@@ -640,7 +666,8 @@
       "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.13",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "• Relevance: the information can make a difference to users’ decisions (it helps predict the future or confirm past expectations, and it is material).\n• Faithful representation: the information shows what really happened. It is complete, neutral (not biased) and free from error.\n• Trade-off: the most relevant information is often an up-to-date estimate (e.g. current market value of a building), but estimates are less reliable. Historical cost is easy to verify (faithful) but may be out of date (less relevant). Waiting for complete, checked figures also delays the report, which makes it less timely."
+      "modelAnswer": "• Relevance: the information can make a difference to users’ decisions (it helps predict the future or confirm past expectations, and it is material).\n• Faithful representation: the information shows what really happened. It is complete, neutral (not biased) and free from error.\n• Trade-off: the most relevant information is often an up-to-date estimate (e.g. current market value of a building), but estimates are less reliable. Historical cost is easy to verify (faithful) but may be out of date (less relevant). Waiting for complete, checked figures also delays the report, which makes it less timely.",
+      "reviseLessonKey": "acc100.w1.principles"
     },
     {
       "key": "acc100.t1-s1-18",
@@ -653,7 +680,8 @@
       "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 1 Q1.18",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "The IASB writes International Financial Reporting Standards (IFRS) used around the world. Since 2005 Australia has adopted IFRS: the AASB issues Australian standards that are equivalent to IFRS (sometimes with extra paragraphs for Australian conditions, such as not-for-profit entities). The AASB also contributes to the IASB’s work by commenting on proposed standards. AASB standards have legal force under the Corporations Act."
+      "modelAnswer": "The IASB writes International Financial Reporting Standards (IFRS) used around the world. Since 2005 Australia has adopted IFRS: the AASB issues Australian standards that are equivalent to IFRS (sometimes with extra paragraphs for Australian conditions, such as not-for-profit entities). The AASB also contributes to the IASB’s work by commenting on proposed standards. AASB standards have legal force under the Corporations Act.",
+      "reviseLessonKey": "acc100.w1.govern"
     },
     {
       "key": "acc100.t1-s3-5",
@@ -666,7 +694,8 @@
       "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.5",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "1. Liability: how much personal risk is she willing to take? Sole trader and partnership owners have unlimited liability; company shareholders have limited liability.\n2. Tax: a sole trader pays tax at her personal marginal rate; a company pays company tax.\n3. Cost and complexity of setting up and running: a sole trader is cheap and simple; a company must register with ASIC and meet reporting rules.\n4. Control and ability to raise money / continuity: as a sole trader she keeps full control but can only use her own money; a company can raise capital by issuing shares and continues if owners change.\nFor a small quilt business, a sole trader is probably the simplest starting point."
+      "modelAnswer": "1. Liability: how much personal risk is she willing to take? Sole trader and partnership owners have unlimited liability; company shareholders have limited liability.\n2. Tax: a sole trader pays tax at her personal marginal rate; a company pays company tax.\n3. Cost and complexity of setting up and running: a sole trader is cheap and simple; a company must register with ASIC and meet reporting rules.\n4. Control and ability to raise money / continuity: as a sole trader she keeps full control but can only use her own money; a company can raise capital by issuing shares and continues if owners change.\nFor a small quilt business, a sole trader is probably the simplest starting point.",
+      "reviseLessonKey": "acc100.w1.what"
     },
     {
       "key": "acc100.t1-s3-7",
@@ -679,7 +708,8 @@
       "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.7",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "Advantages: (1) limited liability: JB Hi-Fi’s shareholders can lose only what they paid for their shares; (2) ability to raise large amounts of capital by issuing shares on the ASX, and the company continues even as shares are traded every day.\nDisadvantages: (1) expensive and complex to set up and run: registration with ASIC, audited annual reports under the Corporations Act and ASX listing rules; (2) owners (shareholders) have little control over day-to-day decisions, which are made by directors and managers, and profits may be taxed at company level."
+      "modelAnswer": "Advantages: (1) limited liability: JB Hi-Fi’s shareholders can lose only what they paid for their shares; (2) ability to raise large amounts of capital by issuing shares on the ASX, and the company continues even as shares are traded every day.\nDisadvantages: (1) expensive and complex to set up and run: registration with ASIC, audited annual reports under the Corporations Act and ASX listing rules; (2) owners (shareholders) have little control over day-to-day decisions, which are made by directors and managers, and profits may be taxed at company level.",
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-s3-9",
@@ -692,7 +722,8 @@
       "sourceRef": "Tutorial 1 (Ch 1 & 3), Ch 3 Q3.9",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "The two main forms are (1) discretionary (family) trusts, where the trustee decides each year how much income each beneficiary receives, and (2) unit trusts, where beneficiaries hold units and receive income in proportion to their units.\nTax: a trust itself usually pays no tax if all income is distributed. Beneficiaries pay tax at their own rates, so a family trust can distribute income to family members on lower tax rates (tax minimisation). There are rules to limit abuse, e.g. high tax rates on distributions to minors, and undistributed income is taxed at the top rate."
+      "modelAnswer": "The two main forms are (1) discretionary (family) trusts, where the trustee decides each year how much income each beneficiary receives, and (2) unit trusts, where beneficiaries hold units and receive income in proportion to their units.\nTax: a trust itself usually pays no tax if all income is distributed. Beneficiaries pay tax at their own rates, so a family trust can distribute income to family members on lower tax rates (tax minimisation). There are rules to limit abuse, e.g. high tax rates on distributions to minors, and undistributed income is taxed at the top rate.",
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-w-cash",
@@ -712,7 +743,8 @@
         "Cash in: 70,000 + 40,000 + 40,000 + 50,000 = 200,000.",
         "Cash out: 9,000 + 1,250 + 10,000 + 25,000 + 6,000 + 2,750 = 54,000.",
         "200,000 − 54,000 = $146,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.analysis"
     },
     {
       "key": "acc100.t1-w-profit",
@@ -732,7 +764,8 @@
         "Revenue = 40,000 + 54,000 = 94,000.",
         "Expenses = 9,000 + 1,250 + 25,000 + 2,750 = 38,000.",
         "Profit = 94,000 − 38,000 = $56,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.analysis"
     },
     {
       "key": "acc100.t1-w-assets",
@@ -750,7 +783,8 @@
       "unit": "$",
       "steps": [
         "146,000 + 14,000 + 6,000 + 42,000 = $208,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.analysis"
     },
     {
       "key": "acc100.t1-w-equity",
@@ -769,7 +803,8 @@
       "steps": [
         "Liabilities = 50,000 + 42,000 = 92,000.",
         "Equity = Assets − Liabilities = 208,000 − 92,000 = $116,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.analysis"
     },
     {
       "key": "acc100.t1-w-a",
@@ -787,7 +822,8 @@
       "unit": "$",
       "steps": [
         "Equity = Assets − Liabilities = 110,000 − 85,000 = $25,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-w-b",
@@ -807,7 +843,8 @@
         "Profit = 220,000 − 175,000 = 45,000.",
         "Closing = Opening + Investment + Profit − Drawings → 40,000 = 25,000 + b + 45,000 − 37,000.",
         "40,000 = 33,000 + b → b = $7,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-w-c",
@@ -825,7 +862,8 @@
       "unit": "$",
       "steps": [
         "Liabilities = Assets − Equity = 129,000 − 80,000 = $49,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-w-d",
@@ -845,7 +883,8 @@
         "Profit = 100,000 − 60,000 = 40,000.",
         "130,000 = 80,000 + 25,000 + 40,000 − d.",
         "130,000 = 145,000 − d → d = $15,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-l1",
@@ -870,7 +909,8 @@
         "Paying a bill is not an expense. The supplies are still an asset.",
         "That is the effect of buying on account, not paying.",
         "Cash leaves the business, so there is an effect."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.analysis"
     },
     {
       "key": "acc100.t1-l2",
@@ -895,7 +935,8 @@
         null,
         "Accounts payable is money the business owes; here the customer owes the business.",
         "Every transaction affects at least two items, and the equation must stay balanced."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.analysis"
     },
     {
       "key": "acc100.t1-l3",
@@ -920,7 +961,8 @@
         "This shows how capital changed over a period.",
         null,
         "This shows cash receipts and payments over a period."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.statements"
     },
     {
       "key": "acc100.t1-l4",
@@ -945,7 +987,8 @@
         null,
         "You need profit before you can work out ending capital.",
         "The cash flow statement is usually prepared last."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.statements"
     },
     {
       "key": "acc100.t1-l5",
@@ -964,7 +1007,8 @@
       "steps": [
         "Profit = 4,700 − 1,950 = 2,750.",
         "Ending capital = 0 + 15,000 + 2,750 − 1,300 = $16,450."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-l6",
@@ -983,7 +1027,8 @@
       "steps": [
         "ROA = profit ÷ average total assets = 40,000 ÷ 200,000 = 0.20.",
         "0.20 × 100 = 20%."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.roa"
     },
     {
       "key": "acc100.t1-l7",
@@ -996,7 +1041,8 @@
       "sourceRef": "Week 1 lecture, entity concept",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "acc100.w1.transactions"
     },
     {
       "key": "acc100.t1-l8",
@@ -1009,7 +1055,8 @@
       "sourceRef": "Week 1 lecture, cost principle",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "acc100.w1.principles"
     },
     {
       "key": "acc100.t1-x1",
@@ -1033,7 +1080,8 @@
         "The client owes nothing until the work is done.",
         null,
         "Unearned revenue only arises if cash is received in advance."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.transactions"
     },
     {
       "key": "acc100.t1-x2",
@@ -1057,7 +1105,8 @@
         "Assets and liabilities increase, not equity.",
         null,
         "Assets and liabilities both decrease."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-x3",
@@ -1074,7 +1123,8 @@
       "unit": "$",
       "steps": [
         "Equity = 85,000 − 32,500 = $52,500."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-x4",
@@ -1092,7 +1142,8 @@
       "steps": [
         "Change in equity = change in assets − change in liabilities = 20,000 − (−5,000) = 25,000.",
         "With no investments or drawings, the whole change in equity is profit: $25,000."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.equation"
     },
     {
       "key": "acc100.t1-x5",
@@ -1104,7 +1155,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "acc100.w1.analysis"
     },
     {
       "key": "acc100.t1-x6",
@@ -1116,7 +1168,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "acc100.w1.structures"
     },
     {
       "key": "acc100.t1-x7",
@@ -1140,7 +1193,8 @@
         "Rent paid in advance is a future benefit: an asset.",
         null,
         "Drawings reduce owner’s equity; they are not a liability."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.alore"
     },
     {
       "key": "acc100.t1-x8",
@@ -1164,7 +1218,194 @@
         "A footnote does not fix a misstatement in the figures.",
         null,
         "Any deliberate misstatement is still unethical."
-      ]
+      ],
+      "reviseLessonKey": "acc100.w1.ethics"
+    },
+    {
+      "key": "acc100.w1-warm-what",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Management accounting is made for people inside the business.",
+      "explanation": "Managers use it to plan and control. People outside use financial accounting.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.what"
+    },
+    {
+      "key": "acc100.w1-warm-users",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A bank that lends money to a business is an internal user of its accounts.",
+      "explanation": "The bank is outside the business, so it is an external user.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.users"
+    },
+    {
+      "key": "acc100.w1-warm-alore",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "What does the \"L\" in ALORE stand for?",
+      "explanation": "Liabilities are what the business owes to others.",
+      "options": [
+        "Loss",
+        "Liabilities",
+        "Ledger"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "A loss is what you get when expenses are bigger than revenue. It is not one of the five categories.",
+        null,
+        "A ledger is the set of accounts, covered in Week 2."
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.alore"
+    },
+    {
+      "key": "acc100.w1-warm-equation",
+      "week": 1,
+      "type": "tf",
+      "prompt": "If a business owes nothing, its owner's equity equals its assets.",
+      "explanation": "With liabilities of zero, Assets = 0 + Owner's equity.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.equation"
+    },
+    {
+      "key": "acc100.w1-warm-transactions",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Signing a contract to hire someone next month is recorded as a transaction today.",
+      "explanation": "No work has been done and no money has moved, so there is nothing to record yet.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.transactions"
+    },
+    {
+      "key": "acc100.w1-warm-analysis",
+      "week": 1,
+      "type": "tf",
+      "prompt": "When a business buys a $200 chair with cash, its total assets stay the same.",
+      "explanation": "Cash falls by $200 and furniture rises by $200, so the total does not change.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.analysis"
+    },
+    {
+      "key": "acc100.w1-warm-cycle",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which step comes first in the accounting cycle?",
+      "explanation": "Everything else depends on this step.",
+      "options": [
+        "Preparing the financial statements",
+        "Posting to the ledger",
+        "Analysing the transaction"
+      ],
+      "answer": 2,
+      "whyWrong": [
+        "Those are prepared near the end.",
+        "You have to analyse and journalise first.",
+        null
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.cycle"
+    },
+    {
+      "key": "acc100.w1-warm-statements",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A balance sheet covers a whole month, like a video.",
+      "explanation": "The balance sheet is like a photo of one date. The income statement covers a period.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.statements"
+    },
+    {
+      "key": "acc100.w1-warm-roa",
+      "week": 1,
+      "type": "tf",
+      "prompt": "The business with the biggest dollar profit always has the highest return on assets.",
+      "explanation": "It may also have far more assets. Return on assets compares profit with the assets used.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.roa"
+    },
+    {
+      "key": "acc100.w1-warm-govern",
+      "week": 1,
+      "type": "mcq",
+      "prompt": "Which body writes accounting standards in Australia?",
+      "explanation": "The Australian Accounting Standards Board sets the standards.",
+      "options": [
+        "AASB",
+        "ASIC",
+        "CPA Australia"
+      ],
+      "answer": 0,
+      "whyWrong": [
+        null,
+        "ASIC regulates companies and markets.",
+        "CPA Australia is a professional body for accountants."
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.govern"
+    },
+    {
+      "key": "acc100.w1-warm-principles",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Keeping the owner's personal spending out of the business's books follows the accounting entity concept.",
+      "explanation": "The business is treated as separate from its owner.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.principles"
+    },
+    {
+      "key": "acc100.w1-warm-structures",
+      "week": 1,
+      "type": "tf",
+      "prompt": "In law, a sole trader's business is separate from its owner.",
+      "explanation": "Only for accounting is it separate. In law they are the same, so the owner is personally liable.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.structures"
+    },
+    {
+      "key": "acc100.w1-warm-ethics",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Refusing to record a sale that has not happened yet is an example of integrity.",
+      "explanation": "Integrity means being straightforward and honest.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "acc100.w1.ethics"
     }
   ]
 }
