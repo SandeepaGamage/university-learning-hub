@@ -25,7 +25,8 @@
         null,
         "In a competitive market products are similar (identical in perfect competition).",
         "Prices are set by supply and demand, not the government."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.market"
     },
     {
       "key": "eco100.t2-w2",
@@ -50,7 +51,8 @@
         null,
         "Tastes shift the curve.",
         "The price of a related good shifts the curve."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.move-shift-d"
     },
     {
       "key": "eco100.t2-w2ii",
@@ -75,7 +77,8 @@
         null,
         "Quantity fell, and it is a movement along, not an increase.",
         "A shift happens only when a non-price factor changes."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.demand"
     },
     {
       "key": "eco100.t2-w4a",
@@ -100,7 +103,8 @@
         null,
         "Buyer expectations affect demand, not supply.",
         "Buyer expectations affect demand, not supply."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-d"
     },
     {
       "key": "eco100.t2-w4b",
@@ -125,7 +129,8 @@
         null,
         "Better technology increases supply.",
         "Technology is a non-price factor, so the whole curve shifts."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-s"
     },
     {
       "key": "eco100.t2-w4c",
@@ -150,7 +155,8 @@
         "More buyers increases demand, not decreases it.",
         "Population is a demand factor.",
         "The number of buyers is one of the main determinants of demand."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-d"
     },
     {
       "key": "eco100.t2-w4d",
@@ -175,7 +181,8 @@
         "Higher costs reduce supply, not increase it.",
         "Input costs affect supply, not demand.",
         "Input costs affect supply, not demand."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-s"
     },
     {
       "key": "eco100.t2-w4e",
@@ -200,7 +207,8 @@
         null,
         "Own price does not shift the supply curve.",
         "Own price does not shift the demand curve."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.move-shift-d"
     },
     {
       "key": "eco100.t2-w5a",
@@ -225,7 +233,8 @@
         "The rule affects buyers, not sellers.",
         "Demand rises, not falls.",
         "The price has not changed first, so this is a shift, not a movement along."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.comparative-statics"
     },
     {
       "key": "eco100.t2-w5b",
@@ -250,7 +259,8 @@
         "Higher input costs reduce supply.",
         "Input prices affect supply, not demand.",
         "Input prices affect supply, not demand."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.comparative-statics"
     },
     {
       "key": "eco100.t2-w6a",
@@ -270,7 +280,8 @@
         "Equilibrium is where Qd = Qs.",
         "At $55, Qd = 600 and Qs = 600.",
         "So Pe = $55 and Qe = 600 kg."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.equilibrium"
     },
     {
       "key": "eco100.t2-w6b",
@@ -295,7 +306,8 @@
         "A shift needs a non-price factor such as input costs or technology.",
         "Nothing about buyers changed.",
         "“Decrease in supply” means a shift; here only quantity supplied changed."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.supply"
     },
     {
       "key": "eco100.t2-w6c",
@@ -315,7 +327,8 @@
         "At $50, Qd = 650 and Qs = 550.",
         "Qd > Qs, so there is a shortage.",
         "Shortage = 650 − 550 = 100 kg."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.surplus-shortage"
     },
     {
       "key": "eco100.t2-w7b",
@@ -340,7 +353,8 @@
         null,
         "$1.50 is not the equilibrium price.",
         "A surplus pushes prices down, and this is not a surplus."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.surplus-shortage"
     },
     {
       "key": "eco100.t2-w8",
@@ -365,7 +379,8 @@
         null,
         "Buyers’ choices affect demand, not supply.",
         "Ford’s own price did not change, so the curve shifts."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-d"
     },
     {
       "key": "eco100.t2-w9",
@@ -390,7 +405,8 @@
         null,
         "This is about buyers, so demand changes, not supply.",
         "Complements are linked: a change in one affects the other."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-d"
     },
     {
       "key": "eco100.t2-l1",
@@ -410,7 +426,8 @@
         "Set Qd = Qs: 60 − 10P = 15 + 5P.",
         "Collect terms: 45 = 15P.",
         "P = 3. Then Q = 60 − 10(3) = 30."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.equilibrium"
     },
     {
       "key": "eco100.t2-l2",
@@ -423,7 +440,8 @@
       "sourceRef": "Week 2 lecture, slide 20 (class exercise)",
       "kind": "application",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w2.supply"
     },
     {
       "key": "eco100.t2-l3",
@@ -443,7 +461,8 @@
         "At $20, Qs = 40 and Qd = 20.",
         "Qs > Qd, so there is a surplus.",
         "Surplus = 40 − 20 = 20 tickets."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.surplus-shortage"
     },
     {
       "key": "eco100.t2-l4",
@@ -468,7 +487,8 @@
         null,
         "Complements are about related goods, not income.",
         "Demand for a luxury rises strongly with income."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-d"
     },
     {
       "key": "eco100.t2-e1",
@@ -492,7 +512,8 @@
         null,
         "The cyclone reduces supply.",
         "Quantity falls in this case, because supply fell."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.comparative-statics"
     },
     {
       "key": "eco100.t2-e2",
@@ -504,7 +525,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w2.determinants-s"
     },
     {
       "key": "eco100.t2-e3",
@@ -528,7 +550,8 @@
         "Only true if supply shifts by more than demand.",
         null,
         "Quantity is certain: both shifts increase it."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.comparative-statics"
     },
     {
       "key": "eco100.t2-e4",
@@ -547,7 +570,8 @@
         "Set Qd = Qs: 100 − 4P = 20 + 4P.",
         "80 = 8P, so P = 10.",
         "Q = 100 − 4(10) = 60."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.equilibrium"
     },
     {
       "key": "eco100.t2-e5",
@@ -571,7 +595,116 @@
         "Producers’ costs did not change.",
         "The news makes people want chips less, not more.",
         "The price did not change first, so the curve shifts."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w2.determinants-d"
+    },
+    {
+      "key": "eco100.w2-warm-market",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A market has to be a physical place with stalls.",
+      "explanation": "An online app or the share market is a market too. It only needs buyers and sellers.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.market"
+    },
+    {
+      "key": "eco100.w2-warm-demand",
+      "week": 2,
+      "type": "tf",
+      "prompt": "The demand curve slopes downwards.",
+      "explanation": "People buy more when the price is lower.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.demand"
+    },
+    {
+      "key": "eco100.w2-warm-move-shift-d",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A change in the price of coffee causes a movement along the demand curve for coffee.",
+      "explanation": "Its own price is on the graph's axis, so you move along the curve.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.move-shift-d"
+    },
+    {
+      "key": "eco100.w2-warm-determinants-d",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Tea and coffee are substitutes.",
+      "explanation": "Many people drink one in place of the other.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.determinants-d"
+    },
+    {
+      "key": "eco100.w2-warm-supply",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Sellers usually offer more when the price is higher.",
+      "explanation": "A higher price makes it more rewarding to produce and sell.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.supply"
+    },
+    {
+      "key": "eco100.w2-warm-determinants-s",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A rise in the cost of flour shifts the supply of bread to the right.",
+      "explanation": "Higher costs make baking less rewarding, so supply shifts left.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.determinants-s"
+    },
+    {
+      "key": "eco100.w2-warm-equilibrium",
+      "week": 2,
+      "type": "tf",
+      "prompt": "At the equilibrium price, the amount buyers want equals the amount sellers offer.",
+      "explanation": "That is what equilibrium means.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.equilibrium"
+    },
+    {
+      "key": "eco100.w2-warm-surplus-shortage",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A price above equilibrium causes a surplus.",
+      "explanation": "Sellers offer more than buyers want at that price.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.surplus-shortage"
+    },
+    {
+      "key": "eco100.w2-warm-comparative-statics",
+      "week": 2,
+      "type": "tf",
+      "prompt": "When demand increases, both price and quantity rise.",
+      "explanation": "Demand shifts move price and quantity in the same direction.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w2.comparative-statics"
     }
   ]
 }

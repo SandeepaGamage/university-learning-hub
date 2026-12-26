@@ -34,6 +34,82 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You text a friend, \"Fine.\" You mean \"Yes, that's OK.\" They read it as \"I'm angry with you.\" The word arrived perfectly. The **meaning** did not."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **communication** is not just sending words. It works only when the other person ends up with the **same meaning** you had. Words, tone, faces and the situation all help build that meaning."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Did they communicate?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A manager emails, \"Please finish it ASAP.\" Ravi thinks that means this week. The manager meant today."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Was a message sent?** Yes."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Was it received?** Yes, Ravi read it."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Was the meaning shared?** No. \"ASAP\" meant two different things."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The message arrived, but the communication failed. \"Please finish it by 5 pm today\" would have worked."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Your friend says \"I'm OK\" with tears in their eyes. What tells you the real meaning?",
+            "options": [
+              {
+                "text": "Mostly the nonverbal signs",
+                "correct": true,
+                "feedback": "Faces, tone and posture carry meaning too."
+              },
+              {
+                "text": "Only the words",
+                "feedback": "The words say one thing, but the tears say another."
+              },
+              {
+                "text": "Nothing, you can't know",
+                "feedback": "The tears are a strong sign that something is wrong."
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
           "text": "Most people think communication is just “sending a message”. Your lecture shows it is much more than that. Start with the main definition, because it could easily be tested:"
         },
@@ -107,6 +183,22 @@
               "text": "These four descriptions match the three models you will learn later: **transmission** (description 1), **interaction** (description 2) and **transaction** (descriptions 3 and 4). Remembering this link makes both lists easier."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Communication = creating shared meaning, not just sending words.",
+                "It uses verbal and nonverbal signs.",
+                "The context changes what a message means."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -117,6 +209,55 @@
       "summary": "Good communicators are clear about their purpose and meaning, organise and frame the message for the receiver and context, choose media wisely, and make it easy for receivers to respond.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what communication is](/units/gbu100/lessons/gbu100.w1.define)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two people ask you for a lift. One says, \"So... are you driving today, maybe?\" The other says, \"Could you drop me at the station at 5?\" You can answer the second person straight away."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **purposeful** communication means knowing **why** you're writing or speaking before you start, and making it easy for the other person to understand and reply."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What should you decide first, before writing an email?",
+            "options": [
+              {
+                "text": "What you want to happen after they read it",
+                "correct": true,
+                "feedback": "That is your purpose. Everything else follows from it."
+              },
+              {
+                "text": "Which font to use",
+                "feedback": "That comes much later, if it matters at all."
+              },
+              {
+                "text": "How long it should be",
+                "feedback": "The length depends on the purpose."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "In business, you usually communicate for a **reason**: to inform, persuade, request, apologise, sell. “Purposeful communication” means planning your message around that reason. Your slide gives these principles:"
@@ -194,6 +335,22 @@
               "text": "“Hi Priya, could we move the ABC Ltd client meeting from Tuesday 10 am to Wednesday 2 pm or Thursday 9 am? The client’s report won’t be ready until Tuesday afternoon. Could you let me know which time suits you by Friday? Thanks, Sam.”"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Know your reason first.",
+                "Make the message fit the receiver and the situation.",
+                "Make it easy to reply. If people misunderstand, improve the message."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -204,6 +361,87 @@
       "summary": "Communication includes body language, speaking, writing, graphics, managing, persuading and negotiating. Eunson (2017) names six types: intrapersonal, interpersonal, group, organisational, public/mass and intercultural.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what communication is](/units/gbu100/lessons/gbu100.w1.define)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "On the way to work you tell yourself, \"Stay calm today.\" At work you chat with one colleague, then join a team meeting. At night you watch the news with a million other people. That is four kinds of communication in one day."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the six **types** are mostly about **how many people** are involved, from just you, to two people, to a team, to everyone."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Name the type",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A shop owner gives a one-on-one review to a staff member, then writes a post that thousands will read."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**The review:** two people, so it is interpersonal."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**The post:** a very large audience, so it is mass communication."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Count the people first, and the type is usually clear."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You practise a speech silently in your head. What type is this?",
+            "options": [
+              {
+                "text": "Interpersonal",
+                "feedback": "That needs another person."
+              },
+              {
+                "text": "Group",
+                "feedback": "Nobody else is taking part."
+              },
+              {
+                "text": "Intrapersonal",
+                "correct": true,
+                "feedback": "\"Intra\" means within. You are talking to yourself."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -345,6 +583,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Intra = inside yourself. Inter = between people.",
+                "The types run from yourself up to a whole society or different cultures.",
+                "Almost every job skill involves communication."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -355,6 +609,51 @@
       "summary": "Communication (no “s”) is the study of transferring meaning; communications (with “s”) is the study of transferring data through technology. Priestley’s paradox: the more we elaborate our means of communication, the less we actually communicate.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [communication as shared meaning](/units/gbu100/lessons/gbu100.w1.define)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your family group chat has 300 unread messages. Somewhere in there your cousin changed the dinner date. You turn up on the wrong night. More messages than ever, and less understanding."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **Priestley's paradox** says that the more ways we have to communicate, the **less** we may really understand each other. A **paradox** sounds wrong but has truth in it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which one is \"communications\" with an \"s\"?",
+            "options": [
+              {
+                "text": "A satellite sending phone signals",
+                "correct": true,
+                "feedback": "It is about moving data. That is the \"s\" version."
+              },
+              {
+                "text": "Two friends talking about a problem",
+                "feedback": "That is about meaning, so it is communication without the \"s\"."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Communication vs Communications",
@@ -440,6 +739,22 @@
               "text": "A team has Slack, email, Teams and WhatsApp. A deadline change is posted in one channel, and half the team misses it. More technology; worse communication. That is Priestley’s paradox in action."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Communication = sharing meaning. Communications = moving data.",
+                "Priestley: more technology can mean less real communication.",
+                "In theory it should get better. In practice it can get worse."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -450,6 +765,93 @@
       "summary": "Transmission models (Shannon-Weaver, Berlo’s SMCR) see communication as one-way; interaction models (Osgood-Schramm) add turn-taking feedback, context and fields of experience; transaction models (Barnlund) see people sending and receiving at the same time and co-creating meaning.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what communication is](/units/gbu100/lessons/gbu100.w1.define)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of three things. A radio speaks and you just listen. A game of tennis: I hit, you hit back. A dance: you both move at the same time and react to each other. These are the three models."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **transmission** is the radio (one way). **Interaction** is tennis (taking turns). **Transaction** is the dance (both at once)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which model fits?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A train announcement, an email chat with a client, and a face-to-face negotiation."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Announcement:** one way, and you can't answer. Transmission."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Email chat:** you take turns. Interaction."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Negotiation:** you talk and watch faces at the same time. Transaction."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask: one way, taking turns, or both at once?"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You send a text, wait, and your friend replies. Which model fits best?",
+            "options": [
+              {
+                "text": "Transmission",
+                "feedback": "That has no reply built in."
+              },
+              {
+                "text": "Interaction",
+                "correct": true,
+                "feedback": "You take turns, and the reply is the feedback."
+              },
+              {
+                "text": "Transaction",
+                "feedback": "That is when both send and receive at the same time."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "A **model** is a simplified picture of how something works. Communication is complicated, so researchers drew models to explain it. Your lecture covers three families of models, from the simplest to the most realistic. The lecture objectives ask you to know the **theories in each model**, where each **applies in real life**, and its **limitations**."
@@ -657,6 +1059,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Transmission: one way (Shannon-Weaver, Berlo).",
+                "Interaction: taking turns, with feedback (Osgood-Schramm).",
+                "Transaction: both at once, making meaning together (Barnlund)."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -667,6 +1085,82 @@
       "summary": "Academic integrity means acting with honesty, trust, fairness, respect and responsibility; plagiarism, cheating, fabrication, collusion, self-plagiarism, unauthorised AI and contract cheating undermine it and can lead to penalties up to expulsion.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You spend a weekend making a poster. A classmate photographs it, puts their name on it and gets the top mark. How would you feel? Academic integrity is the set of rules that stops this."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **academic integrity** means being **honest** about whose work and whose ideas you are using. If it's yours, do it yourself. If it came from someone else, say so."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Is this allowed?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Lena finds a great sentence on a website and pastes it into her essay. She plans to say nothing."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Whose words are they?** The website author's."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Has she said so?** No. That is plagiarism."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**How can she fix it?** Put it in her own words, or use quotation marks, and cite the source both ways."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Using sources is fine. Hiding them is not."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Two students write one report together and each hands it in as their own individual work. What is this?",
+            "options": [
+              {
+                "text": "Collusion",
+                "correct": true,
+                "feedback": "They worked together on something that had to be done alone."
+              },
+              {
+                "text": "Good teamwork",
+                "feedback": "It would be fine for a group task, but this one is individual."
+              },
+              {
+                "text": "Self-plagiarism",
+                "feedback": "That means reusing your own earlier work."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -831,6 +1325,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Five values: honesty, trust, fairness, respect, responsibility.",
+                "Cite your sources, and do individual work alone.",
+                "Reusing your own old assignment also counts as misconduct."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -841,6 +1351,44 @@
       "summary": "Time management means working smarter: set SMART goals, prioritise with the Urgent/Important matrix, manage interruptions, beat procrastination and schedule in six steps.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "On Sunday night you have an essay, a quiz and a messy room. You clean the room for three hours. The room looks great. The essay is due at 9 am. You were busy, but not with the right thing."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **time management** isn't about doing more things. It is about doing the **right** things first. Something can be **important** (it matters) without being **urgent** (it can't wait)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Your exam is in four weeks. Making a study plan today is...",
+            "options": [
+              {
+                "text": "Urgent and important",
+                "feedback": "It can wait a day or two, so it isn't urgent."
+              },
+              {
+                "text": "Neither",
+                "feedback": "It matters for your result, so it is important."
+              },
+              {
+                "text": "Important but not urgent",
+                "correct": true,
+                "feedback": "It matters a lot, but nothing breaks today. This is the kind of task people forget."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Time management",
@@ -1117,6 +1665,22 @@
             {
               "type": "paragraph",
               "text": "Before class, go to your Moodle account and find out what assessments are due this semester. (Good practice for steps 1 and 2 of scheduling!)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Set SMART goals, prioritise, manage interruptions, avoid delays, schedule.",
+                "Urgent = can't wait. Important = really matters.",
+                "Make time for the important things before they become urgent."
+              ]
             }
           ]
         }

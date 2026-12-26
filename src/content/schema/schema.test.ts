@@ -27,7 +27,7 @@ describe('bundled content matches the structure schemas', () => {
     expect((await repo.listQuizzes('gbu100')).find((q) => q.id === 'gbu100.q3')?.weekNumbers).toEqual([6, 7, 8])
     expect((await repo.listQuizzes('hrm200')).find((q) => q.id === 'hrm200.q2')?.weekNumbers).toEqual([1, 2, 3, 4, 5])
     expect((await repo.listQuizzes('acc100')).find((q) => q.id === 'acc100.q2')?.weekNumbers).toEqual([3, 4, 5])
-    expect((await repo.listQuestions('eco100')).length).toBe(132 + 45)
+    expect((await repo.listQuestions('eco100')).length).toBe(132 + 45 + 61)
   })
 })
 

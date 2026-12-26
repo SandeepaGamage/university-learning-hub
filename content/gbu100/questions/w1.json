@@ -24,7 +24,8 @@
         null,
         "That is only the transmission model; the definition includes sending AND receiving.",
         "Communication includes spoken and nonverbal messages, not only written ones."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.define"
     },
     {
       "key": "gbu100.t1-2",
@@ -48,7 +49,8 @@
         "This is one of the four descriptions.",
         null,
         "This is one of the four descriptions."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.define"
     },
     {
       "key": "gbu100.t1-3",
@@ -60,7 +62,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w1.priestley"
     },
     {
       "key": "gbu100.t1-4",
@@ -84,7 +87,8 @@
         "This is the “theory” line on the graph, which the paradox says does NOT happen in practice.",
         "This is not what the paradox is about.",
         "Irreversibility is one of Barnlund’s principles, not Priestley’s paradox."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.priestley"
     },
     {
       "key": "gbu100.t1-5",
@@ -108,7 +112,8 @@
         null,
         "Group communication needs a group.",
         "Organisational communication happens within and by an organisation."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.types"
     },
     {
       "key": "gbu100.t1-6",
@@ -132,7 +137,8 @@
         "These are forms/channels, not Eunson’s six types.",
         "These are the three MODELS of communication.",
         "These are the three goals of interpersonal communication (Topic 2)."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.types"
     },
     {
       "key": "gbu100.t1-7",
@@ -156,7 +162,8 @@
         null,
         "The channel carries the message; noise interferes with it.",
         "Co-creation of meaning belongs to the transaction model."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.models"
     },
     {
       "key": "gbu100.t1-8",
@@ -180,7 +187,8 @@
         null,
         "Not Berlo’s elements.",
         "Culture is a factor affecting source and receiver, not one of the four letters."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.models"
     },
     {
       "key": "gbu100.t1-9",
@@ -204,7 +212,8 @@
         "Encoding and decoding appear in both.",
         null,
         "Both models have senders and receivers."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.models"
     },
     {
       "key": "gbu100.t1-10",
@@ -228,7 +237,8 @@
         "SMCR is a linear transmission model.",
         "Interaction involves taking turns, not simultaneous sending and receiving.",
         null
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.models"
     },
     {
       "key": "gbu100.t1-11",
@@ -240,7 +250,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w1.models"
     },
     {
       "key": "gbu100.t1-12",
@@ -259,7 +270,8 @@
         "Interaction = two-way, turn-taking with feedback",
         "Transaction = simultaneous, meaning co-created in context",
         "Bonus: links a theorist to each model"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.models"
     },
     {
       "key": "gbu100.t1-13",
@@ -283,7 +295,8 @@
         null,
         "The opposite: enable receivers to respond.",
         "Framing for the receiver often means AVOIDING jargon."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.purposeful"
     },
     {
       "key": "gbu100.t1-14",
@@ -307,7 +320,8 @@
         "These are not the TEQSA values.",
         "These relate to persuasion (Topic 5).",
         "These are the four Cs of effective writing (Topic 4)."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.integrity"
     },
     {
       "key": "gbu100.t1-15",
@@ -331,7 +345,8 @@
         null,
         "Fabrication is making up information or data.",
         "Contract cheating is getting someone else (often paid) to do your work."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.integrity"
     },
     {
       "key": "gbu100.t1-16",
@@ -343,7 +358,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w1.integrity"
     },
     {
       "key": "gbu100.t1-17",
@@ -367,7 +383,8 @@
         null,
         "Not a listed penalty.",
         "Not a listed penalty."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.integrity"
     },
     {
       "key": "gbu100.t1-18",
@@ -391,7 +408,8 @@
         null,
         "Not the lecture’s term.",
         "Not the lecture’s term."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.time"
     },
     {
       "key": "gbu100.t1-19",
@@ -415,7 +433,8 @@
         null,
         "Q3 is urgent but not important (often other people’s priorities).",
         "Q4 is neither urgent nor important (time wasters)."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.time"
     },
     {
       "key": "gbu100.t1-20",
@@ -439,7 +458,8 @@
         null,
         "This is the last step (6).",
         "This is step 4."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.time"
     },
     {
       "key": "gbu100.t1-21",
@@ -456,7 +476,8 @@
         "Recognise you are procrastinating",
         "Work out why",
         "At least two anti-procrastination strategies (rewards, someone checks up, consequences, unpleasant work first, get organised)"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w1.time"
     },
     {
       "key": "gbu100.t1-22",
@@ -468,7 +489,92 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w1.time"
+    },
+    {
+      "key": "gbu100.w1-warm-define",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Tone of voice and facial expressions are part of communication.",
+      "explanation": "The definition covers verbal and nonverbal symbols and signs.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w1.define"
+    },
+    {
+      "key": "gbu100.w1-warm-purposeful",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Asking a clear question and giving a deadline makes it easier for someone to reply.",
+      "explanation": "\"Enable receivers to respond\" is one of the principles.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w1.purposeful"
+    },
+    {
+      "key": "gbu100.w1-warm-types",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A chat between you and your supervisor is interpersonal communication.",
+      "explanation": "\"Inter\" means between people.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w1.types"
+    },
+    {
+      "key": "gbu100.w1-warm-priestley",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Priestley's paradox says that more ways to communicate can lead to less real communication.",
+      "explanation": "More messages do not always mean more understanding.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w1.priestley"
+    },
+    {
+      "key": "gbu100.w1-warm-models",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A radio broadcast is a good example of the transmission model.",
+      "explanation": "The message goes one way and listeners can't reply.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w1.models"
+    },
+    {
+      "key": "gbu100.w1-warm-integrity",
+      "week": 1,
+      "type": "tf",
+      "prompt": "You should say where an idea came from, even if you put it in your own words.",
+      "explanation": "The idea still belongs to someone else, so you cite it.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w1.integrity"
+    },
+    {
+      "key": "gbu100.w1-warm-time",
+      "week": 1,
+      "type": "tf",
+      "prompt": "A task can be important without being urgent.",
+      "explanation": "Planning your revision early is a good example.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w1.time"
     }
   ]
 }

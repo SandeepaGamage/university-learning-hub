@@ -726,6 +726,102 @@
         "One sensible advantage or disadvantage"
       ],
       "sourceRef": "Topic 6 Activity, Q3.1"
+    },
+    {
+      "key": "gbu100.w6-warm-technology",
+      "week": 6,
+      "type": "tf",
+      "prompt": "Bad news to an employee is better given face to face than by text.",
+      "explanation": "It is sensitive, and the person may need to ask questions.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.technology"
+    },
+    {
+      "key": "gbu100.w6-warm-sync-async",
+      "week": 6,
+      "type": "tf",
+      "prompt": "Email is asynchronous.",
+      "explanation": "The receiver can read it and reply whenever it suits them.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.sync-async"
+    },
+    {
+      "key": "gbu100.w6-warm-devices-internet",
+      "week": 6,
+      "type": "tf",
+      "prompt": "You need an Internet connection to reach files that are only in the cloud.",
+      "explanation": "They are stored on computers somewhere else.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.devices-internet"
+    },
+    {
+      "key": "gbu100.w6-warm-email",
+      "week": 6,
+      "type": "tf",
+      "prompt": "A clear subject line tells the reader what the email is about.",
+      "explanation": "It helps them find it and answer it.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.email"
+    },
+    {
+      "key": "gbu100.w6-warm-other-channels",
+      "week": 6,
+      "type": "tf",
+      "prompt": "On a website, the most important information should come first.",
+      "explanation": "Readers scan and often leave after a few lines.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.other-channels"
+    },
+    {
+      "key": "gbu100.w6-warm-social-media",
+      "week": 6,
+      "type": "tf",
+      "prompt": "On social media, ordinary users can create content.",
+      "explanation": "That is the key idea of Web 2.0.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.social-media"
+    },
+    {
+      "key": "gbu100.w6-warm-platforms",
+      "week": 6,
+      "type": "tf",
+      "prompt": "A QR code can take you straight to a web page.",
+      "explanation": "You scan it with your phone's camera.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.platforms"
+    },
+    {
+      "key": "gbu100.w6-warm-issues",
+      "week": 6,
+      "type": "tf",
+      "prompt": "Most electronic messages should not be thought of as private.",
+      "explanation": "They can be copied, forwarded and stored.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w6.issues"
     }
   ]
 }

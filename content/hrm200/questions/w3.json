@@ -13,7 +13,8 @@
       "sourceRef": "Topic 3 activity (RetailCo), Steps 2–3",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "• Laws: Fair Work Act 2009 (including the NES), the relevant Modern Award (e.g. General Retail Industry Award) and the employment contract. The Fair Work Ombudsman portal explains how they apply.\n• Lawful? Casuals have no guaranteed hours, but RetailCo must follow Award rules on roster changes and consultation, must pay all wages and entitlements actually owed, and cannot use the cut to punish the employee or avoid casual conversion rights. A long-serving, regular casual may be able to claim unfair dismissal if the cut effectively ends the job.\n• Risks: FWO enforcement, back-pay and penalties, unfair dismissal or general protections claims, reputational damage, low morale.\n• Advice: consult the employee, explain the business reason, give proper notice under the Award, consider alternatives, pay everything owed, document the process, and create a proactive rostering policy."
+      "modelAnswer": "• Laws: Fair Work Act 2009 (including the NES), the relevant Modern Award (e.g. General Retail Industry Award) and the employment contract. The Fair Work Ombudsman portal explains how they apply.\n• Lawful? Casuals have no guaranteed hours, but RetailCo must follow Award rules on roster changes and consultation, must pay all wages and entitlements actually owed, and cannot use the cut to punish the employee or avoid casual conversion rights. A long-serving, regular casual may be able to claim unfair dismissal if the cut effectively ends the job.\n• Risks: FWO enforcement, back-pay and penalties, unfair dismissal or general protections claims, reputational damage, low morale.\n• Advice: consult the employee, explain the business reason, give proper notice under the Award, consider alternatives, pay everything owed, document the process, and create a proactive rostering policy.",
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-m1",
@@ -38,7 +39,8 @@
         null,
         "Policies are not a source of law.",
         "Enterprise agreements are industrial instruments built on the legislative framework."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.why-law"
     },
     {
       "key": "hrm200.t3-m2",
@@ -63,7 +65,8 @@
         null,
         "Not related.",
         "WHS regulations cover safety."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.why-law"
     },
     {
       "key": "hrm200.t3-m3",
@@ -88,7 +91,8 @@
         null,
         "The NES are statutory minimums.",
         "Awards are industrial instruments."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.why-law"
     },
     {
       "key": "hrm200.t3-m4",
@@ -113,7 +117,8 @@
         "The SDA prohibits sex discrimination and harassment.",
         null,
         "WHS laws cover health and safety."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.legislation"
     },
     {
       "key": "hrm200.t3-t1",
@@ -126,7 +131,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 4",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.why-law"
     },
     {
       "key": "hrm200.t3-m5",
@@ -151,7 +157,8 @@
         null,
         "No law requires these questions.",
         "Employment type does not change discrimination law."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.recruitment-law"
     },
     {
       "key": "hrm200.t3-m6",
@@ -176,7 +183,8 @@
         null,
         "Height is not genuinely needed, so it is not a genuine requirement.",
         "Reasonable management action relates to bullying law."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.recruitment-law"
     },
     {
       "key": "hrm200.t3-m7",
@@ -201,7 +209,8 @@
         "Not related.",
         "Not related.",
         "Not related."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.recruitment-law"
     },
     {
       "key": "hrm200.t3-t2",
@@ -214,7 +223,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 8",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w3.recruitment-law"
     },
     {
       "key": "hrm200.t3-t3",
@@ -227,7 +237,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 8",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.recruitment-law"
     },
     {
       "key": "hrm200.t3-m8",
@@ -252,7 +263,8 @@
         null,
         "FWC approval is not required.",
         "No such allowance exists in the lecture."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.privacy"
     },
     {
       "key": "hrm200.t3-m9",
@@ -277,7 +289,8 @@
         null,
         "It is an EU law.",
         "Not related."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.privacy"
     },
     {
       "key": "hrm200.t3-m10",
@@ -302,7 +315,8 @@
         null,
         "Grievance procedures are still needed.",
         "Complaints must still be promptly investigated."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.training-law"
     },
     {
       "key": "hrm200.t3-t4",
@@ -315,7 +329,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 10",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.training-law"
     },
     {
       "key": "hrm200.t3-m11",
@@ -340,7 +355,8 @@
         null,
         "The NES are statutory minimums like leave and notice.",
         "An HRIS report type."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.contracts"
     },
     {
       "key": "hrm200.t3-m12",
@@ -365,7 +381,8 @@
         null,
         "Part-time employees also get NES entitlements (pro rata).",
         "HR cannot override the law."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.contracts"
     },
     {
       "key": "hrm200.t3-m13",
@@ -391,7 +408,8 @@
         "40 is the US standard week, not the NES.",
         "Not the NES figure."
       ],
-      "fixedOrder": true
+      "fixedOrder": true,
+      "reviseLessonKey": "hrm200.w3.nes"
     },
     {
       "key": "hrm200.t3-m14",
@@ -416,7 +434,8 @@
         "Notice of termination is in the NES.",
         null,
         "The FWIS is in the NES."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.nes"
     },
     {
       "key": "hrm200.t3-t5",
@@ -429,7 +448,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 13",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.nes"
     },
     {
       "key": "hrm200.t3-t6",
@@ -442,7 +462,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 13",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w3.nes"
     },
     {
       "key": "hrm200.t3-m15",
@@ -467,7 +488,8 @@
         null,
         "Safe Work Australia develops policy; it is not the duty holder.",
         "Unions do not hold the employer’s duty."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.whs"
     },
     {
       "key": "hrm200.t3-m16",
@@ -492,7 +514,8 @@
         null,
         "WHS covers all workers.",
         "Psychosocial hazards are also covered."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.whs"
     },
     {
       "key": "hrm200.t3-m17",
@@ -517,7 +540,8 @@
         null,
         "These conditions are a hazard, not a fair management process.",
         "Not related."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.whs"
     },
     {
       "key": "hrm200.t3-t7",
@@ -530,7 +554,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 14",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.whs"
     },
     {
       "key": "hrm200.t3-m18",
@@ -555,7 +580,8 @@
         null,
         "Reasonable management action is not bullying.",
         "A disagreement alone is not bullying."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.bullying-harassment"
     },
     {
       "key": "hrm200.t3-m19",
@@ -580,7 +606,8 @@
         null,
         "Orders are for real bullying.",
         "Nothing sexual is involved."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.bullying-harassment"
     },
     {
       "key": "hrm200.t3-m20",
@@ -605,7 +632,8 @@
         null,
         "Not a defence.",
         "That would be victimisation and unlawful."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.bullying-harassment"
     },
     {
       "key": "hrm200.t3-t8",
@@ -618,7 +646,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 16",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w3.bullying-harassment"
     },
     {
       "key": "hrm200.t3-m21",
@@ -643,7 +672,8 @@
         "This is a required step.",
         "This is a required step.",
         null
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.discipline"
     },
     {
       "key": "hrm200.t3-m22",
@@ -668,7 +698,8 @@
         null,
         "Formal warnings are part of the process.",
         "Decisions must rest on objective documentation."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.discipline"
     },
     {
       "key": "hrm200.t3-m23",
@@ -693,7 +724,8 @@
         null,
         "The procedure may exist; the problem is retaliation.",
         "Not the main breach."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.discipline"
     },
     {
       "key": "hrm200.t3-m24",
@@ -718,7 +750,8 @@
         null,
         "FWC authorisation is the requirement.",
         "Not related."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.discipline"
     },
     {
       "key": "hrm200.t3-t9",
@@ -731,7 +764,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 21",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.discipline"
     },
     {
       "key": "hrm200.t3-m25",
@@ -756,7 +790,8 @@
         null,
         "The 6-month period applies only to employers with 15 or more employees.",
         "Not true."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-m26",
@@ -781,7 +816,8 @@
         null,
         "Compensation is capped.",
         "Not the remedy listed."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-n1",
@@ -800,7 +836,8 @@
       "steps": [
         "Cap = six months’ pay.",
         "84,000 × 6/12 = $42,000."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-m27",
@@ -825,7 +862,8 @@
         null,
         "Redundancy is about the job no longer being needed.",
         "A minor mistake is not serious misconduct."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-m28",
@@ -850,7 +888,8 @@
         null,
         "Serious misconduct excludes redundancy pay.",
         "Serious misconduct allows dismissal without notice."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-m29",
@@ -875,7 +914,8 @@
         null,
         "Replacing the person means the job still exists.",
         "Choosing by age would be discrimination."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-m30",
@@ -900,7 +940,8 @@
         null,
         "Not applicable to a small business.",
         "Not applicable."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-n2",
@@ -919,7 +960,8 @@
       "steps": [
         "Service band: 4 to under 5 years → 8 weeks.",
         "8 × $1,500 = $12,000."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-t10",
@@ -932,7 +974,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 27",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-t11",
@@ -945,7 +988,8 @@
       "sourceRef": "Tests Topic 3 lecture, slide 22",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w3.termination"
     },
     {
       "key": "hrm200.t3-s1",
@@ -958,7 +1002,8 @@
       "sourceRef": "Tests Topic 3 lecture, slides 17, 23–24",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "• Risk: an unfair dismissal claim (if the employee has served the minimum employment period). Even with a valid reason (capacity), a flawed process can make the dismissal harsh, unjust or unreasonable. Remedies include reinstatement or compensation up to six months’ pay.\n• What HR should have done: document performance objectively; give specific feedback and formal warnings; allow reasonable time to improve; notify the employee of the specific concerns; give a genuine chance to respond; allow a support person; base the final decision on evidence; give NES notice or pay in lieu and correct final pay."
+      "modelAnswer": "• Risk: an unfair dismissal claim (if the employee has served the minimum employment period). Even with a valid reason (capacity), a flawed process can make the dismissal harsh, unjust or unreasonable. Remedies include reinstatement or compensation up to six months’ pay.\n• What HR should have done: document performance objectively; give specific feedback and formal warnings; allow reasonable time to improve; notify the employee of the specific concerns; give a genuine chance to respond; allow a support person; base the final decision on evidence; give NES notice or pay in lieu and correct final pay.",
+      "reviseLessonKey": "hrm200.w3.discipline"
     },
     {
       "key": "hrm200.t3-s2",
@@ -971,7 +1016,140 @@
       "sourceRef": "Tests Topic 3 lecture, slide 5",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "1. Legislation: Acts of Parliament, e.g. Fair Work Act 2009 (Cth).\n2. Common law: judge-made rules, e.g. the implied duty of mutual trust and confidence in contracts.\n3. Industrial instruments: Modern Awards (e.g. General Retail Industry Award) and Enterprise Agreements.\n4. National Employment Standards: statutory minimums, e.g. annual leave, notice of termination."
+      "modelAnswer": "1. Legislation: Acts of Parliament, e.g. Fair Work Act 2009 (Cth).\n2. Common law: judge-made rules, e.g. the implied duty of mutual trust and confidence in contracts.\n3. Industrial instruments: Modern Awards (e.g. General Retail Industry Award) and Enterprise Agreements.\n4. National Employment Standards: statutory minimums, e.g. annual leave, notice of termination.",
+      "reviseLessonKey": "hrm200.w3.why-law"
+    },
+    {
+      "key": "hrm200.w3-warm-why-law",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A contract can give you more than the legal minimum.",
+      "explanation": "It just can't give you less.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.why-law"
+    },
+    {
+      "key": "hrm200.w3-warm-legislation",
+      "week": 3,
+      "type": "tf",
+      "prompt": "The Privacy Act is about protecting personal information.",
+      "explanation": "It covers how information is collected, stored and shared.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.legislation"
+    },
+    {
+      "key": "hrm200.w3-warm-recruitment-law",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Asking a job applicant whether they plan to have children is usually unlawful.",
+      "explanation": "It has nothing to do with the job.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.recruitment-law"
+    },
+    {
+      "key": "hrm200.w3-warm-privacy",
+      "week": 3,
+      "type": "tf",
+      "prompt": "In NSW, employers must give written notice before monitoring staff.",
+      "explanation": "The Workplace Surveillance Act 2005 requires it.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.privacy"
+    },
+    {
+      "key": "hrm200.w3-warm-training-law",
+      "week": 3,
+      "type": "tf",
+      "prompt": "An employer can be held responsible for harassment by one of its employees.",
+      "explanation": "This is vicarious liability.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.training-law"
+    },
+    {
+      "key": "hrm200.w3-warm-contracts",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Pay written in a contract is an express term.",
+      "explanation": "Express terms are clearly stated.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.contracts"
+    },
+    {
+      "key": "hrm200.w3-warm-nes",
+      "week": 3,
+      "type": "tf",
+      "prompt": "An employer can offer less than the NES if the worker agrees.",
+      "explanation": "The NES is a minimum, and nobody can sign it away.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.nes"
+    },
+    {
+      "key": "hrm200.w3-warm-whs",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Employers must also protect workers' mental health.",
+      "explanation": "WHS rules now cover psychosocial hazards.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.whs"
+    },
+    {
+      "key": "hrm200.w3-warm-bullying-harassment",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Fair feedback about poor work, given privately and respectfully, is not bullying.",
+      "explanation": "It is reasonable management action.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.bullying-harassment"
+    },
+    {
+      "key": "hrm200.w3-warm-discipline",
+      "week": 3,
+      "type": "tf",
+      "prompt": "An employee should be able to give their side before a decision is made.",
+      "explanation": "That is part of procedural fairness.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.discipline"
+    },
+    {
+      "key": "hrm200.w3-warm-termination",
+      "week": 3,
+      "type": "tf",
+      "prompt": "In a genuine redundancy, the job itself is no longer needed.",
+      "explanation": "If someone else is hired to do it, it wasn't genuine.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w3.termination"
     }
   ]
 }

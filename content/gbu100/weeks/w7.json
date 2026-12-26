@@ -34,6 +34,82 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You're choosing between 50 apples and have ten seconds. You pick one that looks good and has a clear label. A recruiter with 50 applications does the same."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **professional profile** is your label. In a few lines it says **what you're good at** and **how you would help** this employer."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "From weak to strong",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Weak: \"I am a hard-working person looking for a job.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What are you good at?** Serving customers and staying calm."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is the proof?** Two years in a busy café."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**How does it help them?** Your shop gets a friendly, reliable team member."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"Friendly customer service assistant with two years in a busy café, ready to give your customers quick and calm service.\""
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What should a profile mainly tell the employer?",
+            "options": [
+              {
+                "text": "What you can bring to the job",
+                "correct": true,
+                "feedback": "Your skills are the \"assets\" in the definition."
+              },
+              {
+                "text": "What you want from the job",
+                "feedback": "They first want to know how you can help them."
+              },
+              {
+                "text": "Everything you have ever done",
+                "feedback": "It should be short and relevant."
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
           "text": "Topic 7 moves from communicating *about business* to communicating *about yourself*. When you apply for a job, the employer has never met you. Your **professional profile** is how you introduce yourself in writing, and it decides whether you get an interview."
         },
@@ -103,6 +179,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A profile highlights your skills and what you bring.",
+                "It should make a good first impression quickly.",
+                "It also helps you find jobs that suit you."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -112,6 +204,55 @@
       "summary": "Ask who the employer is, what they need and what they look for; tailor your profile and tone to each organisation (John’s two applications); use strategic self-awareness; research through job ads, company sites, blogs, recruiters’ profiles and networking.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what a professional profile is](/units/gbu100/lessons/gbu100.w7.profile)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You tell your grandmother about your weekend, and then your best friend. It's the same weekend. You just choose different parts to tell."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **tailoring** means picking the **true facts** that matter most to **this** employer. You don't change the facts. You change which ones come first."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Is tailoring your profile dishonest?",
+            "options": [
+              {
+                "text": "No, if every fact is true",
+                "correct": true,
+                "feedback": "You choose which true facts to show first."
+              },
+              {
+                "text": "Yes, you should send everyone the same one",
+                "feedback": "Different employers need different things."
+              },
+              {
+                "text": "No, you may also add skills you don't have",
+                "feedback": "That would be lying."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "In Topic 5 you learned that a presentation starts with understanding the audience. A professional profile works the same way: the “audience” is the employer, recruiter or hiring manager who will read it."
@@ -243,6 +384,22 @@
               "text": "(a) “Reconciled daily takings of up to $4,000 with no discrepancies over two years.” (b) “Thrive in fast-paced environments: I learned our new ordering app in a day and turned unhappy customers into regulars.”"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Ask who will read it and what they need.",
+                "Choose the true facts that match.",
+                "Find out more from job ads, the company's website and LinkedIn."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -252,6 +409,82 @@
       "summary": "Hard skills are job-specific or technical and come from formal training or experience; soft skills are transferable and used in any role. The lecture’s eight hard-skill categories and thirteen soft skills.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A chef knows how to cut fish. That took training. The chef also stays calm when forty orders come in at once. Both are skills, but only one would also help in an office."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **hard skills** are things you **learn to do** for a job, such as accounting or coding. **Soft skills** are **how you work**, such as teamwork, and you take them to **any** job."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Sort a nurse's skills",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Giving injections, listening, using a patient database, staying organised."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Injections:** trained and job-specific. Hard."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Database:** technical. Hard."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Listening and staying organised:** useful in any job. Soft."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask: \"Would it help in a completely different job?\" If yes, it is probably soft."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which one is a soft skill?",
+            "options": [
+              {
+                "text": "Using accounting software",
+                "feedback": "It is technical and job-specific."
+              },
+              {
+                "text": "Speaking French",
+                "feedback": "Languages are learned through training and can be tested. That is a hard skill."
+              },
+              {
+                "text": "Time management",
+                "correct": true,
+                "feedback": "It helps in any job."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Employers hire for **skills**. To write a strong profile you need to know what skills you have and how to name them. The lecture divides skills into two types."
@@ -574,6 +807,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Hard = job-specific or technical, learned through training.",
+                "Soft = transferable, useful everywhere.",
+                "The worksheet uses three types. For the quiz, use the slides' two."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -583,6 +832,55 @@
       "summary": "Promote hard skills when applying and in interviews; improve soft skills by mimicking others, reflecting and practising; the top 10 skills in demand; five steps to identify your skills; turning skills into statements.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [hard and soft skills](/units/gbu100/lessons/gbu100.w7.skills)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "\"I'm a great cook,\" says your friend. \"Really?\" you ask. \"I cooked for 30 people at my sister's wedding, and nobody left hungry.\" Now you believe it."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** don't just **name** a skill. **Prove** it with something you did, then say **how it helps** the employer."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which sentence is the most convincing?",
+            "options": [
+              {
+                "text": "I am very organised.",
+                "feedback": "Anyone can write that."
+              },
+              {
+                "text": "I planned a school event for 200 people and stayed within budget.",
+                "correct": true,
+                "feedback": "It proves the skill with real facts."
+              },
+              {
+                "text": "I have always wanted to be organised.",
+                "feedback": "That says you aren't yet."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -758,6 +1056,22 @@
               "text": "Action verbs plus numbers make your skills specific and believable."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Skill, then statement (evidence), then connection (how it helps).",
+                "Use action verbs and numbers.",
+                "Ask others which skills they see in you."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -767,6 +1081,51 @@
       "summary": "What resumes and CVs share and how they differ (length, detail, where used), the seven essential components (contact information to references), and other components to consider.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [tailoring](/units/gbu100/lessons/gbu100.w7.audience) and [how to prove a skill](/units/gbu100/lessons/gbu100.w7.identify-skills)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A film trailer shows the best two minutes. The full film shows everything. Your resume is the trailer."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **resume** is **short** and shows what matters for one job. A **CV** is **long** and lists your whole career, mostly for academic or research jobs."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You're applying for a job in a shop in Australia. What do you usually send?",
+            "options": [
+              {
+                "text": "A short resume that fits the job",
+                "correct": true,
+                "feedback": "It shows only what matters here."
+              },
+              {
+                "text": "A full CV with every course you took",
+                "feedback": "Too long for this kind of job."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1061,6 +1420,22 @@
             }
           ],
           "title": "Template in your folder"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Resume = short and focused. CV = long and complete.",
+                "Newest job first, with action verbs and numbers.",
+                "Personal interests are usually left out."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1070,6 +1445,93 @@
       "summary": "Why create an online profile (visibility, networking, personal branding, job search, expertise), why LinkedIn in particular, ten ways to improve a LinkedIn profile, and how to create one.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [your resume](/units/gbu100/lessons/gbu100.w7.resume-cv) as a starting point."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before a first date, many people look the other person up online. Employers do it too. It is better if they find something you wrote yourself."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **online profile** is a resume that is **always open** for people to find. **LinkedIn** is the best-known place for one."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A better headline",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Old: \"Student\"."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Who are you?** A second-year business student."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What are you aiming for?** Marketing."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What can you already do?** Run social media for a club."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"Business student | Aspiring marketer | Runs social media for a student club\""
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What belongs on a LinkedIn profile?",
+            "options": [
+              {
+                "text": "A clear photo, a headline and your skills",
+                "correct": true,
+                "feedback": "They help recruiters find you and trust you."
+              },
+              {
+                "text": "Party photos",
+                "feedback": "Those may suit another app, but not a professional one."
+              },
+              {
+                "text": "Complaints about your last boss",
+                "feedback": "That damages your own reputation."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1215,6 +1677,22 @@
             }
           ],
           "title": "Common mistake"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Recruiters search online, so make sure they find something good.",
+                "Photo, headline, summary, skills.",
+                "Keep it professional and up to date."
+              ]
+            }
+          ]
         }
       ]
     }

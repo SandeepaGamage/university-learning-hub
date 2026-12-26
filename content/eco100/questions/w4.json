@@ -19,7 +19,8 @@
       "steps": [
         "Accounting cost = explicit costs only = $650,000.",
         "Accounting profit = 750,000 − 650,000 = $100,000."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.econ-profit"
     },
     {
       "key": "eco100.t4-w1b",
@@ -38,7 +39,8 @@
       "steps": [
         "Economic cost = explicit + implicit = 650,000 + 120,000 (the salary given up) = $770,000.",
         "Economic profit = 750,000 − 770,000 = −$20,000."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.econ-profit"
     },
     {
       "key": "eco100.t4-w1c",
@@ -63,7 +65,8 @@
         null,
         "Break-even would need economic profit of exactly zero.",
         "Tax is not needed to compare revenue with economic cost."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.econ-profit"
     },
     {
       "key": "eco100.t4-w2",
@@ -76,7 +79,8 @@
       "sourceRef": "Week 4 workshop, Q2",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w4.econ-profit"
     },
     {
       "key": "eco100.t4-w3a",
@@ -96,7 +100,8 @@
         "TFC = TC at 0 output = $50.",
         "TVC at Q = 3 = 125 − 50 = $75.",
         "AVC = TVC ÷ Q = 75 ÷ 3 = $25."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
     },
     {
       "key": "eco100.t4-w3b",
@@ -115,7 +120,8 @@
       "steps": [
         "MC = ΔTC ÷ ΔQ.",
         "= (250 − 195) ÷ (6 − 5) = $55."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
     },
     {
       "key": "eco100.t4-w4",
@@ -140,7 +146,8 @@
         null,
         "They describe different time periods and causes.",
         "Diminishing returns need a fixed input, which only exists in the short run."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.diminishing"
     },
     {
       "key": "eco100.t4-w5",
@@ -165,7 +172,8 @@
         null,
         "Zero economic profit is fine: the owner is doing as well as their next-best option.",
         "Accounting profit is usually positive when economic profit is zero."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.econ-profit"
     },
     {
       "key": "eco100.t4-w6a",
@@ -184,7 +192,8 @@
       "steps": [
         "TC at Q = 4 = FC + VC = 50 + 56 = $106.",
         "ATC = TC ÷ Q = 106 ÷ 4 = $26.50."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.curves"
     },
     {
       "key": "eco100.t4-w6b",
@@ -203,7 +212,8 @@
       "steps": [
         "MC = ΔVC (or ΔTC) ÷ ΔQ.",
         "= 90 − 56 = $34."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
     },
     {
       "key": "eco100.t4-w6c",
@@ -222,7 +232,8 @@
       "steps": [
         "AFC = FC ÷ Q.",
         "= 50 ÷ 5 = $10."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
     },
     {
       "key": "eco100.t4-w7",
@@ -242,7 +253,8 @@
         "TR = P × Q = 6 × 150 = $900.",
         "TC = TFC + TVC = 300 + 300 = $600.",
         "Profit = 900 − 600 = $300."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
     },
     {
       "key": "eco100.t4-w9",
@@ -267,7 +279,8 @@
         "Bigger is only cheaper at high output, where economies of scale are used.",
         "The curves differ at 3,600.",
         "Nothing in the question says revenue is too low."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.long-run"
     },
     {
       "key": "eco100.t4-l1",
@@ -286,7 +299,8 @@
       "steps": [
         "MP = ΔTP ÷ ΔL.",
         "= 13 − 10 = 3."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.tp-ap-mp"
     },
     {
       "key": "eco100.t4-l2",
@@ -305,7 +319,8 @@
       "steps": [
         "AP = TP ÷ L.",
         "= 15 ÷ 4 = 3.75."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.tp-ap-mp"
     },
     {
       "key": "eco100.t4-l3",
@@ -330,7 +345,8 @@
         null,
         "AFC is not part of this rule.",
         "It always crosses them at their minimums."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.curves"
     },
     {
       "key": "eco100.t4-l4",
@@ -355,7 +371,8 @@
         "Variable: rises with output.",
         null,
         "Hourly casual wages rise with how busy the café is: variable."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
     },
     {
       "key": "eco100.t4-l5",
@@ -380,7 +397,8 @@
         "Constant returns are on the flat part.",
         null,
         "Diminishing returns are a short-run idea."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.long-run"
     },
     {
       "key": "eco100.t4-e1",
@@ -392,7 +410,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w4.curves"
     },
     {
       "key": "eco100.t4-e2",
@@ -411,7 +430,8 @@
         "ΔTC = 430 − 400 = $30.",
         "ΔQ = 110 − 100 = 10.",
         "MC = 30 ÷ 10 = $3 per loaf."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
     },
     {
       "key": "eco100.t4-e3",
@@ -435,7 +455,8 @@
         null,
         "Wages are explicit costs.",
         "Laptop purchases are explicit costs."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.econ-profit"
     },
     {
       "key": "eco100.t4-e4",
@@ -447,7 +468,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "eco100.w4.sr-lr"
     },
     {
       "key": "eco100.t4-e5",
@@ -465,7 +487,116 @@
       "steps": [
         "AFC = 200 ÷ 20 = $10.",
         "ATC = AFC + AVC = 10 + 15 = $25."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w4.sr-costs"
+    },
+    {
+      "key": "eco100.w4-warm-firm-profit",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A baker's working time is an input.",
+      "explanation": "Labour is one of the factors of production that goes into making bread.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.firm-profit"
+    },
+    {
+      "key": "eco100.w4-warm-econ-profit",
+      "week": 4,
+      "type": "tf",
+      "prompt": "The salary you give up to run your own business is an implicit cost.",
+      "explanation": "No money is paid out, but you have lost something of value.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.econ-profit"
+    },
+    {
+      "key": "eco100.w4-warm-production",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A production function shows how output depends on inputs.",
+      "explanation": "It works like a recipe: what you put in decides what comes out.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.production"
+    },
+    {
+      "key": "eco100.w4-warm-tp-ap-mp",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Marginal product is the extra output from one more worker.",
+      "explanation": "Marginal always means \"one more\".",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.tp-ap-mp"
+    },
+    {
+      "key": "eco100.w4-warm-diminishing",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Diminishing returns happen when at least one input, such as space, is fixed.",
+      "explanation": "Extra workers have to share the same space or machines.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.diminishing"
+    },
+    {
+      "key": "eco100.w4-warm-sr-lr",
+      "week": 4,
+      "type": "tf",
+      "prompt": "The short run always means less than one year.",
+      "explanation": "It means that at least one input is fixed, however long that lasts.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.sr-lr"
+    },
+    {
+      "key": "eco100.w4-warm-sr-costs",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Fixed costs must be paid even when nothing is produced.",
+      "explanation": "Rent is due whether or not the business sells anything.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.sr-costs"
+    },
+    {
+      "key": "eco100.w4-warm-curves",
+      "week": 4,
+      "type": "tf",
+      "prompt": "When marginal cost is below average cost, average cost is falling.",
+      "explanation": "A cheaper next unit pulls the average down.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.curves"
+    },
+    {
+      "key": "eco100.w4-warm-long-run",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Economies of scale mean the average cost falls as the firm grows.",
+      "explanation": "Costs are spread over more units, and big firms can buy in bulk.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w4.long-run"
     }
   ]
 }

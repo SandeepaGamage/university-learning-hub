@@ -45,6 +45,82 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two cafés sell the same coffee. In one, staff are trained, thanked and happy, and they remember your name. In the other, new people quit every month and your order is always wrong. The coffee machines are the same. The people make the difference."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **HRM** (human resource management) is the work of finding, training and looking after people so that **the business does well** and **the people do too**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Is this HRM?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A hotel wants happier guests. It hires friendly staff, trains them, and rewards good service."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it about people?** Yes: hiring, training and rewards."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Does it support a business goal?** Yes, happier guests."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Do the parts work together?** Yes, each one supports the others."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "This is HRM, and because the parts fit together it looks like a high-performance work system."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What makes HRM \"strategic\"?",
+            "options": [
+              {
+                "text": "It is done by a big department",
+                "feedback": "Size isn't the point."
+              },
+              {
+                "text": "It uses a lot of paperwork",
+                "feedback": "That is the old, administrative side of HR."
+              },
+              {
+                "text": "It is planned to help the business reach its goals",
+                "correct": true,
+                "feedback": "Hiring, training and rewards all point the same way as the business."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Definition from the lecture (slide 8)",
           "blocks": [
@@ -159,6 +235,22 @@
             "**Employee engagement:** a supportive, inclusive culture builds motivation, loyalty and productivity, which keeps a business successful in competitive markets.",
             "**Real-world practice:** leading Australian employers see people as their *most valuable resource* and act deliberately to support their contribution."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "HRM = managing people to reach business goals, through performance and satisfaction.",
+                "HPWS = HR practices that support each other.",
+                "A correlation of 0.29 means HR explains about 8% of the differences between firms."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -169,6 +261,87 @@
       "summary": "HR moved from 1950s personnel administration, to 1980s HRM, to 1990s strategic HRM, to 2010s digital and analytics HR, to today’s continuous improvement focus.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what HRM is](/units/hrm200/lessons/hrm200.w1.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of a phone. First it only made calls. Then it sent texts, took photos, and now it runs your day. HR changed in the same way, from paperwork to helping steer the whole company."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** HR grew step by step: from **keeping records**, to **developing people**, to **helping plan the business**, to **using data**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which era does it sound like?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Company A's HR only files contracts. Company B's HR uses data to see who may leave next year."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Company A:** records and rules. Personnel management, 1950s style."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Company B:** analytics. 2010s style."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Look at what HR mainly does: paper, people, plan or data."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which task is transactional?",
+            "options": [
+              {
+                "text": "Planning which skills are needed in five years",
+                "feedback": "That is a long-term decision, so it is strategic."
+              },
+              {
+                "text": "Processing this week's leave forms",
+                "correct": true,
+                "feedback": "It is routine work that has to be done correctly."
+              },
+              {
+                "text": "Designing a program for future leaders",
+                "feedback": "That shapes the future, so it is strategic."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "HR did not always look like it does today. Its history explains why the lecture keeps using the word “strategic”: HR has been climbing from the back office into the boardroom. Click through each era:"
@@ -300,6 +473,22 @@
               "text": "Strategic HRM (1990s). Personnel management (1950s) was administrative; the 1980s added development and engagement; the 2010s added analytics."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "1950s personnel, 1980s people development, 1990s strategic HRM, 2010s analytics, today adapting.",
+                "Transactional = routine. Strategic = long-term direction.",
+                "Both are needed."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -310,6 +499,55 @@
       "summary": "HRM focuses on people strategy, engagement, talent and culture; general management focuses on operational efficiency, resources, budgets and processes, and supports HR with structure.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what HRM is](/units/hrm200/lessons/hrm200.w1.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In a football club, one person arranges the bus, the pitch and the budget. Another finds players, coaches them and keeps up the team spirit. Without either one there is no match."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **management** runs the **work** (money, time, equipment). **HRM** builds the **people** (hiring, skills, culture). They are partners."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Who mainly decides how to train new staff?",
+            "options": [
+              {
+                "text": "General management",
+                "feedback": "Managers give the budget and time, but the training plan is a people matter."
+              },
+              {
+                "text": "HRM",
+                "correct": true,
+                "feedback": "Building people's skills is an HRM focus."
+              },
+              {
+                "text": "Nobody",
+                "feedback": "Without a plan, training happens by luck."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Every manager manages people, so how is HRM different from ordinary management? The lecture (slide 10) compares them. They are **partners**, not rivals: each needs the other."
@@ -387,6 +625,22 @@
               "text": "HRM is about building the people capability; management is about running operations efficiently. They depend on each other."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Management: budgets, timelines, workflows.",
+                "HRM: talent, culture, people strategy.",
+                "Each one needs the other."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -397,6 +651,87 @@
       "summary": "Hard HRM treats people as costs to control; soft HRM invests in wellbeing and commitment; strategic HRM aligns HR with business goals; evidence-based HRM uses data and research.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what HRM is](/units/hrm200/lessons/hrm200.w1.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two parents want their child to do well at school. One checks every mark and sets strict rules. The other helps, listens and encourages. Many parents do a bit of both. Companies are like that too."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **hard** HRM treats people like a **resource** to control. **Soft** HRM treats them as **humans** to develop. **Strategic** HRM links people to the business plan. **Evidence-based** HRM asks the **data**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Hard or soft?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A warehouse times every toilet break. A design studio gives everyone a mentor and a wellbeing day."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Warehouse:** control and cost. Hard."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Studio:** development and wellbeing. Soft."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Control points to hard. Care points to soft."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"We tested two training programs and kept the one that reduced errors most.\" Which approach is this?",
+            "options": [
+              {
+                "text": "Evidence-based HRM",
+                "correct": true,
+                "feedback": "Data decided which program to keep."
+              },
+              {
+                "text": "Soft HRM",
+                "feedback": "The focus here isn't on wellbeing."
+              },
+              {
+                "text": "Hard HRM",
+                "feedback": "It isn't about control or cost-cutting."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Organisations have different philosophies about their people. Slide 11 names four approaches. They are not always either/or: many organisations mix them."
@@ -504,6 +839,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Hard = cost and control. Soft = development and wellbeing.",
+                "Strategic = fits the business plan. Evidence-based = uses data.",
+                "Most organisations mix them."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -514,6 +865,87 @@
       "summary": "An HR manager plays eight roles: strategic partner, HR functional expert, employee advocate, change & cultural catalyst, talent manager, organisation ambassador, board & senior executive counsellor and legal adviser.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [how HR became strategic](/units/hrm200/lessons/hrm200.w1.evolution)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "On one day a good teacher explains maths, calms a crying child, talks to parents and plans next term. One job, many hats. An HR manager has eight."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the eight **roles** are eight **hats**. To name the hat, ask **who** HR is helping right now: the staff, the board, the law, or the future plan?"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which hat?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "HR hears that staff are exhausted and asks the managers to hire two more people."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Who is being helped?** The staff."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is HR doing?** Speaking up for them."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That is the employee advocate."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "HR checks that a new policy follows the Fair Work rules. Which hat is this?",
+            "options": [
+              {
+                "text": "Talent manager",
+                "feedback": "That one finds and grows good people."
+              },
+              {
+                "text": "Organisation ambassador",
+                "feedback": "That one promotes HR and the organisation."
+              },
+              {
+                "text": "Legal adviser",
+                "correct": true,
+                "feedback": "The job here is to make sure the law is followed."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "A modern HR manager wears many hats. Slide 12 lists **eight roles**. You need to be able to name them and, more importantly, recognise them from a description. Tap each card:"
@@ -708,6 +1140,22 @@
               "text": "At a hospital, HR roles visible to patients are few (maybe uniforms and staffing levels). Hidden roles include credential checks, WHS (infection control, manual handling), rostering and payroll. Operational and compliance work usually dominates in hospitals because regulation is heavy. A tech startup tends to be more strategic and talent-focused (hiring scarce engineers, culture), while a retailer focuses on high-volume recruitment, rostering and casual staff. HR becomes more strategic when it uses data, joins business planning and links its programs to business goals."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Eight roles: strategic partner, functional expert, employee advocate, change catalyst, talent manager, organisation ambassador, board counsellor, legal adviser.",
+                "Ask who HR is helping.",
+                "Levels: operational, managerial, strategic."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -718,6 +1166,99 @@
       "summary": "Technology, globalisation, diversity and inclusion, and evolving employee expectations are forcing HR to change; HR responds by aligning with organisational goals, joining business planning and managing legal risk.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [how HRM has changed](/units/hrm200/lessons/hrm200.w1.evolution)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your favourite shop now sells online, has staff in three countries, and lets some of them work from home. Ten years ago it did none of that. Nobody planned to change for fun. The world pushed."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **driver of change** is something outside that **pushes** HR to do things differently, such as new technology or what workers now expect."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "From push to response",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "AI can now read hundreds of applications in a minute."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Which driver is it?** Technology."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is the chance?** Faster screening."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is the risk?** Unfair choices."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What does HR do?** Uses the tool, checks it for bias, and trains staff."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "One driver leads to several HR actions."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company hires people in five countries who work in one online team. Which driver is this mainly?",
+            "options": [
+              {
+                "text": "A new office building",
+                "feedback": "That isn't one of the drivers."
+              },
+              {
+                "text": "Record-keeping",
+                "feedback": "That is an old HR task, not a driver of change."
+              },
+              {
+                "text": "Globalisation",
+                "correct": true,
+                "feedback": "Talent and teams now cross borders."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Why is HR changing so fast? Slide 19 names four **drivers of change**:"
@@ -781,6 +1322,21 @@
               "text": "Driver: employees now expect flexibility. HR aligns (flexible work supports the goal of attracting scarce talent), plans (forecasts office space and team needs), manages legal risk (follows Fair Work rules on requests for flexible work) and safeguards integrity (applies the policy fairly to all staff)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Drivers: technology, globalisation, diversity and inclusion, and changing workforce expectations.",
+                "HR responds by aligning, planning, following the law and protecting integrity."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -791,6 +1347,93 @@
       "summary": "Core HRM activities (workforce planning, recruitment and selection, performance management, rewards, learning and development, capability development) build capability and productivity that support business goals.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what HRM is](/units/hrm200/lessons/hrm200.w1.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You're putting a band together. You work out which instruments you need, find players, practise, praise the good bits and fix the weak ones. That is every HR activity in one band."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the HR activities form a **loop**: **plan** who you need, **find** them, **help them perform**, **train** them, then plan again."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which activity is it?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A bank expects many new customers next year. It works out it needs 20 more staff, hires them and teaches them the system."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Working out \"20 more\":** workforce planning."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Hiring them:** recruitment and selection."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Teaching them:** training and development."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Three links of the same chain."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does productivity mean?",
+            "options": [
+              {
+                "text": "Working more hours",
+                "feedback": "More hours don't always mean more results."
+              },
+              {
+                "text": "Getting more output from the same input",
+                "correct": true,
+                "feedback": "For example, more customers served per staff hour."
+              },
+              {
+                "text": "Having more staff",
+                "feedback": "That raises input, not productivity."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Slide 21 explains *why* HRM activities matter strategically: they drive capability, support talent and performance, link people to business goals, focus on productivity and advantage, and build leadership and culture. Slide 22 lists the six core activities:"
@@ -860,6 +1503,22 @@
             "**Boosting engagement:** recognition and communication lift morale and commitment.",
             "**Evidence-based HR decisions:** analytics optimise service metrics and engagement."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "HR activities are linked in a chain, with job analysis underneath.",
+                "Productivity = output compared with input.",
+                "HR raises it through motivation, planning, training, engagement and data."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -870,6 +1529,82 @@
       "summary": "HRM must protect employee privacy, be fair and transparent, comply with labour law, avoid bias, and promote ethical leadership.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You tell your manager about an illness in private. The next day the whole team knows. Even if nobody broke your arm, something wrong was done to you."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **ethics** asks \"**Is it right?**\" The law asks \"**Is it allowed?**\" HR knows private things about people and makes big decisions about them, so it has to ask both."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Legal or right?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A company legally reads staff emails but never told anyone clearly."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it legal?** Perhaps. That depends on the notice rules."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it right?** Staff would feel spied on."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What would be better?** Tell them clearly what is checked and why."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Being open protects trust as well as the company."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A manager promotes a cousin without telling anyone the job was open. Which issue is this?",
+            "options": [
+              {
+                "text": "Fairness and transparency",
+                "correct": true,
+                "feedback": "Others never had a fair chance, and it was hidden."
+              },
+              {
+                "text": "Employee privacy",
+                "feedback": "No private information was shared."
+              },
+              {
+                "text": "No issue at all",
+                "feedback": "It may damage trust even if the cousin is good."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Ethics** means doing what is morally right, not just what is legal or profitable. HR handles people’s jobs, pay and personal information, so ethics is central. Slide 24 lists five issues:"
@@ -919,6 +1654,22 @@
               "text": "Some things are legal but still unethical (e.g. quietly monitoring staff in ways that are allowed but undermine trust). Good HR asks both “Is it legal?” and “Is it right?”."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Ethics = what is right, not only what is legal.",
+                "Protect private information.",
+                "Decide fairly and openly."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -929,6 +1680,55 @@
       "summary": "Strategy is a long-term plan; strategic HRM flows from business strategy → HR strategy → HR practices → employee behaviour → performance, with feedback, and faces resistance, resources, measurement, rapid change and short- vs long-term tensions.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what \"strategic\" means in HRM](/units/hrm200/lessons/hrm200.w1.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You want to run a marathon next year. So you plan your training, you run, you check your times, and you change the plan. Without the goal, all the running would just be running."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **strategy** is a long-term plan. In HR the order is: the **business goal** decides the **people plan**, which decides the **daily practices**, which change **behaviour**, which gives **results**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company's goal is the best customer service. Which practice fits best?",
+            "options": [
+              {
+                "text": "Hire friendly people and reward good service",
+                "correct": true,
+                "feedback": "The practice supports the goal."
+              },
+              {
+                "text": "Hire the cheapest staff",
+                "feedback": "That fits a low-cost goal better."
+              },
+              {
+                "text": "Reward only speed",
+                "feedback": "Fast but rude staff would hurt the goal."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1130,6 +1930,22 @@
             "Challenge",
             "Why it is hard"
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Business strategy, HR strategy, HR practices, employee behaviour, performance, then feedback.",
+                "Challenges: resistance to change, limited resources, hard-to-measure impact.",
+                "Strategy is long term."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1140,6 +1956,93 @@
       "summary": "Today’s HR must handle rapid technological change, AI, wellbeing, hybrid work, diversity and inclusion, legal compliance, talent shortages, global teams and future trends such as sustainability.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the drivers of change](/units/hrm200/lessons/hrm200.w1.drivers)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Monday at the kitchen table, Tuesday in the office, a robot answering your question about leave, and a team from six countries. That is a normal week for many people now."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** \"**contemporary issues**\" just means **today's hot topics** in HR: the law, wellbeing, hybrid work, AI and diversity. Each one brings a good side and a problem."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Good side, problem side",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A company moves to hybrid work."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Good side:** less travel, more flexibility."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Problem side:** people feel less like a team."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**HR's answer:** fixed team days and regular check-ins."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "For every hot topic, name one benefit, one risk and one HR action."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is the difference between diversity and inclusion?",
+            "options": [
+              {
+                "text": "They mean the same",
+                "feedback": "You can have one without the other."
+              },
+              {
+                "text": "Inclusion is about pay only",
+                "feedback": "It is about being valued and able to take part."
+              },
+              {
+                "text": "Diversity is who is there, and inclusion is whether they are heard",
+                "correct": true,
+                "feedback": "Both are needed."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Slides 29–39 survey the issues HR faces today. Read them as a list of “hot topics” that can appear in scenario questions."
@@ -1336,6 +2239,22 @@
             "Technology and wellbeing: AI transforms HR; wellbeing is a strategic priority.",
             "Diversity and future agility: inclusive cultures drive innovation; HR must adapt."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Hot topics: law, wellbeing, hybrid work, AI, diversity.",
+                "AI saves time, but watch for bias, privacy, transparency and accountability.",
+                "Diversity = who is in the room. Inclusion = whether they are heard."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1346,6 +2265,55 @@
       "summary": "Good HRM reduces turnover, improves productivity, enhances reputation, raises engagement and builds adaptability, and HR proves this with metrics, turnover analysis, training ROI, engagement surveys and links to business outcomes.",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the HR activities](/units/hrm200/lessons/hrm200.w1.activities)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You go to the gym for three months. Did it work? You weigh yourself, time your run and check your mood. HR has to check its work with numbers too."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **outcomes** are the **results** of good HR, such as fewer people leaving. **Metrics** are the **numbers** that prove it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A company wants to know if its staff are leaving too often. Which number helps most?",
+            "options": [
+              {
+                "text": "Its profit",
+                "feedback": "That may be affected, but it doesn't show who leaves."
+              },
+              {
+                "text": "Its turnover rate",
+                "correct": true,
+                "feedback": "It shows what share of employees left."
+              },
+              {
+                "text": "The number of meetings",
+                "feedback": "That says nothing about people leaving."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1449,6 +2417,22 @@
             {
               "type": "paragraph",
               "text": "Which HR function has the greatest impact? There is no single right answer: a strong answer picks one (e.g. recruitment and selection, because every other activity depends on hiring the right people) and justifies it with outcomes such as turnover, productivity and reputation."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Good HR lowers turnover and raises productivity, reputation and engagement.",
+                "Measure it with turnover, absenteeism, training ROI and surveys.",
+                "ROI = (benefit − cost) ÷ cost × 100."
+              ]
             }
           ]
         }

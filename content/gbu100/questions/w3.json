@@ -24,7 +24,8 @@
         null,
         "Acculturation is the meeting of cultures and the changes that result.",
         "Intercultural communication is communication between cultures."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.culture"
     },
     {
       "key": "gbu100.t3-2",
@@ -48,7 +49,8 @@
         "These are surface culture (the visible tip of the iceberg).",
         "Not the lecture’s list.",
         "These relate to some of Hofstede’s dimensions."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.culture"
     },
     {
       "key": "gbu100.t3-3",
@@ -60,7 +62,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w3.bennett"
     },
     {
       "key": "gbu100.t3-4",
@@ -84,7 +87,8 @@
         "Defense/reversal comes before minimisation.",
         null,
         "Integration is the last stage."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.bennett"
     },
     {
       "key": "gbu100.t3-5",
@@ -108,7 +112,8 @@
         "Acceptance accepts differences as equally human, but doesn’t yet build a combined identity.",
         "Adaptation is empathy and understanding of the other culture.",
         null
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.bennett"
     },
     {
       "key": "gbu100.t3-6",
@@ -132,7 +137,8 @@
         null,
         "Acceptance recognises and accepts real differences.",
         "Adaptation involves changing behaviour with empathy, the opposite of this manager."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.bennett"
     },
     {
       "key": "gbu100.t3-7",
@@ -156,7 +162,8 @@
         "That is the definition of intercultural communication (Ting-Toomey & Chung).",
         "That is acculturation.",
         "That is close to macro-culture."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.hofstede"
     },
     {
       "key": "gbu100.t3-8",
@@ -180,7 +187,8 @@
         null,
         "Uncertainty avoidance is about comfort with ambiguity.",
         "Femininity is about nurturing and supporting values."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.hofstede"
     },
     {
       "key": "gbu100.t3-9",
@@ -204,7 +212,8 @@
         "The USA is towards the low end.",
         null,
         "Australia is in the middle."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.hofstede"
     },
     {
       "key": "gbu100.t3-10",
@@ -228,7 +237,8 @@
         null,
         "The data is old, not recent.",
         "Power distance is one of its dimensions."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.hofstede"
     },
     {
       "key": "gbu100.t3-11",
@@ -240,7 +250,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w3.hofstede"
     },
     {
       "key": "gbu100.t3-12",
@@ -264,7 +275,8 @@
         null,
         "High/low context is Hall’s model.",
         "The iceberg is Hall’s."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.globe"
     },
     {
       "key": "gbu100.t3-13",
@@ -288,7 +300,8 @@
         "Appears in both models.",
         null,
         "Hofstede has individualism–collectivism."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.globe"
     },
     {
       "key": "gbu100.t3-14",
@@ -312,7 +325,8 @@
         "Germanic Europe: Austria, Switzerland, the Netherlands, Germany.",
         "Confucian Asia: Taiwan, Singapore, Hong Kong, South Korea, China, Japan.",
         "Nordic Europe: Finland, Sweden, Denmark."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.globe"
     },
     {
       "key": "gbu100.t3-15",
@@ -336,7 +350,8 @@
         null,
         "Power distance is about status and hierarchy.",
         "Minimisation is a Bennett stage."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.hall"
     },
     {
       "key": "gbu100.t3-16",
@@ -360,7 +375,8 @@
         "Shared space is high-context.",
         null,
         "High nonverbal use is high-context."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.hall"
     },
     {
       "key": "gbu100.t3-17",
@@ -372,7 +388,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w3.hall"
     },
     {
       "key": "gbu100.t3-18",
@@ -396,7 +413,8 @@
         "Copying without marking it as a quote risks plagiarism.",
         "That is essay structure.",
         "Those are CRAAP criteria."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.notes"
     },
     {
       "key": "gbu100.t3-19",
@@ -421,7 +439,8 @@
         "Too similar to the original: chunks of phrases were copied.",
         "The meaning has changed: the original says the STAGES are consistent; only the AGES vary.",
         "Wrong meaning and no citation."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.paraphrase"
     },
     {
       "key": "gbu100.t3-20",
@@ -445,7 +464,8 @@
         null,
         "Exact words are a quotation, not a paraphrase.",
         "A paraphrase is usually about the same length."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.summary"
     },
     {
       "key": "gbu100.t3-21",
@@ -457,7 +477,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w3.summary"
     },
     {
       "key": "gbu100.t3-22",
@@ -473,7 +494,8 @@
       "keyPoints": [
         "At least four of: synonyms, structure, sentence length, order, remove unnecessary words, abstract → concrete, reporting verbs",
         "Mentions using multiple strategies together"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.paraphrase"
     },
     {
       "key": "gbu100.t3-23",
@@ -497,7 +519,8 @@
         "Missing the year and page.",
         "Wrong order.",
         "Wrong format."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.referencing"
     },
     {
       "key": "gbu100.t3-24",
@@ -521,7 +544,8 @@
         null,
         "Each source appears only once in the list (in-text citations can repeat).",
         "It goes at the end."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.referencing"
     },
     {
       "key": "gbu100.t3-25",
@@ -545,7 +569,8 @@
         null,
         "No page number is shown.",
         "Publishers appear in the reference list, not in-text."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.referencing"
     },
     {
       "key": "gbu100.t3-26",
@@ -563,7 +588,116 @@
         "Readers can find it",
         "Strengthens your argument",
         "Avoids plagiarism"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w3.referencing"
+    },
+    {
+      "key": "gbu100.w3-warm-culture",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A company can have its own micro-culture.",
+      "explanation": "Micro-culture is about how one group or organisation behaves.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.culture"
+    },
+    {
+      "key": "gbu100.w3-warm-bennett",
+      "week": 3,
+      "type": "tf",
+      "prompt": "In Bennett's model, integration comes after adaptation.",
+      "explanation": "Integration is the sixth and last stage.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.bennett"
+    },
+    {
+      "key": "gbu100.w3-warm-hofstede",
+      "week": 3,
+      "type": "tf",
+      "prompt": "High power distance means people accept that some have much more power than others.",
+      "explanation": "Staff rarely question the boss in such cultures.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.hofstede"
+    },
+    {
+      "key": "gbu100.w3-warm-globe",
+      "week": 3,
+      "type": "tf",
+      "prompt": "The GLOBE study is larger than Hofstede's.",
+      "explanation": "The lecture calls it larger and more complex.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.globe"
+    },
+    {
+      "key": "gbu100.w3-warm-hall",
+      "week": 3,
+      "type": "tf",
+      "prompt": "In a low-context culture, people usually say what they mean directly.",
+      "explanation": "The meaning is in the words, not in the situation.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.hall"
+    },
+    {
+      "key": "gbu100.w3-warm-notes",
+      "week": 3,
+      "type": "tf",
+      "prompt": "You should record the author, title and year while you take notes.",
+      "explanation": "You will need them for your reference list.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.notes"
+    },
+    {
+      "key": "gbu100.w3-warm-paraphrase",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A paraphrase still needs a citation.",
+      "explanation": "The words are yours, but the idea belongs to someone else.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.paraphrase"
+    },
+    {
+      "key": "gbu100.w3-warm-summary",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A summary is much shorter than the original text.",
+      "explanation": "It keeps only the main points.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.summary"
+    },
+    {
+      "key": "gbu100.w3-warm-referencing",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Every source you cite in the text must also be in the reference list.",
+      "explanation": "The two parts have to match.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w3.referencing"
     }
   ]
 }

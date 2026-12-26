@@ -44,6 +44,93 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the chain of HR activities](/units/hrm200/lessons/hrm200.w1.activities). Planning is its first link."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You invite 20 people to a barbecue and buy food for 8. Or you buy food for 60. Either way, a bad evening. Someone should have counted first."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **HR planning** means having the **right people**, in the **right place**, at the **right time**. Too few is a **shortage**. Too many is a **surplus**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Three rights",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A hotel opens in December and needs 30 staff who can speak to tourists."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Right people:** 30, with language skills."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Right place:** at the new hotel."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Right time:** hired and trained by November."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Miss any of the three, and opening day goes wrong."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which task belongs to operational (short-term) planning?",
+            "options": [
+              {
+                "text": "Working out the skills needed in five years",
+                "feedback": "That is long term, so it is strategic."
+              },
+              {
+                "text": "Making next week's roster",
+                "correct": true,
+                "feedback": "It deals with day-to-day staffing."
+              },
+              {
+                "text": "Planning for a new country",
+                "feedback": "That is a long-term step."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Definition (slide 5)",
           "blocks": [
@@ -166,6 +253,22 @@
             "Addresses demographic shifts, technological change and economic fluctuations.",
             "Facilitates sustainable growth and efficiency by balancing staffing levels and skill sets."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Right people, right place, right time.",
+                "Strategic = long term. Operational = day to day.",
+                "Growth, stability and retrenchment each need a different plan."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -176,6 +279,93 @@
       "summary": "Technology, the economy, regulation, globalisation and mobility, demographics (multigenerational, women, ageing) and the changing labour mix (licensing, casualisation, gig work) all shape workforce plans.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what HR planning is](/units/hrm200/lessons/hrm200.w2.hrp)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You plan a beach day and then check the weather. You can't change the weather, but you can bring an umbrella. Companies check the \"weather\" outside too."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** outside things such as **technology**, the **economy**, the **law** and an **ageing population** change which workers you need and which you can find."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Read the weather",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Many engineers in a company are over 60."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is happening outside?** The population is ageing."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is the risk?** Many retire at once and take their knowledge with them."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What can HR do now?** Pair them with younger staff and start hiring early."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "You can't stop retirement, but you can prepare for it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A new law limits working hours. What kind of influence is this?",
+            "options": [
+              {
+                "text": "Regulatory",
+                "correct": true,
+                "feedback": "Laws and rules set limits for HR plans."
+              },
+              {
+                "text": "Technological",
+                "feedback": "No new technology is involved."
+              },
+              {
+                "text": "Economic",
+                "feedback": "That would be about prices, growth or jobs."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "HR plans are made in the real world, so outside forces push them around. Slide 9 summarises: organisations must stay **adaptable** because:"
@@ -214,6 +404,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Look outside: technology, economy, law, population, labour mix.",
+                "You can't control them, but you can prepare.",
+                "Ageing means retirements and lost skills."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -224,6 +430,55 @@
       "summary": "Qualitative methods (expert opinion, Delphi, nominal group) rely on judgement; quantitative methods (trend projection, regression) use historical data and statistics; combining them improves accuracy.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [why HR has to look ahead](/units/hrm200/lessons/hrm200.w2.hrp)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Will it rain tomorrow? You can ask your grandfather, who has farmed for 50 years. Or you can look at the weather data. Best of all, do both."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** to **forecast** staff, you can ask **people** who know (**qualitative**) or use **numbers** from the past (**quantitative**). Using both is best."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Experts answer alone and anonymously, see everyone's answers, and then answer again. What is this?",
+            "options": [
+              {
+                "text": "Nominal group technique",
+                "feedback": "There people meet in one room."
+              },
+              {
+                "text": "Trend projection",
+                "feedback": "That uses past numbers, not expert opinions."
+              },
+              {
+                "text": "Delphi technique",
+                "correct": true,
+                "feedback": "Anonymous and in several rounds."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "To plan, you must **forecast** (predict) the future. Slide 13 says HRP uses two families of methods, and the choice depends on whether you have reliable data. **Combining methods improves accuracy.**"
@@ -418,6 +673,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Qualitative = expert judgement. Quantitative = numbers.",
+                "Delphi: separate and anonymous. Nominal group: together, then a private vote.",
+                "Trend looks at the past. Regression links staff to something like sales."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -428,6 +699,55 @@
       "summary": "Demand forecasting predicts the number and types of employees needed, considering turnover, business growth and new skills, to avoid under- or over-staffing.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the ways to forecast](/units/hrm200/lessons/hrm200.w2.approaches)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A pizza shop has a big football night coming up. It doesn't only ask, \"How many people do we need?\" It asks, \"How many cooks and how many drivers?\""
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **HR demand** is **how many** people the company will need **and what kind**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which is the best demand forecast?",
+            "options": [
+              {
+                "text": "\"We'll need more people.\"",
+                "feedback": "It doesn't say how many or which kind."
+              },
+              {
+                "text": "\"We'll need 25 people.\"",
+                "feedback": "Better, but which skills?"
+              },
+              {
+                "text": "\"We'll need 10 nurses, 5 cleaners and 2 managers by March.\"",
+                "correct": true,
+                "feedback": "Number, type and time are all there."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -502,6 +822,22 @@
               "text": "GenAI is good at producing a first-draft structure and listing roles quickly. It can miss local labour-market facts, invent numbers, and make hidden assumptions (e.g. typical US ratios). Humans must check data, apply local knowledge (Australian awards, visas, salary rates), and protect confidential company data (do not paste private employee data into public tools)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Demand = number and types of employees.",
+                "Think about turnover, growth and new skills.",
+                "Check AI drafts with real data and human judgement."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -512,6 +848,93 @@
       "summary": "Internal supply is forecast with skills inventories (who has what skills), replacement charts and succession planning (who can step into key roles), and flow analysis (turnover analysis and Markov analysis).",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [HR demand](/units/hrm200/lessons/hrm200.w2.demand). Now look at who you already have."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need someone to fix a tap. Before calling a plumber, you ask at home, and your sister says, \"I can do that.\" You just didn't know."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **internal supply** means the people you **already have**. A **skills inventory** is a list of who can do what. **Succession planning** gets people ready for bigger jobs."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Who is left next year?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A shop has 50 sales staff. In a normal year 10% leave and 6% become supervisors."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Leave:** 10% of 50 = 5."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Move up:** 6% of 50 = 3."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Stay in the job:** 50 − 5 − 3 = 42."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Next year 42 of today's 50 are still in sales. That is the idea behind Markov analysis."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which tool shows who is ready to replace each leader?",
+            "options": [
+              {
+                "text": "Skills inventory",
+                "feedback": "That lists everybody's skills."
+              },
+              {
+                "text": "Replacement chart",
+                "correct": true,
+                "feedback": "It shows possible successors and how ready they are."
+              },
+              {
+                "text": "Markov analysis",
+                "feedback": "That follows how groups of staff move between jobs."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**Internal supply** = the people you already employ who could fill future needs. Four tools:"
@@ -611,6 +1034,22 @@
           "component": "hrm200.TurnoverCalc",
           "frame": "card",
           "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Skills inventory: who can do what.",
+                "Replacement chart and succession planning: who comes next.",
+                "Turnover and Markov analysis: who leaves and who moves."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -621,6 +1060,93 @@
       "summary": "External supply depends on the labour market: an ageing population causes shortages, distributed (remote/hybrid) work widens talent pools, and organisations use overseas visas, outsourcing, skilled migration and FIFO.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [internal supply](/units/hrm200/lessons/hrm200.w2.internal-supply)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Nobody at home can fix the tap, so you call plumbers. All of them are booked for three weeks. It would have been good to know that earlier."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **external supply** means the people **outside** the company you could hire. Check first whether they **exist**, whether they are **free**, and what they **cost**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Can we just hire them?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A mine far from any city needs 40 technicians. Few live nearby."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Do they exist locally?** Hardly."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Where are they?** In the big cities."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**How can they work there?** Fly in, work two weeks, fly home."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That is FIFO (fly-in fly-out)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The skill you need is very rare in your city. What is a good plan?",
+            "options": [
+              {
+                "text": "Train your own staff and search more widely, early",
+                "correct": true,
+                "feedback": "You use inside and outside supply together."
+              },
+              {
+                "text": "Wait until someone applies",
+                "feedback": "That may take months."
+              },
+              {
+                "text": "Lower the pay",
+                "feedback": "That makes it even harder."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**External supply** = people available outside the organisation in the labour market."
@@ -702,6 +1228,22 @@
               "text": "The resources on Moodle (Jobs and Skills Australia, Australian Bureau of Statistics labour market data) are where Australian HR planners check external supply: skill shortage lists, unemployment rates and wage trends."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "External supply = the labour market outside.",
+                "Options: remote work, overseas workers, outsourcing, FIFO.",
+                "If a skill is rare, start early and train your own people too."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -712,6 +1254,93 @@
       "summary": "Compare demand with supply: a surplus is handled by reducing numbers or hours, a shortage by recruiting or training, and transition strategies (redeployment, retraining, phased retirement) manage the change.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [demand](/units/hrm200/lessons/hrm200.w2.demand) and supply ([inside](/units/hrm200/lessons/hrm200.w2.internal-supply) and [outside](/units/hrm200/lessons/hrm200.w2.external-supply))."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need 12 chairs for a party and you have 9. So you're 3 short. If you have 15, you have 3 too many. That is the whole calculation."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **reconciling** means comparing **what you need** with **what you have**, and then doing something about the difference."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Need minus have",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A clinic will need 25 nurses. It will have 21."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Gap:** 25 − 21 = 4."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Shortage or surplus?** It needs more than it has, so a shortage."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What can it do?** Hire, train other staff, or offer more hours."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "A shortage of 4 nurses."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You will have 80 workers but need only 70. What is a gentle first step?",
+            "options": [
+              {
+                "text": "Stop hiring and let numbers fall as people leave",
+                "correct": true,
+                "feedback": "A hiring freeze with natural attrition."
+              },
+              {
+                "text": "Fire ten people today",
+                "feedback": "That is harsh and costly, and there are milder options."
+              },
+              {
+                "text": "Hire ten more",
+                "feedback": "That makes the surplus bigger."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "After forecasting demand and supply, you compare them (slide 25):"
@@ -765,6 +1394,22 @@
               "text": "BrightMart is in a **growth** phase: three new distribution centres within two years, and it already lacks trained logistics and warehouse management staff. HRP lets it (1) forecast how many and what types of employees it will need (using historical data and sales trends), (2) forecast internal supply with a skills inventory to find staff who can be promoted or transferred, (3) check the external market, where skilled logistics professionals are scarce, and (4) close the gap early by combining training and external recruitment. Without HRP it would face shortages, delays opening the centres, overtime and burnout, and lost sales. With HRP it has the right people, in the right place, at the right time."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Gap = demand − supply.",
+                "Plus: a shortage, so hire or train. Minus: a surplus, so reduce hours or numbers.",
+                "Try the gentlest option first."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -775,6 +1420,99 @@
       "summary": "HR analytics uses data for evidence-based decisions; it matures from descriptive (what happened) to diagnostic (why) to predictive (what will happen) to prescriptive (what should we do), supported by Strategy, Science, Systems and Statistics.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need simple percentages. It helps to know [HR metrics](/units/hrm200/lessons/hrm200.w1.outcomes)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your phone says you slept five hours (what happened). You had coffee at 10 pm (why). You'll be tired tomorrow (what will happen). So no coffee after 4 pm (what to do)."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** those are the four levels of **HR analytics**: **what** happened, **why**, what **will** happen, and what **should** we do."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One problem, four levels",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "People are leaving a call centre."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What happened?** 30% left last year. Descriptive."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Why?** Most had late shifts. Diagnostic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What will happen?** Twelve more are likely to go. Predictive."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What should we do?** Offer them a different roster. Prescriptive."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Each level asks a harder and more useful question."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"Last month 6 people left.\" Which level is this?",
+            "options": [
+              {
+                "text": "Diagnostic",
+                "feedback": "That would say why they left."
+              },
+              {
+                "text": "Predictive",
+                "feedback": "That would say who may leave next."
+              },
+              {
+                "text": "Descriptive",
+                "correct": true,
+                "feedback": "It only says what happened."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "**HR analytics (HRA)** uses data to improve the quality of HR decisions (slide 26). It spots trends in workforce behaviour early, detects risks so they can be managed proactively, and turns traditional HR into data-driven strategy."
@@ -1014,6 +1752,22 @@
         {
           "type": "paragraph",
           "text": "Accurate and timely data; integration with business strategy; strong senior leadership support; a comprehensive HRIS as the foundation; and change management to transition to data-driven HR."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Descriptive, diagnostic, predictive, prescriptive.",
+                "What, Why, Will, Should.",
+                "Analytics needs good data, leaders who support it and an HRIS."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1024,6 +1778,93 @@
       "summary": "An HRIS is the digital backbone that stores and manages HR data (payroll, recruitment, learning), automates processes, reduces errors, enables self-service, produces four report types and must protect confidential data.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [HR analytics](/units/hrm200/lessons/hrm200.w2.analytics)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Where is your birth certificate? In a drawer? A folder? At your mum's? Now imagine 5,000 employees and every form in a different drawer."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **HRIS** is one computer **system** that keeps all the HR information in **one place**: pay, leave, training, hiring."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which report is it?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "HR gets three reports: one every Friday, one only when somebody works over 50 hours, and one the boss asked for this morning."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Every Friday:** it comes regularly. Routine."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Only over 50 hours:** something is unusual. Exception."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**The boss asked:** on demand."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask why the report came: the calendar, a problem, or a question."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You check your own payslip in the HR system. Which benefit is that?",
+            "options": [
+              {
+                "text": "Predictive modelling",
+                "feedback": "Nothing is being predicted."
+              },
+              {
+                "text": "Self-service",
+                "correct": true,
+                "feedback": "You find it yourself, without asking HR."
+              },
+              {
+                "text": "Outsourcing",
+                "feedback": "That means another company does the work."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1191,6 +2032,22 @@
         {
           "type": "paragraph",
           "text": "An HRIS stores sensitive personal and employment data. It needs strong security controls, compliance with privacy laws, and ethical data management to keep employee trust and organisational integrity. (Week 3 covers the Privacy Act 1988.)"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "HRIS = one digital system for HR data.",
+                "It saves time, lowers errors and lets staff help themselves.",
+                "Reports: routine, exception, on-demand, forecasting. The data is private, so keep it secure."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1201,6 +2058,93 @@
       "summary": "Implement an HRIS in five steps (identify needs, select, integrate, train users, manage change), choose cloud (SaaS) or outsourcing, collaborate with IT, and share insights with Finance, Operations and Strategy.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what an HRIS is](/units/hrm200/lessons/hrm200.w2.hris)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You buy a new kitchen machine without measuring the space. It doesn't fit, and nobody knows how to use it. Now it's in the garage. Companies do this with software."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** before you buy a system, find out **what you need**. Then choose it, connect it, test it and **train the people**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "What went wrong?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A firm bought an HRIS on Monday and switched it on on Tuesday. By Friday the staff were back on paper."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Did they ask what was needed?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Did they connect and test it?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Did they train anyone?** No."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The software wasn't the problem. The missing steps were."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What comes first when you introduce an HRIS?",
+            "options": [
+              {
+                "text": "Training",
+                "feedback": "Training on what? The system isn't chosen yet."
+              },
+              {
+                "text": "Finding out what the organisation needs",
+                "correct": true,
+                "feedback": "Everything else depends on that."
+              },
+              {
+                "text": "Choosing the cheapest system",
+                "feedback": "Cheap doesn't help if it doesn't fit."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.Flow",
@@ -1358,6 +2302,22 @@
             "Department",
             "What HR analytics gives them"
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "First needs, then choosing, connecting, testing and training.",
+                "Cloud (SaaS): the provider updates it. Outsourcing: another company runs it.",
+                "HR and IT have to work together."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1368,6 +2328,93 @@
       "summary": "Analytics is held back by legacy systems and silos, skills and insight gaps, and poor data quality; organisations respond by investing in technology and data literacy and by building cross-functional teams and a data-driven culture.",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [HR analytics](/units/hrm200/lessons/hrm200.w2.analytics) and [HRIS](/units/hrm200/lessons/hrm200.w2.hris)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You bake a cake with salt instead of sugar. You followed every step, the oven was perfect, and it's still awful. What goes in decides what comes out."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** analytics fails for simple reasons: **bad data**, data in **separate places** (**silos**), or people who **can't read** the numbers."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Find the problem",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Payroll says 210 employees. HR's list says 187. Nobody knows why."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it a maths problem?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Where is the data?** In two systems that don't talk to each other."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is that called?** Data silos."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Join the systems and clean the data before doing any analysis."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "HR has great data, but nobody on the team understands charts. What helps most?",
+            "options": [
+              {
+                "text": "Training in data skills",
+                "correct": true,
+                "feedback": "It closes the skills gap."
+              },
+              {
+                "text": "Buying more software",
+                "feedback": "More charts won't help people who can't read them."
+              },
+              {
+                "text": "Collecting more data",
+                "feedback": "They can't use what they already have."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.InfoGrid",
@@ -1446,6 +2493,22 @@
             {
               "type": "paragraph",
               "text": "**HRP ensures the right workforce. HRA provides the evidence. HRIS is the foundation.**"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Bad data in, bad answers out.",
+                "Silos = data stuck in separate systems.",
+                "Fix it with clean data, joined systems, training and support from leaders."
+              ]
             }
           ]
         }

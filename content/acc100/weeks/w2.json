@@ -44,6 +44,93 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need the five [ALORE](/units/acc100/lessons/acc100.w1.alore) groups: assets, liabilities, owner's equity, revenue and expenses."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Imagine keeping every receipt you own in one big shoebox. \"How much did I spend on food this month?\" You would have to dig through everything. Now imagine one envelope for food, one for rent and one for transport. The answer takes seconds."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** an **account** is one envelope: it keeps everything about one thing, such as Cash. The **ledger** is the whole set of envelopes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Setting up envelopes",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A new café has cash, owes money for beans, and sells coffee. Which accounts does it need?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Cash** is something it has, so it needs an asset account."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Money owed for beans** needs a liability account called Accounts payable."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Coffee sales** need a revenue account called Sales revenue."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Three accounts to start with. The list of all of them is the chart of accounts."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "An account is called \"Interest payable\". Without knowing anything else, what is it?",
+            "options": [
+              {
+                "text": "A liability",
+                "correct": true,
+                "feedback": "\"Payable\" means the business still has to pay it."
+              },
+              {
+                "text": "An asset",
+                "feedback": "\"Receivable\" would be an asset, because others pay you."
+              },
+              {
+                "text": "Revenue",
+                "feedback": "Revenue is something earned. Here money is owed."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Slide 5",
           "blocks": [
@@ -161,6 +248,22 @@
         {
           "type": "paragraph",
           "text": "The second and later digits show the account’s position within its category. Gaps are left on purpose: there is a gap between 111 and 141 so that another receivable (e.g. 121 Bills receivable) can be added later without renumbering everything."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "An account keeps every change to one item in one place.",
+                "The ledger is all the accounts together.",
+                "Account numbers start with 1 for assets, 2 for liabilities, 3 for equity, 4 for revenue and 5 for expenses."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -171,6 +274,97 @@
       "summary": "Debit = left, credit = right. Every transaction is recorded with at least one debit and one credit, and total debits must equal total credits.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what an account is](/units/acc100/lessons/acc100.w2.accounts)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You buy a $900 laptop with cash. You gained a laptop and you lost $900. Two things changed, so accounting writes down both."
+            },
+            {
+              "type": "paragraph",
+              "text": "To keep it tidy, each account is a page with a line down the middle. What you write on the left is called a **debit**. What you write on the right is called a **credit**."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** debit just means **left** and credit just means **right**. They do not mean good and bad, and they do not mean plus and minus. This is the part most beginners get stuck on, so read it twice."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "The laptop, written both ways",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You buy a $900 laptop with cash. Show the two sides."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Laptop account:** write $900 on the **left** (debit)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Cash account:** write $900 on the **right** (credit)."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Check:** left $900, right $900."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Every event gets a left amount and a right amount, and they must be equal. How to choose the side is the next lesson."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "In accounting, what does \"credit\" mean?",
+            "options": [
+              {
+                "text": "Money coming in",
+                "feedback": "That is what it sounds like, but cash coming in is actually written on the left."
+              },
+              {
+                "text": "Something good",
+                "feedback": "Debit and credit say nothing about good or bad."
+              },
+              {
+                "text": "The right-hand side of an account",
+                "correct": true,
+                "feedback": "That is all it means. Debit is the left-hand side."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The simplest way to picture an account is a **T-account** (slides 15–19), because it looks like a capital letter T. The account title goes on top; the left side is the **debit** side (abbreviated **Dr**) and the right side is the **credit** side (abbreviated **Cr**)."
@@ -279,6 +473,22 @@
         {
           "type": "paragraph",
           "text": "Debits $18,000 vs credits $3,000 → $15,000 debit balance. Swap the sides → $15,000 credit balance."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Debit = left. Credit = right. Nothing more.",
+                "Every event has at least one debit and one credit.",
+                "Total debits must equal total credits."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -289,6 +499,89 @@
       "summary": "Assets, expenses and drawings increase with a debit. Liabilities, capital and revenue increase with a credit. The rules come straight from the accounting equation.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know that [debit means left and credit means right](/units/acc100/lessons/acc100.w2.debit-credit), and the [accounting equation](/units/acc100/lessons/acc100.w1.equation)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Picture a seesaw. On the left sits everything the business has. On the right sits where the money came from: lenders and the owner. To add to something, you write it on the side where it sits. To take away, you write it on the opposite side."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** assets sit on the **left**, so they grow on the left (debit). Liabilities and equity sit on the **right**, so they grow on the right (credit). Expenses and drawings shrink the owner's share, so they work the opposite way to equity: they grow on the left."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Paying rent",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The business pays $500 rent in cash. Which side does each account go on?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Rent is an expense** and it went up. Expenses grow on the left, so debit Rent expense $500."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Cash is an asset** and it went down. Assets shrink on the right, so credit Cash $500."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Check:** $500 on the left and $500 on the right."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Debit Rent expense $500, credit Cash $500."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A business borrows $2,000. Its loan goes up. Which side is the loan written on?",
+            "options": [
+              {
+                "text": "Debit (left)",
+                "feedback": "The left side would make a liability go down."
+              },
+              {
+                "text": "Credit (right)",
+                "correct": true,
+                "feedback": "Loans are liabilities. They sit on the right, so they grow on the right."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "You do not have to memorise the rules blindly. They come from where each item sits in the accounting equation (slides 23–24):"
@@ -402,6 +695,22 @@
               "text": "“Which rule is correct? (a) Increases in assets are credits (b) Increases in expenses are credits (c) Increases in equity are credits (d) Increases in liabilities are debits.” → **(c)**. All the others are backwards."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Left-side growers (debit): assets, expenses, drawings.",
+                "Right-side growers (credit): liabilities, capital, revenue.",
+                "An account's normal balance is the side where it grows."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -412,6 +721,55 @@
       "summary": "Identify the transaction, name the accounts and their types, decide increase/decrease, apply the debit/credit rules, then write the entry: date, debit first, indented credit, narration.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This lesson uses [the debit and credit rules](/units/acc100/lessons/acc100.w2.rules). Keep that page open beside you the first few times."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "At the end of a busy day you write in a diary: \"Tuesday: bought shoes, $80, paid cash.\" One line has the date, what happened, and how much. Next month you can look back and know exactly what you did."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **journal** is the business's diary. Each event is written down in date order, with its debit first and its credit underneath."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A shop buys $300 of supplies and will pay later. What is the entry?",
+            "options": [
+              {
+                "text": "Debit Cash, credit Supplies",
+                "feedback": "No cash has moved, and supplies went up, not down."
+              },
+              {
+                "text": "Debit Supplies, credit Accounts payable",
+                "correct": true,
+                "feedback": "Supplies (asset) went up on the left. The debt (liability) went up on the right."
+              },
+              {
+                "text": "Debit Accounts payable, credit Supplies",
+                "feedback": "This is the right pair the wrong way round."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The **journal** is the **book of original entry** (slide 30): every transaction is recorded there first, in date order. Your lecture uses the **general journal** only (special journals come later in the unit)."
@@ -777,6 +1135,22 @@
               "text": "Eleven transactions, every one with debits = credits. (Entries worked out for this site; the sheet supplies a blank journal plus the ledger balances and trial balance total of $105,150, which these entries match.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The journal is the first place an event is written, in date order.",
+                "Ask which accounts changed, whether they went up or down, and so which side.",
+                "Write the debit first, then the credit, indented."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -787,6 +1161,93 @@
       "summary": "Posting copies each journal debit to the debit side, and each credit to the credit side, of the same account in the ledger. Then each account is balanced.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know [how a journal entry looks](/units/acc100/lessons/acc100.w2.journal)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your bank app shows a list of payments in date order. Then you tap \"Groceries\" and see only the grocery payments, with a total. The payments are the same, just grouped in a different way."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the journal lists events by **date**. The ledger groups them by **account**. **Posting** means copying from the first to the second."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Posting one entry",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "The journal says: debit Cash $200, credit Sales revenue $200. Cash already had $500. Post it."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Go to the Cash account** and write $200 on the left. Its balance becomes $700."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Go to the Sales revenue account** and write $200 on the right."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Nothing is worked out again.** A debit stays a debit and a credit stays a credit."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Cash is now $700, and you can see that without reading the whole journal."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You want to know how much the business owes its suppliers right now. Where do you look?",
+            "options": [
+              {
+                "text": "The Accounts payable account in the ledger",
+                "correct": true,
+                "feedback": "It holds every change to that one item, with its balance."
+              },
+              {
+                "text": "The journal",
+                "feedback": "You would have to search every day's entries and add them up."
+              },
+              {
+                "text": "The receipts",
+                "feedback": "They show single events, not the running total."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Once transactions are journalised, they are **posted** (copied) to the accounts in the ledger (slide 28). **Debits in a journal entry are posted as debits in the ledger, and credits as credits.** The ledger then shows, for each account, everything that has happened to it."
@@ -932,6 +1393,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The journal is sorted by date. The ledger is sorted by account.",
+                "Posting is copying. Debits stay debits and credits stay credits.",
+                "The ledger tells you each account's balance."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -942,6 +1419,93 @@
       "summary": "A list of every ledger account and its balance (assets first, then liabilities, then equity, revenue, expenses). Total debits must equal total credits; it is an internal check, not a financial statement.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know that [the ledger](/units/acc100/lessons/acc100.w2.ledger) holds a balance for every account."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before you leave a shop you quickly check your change. You are not checking whether you bought the right thing. You are only checking that the numbers add up."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **trial balance** is that quick check. List every account, put left balances in one column and right balances in another, and see if the two totals match."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A tiny trial balance",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Cash $700 (debit), Equipment $300 (debit), Loan $400 (credit), Capital $600 (credit). Does it balance?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Add the debits:** 700 + 300 = $1,000."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Add the credits:** 400 + 600 = $1,000."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Compare:** they are the same."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "It balances, so debits equal credits. But it does not prove that every entry was right."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Someone forgot to record a $50 sale completely. What will the trial balance show?",
+            "options": [
+              {
+                "text": "It will still balance",
+                "correct": true,
+                "feedback": "Both sides are missing $50, so they still match. The mistake stays hidden."
+              },
+              {
+                "text": "Debits will be $50 too high",
+                "feedback": "Neither the debit nor the credit was written, so neither side is too high."
+              },
+              {
+                "text": "Credits will be $50 too high",
+                "feedback": "Neither side was recorded."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1104,6 +1668,22 @@
               "text": "The statement that is **not** true about a trial balance: “It will detect all errors in the ledger accounts.” If a $50 transaction is not recorded at all, the trial balance is **not affected** (both sides are missing $50)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "A trial balance checks that total debits equal total credits.",
+                "It can balance and still be wrong, for example if an event was never recorded.",
+                "It is a working list, not one of the financial statements."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1114,6 +1694,55 @@
       "summary": "Work out the difference. (1) Look for a missing account of that amount. (2) Divide by 2 to find a debit posted as a credit. (3) If divisible by 9, suspect a slide or transposition error.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the trial balance](/units/acc100/lessons/acc100.w2.trial-balance)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You split a bill with friends and the total is $20 short. You don't start again from zero. You think, \"Did someone who owes $20 forget to pay?\" The size of the gap is a clue."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** when debits and credits don't match, the **difference** tells you what kind of mistake to look for."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "The totals differ by $300, and there is an account with a balance of $150. What probably happened?",
+            "options": [
+              {
+                "text": "The $150 account was left out",
+                "feedback": "Then the gap would be $150."
+              },
+              {
+                "text": "The $150 was written as $15",
+                "feedback": "Then the gap would be $135, which divides evenly by 9."
+              },
+              {
+                "text": "The $150 was put on the wrong side",
+                "correct": true,
+                "feedback": "One side lost $150 and the other gained it, so the gap doubled to $300."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "When total debits ≠ total credits, calculate the difference, then follow these steps (slides 50–51):"
@@ -1187,6 +1816,22 @@
               "text": "Clerk A: Rent expense ($1,100) entered as a credit. Clerk B: Electricity and gas ($400) written as $40."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Gap equals an account's balance? It may be missing.",
+                "Halve the gap. If that matches a balance, it is on the wrong side.",
+                "Gap divides evenly by 9? Look for swapped digits or a missing zero."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1197,6 +1842,93 @@
       "summary": "Video store and Sam’s Snack Foods: state the effect of each transaction on the accounting equation (which asset, liability or equity account goes up or down).",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This is practice for [analysing transactions](/units/acc100/lessons/acc100.w1.analysis). You only need to say what goes up and what goes down."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Nobody learns to ride a bike by reading about it. You wobble, fall, and try again. This page is where you wobble, and it does not matter if you get some wrong."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** for each event, name two things that changed and say whether each went **up or down**. Say it out loud or write it down before you open the answer."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One done together",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"Bought a desk for $200, to be paid next month.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What did we get?** A desk. Assets go up by $200."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Did cash move?** No. We promised to pay."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**So what else changed?** What we owe went up by $200."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Increase an asset (furniture) and increase a liability (accounts payable)."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A customer pays an old bill of $90. What changes?",
+            "options": [
+              {
+                "text": "Cash up, revenue up",
+                "feedback": "The revenue was already counted when the work was done."
+              },
+              {
+                "text": "Cash up, accounts receivable down",
+                "correct": true,
+                "feedback": "One asset turns into another. The total stays the same."
+              },
+              {
+                "text": "Cash up, liability up",
+                "feedback": "The business does not owe anyone more because of this."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The Week 2 workshop asks you to describe the effect of each transaction in words. Try each one, then open the answer."
@@ -1326,6 +2058,22 @@
             {
               "type": "paragraph",
               "text": "Answers (b)–(j) worked out for this site; only (a) is given on the sheet."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Always look for two changes.",
+                "Ask if cash moved. If not, someone owes someone.",
+                "Get it wrong, read the answer, and try again tomorrow."
+              ]
             }
           ]
         }

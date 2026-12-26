@@ -35,6 +35,93 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the types of communication](/units/gbu100/lessons/gbu100.w1.types)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You ask a stranger, \"Which platform is it?\" and never see them again. Then you ask your flatmate, \"Can you pay your half of the bill?\" The second talk matters more, because you both live with the result."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **interpersonal** communication is talking with someone whose life **affects yours**, and yours affects theirs."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Is it interpersonal?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You buy a ticket from a machine, ask a stranger the time, and talk to your manager about your shifts."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Machine:** no person at all. No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Stranger:** a person, but your lives don't affect each other. Not really."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Manager:** you depend on each other, and it is an ongoing relationship. Yes."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Look for two people whose lives influence each other."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What does \"interdependent\" mean?",
+            "options": [
+              {
+                "text": "Each person needs nobody",
+                "feedback": "That is independent."
+              },
+              {
+                "text": "One person is the boss",
+                "feedback": "Both sides affect each other, whoever is the boss."
+              },
+              {
+                "text": "The people depend on and affect each other",
+                "correct": true,
+                "feedback": "Like flatmates, teammates, or you and your manager."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "Definition (University of Minnesota, 2016)",
           "blocks": [
@@ -69,6 +156,22 @@
             "**Health:** good interpersonal communication is linked to better psychological and physical health.",
             "**Employment:** interpersonal skills are sought after by potential employers."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Interpersonal = between people whose lives influence each other.",
+                "Each relationship is unique, but social rules still apply.",
+                "It matters for survival, health and jobs."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -79,6 +182,93 @@
       "summary": "We communicate to get things done (instrumental), to maintain relationships (relational) and to be seen in a certain way (self-presentation).",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [interpersonal communication](/units/gbu100/lessons/gbu100.w2.interpersonal)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You message a teammate: \"Your slides looked great! Could you send me the file? I want to check mine properly.\" In one short message you got a file, made them feel good, and looked careful."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** people talk for three reasons: to **get something done** (instrumental), to **look after the relationship** (relational), and to **show who they are** (self-presentation)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Find the main goal",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "\"Thanks for covering my shift. I really appreciate it.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Does the speaker want something done?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Are they showing off a skill?** No."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Are they looking after the relationship?** Yes, they are saying thank you."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The main goal is relational."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"Please send me the sales figures by noon.\" What is the main goal?",
+            "options": [
+              {
+                "text": "Relational",
+                "feedback": "The message isn't about the friendship."
+              },
+              {
+                "text": "Instrumental",
+                "correct": true,
+                "feedback": "The speaker wants something done."
+              },
+              {
+                "text": "Self-presentation",
+                "feedback": "The speaker isn't trying to look a certain way."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "“Functional” means what communication *does* for us. The lecture describes three goals. Often one conversation has all three at once."
@@ -167,6 +357,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Instrumental: get things done.",
+                "Relational: look after the relationship.",
+                "Self-presentation: shape how others see you. One message can do all three."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -177,6 +383,93 @@
       "summary": "Through communication, people build a unique relationship culture; expectations come from schemata (past experience plus the wider culture); relational storytelling, personal idioms and routines/rituals create closeness, solidarity and predictability.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [interpersonal communication](/units/gbu100/lessons/gbu100.w2.interpersonal)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You and your best friend have a nickname for a teacher, a story you always retell, and coffee every Friday. An outsider wouldn't understand half of it. The two of you have your own little culture."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **relationship culture** is the small world two people build together. They build it with shared **stories**, private **words**, and regular **habits**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Story, idiom or ritual?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A team tells the \"day the printer caught fire\" story, calls Mondays \"Mount Monday\", and has cake every last Friday."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**The fire:** a shared story. Relational storytelling."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Mount Monday:** a word only they use. A personal idiom."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Friday cake:** something they always do. A ritual."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Stories connect, idioms include, rituals make things predictable."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You expect every manager to be strict, because your first one was. What is that picture in your head called?",
+            "options": [
+              {
+                "text": "A schema",
+                "correct": true,
+                "feedback": "It is a mental picture built from past experience. The plural is schemata."
+              },
+              {
+                "text": "A ritual",
+                "feedback": "That is something people do regularly."
+              },
+              {
+                "text": "An idiom",
+                "feedback": "That is a private word or phrase."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Every relationship slowly develops its own “mini-culture”. The lecture calls this **relationship culture**:"
@@ -230,6 +523,22 @@
               "text": "**S**tories → **S**tability & belonging. **I**dioms → **I**n-group solidarity. **R**ituals → **R**eliable (predictable)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Each relationship has its own small culture.",
+                "Built by storytelling, personal idioms, and routines and rituals.",
+                "Schemata are expectations from past experience and your culture."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -240,6 +549,44 @@
       "summary": "Teamwork is a cooperative process that lets ordinary people achieve extraordinary results around a common goal; Tarricone and Luca (2002) list six attributes of effective teamwork.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Eleven great footballers who never pass the ball lose to eleven average ones who do. A team isn't just a group of good people. It is people who need each other for the same goal."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **teamwork** means working together towards **one shared goal**. The six attributes are the things that make it work. When a team struggles, one of them is usually missing."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A team agrees on deadlines, but nobody follows them and nobody says anything. What is missing?",
+            "options": [
+              {
+                "text": "Commitment to processes and accountability",
+                "correct": true,
+                "feedback": "They agreed on a way of working but don't take responsibility for it."
+              },
+              {
+                "text": "Appropriate team composition",
+                "feedback": "That is about having the right mix of skills."
+              },
+              {
+                "text": "Interdependence",
+                "feedback": "The problem isn't whether they need each other."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -301,6 +648,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Teamwork needs a common goal.",
+                "Six attributes: shared goals, interdependence, interpersonal skills, open communication, right mix, commitment to processes.",
+                "For quiz cases, ask which one is missing."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -311,6 +674,93 @@
       "summary": "Teams move through forming (orientation), storming (friction), norming (fitting in), performing (getting things done) and adjourning (the ending).",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what makes a good team](/units/gbu100/lessons/gbu100.w2.teamwork)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Remember a new class at school. First everyone was polite and quiet. Then came some arguments. Then you worked out the rules. Then things ran well. Then the year ended and you said goodbye."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** teams grow in five steps: **meet** (forming), **argue** (storming), **agree** (norming), **work well** (performing), **say goodbye** (adjourning). Arguing is a normal step, not a failure."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which stage?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Week 2 of a group project. Two members disagree about who leads, and one wants higher standards than the others."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Are they still getting to know each other?** No, they have started."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Do they have agreed rules?** Not yet."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is there friction?** Yes."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "This is storming. The way out is to agree on rules, standards and a leader."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A team finishes its project, looks back at what it learned and splits up. Which stage is this?",
+            "options": [
+              {
+                "text": "Performing",
+                "feedback": "That is the stage of doing the work well."
+              },
+              {
+                "text": "Norming",
+                "feedback": "That is when a team agrees on its rules."
+              },
+              {
+                "text": "Adjourning",
+                "correct": true,
+                "feedback": "The project is over. They reflect and say goodbye."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Bruce Tuckman (1965) noticed that teams go through predictable stages. Knowing the stages helps you understand that conflict (storming) is **normal**, and what to do to move forward."
@@ -413,6 +863,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Forming, storming, norming, performing, adjourning.",
+                "Conflict in storming is normal. Talk it through.",
+                "Bad norming: people avoid the problem or complain behind each other's backs."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -423,6 +889,55 @@
       "summary": "Step 1: understand the requirements. Step 2: manage the group work (ground rules, allocate and monitor tasks, meet and keep in contact). Step 3: overcome challenges (make sure everyone contributes and knows what to do when problems arise).",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the five stages of a team](/units/gbu100/lessons/gbu100.w2.tuckman)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Four friends plan a trip. Nobody decides who books the hotel, so everyone thinks someone else did. They arrive and there is no room. Ten minutes of planning would have saved the trip."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** good group work means three things: **understand** the task, **agree** who does what by when, and **talk early** when something goes wrong."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "When is the best time to agree on group rules?",
+            "options": [
+              {
+                "text": "After the first argument",
+                "feedback": "By then people are already upset."
+              },
+              {
+                "text": "At the start",
+                "correct": true,
+                "feedback": "Early rules prevent many arguments and help the group settle faster."
+              },
+              {
+                "text": "When the task is finished",
+                "feedback": "Too late to help."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -530,6 +1045,22 @@
               "text": "Act early, use the agreed rules, talk directly, and escalate through the proper process. Don’t wait until the night before."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Step 1: understand the task and how it is marked.",
+                "Step 2: ground rules, tasks, deadlines, regular contact.",
+                "Step 3: deal with problems early and by the agreed process."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -540,6 +1071,82 @@
       "summary": "Understand the assignment, list what you know and don’t know, write research questions, identify keywords, get background information, then refine the topic if it is too broad or too narrow.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You type \"food\" into a search box and get a billion results. You type \"breakfast habits of left-handed bakers in Hobart\" and get none. A good topic sits in between."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a research topic has to be the **right size**. Too many results means **narrow** it. Too few means **broaden** it. Good questions come from what you **don't** know yet."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fixing a topic that is too big",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Your topic is \"social media\" and there are millions of results."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Add a group:** social media and university students."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Add a place:** in Australia."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Add one aspect:** and its effect on sleep."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "\"How does social media affect the sleep of university students in Australia?\" That is a question you can answer."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You find only two articles on your topic. What should you do?",
+            "options": [
+              {
+                "text": "Narrow it more",
+                "feedback": "Then you would find even less."
+              },
+              {
+                "text": "Broaden it",
+                "correct": true,
+                "feedback": "Use similar words, a wider area or a related issue."
+              },
+              {
+                "text": "Give up on the topic",
+                "feedback": "First try changing its size or using another database."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Before choosing a topic, make sure you understand the assignment. Ask:"
@@ -652,6 +1259,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Read the task first, then list what you know and don't know.",
+                "Too broad: add a time, place or group. Too narrow: widen it or use synonyms.",
+                "Google and ChatGPT are for background only, and only if your assessment allows AI."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -662,6 +1285,93 @@
       "summary": "Academic databases (EBSCOhost via the Moodle Virtual Library) are pickier than Google: use keywords, AND, OR, quotation marks and search fields. Google tips include few descriptive terms, quotes for phrases, site: and OR.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [a topic and keywords](/units/gbu100/lessons/gbu100.w2.topic)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In a clothes shop you say, \"I want a shirt that is blue **and** in size M.\" Few shirts fit. If you say, \"blue **or** green,\" there are many more. One small word changes everything."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **AND** gives you **fewer** results, because both words must be there. **OR** gives you **more**, because either word is enough. Quotation marks find the exact phrase."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Three searches",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "You want articles on teamwork among nurses."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**teamwork** alone: far too many."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**teamwork AND nurses**: only articles with both. Fewer."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**(teamwork OR collaboration) AND nurses**: also finds articles that use the other word."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "AND joins different ideas. OR joins words that mean the same."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which search gives the most results?",
+            "options": [
+              {
+                "text": "coffee OR tea",
+                "correct": true,
+                "feedback": "Either word is enough, so there are more."
+              },
+              {
+                "text": "coffee AND tea",
+                "feedback": "Both words must appear, so there are fewer results."
+              },
+              {
+                "text": "\"coffee and tea\"",
+                "feedback": "Only that exact phrase counts, so there are few."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -730,6 +1440,22 @@
               "text": "Google stopped supporting the + operator in 2011. Today, to force an exact word in Google you put it in quotation marks (e.g. `\"manager\"`). For the quiz, remember what the slide says, but in real searches use quotation marks."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "AND narrows. OR broadens. \"Quotation marks\" find an exact phrase.",
+                "Databases are pickier with spelling than Google.",
+                "site:gov.au limits a Google search to one kind of website."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -740,6 +1466,93 @@
       "summary": "The CRAAP test checks Currency, Relevance, Authority, Accuracy and Purpose; the CARS checklist for websites checks Credibility, Accuracy, Reasonableness and Support.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know how to [find sources](/units/gbu100/lessons/gbu100.w2.locate)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A stranger on the bus says, \"Garlic cures everything!\" Then you see they're selling garlic. You don't throw away the garlic, but you do ask a few questions. Do the same with websites."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** before you trust a source, check **how old** it is, **who** wrote it, **why** they wrote it, and whether it can be **proved**. CRAAP and CARS are two checklists for that."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A quick CRAAP check",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A 2011 blog says one brand of vitamin improves exam marks. The blog belongs to the vitamin company and lists no studies."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Currency:** 2011. Old. **Relevance:** it fits your topic."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Authority:** no expert is named. **Accuracy:** no evidence."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Purpose:** to sell vitamins."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "It fails four of the five checks, so don't use it."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A website wants to sell you something. Which CRAAP letter does that affect most?",
+            "options": [
+              {
+                "text": "Currency",
+                "feedback": "That is about the date."
+              },
+              {
+                "text": "Relevance",
+                "feedback": "That is about whether it fits your topic."
+              },
+              {
+                "text": "Purpose",
+                "correct": true,
+                "feedback": "Ask why the page exists: to inform you or to sell to you?"
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Not everything you find is good enough for a university assignment. The CRAAP test gives you five questions to ask about any source."
@@ -835,6 +1648,22 @@
             "extra": false,
             "explain": "Step 4 (Write – taking notes) continues in Topic 3."
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "CRAAP: Currency, Relevance, Authority, Accuracy, Purpose. For any source.",
+                "CARS: Credibility, Accuracy, Reasonableness, Support. For websites.",
+                "Only \"Accuracy\" is in both."
+              ]
+            }
+          ]
         }
       ]
     }

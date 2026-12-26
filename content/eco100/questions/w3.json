@@ -20,7 +20,8 @@
         "PED = %ΔQd ÷ %ΔP.",
         "= −3% ÷ 12%.",
         "= −0.25."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ped"
     },
     {
       "key": "eco100.t3-w2",
@@ -40,7 +41,8 @@
         "%ΔQ = (280 − 300) ÷ \\[(300 + 280) ÷ 2\\] = −20 ÷ 290 = −6.90%.",
         "%ΔP = (160 − 140) ÷ \\[(140 + 160) ÷ 2\\] = 20 ÷ 150 = 13.33%.",
         "PED = −6.90 ÷ 13.33 = −0.52."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.midpoint"
     },
     {
       "key": "eco100.t3-w3",
@@ -59,7 +61,8 @@
       "steps": [
         "PED = −50% ÷ 25%.",
         "= −2."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ped"
     },
     {
       "key": "eco100.t3-w4",
@@ -84,7 +87,8 @@
         null,
         "Unit elastic needs the two % changes to be equal.",
         "Perfectly inelastic means quantity does not change at all."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ped"
     },
     {
       "key": "eco100.t3-w5",
@@ -109,7 +113,8 @@
         null,
         "Their substitutes and necessity differ a lot.",
         "Being a necessity with few substitutes matters more here; dentist demand is inelastic."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.determinants"
     },
     {
       "key": "eco100.t3-w6a",
@@ -129,7 +134,8 @@
         "%ΔQ = (80 − 100) ÷ 90 = −22.2%.",
         "%ΔP = (6.00 − 4.40) ÷ 5.20 = 30.8%.",
         "PED = −22.2 ÷ 30.8 = −0.72."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.tr"
     },
     {
       "key": "eco100.t3-w6b",
@@ -154,7 +160,8 @@
         "Cutting fares would LOWER revenue when demand is inelastic.",
         "A fare rise would increase revenue.",
         "Price changes affect revenue, and elasticity tells us how."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.tr"
     },
     {
       "key": "eco100.t3-w7",
@@ -172,7 +179,8 @@
       "steps": [
         "PES = %ΔQs ÷ %ΔP.",
         "= 12 ÷ 9 = 1.33."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.pes"
     },
     {
       "key": "eco100.t3-w8",
@@ -197,7 +205,8 @@
         null,
         "Normal/inferior is decided by income elasticity, not CED.",
         "Normal/inferior is decided by income elasticity, not CED."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ced"
     },
     {
       "key": "eco100.t3-w9",
@@ -222,7 +231,8 @@
         null,
         "Complements are about CED.",
         "IED says nothing about price elasticity."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ied"
     },
     {
       "key": "eco100.t3-w10",
@@ -247,7 +257,8 @@
         "Both changes are in the same direction, so CED is positive.",
         "Positive CED means substitutes, not complements.",
         "The sign is positive here."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ced"
     },
     {
       "key": "eco100.t3-w11a",
@@ -266,7 +277,8 @@
       "steps": [
         "PED = −24% ÷ 14%.",
         "= −1.71."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.summary"
     },
     {
       "key": "eco100.t3-w11b",
@@ -284,7 +296,8 @@
       "steps": [
         "CED = %ΔQ prawns ÷ %ΔP scallops.",
         "= 20 ÷ 14 = +1.43."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ced"
     },
     {
       "key": "eco100.t3-l1",
@@ -309,7 +322,8 @@
         null,
         "With unit elastic demand, revenue stays the same.",
         "The total revenue test is about demand, not supply."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.tr"
     },
     {
       "key": "eco100.t3-l2",
@@ -334,7 +348,8 @@
         null,
         "Demand curves slope downwards (or are vertical/horizontal in extreme cases).",
         "That shape is unit elastic all the way along."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.classify"
     },
     {
       "key": "eco100.t3-l3",
@@ -359,7 +374,8 @@
         null,
         "This is the wrong way round.",
         "It is unit elastic only at the midpoint."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.along-curve"
     },
     {
       "key": "eco100.t3-l4",
@@ -380,7 +396,8 @@
         "%ΔP = (1.00 − 0.50) ÷ 0.75 = 66.7%.",
         "PED = −50 ÷ 66.7 = −0.75.",
         "Check: TR rises from $500 to $600, which confirms inelastic demand."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.tr"
     },
     {
       "key": "eco100.t3-l4b",
@@ -399,7 +416,8 @@
         "%ΔQ = (5 − 7) ÷ 6 = −33.3%.",
         "%ΔIncome = (800 − 600) ÷ 700 = 28.6%.",
         "IED = −33.3 ÷ 28.6 = −1.17."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ied"
     },
     {
       "key": "eco100.t3-l5",
@@ -424,7 +442,8 @@
         "A small share of the budget makes demand LESS elastic (people barely notice).",
         null,
         "In the short run, buyers have less time to adjust, so demand is less elastic."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.determinants"
     },
     {
       "key": "eco100.t3-l6",
@@ -449,7 +468,8 @@
         null,
         "Goods that cannot be stored make supply LESS elastic.",
         "Specialised inputs make it harder to expand output, so supply is less elastic."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.pes"
     },
     {
       "key": "eco100.t3-e1",
@@ -473,7 +493,8 @@
         null,
         "Lowering the price would raise revenue.",
         "This would reduce revenue further."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.tr"
     },
     {
       "key": "eco100.t3-e2",
@@ -497,7 +518,8 @@
         "A normal necessity has IED between 0 and 1.",
         null,
         "Complements are identified by CED, not IED."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.ied"
     },
     {
       "key": "eco100.t3-e3",
@@ -516,7 +538,8 @@
         "%ΔQ = (150 − 200) ÷ 175 = −28.57%.",
         "%ΔP = (5 − 4) ÷ 4.5 = 22.22%.",
         "PED = −28.57 ÷ 22.22 = −1.29."
-      ]
+      ],
+      "reviseLessonKey": "eco100.w3.midpoint"
     },
     {
       "key": "eco100.t3-e4",
@@ -528,7 +551,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "eco100.w3.classify"
     },
     {
       "key": "eco100.t3-e5",
@@ -540,7 +564,138 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "eco100.w3.tr"
+    },
+    {
+      "key": "eco100.w3-warm-ped",
+      "week": 3,
+      "type": "tf",
+      "prompt": "If people hardly change how much they buy when the price rises, demand is inelastic.",
+      "explanation": "A small reaction means inelastic.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.ped"
+    },
+    {
+      "key": "eco100.w3-warm-midpoint",
+      "week": 3,
+      "type": "tf",
+      "prompt": "The midpoint method gives the same size of answer whether the price goes up or down.",
+      "explanation": "It compares the change with the average of the two numbers.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.midpoint"
+    },
+    {
+      "key": "eco100.w3-warm-classify",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A steep demand curve shows that buyers react strongly to price.",
+      "explanation": "Steep means a small reaction, which is inelastic.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.classify"
+    },
+    {
+      "key": "eco100.w3-warm-determinants",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A product with many close substitutes has more elastic demand.",
+      "explanation": "Buyers can easily switch when the price goes up.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.determinants"
+    },
+    {
+      "key": "eco100.w3-warm-tr",
+      "week": 3,
+      "type": "tf",
+      "prompt": "If demand is elastic, cutting the price raises total revenue.",
+      "explanation": "The extra buyers more than make up for the lower price.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.tr"
+    },
+    {
+      "key": "eco100.w3-warm-along-curve",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A straight demand curve has the same elasticity everywhere.",
+      "explanation": "The slope is the same, but the elasticity falls as you move down the line.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.along-curve"
+    },
+    {
+      "key": "eco100.w3-warm-ied",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A positive income elasticity means the product is a normal good.",
+      "explanation": "People buy more of it when they earn more.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.ied"
+    },
+    {
+      "key": "eco100.w3-warm-ced",
+      "week": 3,
+      "type": "tf",
+      "prompt": "A negative cross elasticity means two products are used together.",
+      "explanation": "They are complements, like printers and ink.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.ced"
+    },
+    {
+      "key": "eco100.w3-warm-pes",
+      "week": 3,
+      "type": "tf",
+      "prompt": "Supply is usually more elastic when producers have more time to react.",
+      "explanation": "With time they can hire, build and plant more.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.pes"
+    },
+    {
+      "key": "eco100.w3-warm-summary",
+      "week": 3,
+      "type": "mcq",
+      "prompt": "Which elasticity uses the words \"normal\" and \"inferior\"?",
+      "explanation": "Income elasticity shows whether a good is normal or inferior.",
+      "options": [
+        "PED",
+        "IED",
+        "CED"
+      ],
+      "answer": 1,
+      "whyWrong": [
+        "PED uses elastic and inelastic.",
+        null,
+        "CED uses substitutes and complements."
+      ],
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "eco100.w3.summary"
     }
   ]
 }

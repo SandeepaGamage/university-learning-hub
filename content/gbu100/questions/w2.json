@@ -24,7 +24,8 @@
         null,
         "Being in the same organisation is not required.",
         "People from different cultures can have interpersonal relationships."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.interpersonal"
     },
     {
       "key": "gbu100.t2-2",
@@ -48,7 +49,8 @@
         "This is a lecture reason.",
         "This is a lecture reason.",
         null
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.interpersonal"
     },
     {
       "key": "gbu100.t2-3",
@@ -72,7 +74,8 @@
         "Relational is about maintaining a positive relationship.",
         null,
         "Organisational is a type of communication, not one of the three goals."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.goals"
     },
     {
       "key": "gbu100.t2-4",
@@ -96,7 +99,8 @@
         "She is not mainly maintaining a relationship.",
         "She is not mainly trying to be seen a certain way.",
         "Intrapersonal is a type of communication with yourself."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.goals"
     },
     {
       "key": "gbu100.t2-5",
@@ -120,7 +124,8 @@
         null,
         "Personal idioms are private words or phrases in a relationship.",
         "Rituals are regular shared activities."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.relculture"
     },
     {
       "key": "gbu100.t2-6",
@@ -144,7 +149,8 @@
         "Personal idioms create solidarity.",
         null,
         "Self-presentation is a goal, not a communicative act."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.relculture"
     },
     {
       "key": "gbu100.t2-7",
@@ -156,7 +162,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w2.teamwork"
     },
     {
       "key": "gbu100.t2-8",
@@ -180,7 +187,8 @@
         null,
         "Nothing suggests they are not talking openly.",
         "They may be committed; they just lack the skills."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.teamwork"
     },
     {
       "key": "gbu100.t2-9",
@@ -204,7 +212,8 @@
         null,
         "Norming is fitting in and setting rules.",
         "Performing is working efficiently toward goals."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.tuckman"
     },
     {
       "key": "gbu100.t2-10",
@@ -228,7 +237,8 @@
         null,
         "Trust is a sign of good norming.",
         "Infrequent (not frequent) meetings are a forming-stage problem."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.tuckman"
     },
     {
       "key": "gbu100.t2-11",
@@ -252,7 +262,8 @@
         null,
         "Performing teams work together efficiently.",
         "Adjourning is the ending stage."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.tuckman"
     },
     {
       "key": "gbu100.t2-12",
@@ -264,7 +275,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w2.tuckman"
     },
     {
       "key": "gbu100.t2-13",
@@ -280,7 +292,8 @@
       "keyPoints": [
         "Correct order: forming, storming, norming, performing, adjourning",
         "A short accurate description of each stage"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.tuckman"
     },
     {
       "key": "gbu100.t2-14",
@@ -304,7 +317,8 @@
         null,
         "This is Step 1.",
         "This is Step 1."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.group"
     },
     {
       "key": "gbu100.t2-15",
@@ -316,7 +330,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w2.group"
     },
     {
       "key": "gbu100.t2-16",
@@ -341,7 +356,8 @@
         null,
         "Not mentioned in the example.",
         "Reference lists help with keywords and background, not the core questions."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.topic"
     },
     {
       "key": "gbu100.t2-17",
@@ -365,7 +381,8 @@
         null,
         "A topic that is too current gives TOO LITTLE information.",
         "Not a lecture strategy!"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.topic"
     },
     {
       "key": "gbu100.t2-18",
@@ -389,7 +406,8 @@
         "One keyword alone gives more results than three ANDed keywords.",
         null,
         "One keyword alone gives more results."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.locate"
     },
     {
       "key": "gbu100.t2-19",
@@ -401,7 +419,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w2.locate"
     },
     {
       "key": "gbu100.t2-20",
@@ -425,7 +444,8 @@
         "Listed on the slide.",
         "Listed on the slide.",
         null
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.locate"
     },
     {
       "key": "gbu100.t2-21",
@@ -449,7 +469,8 @@
         "It might be relevant to the topic, but that is not its main problem.",
         "Accuracy might also be doubtful, but it is not the only issue.",
         "CRAAP applies to any source, including websites."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.evaluate"
     },
     {
       "key": "gbu100.t2-22",
@@ -473,7 +494,8 @@
         "That is Credibility.",
         "That is Reasonableness.",
         "That is Accuracy."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.evaluate"
     },
     {
       "key": "gbu100.t2-23",
@@ -493,7 +515,116 @@
         "Accuracy",
         "Purpose",
         "A sensible question for each"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w2.evaluate"
+    },
+    {
+      "key": "gbu100.w2-warm-interpersonal",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Talking with your flatmate about the bills is interpersonal communication.",
+      "explanation": "You depend on each other, and what one does affects the other.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.interpersonal"
+    },
+    {
+      "key": "gbu100.w2-warm-goals",
+      "week": 2,
+      "type": "tf",
+      "prompt": "One message can have more than one goal.",
+      "explanation": "A polite request can get something done and protect the relationship.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.goals"
+    },
+    {
+      "key": "gbu100.w2-warm-relculture",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A nickname that only two friends use is a personal idiom.",
+      "explanation": "It creates a feeling of togetherness.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.relculture"
+    },
+    {
+      "key": "gbu100.w2-warm-teamwork",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Teamwork needs a common goal or purpose.",
+      "explanation": "Without one, people are just working near each other.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.teamwork"
+    },
+    {
+      "key": "gbu100.w2-warm-tuckman",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Some conflict in the storming stage is normal.",
+      "explanation": "It is part of the way teams develop.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.tuckman"
+    },
+    {
+      "key": "gbu100.w2-warm-group",
+      "week": 2,
+      "type": "tf",
+      "prompt": "A group contract helps everyone know what is expected.",
+      "explanation": "It sets the ground rules before problems start.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.group"
+    },
+    {
+      "key": "gbu100.w2-warm-topic",
+      "week": 2,
+      "type": "tf",
+      "prompt": "If you get far too many results, you should narrow your topic.",
+      "explanation": "Add a time, a place or a group of people.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.topic"
+    },
+    {
+      "key": "gbu100.w2-warm-locate",
+      "week": 2,
+      "type": "tf",
+      "prompt": "Using AND between two keywords gives you fewer results.",
+      "explanation": "Both words have to be there.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.locate"
+    },
+    {
+      "key": "gbu100.w2-warm-evaluate",
+      "week": 2,
+      "type": "tf",
+      "prompt": "\"Currency\" in the CRAAP test asks how up to date a source is.",
+      "explanation": "It has nothing to do with money.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w2.evaluate"
     }
   ]
 }

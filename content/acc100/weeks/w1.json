@@ -46,6 +46,86 @@
       "blocks": [
         {
           "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You lend a friend $500 to start a lemonade stand. A month later you ask, \"How is it going?\" They say, \"Great!\" That tells you nothing. You want numbers: how much came in, how much went out, what is left."
+            },
+            {
+              "type": "paragraph",
+              "text": "Your friend opens a notebook with every sale and every cost written down. Now you can decide whether to lend more."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** accounting is the notebook. It writes down what happened to the money, sums it up, and shows it to people who need to make a decision."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "One day at the lemonade stand",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Your friend buys lemons for $20, sells drinks for $50, and calls their mum. What does accounting do with this day?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Spot what counts.** Buying lemons and selling drinks involve the business's money. The phone call does not, so it is ignored."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Write it down.** Lemons: $20 out. Drinks: $50 in."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Tell someone.** \"Today the stand made $30.\""
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Identify, record, communicate. Those are the three jobs of accounting."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You are a bank deciding whether to lend to a bakery you have never visited. Which kind of accounting report would you read?",
+            "options": [
+              {
+                "text": "Its financial statements",
+                "correct": true,
+                "feedback": "You are outside the business, so you use financial accounting."
+              },
+              {
+                "text": "The bakery's private weekly staffing budget",
+                "feedback": "That is management accounting. It is made for people inside the bakery."
+              },
+              {
+                "text": "Neither, because banks do not use accounting",
+                "feedback": "Banks are among the biggest users. They need to know if they will be paid back."
+              }
+            ]
+          }
+        },
+        {
+          "type": "callout",
           "variant": "lecture",
           "title": "From the lecture (slides 8–9)",
           "blocks": [
@@ -180,6 +260,22 @@
         {
           "type": "paragraph",
           "text": "**Big data** means huge, complex collections of data, both structured (neat tables of sales figures) and unstructured (emails, social media, sensor data). Modern accounting systems produce enormous amounts of information. The challenge is to turn it into useful analysis *without overwhelming decision makers*. If done well, decision makers get better information and better analysis."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Accounting identifies, records and communicates what happens to a business's money.",
+                "Financial accounting is for people outside. Management accounting is for people inside.",
+                "It is called the language of business because everyone follows the same rules."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -190,6 +286,82 @@
       "summary": "External users (investors, creditors, tax authorities, employees, suppliers, consumer groups, the media) and internal users (senior and middle management).",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Three people ask about the same second-hand car. The buyer asks, \"Is it reliable?\" The insurer asks, \"What would it cost to replace?\" The mechanic asks, \"When was it last serviced?\" It is one car, but each person needs a different fact."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** many people read a business's accounts, and each one is looking for the answer to their own question. \"Users\" simply means \"the people who use the information\"."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Who is asking?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A flour company is thinking of letting a bakery take flour now and pay in 30 days. What does it need to know?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Is it inside or outside the bakery?** Outside, so it is an external user."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What could go wrong for it?** The bakery might not pay."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**So what does it look at?** Whether the bakery has enough cash to pay its bills on time."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The supplier cares most about the ability to pay debts when they are due."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which of these people is an internal user?",
+            "options": [
+              {
+                "text": "A customer comparing prices",
+                "feedback": "Customers are outside the business."
+              },
+              {
+                "text": "A tax office auditor visiting for a day",
+                "feedback": "They come inside the building, but they do not work for the business."
+              },
+              {
+                "text": "The manager of the business's own warehouse",
+                "correct": true,
+                "feedback": "They work for and help manage the business."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -275,6 +447,22 @@
               "text": "An auditor from the Australian Taxation Office is **external**, even though they come inside the business to look at the records. “Internal” means they *work for and manage* the business."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "External users are outside the business: banks, investors, suppliers, the tax office.",
+                "Internal users work for and manage the business.",
+                "To guess what a user wants, ask what they could lose."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -285,6 +473,92 @@
       "summary": "Every account belongs to one of five categories: Assets, Liabilities, Owner’s equity, Revenue, Expenses. A, L and O build the balance sheet; R and E build the income statement.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When you do the laundry you sort it into piles: whites, darks, towels. You don't invent a new pile for every sock."
+            },
+            {
+              "type": "paragraph",
+              "text": "Accounting does the same with a business's money. There are only five piles, and everything fits in one of them."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the five piles are what you **own**, what you **owe**, the **owner's share**, what you **earn**, and what you **use up** to earn it. ALORE is just the first letters: Assets, Liabilities, Owner's equity, Revenue, Expenses."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Sorting a café's items",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Put these into piles: the coffee machine, the bank loan, today's coffee sales, this month's rent."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Coffee machine:** the café owns it, so it is an **asset**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Bank loan:** the café owes it, so it is a **liability**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Coffee sales:** the café earned it, so it is **revenue**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Rent:** the café used it up to stay open, so it is an **expense**."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Asset, liability, revenue, expense. The money the owner put in would be the fifth pile, owner's equity."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A customer had a meal and will pay next week. The café is owed $80. Which pile does \"customer owes us $80\" belong in?",
+            "options": [
+              {
+                "text": "Liability",
+                "feedback": "A liability is what the café owes to others. Here someone owes the café."
+              },
+              {
+                "text": "Asset",
+                "correct": true,
+                "feedback": "Being owed money is worth something to the café, so it is an asset. Its name is accounts receivable."
+              },
+              {
+                "text": "Expense",
+                "feedback": "Nothing was used up by being owed money."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Every single item a business records falls into one of **five categories**. Your lecturer uses the memory aid **ALORE** (slides 14–15). Learn this now, because you will use it in every topic of this unit, especially when we get to debits and credits in Week 2."
@@ -356,6 +630,22 @@
           "component": "acc100.AloreSorter",
           "frame": "card",
           "props": {}
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Every item fits one of five piles: Assets, Liabilities, Owner's equity, Revenue, Expenses.",
+                "A, L and O go on the balance sheet. R and E go on the income statement.",
+                "\"Receivable\" means others will pay you (asset). \"Payable\" means you will pay others (liability)."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -366,6 +656,59 @@
       "summary": "Assets = Liabilities + Owner’s equity. Resources = claims on those resources. Expanded: A = L + Capital − Drawings + Revenue − Expenses.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need the five groups from [ALORE](/units/acc100/lessons/acc100.w1.alore). The main ones here are assets, liabilities and owner's equity."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You want a $900 laptop. You have $600 saved and borrow $300 from your sister. Now you have a $900 laptop. Where did the $900 come from? $600 from you and $300 from your sister."
+            },
+            {
+              "type": "paragraph",
+              "text": "The laptop's value and the money behind it are the same amount. They have to be, because the money behind it is what paid for it."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** everything a business **has** was paid for either with **money it owes** or with the **owner's money**. So what it has always equals what it owes plus what belongs to the owner."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A business has assets of $50,000 and owes $20,000. How much belongs to the owner?",
+            "options": [
+              {
+                "text": "$70,000",
+                "feedback": "That adds the debt. The debt has to be taken away from what the business has."
+              },
+              {
+                "text": "$30,000",
+                "correct": true,
+                "feedback": "$50,000 − $20,000 = $30,000."
+              },
+              {
+                "text": "$20,000",
+                "feedback": "That is what the business owes, not what the owner has."
+              }
+            ]
+          }
+        },
         {
           "type": "formula",
           "expression": "Assets = Liabilities + Owner’s Equity",
@@ -511,6 +854,22 @@
               "text": "Drawings are **not an expense**. An expense is used up to earn revenue (rent, wages). Drawings are the owner taking money home, which has nothing to do with earning revenue. Both reduce equity, but drawings never appear on the income statement and never reduce profit."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Assets = Liabilities + Owner's equity. What you have = what you owe + what is yours.",
+                "Turn it around to find the owner's part: Assets − Liabilities.",
+                "Revenue and owner investments raise equity. Expenses and drawings lower it."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -521,6 +880,82 @@
       "summary": "A transaction involves at least two parties exchanging resources, can be measured reliably and affects the business’s financial position. Personal transactions of the owner are excluded.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "On Monday you agree to buy a friend's bike for $100. Nothing has moved yet: they still have the bike and you still have the money. On Friday you hand over the cash and ride away. Now something has really happened."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **transaction** is the Friday moment. Something of value has actually been exchanged, and you can put a dollar amount on it. Plans and promises are not recorded."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Monday or Friday?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A shop orders $400 of stock by email on 1 June. The stock arrives on 5 June and is paid for later. When is it recorded?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**1 June:** the shop has only asked for the stock. It has no stock and owes nothing. No transaction."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**5 June:** the shop now has $400 of stock and owes $400. Something changed."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Two things changed:** stock went up and the amount owed went up."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "It is recorded on 5 June, even though no cash has been paid yet."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which one would an accountant record?",
+            "options": [
+              {
+                "text": "Paying a $60 electricity bill",
+                "correct": true,
+                "feedback": "Cash left the business, and the amount is known."
+              },
+              {
+                "text": "Interviewing someone for a job",
+                "feedback": "Nothing has been exchanged yet."
+              },
+              {
+                "text": "Deciding to buy a van next month",
+                "feedback": "A decision is only a plan."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -606,6 +1041,22 @@
             "Example",
             "Effect on equation"
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Record it only when value has been exchanged and you can measure it in dollars.",
+                "The owner's private life is separate from the business.",
+                "Every transaction changes at least two things, so the equation stays balanced."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -616,6 +1067,55 @@
       "summary": "For each transaction: identify the accounts, decide increase or decrease, record the change in the right column, and check that assets still equal liabilities plus equity.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This uses [the accounting equation](/units/acc100/lessons/acc100.w1.equation) and the five [ALORE](/units/acc100/lessons/acc100.w1.alore) groups. Read those first if they are new."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of your phone's banking app. You move $50 from everyday to savings. One balance goes down, the other goes up, and your total is the same. If only one balance changed, you would call the bank, because something must be wrong."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** for every event, ask \"**which two things changed, and did they go up or down?**\" Then check that both sides of the equation still match."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A business borrows $5,000 cash from a bank. Which two things change?",
+            "options": [
+              {
+                "text": "Cash goes up and revenue goes up",
+                "feedback": "Borrowed money is not earned. It has to be paid back."
+              },
+              {
+                "text": "Only cash goes up",
+                "feedback": "Something else must change too, or the equation would not balance."
+              },
+              {
+                "text": "Cash goes up and the loan goes up",
+                "correct": true,
+                "feedback": "It has more cash, and it owes more. Both sides rise by $5,000."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Transaction analysis is the **first and most important step** of the accounting cycle (slide 27). Every later step depends on getting it right. Use this four-step routine for every transaction:"
@@ -928,6 +1428,22 @@
               "text": "Net profit for August = $56,000. Total assets = $208,000 = liabilities $92,000 + owner’s equity $116,000. (Answers worked out for this site; the sheet gives a blank template only.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Ask what happened, which accounts changed, up or down, and does it balance?",
+                "\"On credit\" or \"on account\" means pay later.",
+                "Paying an old bill is not a new expense. Collecting an old debt is not new revenue."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -938,6 +1454,88 @@
       "summary": "Analyse transactions → journalise → post to ledger → trial balance → adjust → adjusted trial balance → financial statements → close the accounts.",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Think of cooking dinner every night: choose a meal, shop, cook, serve, wash up, and start again tomorrow. The steps are always the same, and each needs the one before it. You can't serve before you cook."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **accounting cycle** is a business's set of steps for turning daily events into finished reports. It repeats every period, such as every month or year."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Following one sale through the steps",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A café sells a $10 lunch. Where does that $10 go?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Analyse:** cash is up $10 and revenue is up $10."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Record it in the journal**, then **copy it to the ledger**, where all cash events sit together."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Check the totals** in a trial balance, and **adjust** anything out of date."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Prepare the statements**, where the $10 becomes part of the café's revenue. Then **close** and start the next period."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "One small sale travels through every step. The unit teaches the steps one week at a time."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why must transactions be analysed before anything else?",
+            "options": [
+              {
+                "text": "Because it is the longest step",
+                "feedback": "Length is not the reason."
+              },
+              {
+                "text": "Because the statements are prepared first",
+                "feedback": "The statements come near the end of the cycle."
+              },
+              {
+                "text": "Because a mistake here is carried into every later step",
+                "correct": true,
+                "feedback": "Each step uses the result of the one before."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "The accounting cycle is the sequence of steps accountants follow every period. Your lecturer shows it at the start of almost every lecture because each week covers the next steps (slide 27):"
@@ -1002,6 +1600,22 @@
               "text": "**A**nalyse, **J**ournalise, **P**ost, **T**rial balance, **A**djust, **A**djusted TB, **S**tatements, **C**lose. Some students remember it as “All Jolly People Try Applying Accounting Sensibly Correctly.”"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The cycle turns daily events into reports, in the same order every period.",
+                "Each step depends on the one before it.",
+                "You don't need to memorise it today. Come back to it each week to see where you are."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1012,6 +1626,55 @@
       "summary": "Income statement (profit for a period) → statement of changes in equity (how capital changed) → balance sheet (position at a date). Plus the cash flow statement (cash in and out).",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to know what assets, liabilities, revenue and expenses are. See [ALORE](/units/acc100/lessons/acc100.w1.alore)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Imagine telling a friend how your year went with money. You might say: \"I earned $30,000 and spent $25,000.\" That is a story about the **year**. Then you add: \"Right now I have $8,000 in the bank and I owe $2,000.\" That describes **today**. Both are useful, and neither one replaces the other."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **income statement** tells the story of a period (what was earned and spent). The **balance sheet** describes one day (what you have and what you owe). The other two statements explain how the owner's share changed and where the cash went."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "You want to know how much a business owes on 30 June. Which statement do you open?",
+            "options": [
+              {
+                "text": "The income statement",
+                "feedback": "That shows revenue and expenses over a period."
+              },
+              {
+                "text": "The balance sheet",
+                "correct": true,
+                "feedback": "It lists assets, liabilities and equity on one date."
+              },
+              {
+                "text": "None, because debts are private",
+                "feedback": "Debts appear on the balance sheet as liabilities."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1436,6 +2099,22 @@
               "text": "(a) $25,000 · (b) $7,000 · (c) $49,000 · (d) $15,000. (Worked out for this site; the sheet has no answer key.)"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Income statement = did we make a profit? (a period)",
+                "Balance sheet = what do we have and owe? (one date)",
+                "Order: income statement, then changes in equity, then balance sheet, because each one needs the number before it."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1446,6 +2125,44 @@
       "summary": "Comparing dollar profits is misleading when businesses differ in size. Return on assets (profit ÷ average assets) is a percentage, so it allows fairer comparison.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two friends sell T-shirts. Asha used $100 of stock and made $50. Ben used $1,000 of stock and made $100. Ben made more dollars, but which friend got more out of each dollar they used? Asha: 50 cents per dollar. Ben: only 10 cents."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **return on assets** asks, \"for every $100 of things the business has, how much profit did it make?\" It lets you compare a small business with a big one fairly."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A business has average assets of $1,000 and makes a profit of $80. What is its return on assets?",
+            "options": [
+              {
+                "text": "8%",
+                "correct": true,
+                "feedback": "80 ÷ 1,000 = 0.08, which is 8%."
+              },
+              {
+                "text": "80%",
+                "feedback": "80 is the dollar profit. Divide it by the assets first."
+              },
+              {
+                "text": "12.5%",
+                "feedback": "That is 1,000 ÷ 80 = 12.5, which is the fraction upside down."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1499,6 +2216,22 @@
               "text": "The café is using its assets more efficiently, even though its dollar profit is much smaller."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Return on assets = profit ÷ average assets × 100%.",
+                "A higher percentage means the assets are working harder.",
+                "Use it to compare businesses of different sizes."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1509,6 +2242,82 @@
       "summary": "Professional bodies (CAANZ, CPA Australia, IPA, ACCA) qualify accountants. Accounting standards are set by the AASB, overseen by the FRC, based on IASB international standards (IFRS), and have the force of law.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In a football match both teams follow the same rule book. One group writes the rules, another makes sure the competition is run properly, and the players must follow the rules. Without that, no one could trust the score."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** accounting has a rule book too, called **accounting standards**. In Australia, one body writes the rules (AASB), one oversees the rule writers (FRC), and one checks that companies obey the law (ASIC)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Who do I call?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Match each job to its body: writing a rule about how to record leases, registering a new company, overseeing the rule writers."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Writing the rule** is the job of the standard setter, the **AASB**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Registering a company** is done with the regulator, **ASIC**."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Overseeing the standard setter** is the role of the **FRC**."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "AASB writes, ASIC regulates, FRC oversees."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Why does it help that Australian standards are based on international ones?",
+            "options": [
+              {
+                "text": "Investors can compare companies from different countries",
+                "correct": true,
+                "feedback": "When the rules are alike, the reports can be compared."
+              },
+              {
+                "text": "It means Australia has no rules of its own",
+                "feedback": "Australia has its own standards, set by the AASB."
+              },
+              {
+                "text": "It removes the need for accountants",
+                "feedback": "Accountants still have to apply the rules."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1603,6 +2412,22 @@
               "text": "Legally enforceable standards for Australian companies are issued by the **AASB** (not the FRC, which only oversees it, and not ASIC, which regulates companies). A company must be registered with **ASIC**. Because Australian standards are IFRS-based, companies operating in Australia and overseas follow **IFRS**."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The AASB writes Australia's accounting standards.",
+                "ASIC regulates companies, and the FRC oversees the AASB.",
+                "Australian standards are based on international ones, so reports can be compared across countries."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1613,6 +2438,82 @@
       "summary": "Entity concept, accounting period, accrual basis, matching, going concern. Information should be relevant, a faithful representation, comparable, verifiable, timely and understandable.",
       "displayOrder": 11,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You share a flat and split costs at the end of each month. To be fair, everyone agrees on some basics first: only shared costs count, use what the receipt says and not what you think it was worth, and settle up monthly. Without those basics you would argue every time."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** accounting has agreed basics too. They answer questions like \"whose money is this?\", \"which period does it belong to?\" and \"which dollar figure do we use?\""
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which basic idea applies?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Tom's shop bought land for $300,000. A neighbour says it is now worth $360,000. Tom also paid for his own holiday from his own savings. What goes in the shop's books?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**The land:** the **cost principle** says use what was paid, $300,000, because the receipt proves it."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**The holiday:** the **accounting entity** idea keeps Tom's own money apart from the shop's."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**So** the holiday is not recorded at all."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Land at $300,000, and no holiday."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A report is perfectly accurate but arrives two years late. Which quality is missing?",
+            "options": [
+              {
+                "text": "Verifiable",
+                "feedback": "Others could still check it. Checking is not the problem."
+              },
+              {
+                "text": "Comparable",
+                "feedback": "Nothing here says it can't be compared."
+              },
+              {
+                "text": "Timely",
+                "correct": true,
+                "feedback": "Useful information must arrive while a decision can still be changed."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -1679,6 +2580,22 @@
               "text": "Relevance and faithful representation are the two *fundamental* characteristics. Sometimes they pull against each other. A current market value of a building might be very **relevant**, but it is an estimate, so it may be less **faithful** (less verifiable) than its original cost. Releasing figures quickly (timely) may mean less checking (accuracy). Accountants must balance these trade-offs."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "The business's money and the owner's money are kept apart.",
+                "The cost principle uses the price actually paid.",
+                "Good information is relevant, faithful, comparable, verifiable, timely and understandable."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1689,6 +2606,82 @@
       "summary": "Proprietorship (one owner), partnership (two or more), company (shareholders). Owners of proprietorships and partnerships have unlimited personal liability; shareholders do not. All are separate entities for accounting.",
       "displayOrder": 12,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You start mowing lawns alone. You keep all the money, but if you damage a car, you pay for it yourself. Then a friend joins and you share the work and the risk. Later you grow so big that hundreds of people put in money, and each of them can only lose what they put in."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** those are the three main ways to own a business: alone (**sole trader**), together (**partnership**), or as a **company**, which the law treats as its own \"person\"."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Who pays when it goes wrong?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A business closes owing $50,000 and has nothing left. The owner has $30,000 in personal savings. What can happen to the savings?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**If it is a sole trader:** the law sees the owner and the business as the same, so the savings can be used to pay the debts."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**If it is a company:** the company owes the money, not its shareholders."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**So** a shareholder loses what they invested and normally no more."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "That protection is called **limited liability**."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which owner is most protected if the business can't pay its debts?",
+            "options": [
+              {
+                "text": "A sole trader",
+                "feedback": "They are personally responsible for all of it."
+              },
+              {
+                "text": "A shareholder in a company",
+                "correct": true,
+                "feedback": "They normally lose only what they invested."
+              },
+              {
+                "text": "A partner in a partnership",
+                "feedback": "Partners are personally responsible, sometimes for each other's deals."
+              }
+            ]
+          }
+        },
         {
           "type": "callout",
           "variant": "lecture",
@@ -1769,6 +2762,22 @@
               ]
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Sole trader: one owner, all the profit, all the risk.",
+                "Partnership: shared skills and shared risk.",
+                "Company: a separate legal entity, so owners have limited liability, but there are more rules and costs."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1779,6 +2788,86 @@
       "summary": "CAANZ and CPA Australia share a code of ethics: integrity, objectivity, professional competence and due care, confidentiality, professional behaviour. Sustainability: internally the going concern idea; externally meeting present needs without harming future generations.",
       "displayOrder": 13,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A friend sells you a phone and says the battery is fine. The next day it dies after an hour. They knew. It isn't only the money that bothers you. You will never trust them again."
+            },
+            {
+              "type": "paragraph",
+              "text": "People who read accounts have to trust numbers they can't check themselves."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **ethics** means doing the honest and fair thing, even under pressure. If accountants bend the numbers, people lend, invest or work on the basis of a lie."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Under pressure",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Your manager says, \"Count next month's $10,000 sale in this month, so we hit our target.\" What do you do?"
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What is wrong?** The sale has not happened yet, so the report would be false."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Which principle?** Integrity means being honest. Objectivity means not letting pressure change your judgement."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What do you do?** Say no, explain why, and get advice if the pressure continues."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Refusing protects everyone who relies on the report."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "An accountant tells friends about a client's secret plans. Which principle is broken?",
+            "options": [
+              {
+                "text": "Objectivity",
+                "feedback": "That is about bias and pressure."
+              },
+              {
+                "text": "Confidentiality",
+                "correct": true,
+                "feedback": "Private information must stay private."
+              },
+              {
+                "text": "Professional competence",
+                "feedback": "That is about keeping skills up to date and working carefully."
+              }
+            ]
+          }
+        },
         {
           "type": "paragraph",
           "text": "Financial reports play a central part in financial decisions (slide 66). If they are wrong or misleading, investors lose money, lenders make bad loans and jobs are lost. That is why CAANZ and CPA Australia have a **joint code of ethics** with five principles:"
@@ -1823,6 +2912,22 @@
           "items": [
             "**Internally**: can the business continue to be profitable in the future as well as now? This is assumed through the **going concern assumption**.",
             "**Externally**: meeting the needs of the present without compromising the ability of future generations to meet their needs. Many businesses now report their progress towards sustainability goals."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "People rely on numbers they can't check, so honesty matters.",
+                "Five principles: integrity, objectivity, competence and due care, confidentiality, professional behaviour.",
+                "Sustainability asks whether the business, and the world around it, can keep going."
+              ]
+            }
           ]
         }
       ]

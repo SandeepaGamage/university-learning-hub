@@ -25,7 +25,8 @@
         "Managerial roles coordinate people or programs (e.g. organising recruitment or training).",
         null,
         "Executive counsel is part of the strategic partner role, advising the Board."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-a2",
@@ -38,7 +39,8 @@
       "sourceRef": "Topic 1 activity, Steps 3–4",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "• Hospital: heavy regulation, so operational and compliance roles dominate (credential checks, WHS such as infection control and manual handling, rostering 24/7, payroll under awards).\n• Tech startup: competing for scarce engineers, so talent manager and culture roles are central (employer branding, fast hiring, equity and flexibility); fewer formal processes.\n• Retailer: high-volume, often casual workforce, so recruitment, rostering, training and award compliance dominate.\n• Drivers: industry regulation, size, workforce type (casual vs professional), labour market scarcity and strategy.\n• More strategic: join business planning, use HR analytics to link people data to results, plan the workforce ahead, and align HR programs with business goals."
+      "modelAnswer": "• Hospital: heavy regulation, so operational and compliance roles dominate (credential checks, WHS such as infection control and manual handling, rostering 24/7, payroll under awards).\n• Tech startup: competing for scarce engineers, so talent manager and culture roles are central (employer branding, fast hiring, equity and flexibility); fewer formal processes.\n• Retailer: high-volume, often casual workforce, so recruitment, rostering, training and award compliance dominate.\n• Drivers: industry regulation, size, workforce type (casual vs professional), labour market scarcity and strategy.\n• More strategic: join business planning, use HR analytics to link people data to results, plan the workforce ahead, and align HR programs with business goals.",
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m1",
@@ -63,7 +65,8 @@
         null,
         "Industrial relations is one historical part of HR, not the definition of HRM.",
         "That is the general management focus (slide 10)."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.what"
     },
     {
       "key": "hrm200.t1-m2",
@@ -88,7 +91,8 @@
         "HPWS are bundles of HR practices, not monitoring software.",
         "Pay may be one practice, but HPWS are a bundle aligned with strategy.",
         "HPWS are a management approach, not a legal requirement."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.what"
     },
     {
       "key": "hrm200.t1-n1",
@@ -108,7 +112,8 @@
         "Variance explained = r².",
         "0.29 × 0.29 = 0.0841.",
         "0.0841 × 100 ≈ 8%."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.what"
     },
     {
       "key": "hrm200.t1-m3",
@@ -133,7 +138,8 @@
         "The 2010s added HR analytics and digital tools.",
         null,
         "The 1980s moved beyond transactional work towards development and engagement."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.evolution"
     },
     {
       "key": "hrm200.t1-m4",
@@ -158,7 +164,8 @@
         "1980s = emergence of HRM (development and engagement).",
         null,
         "Today = continuous improvement."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.evolution"
     },
     {
       "key": "hrm200.t1-t1",
@@ -171,7 +178,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 9",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.evolution"
     },
     {
       "key": "hrm200.t1-t2",
@@ -184,7 +192,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 9",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.evolution"
     },
     {
       "key": "hrm200.t1-m5",
@@ -209,7 +218,8 @@
         "This is an HRM focus.",
         null,
         "This is an HRM focus."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.hrm-vs-mgmt"
     },
     {
       "key": "hrm200.t1-t3",
@@ -222,7 +232,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 10",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.hrm-vs-mgmt"
     },
     {
       "key": "hrm200.t1-m6",
@@ -247,7 +258,8 @@
         null,
         "Using scanner data is data, but the approach described is about control and cost; evidence-based HRM uses research and analytics to inform decisions.",
         "Nothing here links HR practices to a broader business strategy."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.approaches"
     },
     {
       "key": "hrm200.t1-m7",
@@ -272,7 +284,8 @@
         "Personnel management is the 1950s administrative era.",
         null,
         "Retrenchment is a strategy of workforce reduction (Week 2)."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.approaches"
     },
     {
       "key": "hrm200.t1-m8",
@@ -297,7 +310,8 @@
         "Soft HRM is about development and wellbeing.",
         "Hard HRM is about efficiency and control.",
         null
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.approaches"
     },
     {
       "key": "hrm200.t1-t4",
@@ -310,7 +324,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 11",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.approaches"
     },
     {
       "key": "hrm200.t1-m9",
@@ -335,7 +350,8 @@
         "Organisation ambassador is one of the eight.",
         null,
         "Employee advocate is one of the eight."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m10",
@@ -360,7 +376,8 @@
         "The advocate role is about employee voice and welfare.",
         "The functional expert role is about HR processes and technology.",
         "The legal adviser role is about compliance."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m11",
@@ -385,7 +402,8 @@
         null,
         "The catalyst leads cultural transformation and helps people adapt.",
         "The talent manager attracts, develops and retains talent."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m12",
@@ -410,7 +428,8 @@
         "Not about attracting or retaining high performers specifically.",
         null,
         "Not about business strategy alignment."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m13",
@@ -435,7 +454,8 @@
         "The ambassador represents the organisation externally and markets HR internally.",
         "Not about compliance.",
         "Not about confidential advice to the Board."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m14",
@@ -460,7 +480,8 @@
         "The legal adviser covers EEO, WHS and Fair Work compliance.",
         null,
         "The functional expert covers process re-engineering, value measurement, data, attitudes and technology."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m15",
@@ -485,7 +506,8 @@
         null,
         "Branding belongs to the ambassador role.",
         "The role is about external legal requirements, not just internal policies."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-t5",
@@ -498,7 +520,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 18",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.roles"
     },
     {
       "key": "hrm200.t1-m16",
@@ -523,7 +546,8 @@
         "These are economic factors, not the lecture’s list.",
         "These are HR activities.",
         "These are HRM approaches."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.drivers"
     },
     {
       "key": "hrm200.t1-m17",
@@ -548,7 +572,8 @@
         null,
         "Rewards and recognition motivate and retain talent.",
         "Capability development runs targeted programs to build skills."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.activities"
     },
     {
       "key": "hrm200.t1-t6",
@@ -561,7 +586,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 23",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.activities"
     },
     {
       "key": "hrm200.t1-m18",
@@ -586,7 +612,8 @@
         "The leader did behave unethically, but the specific issue breached is privacy.",
         null,
         "This is not about recruitment or promotion."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.ethics"
     },
     {
       "key": "hrm200.t1-m19",
@@ -611,7 +638,8 @@
         null,
         "Not an HRM ethical issue on the slide.",
         "A business decision, not one of the listed ethical issues."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.ethics"
     },
     {
       "key": "hrm200.t1-m20",
@@ -636,7 +664,8 @@
         null,
         "Performance is the result, not the starting point.",
         "HR strategy follows the business strategy, not the other way round."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.strategy"
     },
     {
       "key": "hrm200.t1-m21",
@@ -661,7 +690,8 @@
         null,
         "Outputs there are engagement surveys, behavioural feedback and recognition programs.",
         "Outputs there are performance reports, outcome analysis and improvement plans."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.strategy"
     },
     {
       "key": "hrm200.t1-m22",
@@ -686,7 +716,8 @@
         null,
         "Measurement is allowed (with privacy safeguards).",
         "Not true."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.strategy"
     },
     {
       "key": "hrm200.t1-t7",
@@ -699,7 +730,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 25",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w1.strategy"
     },
     {
       "key": "hrm200.t1-m23",
@@ -724,7 +756,8 @@
         "Cost is not an ethical concern listed.",
         "Not listed.",
         "The slide explicitly lists ethical concerns."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.contemporary"
     },
     {
       "key": "hrm200.t1-m24",
@@ -749,7 +782,8 @@
         null,
         "This is a benefit.",
         "This is a benefit."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.contemporary"
     },
     {
       "key": "hrm200.t1-m25",
@@ -774,7 +808,8 @@
         null,
         "The Corporations Act regulates companies.",
         "That Act covers competition and consumers."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.contemporary"
     },
     {
       "key": "hrm200.t1-t8",
@@ -787,7 +822,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 38",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.contemporary"
     },
     {
       "key": "hrm200.t1-t9",
@@ -800,7 +836,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 37",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w1.contemporary"
     },
     {
       "key": "hrm200.t1-m26",
@@ -825,7 +862,8 @@
         "These are branding elements.",
         "Share price is affected by many factors beyond HR.",
         "The number of policies does not show effectiveness."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.outcomes"
     },
     {
       "key": "hrm200.t1-n2",
@@ -844,7 +882,8 @@
       "steps": [
         "Net benefit = 70,000 − 40,000 = 30,000.",
         "ROI = 30,000 ÷ 40,000 × 100 = 75%."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.outcomes"
     },
     {
       "key": "hrm200.t1-m27",
@@ -869,7 +908,8 @@
         null,
         "Not mentioned in the case.",
         "Not mentioned in the case."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.outcomes"
     },
     {
       "key": "hrm200.t1-m28",
@@ -894,7 +934,8 @@
         null,
         "HR is still needed.",
         "No guarantee is made."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w1.outcomes"
     },
     {
       "key": "hrm200.t1-s1",
@@ -907,7 +948,8 @@
       "sourceRef": "Tests Topic 1 lecture, slides 8–9",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "• In the 1950s, personnel management was administrative: records, compliance, industrial relations.\n• The 1980s moved beyond transactions to employee development and engagement.\n• In the 1990s, strategic HRM integrated HR practices with business strategy to build competitive advantage.\n• The 2010s added analytics and digital tools, and today the focus is continuous improvement.\n• So HRM is strategic because it now helps set and achieve business objectives (workforce planning, talent, culture, leadership), not just administer people. Evidence (e.g. HPWS research, r ≈ 0.29) links HR practices to firm performance."
+      "modelAnswer": "• In the 1950s, personnel management was administrative: records, compliance, industrial relations.\n• The 1980s moved beyond transactions to employee development and engagement.\n• In the 1990s, strategic HRM integrated HR practices with business strategy to build competitive advantage.\n• The 2010s added analytics and digital tools, and today the focus is continuous improvement.\n• So HRM is strategic because it now helps set and achieve business objectives (workforce planning, talent, culture, leadership), not just administer people. Evidence (e.g. HPWS research, r ≈ 0.29) links HR practices to firm performance.",
+      "reviseLessonKey": "hrm200.w1.evolution"
     },
     {
       "key": "hrm200.t1-s2",
@@ -920,7 +962,8 @@
       "sourceRef": "Tests Topic 1 lecture, slide 11",
       "kind": "scenario",
       "difficulty": "medium",
-      "modelAnswer": "• Hard HRM treats employees mainly as resources to be managed efficiently: cost control, productivity, strict performance monitoring.\n• Soft HRM prioritises development, wellbeing and positive relationships to build motivation and commitment.\n• Risk of hard HRM alone: low morale, disengagement and high turnover, which increase recruitment costs and lose knowledge, and can damage the employer brand."
+      "modelAnswer": "• Hard HRM treats employees mainly as resources to be managed efficiently: cost control, productivity, strict performance monitoring.\n• Soft HRM prioritises development, wellbeing and positive relationships to build motivation and commitment.\n• Risk of hard HRM alone: low morale, disengagement and high turnover, which increase recruitment costs and lose knowledge, and can damage the employer brand.",
+      "reviseLessonKey": "hrm200.w1.approaches"
     },
     {
       "key": "hrm200.t1-s3",
@@ -933,7 +976,140 @@
       "sourceRef": "Tests Topic 1 lecture, slide 28",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "Any three of:\n• Resistance to change: culture resists new HR strategies, slowing adoption.\n• Resource limitations: limited budgets and staff restrict scope and speed.\n• Measuring HR impact: hard to quantify HR’s contribution, so hard to justify investment.\n• Rapid technological and market change: requires agile strategies.\n• Balancing short- and long-term goals: immediate operational needs vs sustainable future success."
+      "modelAnswer": "Any three of:\n• Resistance to change: culture resists new HR strategies, slowing adoption.\n• Resource limitations: limited budgets and staff restrict scope and speed.\n• Measuring HR impact: hard to quantify HR’s contribution, so hard to justify investment.\n• Rapid technological and market change: requires agile strategies.\n• Balancing short- and long-term goals: immediate operational needs vs sustainable future success.",
+      "reviseLessonKey": "hrm200.w1.strategy"
+    },
+    {
+      "key": "hrm200.w1-warm-what",
+      "week": 1,
+      "type": "tf",
+      "prompt": "HRM cares about both the business goals and the employees' satisfaction.",
+      "explanation": "The definition names performance and satisfaction together.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.what"
+    },
+    {
+      "key": "hrm200.w1-warm-evolution",
+      "week": 1,
+      "type": "tf",
+      "prompt": "In the 1950s, HR was mainly about administration and record-keeping.",
+      "explanation": "It was called personnel management.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.evolution"
+    },
+    {
+      "key": "hrm200.w1-warm-hrm-vs-mgmt",
+      "week": 1,
+      "type": "tf",
+      "prompt": "HRM and general management are partners that need each other.",
+      "explanation": "One builds the people, the other runs the operations.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.hrm-vs-mgmt"
+    },
+    {
+      "key": "hrm200.w1-warm-approaches",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Mentoring and wellbeing programs are signs of soft HRM.",
+      "explanation": "Soft HRM invests in people and their commitment.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.approaches"
+    },
+    {
+      "key": "hrm200.w1-warm-roles",
+      "week": 1,
+      "type": "tf",
+      "prompt": "One HR manager can have several roles at the same time.",
+      "explanation": "The lecture lists eight of them.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.roles"
+    },
+    {
+      "key": "hrm200.w1-warm-drivers",
+      "week": 1,
+      "type": "tf",
+      "prompt": "New technology is one of the drivers of change in HR.",
+      "explanation": "The lecture names technological advancements first.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.drivers"
+    },
+    {
+      "key": "hrm200.w1-warm-activities",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Training can raise productivity because people get better at their job.",
+      "explanation": "Better skills mean more output from the same hours.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.activities"
+    },
+    {
+      "key": "hrm200.w1-warm-ethics",
+      "week": 1,
+      "type": "tf",
+      "prompt": "If something is legal, it is always ethical.",
+      "explanation": "Some things are allowed by law but still damage trust or treat people unfairly.",
+      "answer": false,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.ethics"
+    },
+    {
+      "key": "hrm200.w1-warm-strategy",
+      "week": 1,
+      "type": "tf",
+      "prompt": "HR strategy should follow from the business strategy.",
+      "explanation": "The business goal comes first in the flow diagram.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.strategy"
+    },
+    {
+      "key": "hrm200.w1-warm-contemporary",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Hybrid work means working partly at home and partly in the workplace.",
+      "explanation": "It mixes the two.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.contemporary"
+    },
+    {
+      "key": "hrm200.w1-warm-outcomes",
+      "week": 1,
+      "type": "tf",
+      "prompt": "Turnover measures how many employees leave over a period.",
+      "explanation": "Lower turnover saves money and keeps knowledge in the company.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w1.outcomes"
     }
   ]
 }

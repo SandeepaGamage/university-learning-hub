@@ -32,6 +32,87 @@
       "displayOrder": 1,
       "blocks": [
         {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the HR activities](/units/hrm200/lessons/hrm200.w1.activities). Job analysis sits underneath them all."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A friend asks you to look after their dog for a week. \"It's easy,\" they say. Then you find out about the medicine, the 6 am walk and the fear of cats. If only someone had written it all down."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **job analysis** means finding out **what a job really involves** and **what kind of person** can do it. **Job design** then asks whether the job could be **organised better**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Analysis or design?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "HR watches a receptionist for a day and writes down every task. Then it moves the phone calls to another team."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Watching and writing:** finding out what the job is. Job analysis."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Moving the calls:** changing the job. Job design."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "First find out, then improve."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "When is a new job analysis needed?",
+            "options": [
+              {
+                "text": "Every morning",
+                "feedback": "That would be far too often."
+              },
+              {
+                "text": "When new technology changes the work",
+                "correct": true,
+                "feedback": "The old description no longer fits."
+              },
+              {
+                "text": "When someone has a birthday",
+                "feedback": "The job hasn't changed."
+              }
+            ]
+          }
+        },
+        {
           "type": "interactive",
           "component": "core.InfoGrid",
           "frame": "plain",
@@ -178,6 +259,22 @@
               "text": "Job analysis is the **doctor’s diagnosis** (find out what is really happening). Job design is the **treatment plan** (decide how to structure it better)."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Job analysis = find out. Job design = organise it.",
+                "Do it for a new business, a new job or a big change.",
+                "It gives you the job description and the job specification."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -188,6 +285,99 @@
       "summary": "Job analysis validates selection criteria under EEO law, sets performance standards, determines job worth for pay equity, identifies health and safety risks, and replaces assumptions with facts.",
       "displayOrder": 2,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what job analysis is](/units/hrm200/lessons/hrm200.w4.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You're marked down in a race. \"Why?\" you ask. \"You didn't run the way I wanted.\" Nobody told you what that was. It isn't fair, because nobody set the rules first."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** job analysis writes the **rules first**. So hiring, pay and performance checks can be **fair**, and you can **prove** it."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Task, duty, position or job?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A café has six waiters. Each takes orders, serves food and handles payments."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Taking one order:** a task."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Serving customers (all the related tasks):** a duty."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What each waiter holds:** six positions."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**\"Waiter\":** one job."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Six people, six positions, one job."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A school has 30 teachers of the same kind. How many jobs is that?",
+            "options": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "One job, held by 30 people."
+              },
+              {
+                "text": "30",
+                "feedback": "That is the number of positions."
+              },
+              {
+                "text": "None",
+                "feedback": "Teaching is clearly a job."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -288,6 +478,22 @@
             "**Competency profiling:** shift from task lists to broader KSAs (knowledge, skills, attitudes) for flexible, flat structures.",
             "**Gig economy impact:** online task platforms challenge traditional job analysis."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Facts instead of guesses, for law, pay, performance and safety.",
+                "Task, duty, position, job, job family: small to large.",
+                "Unclear roles cause stress (role ambiguity)."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -298,6 +504,93 @@
       "summary": "Review background, select jobs to analyse, collect data, verify data with incumbents and supervisors, develop job descriptions and specifications, then maintain and update them.",
       "displayOrder": 3,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what job analysis is](/units/hrm200/lessons/hrm200.w4.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You want to write down your grandmother's soup recipe. You ask what she knows, watch her cook, write it down, and then read it back to her: \"Is that right?\" She says, \"You forgot the salt.\""
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** job analysis has six steps. The one people forget is **checking** the result with those who **do the job**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Which step was missed?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "HR interviews two drivers, writes a job description and publishes it. The other drivers say half of it is wrong."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Reviewed and selected?** Yes."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Collected data?** Yes, but from only two people."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Checked it with drivers and supervisors?** No."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The \"verify\" step was missed."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What happens after you collect the data?",
+            "options": [
+              {
+                "text": "You check it with the people who do the job",
+                "correct": true,
+                "feedback": "That is the verify step."
+              },
+              {
+                "text": "You publish it straight away",
+                "feedback": "There may be mistakes in it."
+              },
+              {
+                "text": "You throw away the old one",
+                "feedback": "First make sure the new one is right."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.Flow",
@@ -384,6 +677,22 @@
               "text": "Review → Select → Collect → Verify → Develop → Maintain."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Review, select, collect, verify, develop, maintain.",
+                "Check with job holders and supervisors.",
+                "Keep it up to date, because jobs change."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -394,6 +703,93 @@
       "summary": "Observation suits manual, repetitive jobs; interviews capture judgement but depend on interviewer skill; questionnaires are cheap and wide-reaching; the PAQ, FJA, critical incidents and diaries are specialised tools; triangulation is best, and analytics is making it evidence-based.",
       "displayOrder": 4,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the six steps](/units/hrm200/lessons/hrm200.w4.process). This is about step 3, collecting data."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "To find out how someone bakes bread, you can watch. To find out how someone writes a novel, watching doesn't help. You see a person looking at a screen. You have to ask."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** if you can **see** the work, **watch** it. If the work happens **in the head**, **ask** about it. For many people in many places, send a **questionnaire**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Pick a method",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Three jobs: a packer on a line, a lawyer, and 800 bus drivers around the country."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Packer:** you can see it, and it repeats quickly. Observation."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Lawyer:** mostly thinking. Interview."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**800 drivers:** many and far apart. Questionnaire."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Match the method to the job, and use more than one if you can."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Workers do everything perfectly because the analyst is watching. What is this called?",
+            "options": [
+              {
+                "text": "Triangulation",
+                "feedback": "That means using several methods together."
+              },
+              {
+                "text": "Role ambiguity",
+                "feedback": "That means not knowing what your job is."
+              },
+              {
+                "text": "The Hawthorne effect",
+                "correct": true,
+                "feedback": "People behave differently when they know they are being watched."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -565,6 +961,22 @@
         {
           "type": "paragraph",
           "text": "Big data identifies skill gaps and predicts future role requirements; **Organisational Network Analysis** uses email and calendar data to reveal actual collaboration; analysis moves from opinion-based to evidence-based; e.g. banks map the digital skills needed for future roles. (This links back to Week 2.)"
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Observation for visible work, interviews for thinking work, questionnaires for many people.",
+                "Critical incidents = very good or very bad moments.",
+                "No method is perfect, so mix them."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -575,6 +987,55 @@
       "summary": "A job description states what the job holder does, how and in what conditions; a job specification lists essential (day-one, non-trainable) and desirable (trainable) criteria; competency profiles describe broader KSAs for flexible organisations.",
       "displayOrder": 5,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [how job data is collected](/units/hrm200/lessons/hrm200.w4.methods)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You want to rent out a room. One list says what the room has: a bed, a desk, a window. Another says who you're looking for: quiet, no smoking. One is about the room, the other about the person."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** a **job description** is about the **job**. A **job specification** is about the **person** who can do it. A **competency** is a mix of knowledge, skills and attitude."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "\"Must be able to speak French.\" Where does this belong?",
+            "options": [
+              {
+                "text": "Job description",
+                "feedback": "That lists what the job involves."
+              },
+              {
+                "text": "Job specification",
+                "correct": true,
+                "feedback": "It says what the person needs."
+              },
+              {
+                "text": "Neither",
+                "feedback": "It is a requirement, so it has to be written down."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.VS",
@@ -728,6 +1189,22 @@
         {
           "type": "paragraph",
           "text": "A **competency** is a cluster of related knowledge, skills and attitudes (KSAs). Competency profiles describe the broader characteristics needed for high performance; they suit fluid, flat organisations better than rigid task lists, support cultural fit, flexibility and development, and are used for recruitment, performance management, learning and development and succession planning. Tech companies often use competency frameworks over task inventories."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Description = the job. Specification = the person.",
+                "Use clear action verbs, not \"handles stuff\".",
+                "Only call something essential if the person really needs it on day one."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -738,6 +1215,87 @@
       "summary": "Selection criteria must be genuine job-related BFOQs; job analysis provides defensible ads, CV screening against essential criteria, realistic job previews and interview questions; appraisal must use criteria from the job description, not manager preference.",
       "displayOrder": 6,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [job descriptions and specifications](/units/hrm200/lessons/hrm200.w4.documents) and [discrimination](/units/hrm200/lessons/hrm200.w3.recruitment-law)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You build a house on sand and the walls crack. You blame the walls, but the problem is underneath. Hiring and performance checks crack too when the job analysis is weak."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** job analysis is the **ground** under fair hiring and fair performance reviews. If a requirement comes from the **real job**, you can **defend** it."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Can you defend it?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Two requirements: \"Lift 25 kg\" for a furniture mover and \"Lift 25 kg\" for a receptionist."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Mover:** lifts heavy things all day. It comes from the job, so you can defend it."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Receptionist:** never lifts anything like that. You can't. It may shut out good people."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "The same words can be fair for one job and unfair for another."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is a realistic job preview?",
+            "options": [
+              {
+                "text": "A film that makes the job look perfect",
+                "feedback": "Then people leave when they see the truth."
+              },
+              {
+                "text": "An honest picture of the good and bad sides",
+                "correct": true,
+                "feedback": "People know what they're choosing, so fewer leave early."
+              },
+              {
+                "text": "A list of the bosses",
+                "feedback": "That says nothing about the work."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -804,6 +1362,22 @@
               "text": "What gets measured gets managed, but only if you have clearly defined the role first."
             }
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Requirements must be genuine and job-related (BFOQ).",
+                "An honest preview lowers early turnover.",
+                "Judge people on their work, not on their personality."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -814,6 +1388,87 @@
       "summary": "Job design can be top-down (industrial engineering, efficiency) or bottom-up (behavioural, wellbeing); specialisation is efficient but boring, rotation moves people between jobs, enlargement adds same-level tasks (horizontal), and enrichment adds responsibility and autonomy (vertical, based on Herzberg).",
       "displayOrder": 7,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [the difference between job analysis and job design](/units/hrm200/lessons/hrm200.w4.what)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You wash dishes all day. Option 1: swap with the waiter every few days. Option 2: wash dishes **and** glasses **and** pots. Option 3: you run the kitchen's cleaning yourself, plan it and order the supplies."
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** option 1 is **rotation** (swap jobs). Option 2 is **enlargement** (more of the same). Option 3 is **enrichment** (more **say** in the work). Doing only one tiny task is **specialisation**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Wider or taller?",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "A cashier also starts packing bags. Another cashier can now approve refunds alone."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Packing bags:** another task at the same level. Wider, so enlargement."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Approving refunds:** more responsibility. Taller, so enrichment."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Ask: more tasks, or more power to decide?"
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Which one motivates most, according to Herzberg?",
+            "options": [
+              {
+                "text": "More responsibility",
+                "correct": true,
+                "feedback": "That is a motivator, and it is what enrichment adds."
+              },
+              {
+                "text": "A newer chair",
+                "feedback": "Good conditions stop you being unhappy, but they don't motivate."
+              },
+              {
+                "text": "More of the same tasks",
+                "feedback": "More of the same doesn't add responsibility."
+              }
+            ]
+          }
+        },
         {
           "type": "interactive",
           "component": "core.VS",
@@ -981,6 +1636,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Rotation = swap. Enlargement = wider. Enrichment = taller.",
+                "Specialisation is efficient but can be boring.",
+                "Herzberg: hygiene factors stop unhappiness, motivators create motivation."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -991,6 +1662,93 @@
       "summary": "Five core job characteristics (skill variety, task identity, task significance, autonomy, feedback) create three psychological states (meaningfulness, responsibility, knowledge of results) that lead to high motivation, quality, satisfaction and low absenteeism and turnover; socio-technical systems balance technical and social needs through autonomous teams.",
       "displayOrder": 8,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [job design](/units/hrm200/lessons/hrm200.w4.design), especially enrichment."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You paint one wheel on a toy car all day, and never see the car. Or you build the whole car, choose the colours, and a child smiles when they get it. Which day would you prefer?"
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** the **Job Characteristics Model** says good work has five things: **different skills**, a **whole** piece of work, work that **matters**, **freedom**, and **feedback**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Score a job",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Scores out of 5: variety 3, identity 3, significance 3, autonomy 2, feedback 4."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Average of the first three:** (3 + 3 + 3) ÷ 3 = 3."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Times autonomy:** 3 × 2 = 6."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Times feedback:** 6 × 4 = 24."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "MPS = 24. Raising autonomy from 2 to 4 would double it to 48."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "A tailor makes a whole suit from start to finish. Which characteristic is this?",
+            "options": [
+              {
+                "text": "Autonomy",
+                "feedback": "That is the freedom to decide how to work."
+              },
+              {
+                "text": "Feedback",
+                "feedback": "That means finding out how well you did."
+              },
+              {
+                "text": "Task identity",
+                "correct": true,
+                "feedback": "You do a complete piece of work."
+              }
+            ]
+          }
+        },
         {
           "type": "table",
           "rows": [
@@ -1068,6 +1826,22 @@
             "Empowered teams are more accountable and responsive.",
             "Need a supportive culture and **flat management structures** (e.g. flat-structure tech firms)."
           ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Skill variety, task identity, task significance, autonomy, feedback.",
+                "First three: the work has meaning. Autonomy: I feel responsible. Feedback: I know the results.",
+                "MPS = average of the first three × autonomy × feedback."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1078,6 +1852,93 @@
       "summary": "QWL is how far employees satisfy personal needs through work (fair pay, safety, social integration, work-life balance) and is a strategic differentiator; ergonomics fits the environment to the body; flexible arrangements include flextime, compressed workweeks, job sharing and telecommuting.",
       "displayOrder": 9,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [what makes work satisfying](/units/hrm200/lessons/hrm200.w4.jcm)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "One friend earns a bit more but has a bad back, no weekends and a cold office. Another earns a bit less and is home for dinner every day. Who has the better job?"
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** **quality of work life** (QWL) is how well your job fits **your life**: fair pay, safety, good people and time for yourself."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Find the arrangement",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Mia starts at 7 and goes home at 3. Two parents share one job. Sam does the full week's hours in four days."
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**Mia:** she chooses when to start and finish. Flextime."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**The parents:** one full-time job, two people. Job sharing."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**Sam:** the same hours in fewer days. Compressed week."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "Look at what changes: the clock, the people or the number of days."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "What is ergonomics?",
+            "options": [
+              {
+                "text": "The study of money",
+                "feedback": "That is economics."
+              },
+              {
+                "text": "A kind of contract",
+                "feedback": "It is about the body and the workplace."
+              },
+              {
+                "text": "Fitting the work and tools to the person",
+                "correct": true,
+                "feedback": "For example, a chair and screen at the right height."
+              }
+            ]
+          }
+        },
         {
           "type": "concept",
           "title": "Quality of work life (QWL)",
@@ -1230,6 +2091,22 @@
               }
             ]
           }
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "QWL = fair pay, safety, belonging and balance.",
+                "Ergonomics fits the job to the person.",
+                "Flextime, compressed week, job sharing, remote work."
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1240,6 +2117,93 @@
       "summary": "COVID shifted job design from time-based to output-based; remote work brings isolation, blurred boundaries and digital fatigue solved by clear output KPIs and deliberate connection; gig work is flexible but insecure; job analysis faces employee fear, manager resistance, rapid change and bias.",
       "displayOrder": 10,
       "blocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need [flexible work](/units/hrm200/lessons/hrm200.w4.qwl)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "extra",
+          "title": "Start here: the easy version (not from the slides)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your boss can't see you at home. So do they count your hours or your results? If you finish the report by noon and it's great, does it matter that you went for a walk at ten?"
+            },
+            {
+              "type": "paragraph",
+              "text": "**In plain words:** remote work is best judged by **results, not hours**. **Gig work** is short single jobs, such as food delivery. You're free, but you have **little security**."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "From hours to results",
+          "source": "Written by Claude",
+          "extra": true,
+          "problem": [
+            {
+              "type": "paragraph",
+              "text": "Old goal for a remote worker: \"Be online from 9 to 5.\""
+            }
+          ],
+          "steps": [
+            [
+              {
+                "type": "paragraph",
+                "text": "**What do we really want?** Customers who get answers."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**How can we measure it?** Replies within four hours."
+              }
+            ],
+            [
+              {
+                "type": "paragraph",
+                "text": "**What about feeling alone?** A short team call twice a week."
+              }
+            ]
+          ],
+          "result": [
+            {
+              "type": "paragraph",
+              "text": "New goal: \"Answer every customer within four hours\", plus regular contact."
+            }
+          ]
+        },
+        {
+          "type": "interactive",
+          "component": "core.Predict",
+          "title": "Quick question",
+          "props": {
+            "question": "Staff fear that a job analysis means job cuts. What should HR do?",
+            "options": [
+              {
+                "text": "Keep it secret",
+                "feedback": "Secrets make the fear bigger."
+              },
+              {
+                "text": "Explain openly what it is for",
+                "correct": true,
+                "feedback": "Clear, early communication builds trust."
+              },
+              {
+                "text": "Stop doing job analysis",
+                "feedback": "HR would lose its facts."
+              }
+            ]
+          }
+        },
         {
           "type": "heading",
           "level": 4,
@@ -1348,6 +2312,22 @@
             {
               "type": "paragraph",
               "text": "Job analysis is the cornerstone of strategic HRM. Accurate job descriptions and specifications protect organisations and guide employees. Good job design (enrichment, flexible arrangements) drives motivation and QWL. Australian organisations must comply with EEO, WHS and Fair Work legislation."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "In short",
+          "blocks": [
+            {
+              "type": "list",
+              "style": "bullet",
+              "items": [
+                "Remote work: measure output and plan real contact.",
+                "Gig work: flexible but insecure.",
+                "Lower fear with openness, and keep job analysis up to date."
+              ]
             }
           ]
         }

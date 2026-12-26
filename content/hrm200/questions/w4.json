@@ -13,7 +13,8 @@
       "sourceRef": "Topic 4 activity (ConnectAU), Step 1",
       "kind": "application",
       "difficulty": "medium",
-      "modelAnswer": "Five duties (using action verbs):\n1. Builds and maintains relationships with key clients through virtual and in-person meetings.\n2. Identifies client needs and coordinates consulting teams to deliver solutions.\n3. Prepares proposals and reports on client outcomes.\n4. Resolves client issues within agreed timeframes.\n5. Grows revenue through renewals and new engagements.\nHybrid changes: stronger digital communication and self-management skills; planning office days for client meetings and team collaboration; output-based KPIs (client satisfaction, revenue, response time) rather than presence; deliberate effort to maintain team cohesion."
+      "modelAnswer": "Five duties (using action verbs):\n1. Builds and maintains relationships with key clients through virtual and in-person meetings.\n2. Identifies client needs and coordinates consulting teams to deliver solutions.\n3. Prepares proposals and reports on client outcomes.\n4. Resolves client issues within agreed timeframes.\n5. Grows revenue through renewals and new engagements.\nHybrid changes: stronger digital communication and self-management skills; planning office days for client meetings and team collaboration; output-based KPIs (client satisfaction, revenue, response time) rather than presence; deliberate effort to maintain team cohesion.",
+      "reviseLessonKey": "hrm200.w4.remote-gig"
     },
     {
       "key": "hrm200.t4-a2",
@@ -38,7 +39,8 @@
         null,
         "Not the issue.",
         "Not the issue."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.documents"
     },
     {
       "key": "hrm200.t4-m1",
@@ -63,7 +65,8 @@
         "Job analysis can feed into pay, but that is not its definition.",
         "Not its purpose (although it supports defensible decisions).",
         "That is closer to ergonomics."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.what"
     },
     {
       "key": "hrm200.t4-m2",
@@ -88,7 +91,8 @@
         null,
         "There is only one job type.",
         "Each person holds a separate position."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.importance"
     },
     {
       "key": "hrm200.t4-m3",
@@ -113,7 +117,8 @@
         "A position is one person’s collection of duties.",
         null,
         "A job family groups several jobs."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.importance"
     },
     {
       "key": "hrm200.t4-m4",
@@ -138,7 +143,8 @@
         "Too small.",
         "A position is one person’s role.",
         null
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.importance"
     },
     {
       "key": "hrm200.t4-t1",
@@ -151,7 +157,8 @@
       "sourceRef": "Tests Topic 4 lecture, slide 7",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w4.what"
     },
     {
       "key": "hrm200.t4-m5",
@@ -176,7 +183,8 @@
         null,
         "Analysis provides the data foundation for design.",
         "It underlies all HR functions."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.what"
     },
     {
       "key": "hrm200.t4-m6",
@@ -201,7 +209,8 @@
         "Nothing overrides the NES.",
         "It produces job descriptions.",
         "No guarantee."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.importance"
     },
     {
       "key": "hrm200.t4-t2",
@@ -214,7 +223,8 @@
       "sourceRef": "Tests Topic 4 lecture, slide 10",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w4.importance"
     },
     {
       "key": "hrm200.t4-m7",
@@ -239,7 +249,8 @@
         null,
         "Specialisation narrows jobs.",
         "A bias in observation."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.importance"
     },
     {
       "key": "hrm200.t4-m8",
@@ -264,7 +275,8 @@
         null,
         "You cannot develop descriptions before collecting data.",
         "Data collection and verification come before writing descriptions."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.process"
     },
     {
       "key": "hrm200.t4-m9",
@@ -289,7 +301,8 @@
         "Not the purpose.",
         "Not true.",
         "It adds a step but improves quality."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.process"
     },
     {
       "key": "hrm200.t4-t3",
@@ -302,7 +315,8 @@
       "sourceRef": "Tests Topic 4 lecture, slide 13",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w4.process"
     },
     {
       "key": "hrm200.t4-m10",
@@ -327,7 +341,8 @@
         null,
         "It suits manual, repetitive jobs, not managers.",
         "Low response rates are a questionnaire problem."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m11",
@@ -352,7 +367,8 @@
         null,
         "An interview bias (Week 5).",
         "An interview bias (Week 5)."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m12",
@@ -377,7 +393,8 @@
         null,
         "CIT focuses on very effective or ineffective behaviours, not a wide overview.",
         "Too slow and expensive."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m13",
@@ -402,7 +419,8 @@
         null,
         "Incorrect.",
         "Incorrect."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m14",
@@ -427,7 +445,8 @@
         "Not FJA.",
         "Those are KSAs (competency profiling).",
         "Not FJA."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m15",
@@ -452,7 +471,8 @@
         null,
         "The PAQ is a standardised questionnaire.",
         "Observation records tasks as they occur."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m16",
@@ -477,7 +497,8 @@
         null,
         "The PAQ compares jobs, but does not log daily task time.",
         "FJA classifies interactions, not daily time use."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-t4",
@@ -490,7 +511,8 @@
       "sourceRef": "Tests Topic 4 lecture, slide 23",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m17",
@@ -515,7 +537,8 @@
         "Not ONA.",
         "Not ONA.",
         "Not ONA."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.methods"
     },
     {
       "key": "hrm200.t4-m18",
@@ -540,7 +563,8 @@
         null,
         "Not part of a job description.",
         "Not part of a job description."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.documents"
     },
     {
       "key": "hrm200.t4-m19",
@@ -565,7 +589,8 @@
         "Vague verb.",
         null,
         "Vague verb, no specifics."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.documents"
     },
     {
       "key": "hrm200.t4-m20",
@@ -590,7 +615,8 @@
         "It does not affect overtime obligations.",
         "The specification is still needed.",
         "Not its purpose."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.documents"
     },
     {
       "key": "hrm200.t4-m21",
@@ -615,7 +641,8 @@
         null,
         "It can lawfully be asked for as desirable.",
         "Qualifications belong to the specification."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.documents"
     },
     {
       "key": "hrm200.t4-m22",
@@ -640,7 +667,8 @@
         null,
         "Not a privacy issue.",
         "Not the consequence."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.documents"
     },
     {
       "key": "hrm200.t4-t5",
@@ -653,7 +681,8 @@
       "sourceRef": "Tests Topic 4 lecture, slide 28",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "hrm200.w4.documents"
     },
     {
       "key": "hrm200.t4-m23",
@@ -678,7 +707,8 @@
         null,
         "They can, if job-related.",
         "It is not treating anyone less favourably because of sex."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.links"
     },
     {
       "key": "hrm200.t4-m24",
@@ -703,7 +733,8 @@
         "Not the mechanism described.",
         "Job analysis informs interview questions; it does not remove them.",
         "Not the mechanism described."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.links"
     },
     {
       "key": "hrm200.t4-m25",
@@ -728,7 +759,8 @@
         "Only if it is a genuine job requirement.",
         "Not a privacy issue.",
         "Not an NES matter."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.links"
     },
     {
       "key": "hrm200.t4-m26",
@@ -753,7 +785,8 @@
         null,
         "Efficiency is HIGH.",
         "Specialised jobs have little autonomy."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.design"
     },
     {
       "key": "hrm200.t4-m27",
@@ -778,7 +811,8 @@
         null,
         "Enrichment adds responsibility and autonomy.",
         "Job sharing is a flexible work arrangement."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.design"
     },
     {
       "key": "hrm200.t4-m28",
@@ -803,7 +837,8 @@
         "Rotation moves people between jobs.",
         null,
         "Specialisation narrows jobs."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.design"
     },
     {
       "key": "hrm200.t4-t6",
@@ -816,7 +851,8 @@
       "sourceRef": "Tests Topic 4 lecture, slide 35",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w4.design"
     },
     {
       "key": "hrm200.t4-m29",
@@ -841,7 +877,8 @@
         "An HR planning technique.",
         "A forecasting technique.",
         "Taylorism underpins specialisation."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.design"
     },
     {
       "key": "hrm200.t4-m30",
@@ -866,7 +903,8 @@
         "Rotation involves cross-training.",
         "It increases variety.",
         "It increases flexibility."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.design"
     },
     {
       "key": "hrm200.t4-m31",
@@ -891,7 +929,8 @@
         "These resemble Herzberg’s hygiene factors.",
         "Not the JCM.",
         "These are management functions."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.jcm"
     },
     {
       "key": "hrm200.t4-m32",
@@ -916,7 +955,8 @@
         null,
         "Not mainly about freedom in decisions.",
         "Not mainly about impact on others."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.jcm"
     },
     {
       "key": "hrm200.t4-m33",
@@ -941,7 +981,8 @@
         null,
         "From feedback.",
         "Not a JCM state."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.jcm"
     },
     {
       "key": "hrm200.t4-n1",
@@ -959,7 +1000,8 @@
       "steps": [
         "(4 + 3 + 5) ÷ 3 = 4.",
         "4 × 2 × 3 = 24."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.jcm"
     },
     {
       "key": "hrm200.t4-m34",
@@ -984,7 +1026,8 @@
         "That is Taylorism.",
         "STS balances technology with social needs; it does not remove technology.",
         "STS needs flat structures."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.jcm"
     },
     {
       "key": "hrm200.t4-m35",
@@ -1009,7 +1052,8 @@
         "Too narrow.",
         "Ergonomics is one part, not the definition.",
         "A financial measure."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.qwl"
     },
     {
       "key": "hrm200.t4-m36",
@@ -1034,7 +1078,8 @@
         null,
         "Compressed week = full hours in fewer days.",
         "Telecommuting = working remotely."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.qwl"
     },
     {
       "key": "hrm200.t4-t7",
@@ -1047,7 +1092,8 @@
       "sourceRef": "Tests Topic 4 lecture, slide 43",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "hrm200.w4.remote-gig"
     },
     {
       "key": "hrm200.t4-m37",
@@ -1072,7 +1118,8 @@
         "Too many video calls cause digital fatigue.",
         "Clear output-based KPIs are recommended.",
         "Not recommended."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.remote-gig"
     },
     {
       "key": "hrm200.t4-m38",
@@ -1097,7 +1144,8 @@
         null,
         "Analysis is still needed.",
         "Not the recommended response."
-      ]
+      ],
+      "reviseLessonKey": "hrm200.w4.remote-gig"
     },
     {
       "key": "hrm200.t4-s1",
@@ -1110,7 +1158,8 @@
       "sourceRef": "Tests Topic 4 lecture, slides 35–36",
       "kind": "concept",
       "difficulty": "medium",
-      "modelAnswer": "• Job enlargement (horizontal loading): adds more tasks at the same level of difficulty. Reduces boredom through variety but does not add autonomy or responsibility. Example: a data-entry clerk also processes three more kinds of forms.\n• Job enrichment (vertical loading): adds responsibility, autonomy and control (planning, decision-making, direct feedback). Based on Herzberg’s motivators. Example: engineers choose their own tools and methods and own a project from start to finish."
+      "modelAnswer": "• Job enlargement (horizontal loading): adds more tasks at the same level of difficulty. Reduces boredom through variety but does not add autonomy or responsibility. Example: a data-entry clerk also processes three more kinds of forms.\n• Job enrichment (vertical loading): adds responsibility, autonomy and control (planning, decision-making, direct feedback). Based on Herzberg’s motivators. Example: engineers choose their own tools and methods and own a project from start to finish.",
+      "reviseLessonKey": "hrm200.w4.design"
     },
     {
       "key": "hrm200.t4-s2",
@@ -1123,7 +1172,128 @@
       "sourceRef": "Tests Topic 4 lecture, slides 16–23",
       "kind": "application",
       "difficulty": "medium",
-      "modelAnswer": "(a) Factory packer: observation, because the job is manual, repetitive and short-cycle so tasks can be seen and recorded; add a short questionnaire or interview to capture rare tasks (triangulation).\n(b) Doctor: interviews (individual) to capture judgement and decision-making that observation misses; critical incident technique to define effective vs ineffective performance; possibly a diary/log because tasks vary. Observation alone misses mental processes, and the Hawthorne effect may distort it.\nOverall: no single perfect method; consider the job, resources and workforce."
+      "modelAnswer": "(a) Factory packer: observation, because the job is manual, repetitive and short-cycle so tasks can be seen and recorded; add a short questionnaire or interview to capture rare tasks (triangulation).\n(b) Doctor: interviews (individual) to capture judgement and decision-making that observation misses; critical incident technique to define effective vs ineffective performance; possibly a diary/log because tasks vary. Observation alone misses mental processes, and the Hawthorne effect may distort it.\nOverall: no single perfect method; consider the job, resources and workforce.",
+      "reviseLessonKey": "hrm200.w4.methods"
+    },
+    {
+      "key": "hrm200.w4-warm-what",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Job analysis finds out what a job involves and what skills it needs.",
+      "explanation": "The results are used to hire, train and pay people fairly.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.what"
+    },
+    {
+      "key": "hrm200.w4-warm-importance",
+      "week": 4,
+      "type": "tf",
+      "prompt": "When people don't know exactly what their job is, they often feel more stress.",
+      "explanation": "This is called role ambiguity.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.importance"
+    },
+    {
+      "key": "hrm200.w4-warm-process",
+      "week": 4,
+      "type": "tf",
+      "prompt": "The people who do the job should check the results of a job analysis.",
+      "explanation": "It makes the result accurate and helps them accept it.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.process"
+    },
+    {
+      "key": "hrm200.w4-warm-methods",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Observation is a poor way to study a job that is mostly thinking.",
+      "explanation": "You can't see what goes on in someone's head.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.methods"
+    },
+    {
+      "key": "hrm200.w4-warm-documents",
+      "week": 4,
+      "type": "tf",
+      "prompt": "A job description is about the job, and a job specification is about the person.",
+      "explanation": "Together they come out of the job analysis.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.documents"
+    },
+    {
+      "key": "hrm200.w4-warm-links",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Performance should be judged on the job's duties, not on whether the manager likes the person.",
+      "explanation": "Criteria must come from the job analysis.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.links"
+    },
+    {
+      "key": "hrm200.w4-warm-design",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Job rotation means moving between different jobs.",
+      "explanation": "It reduces boredom and teaches new skills.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.design"
+    },
+    {
+      "key": "hrm200.w4-warm-jcm",
+      "week": 4,
+      "type": "tf",
+      "prompt": "In the Job Characteristics Model, autonomy means freedom in how you do your work.",
+      "explanation": "It leads to a feeling of responsibility.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.jcm"
+    },
+    {
+      "key": "hrm200.w4-warm-qwl",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Ergonomics means fitting the job and tools to the person.",
+      "explanation": "It helps to prevent injuries.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.qwl"
+    },
+    {
+      "key": "hrm200.w4-warm-remote-gig",
+      "week": 4,
+      "type": "tf",
+      "prompt": "Gig workers often have flexible hours but little job security.",
+      "explanation": "They do short tasks instead of having a permanent job.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "hrm200.w4.remote-gig"
     }
   ]
 }

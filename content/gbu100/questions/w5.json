@@ -24,7 +24,8 @@
         "Rehearsing is step 6.",
         null,
         "Getting organised is step 4."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.prepare"
     },
     {
       "key": "gbu100.t5-2",
@@ -48,7 +49,8 @@
         "Not the slide’s list.",
         "These are parts of a structure, not objectives.",
         "Not the slide’s list."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.prepare"
     },
     {
       "key": "gbu100.t5-3",
@@ -72,7 +74,8 @@
         "This is a Step 2 question.",
         "This is a Step 2 question.",
         null
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.prepare"
     },
     {
       "key": "gbu100.t5-4",
@@ -96,7 +99,8 @@
         null,
         "Wrong order.",
         "That is closer to a research report."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.organise"
     },
     {
       "key": "gbu100.t5-5",
@@ -120,7 +124,8 @@
         "The need/problem explains why the audience should care.",
         "The solution explains how the problem should be solved.",
         null
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.organise"
     },
     {
       "key": "gbu100.t5-6",
@@ -144,7 +149,8 @@
         null,
         "That is the solution.",
         "That is the need/problem part."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.organise"
     },
     {
       "key": "gbu100.t5-7",
@@ -156,7 +162,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w5.prepare"
     },
     {
       "key": "gbu100.t5-8",
@@ -180,7 +187,8 @@
         "Use keywords instead.",
         null,
         "Visuals are encouraged, but kept simple."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.prepare"
     },
     {
       "key": "gbu100.t5-9",
@@ -204,7 +212,8 @@
         null,
         "Rehearsal is a key step.",
         "The lecture says don’t talk from a script."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.prepare"
     },
     {
       "key": "gbu100.t5-10",
@@ -228,7 +237,8 @@
         null,
         "The lecture advises pausing and taking deep breaths, not rushing.",
         "Address different sections of the audience in turn."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.deliver"
     },
     {
       "key": "gbu100.t5-11",
@@ -240,7 +250,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": true
+      "answer": true,
+      "reviseLessonKey": "gbu100.w5.deliver"
     },
     {
       "key": "gbu100.t5-12",
@@ -264,7 +275,8 @@
         null,
         "Questions help engage the audience and clarify points.",
         "Not the purpose."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.deliver"
     },
     {
       "key": "gbu100.t5-13",
@@ -288,7 +300,8 @@
         null,
         "Listen and clarify first.",
         "Not a lecture strategy."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.deliver"
     },
     {
       "key": "gbu100.t5-14",
@@ -303,7 +316,8 @@
       "modelAnswer": "Change what you’re doing; ask a question; ask for a show of hands; put your audience in the hot seat; add humour; use visuals to good effect.",
       "keyPoints": [
         "Any four of: change what you’re doing, ask a question, show of hands, hot seat, humour, visuals"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.deliver"
     },
     {
       "key": "gbu100.t5-15",
@@ -327,7 +341,8 @@
         "Debate is structured and rational, and personal opinion is irrelevant.",
         "Debate is two-sided.",
         "These relate to persuasion."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.debate"
     },
     {
       "key": "gbu100.t5-16",
@@ -351,7 +366,8 @@
         null,
         "These are Tuckman stages.",
         "These are Hall’s context types."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.debate"
     },
     {
       "key": "gbu100.t5-17",
@@ -363,7 +379,8 @@
       "source": "extra",
       "kind": "concept",
       "difficulty": "medium",
-      "answer": false
+      "answer": false,
+      "reviseLessonKey": "gbu100.w5.debate"
     },
     {
       "key": "gbu100.t5-18",
@@ -387,7 +404,8 @@
         "That is part of the professional presentation structure.",
         "Those are Tuckman stages.",
         "Those are report sections."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.debate"
     },
     {
       "key": "gbu100.t5-19",
@@ -411,7 +429,8 @@
         null,
         "Not the definition.",
         "Debate is a different activity."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.persuasion"
     },
     {
       "key": "gbu100.t5-20",
@@ -435,7 +454,8 @@
         null,
         "Credibility is an ELEMENT of persuasion.",
         "Not a reason in the lecture."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.persuasion"
     },
     {
       "key": "gbu100.t5-21",
@@ -459,7 +479,8 @@
         null,
         "Not the lecture’s formula.",
         "Persuasion combines a rational case with emotional appeal, but that is not the credibility formula."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.credibility"
     },
     {
       "key": "gbu100.t5-22",
@@ -483,7 +504,8 @@
         null,
         "That is about understanding the audience.",
         "Rebuttal is a debate term."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.credibility"
     },
     {
       "key": "gbu100.t5-23",
@@ -507,7 +529,8 @@
         null,
         "Not the main effect here.",
         "Not the main effect here."
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.credibility"
     },
     {
       "key": "gbu100.t5-24",
@@ -526,7 +549,80 @@
         "Solid argument",
         "Effective communication",
         "Audience: decision makers/stakeholders/network of influence, receptivity, how they decide"
-      ]
+      ],
+      "reviseLessonKey": "gbu100.w5.persuasion"
+    },
+    {
+      "key": "gbu100.w5-warm-prepare",
+      "week": 5,
+      "type": "tf",
+      "prompt": "You should know your audience before you decide what to say.",
+      "explanation": "Understanding the audience is step 2, and deciding what to say is step 3.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w5.prepare"
+    },
+    {
+      "key": "gbu100.w5-warm-organise",
+      "week": 5,
+      "type": "tf",
+      "prompt": "A professional presentation should end with a call to action.",
+      "explanation": "It tells the audience what you want them to do.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w5.organise"
+    },
+    {
+      "key": "gbu100.w5-warm-deliver",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Eye contact with the audience helps you look confident.",
+      "explanation": "The message may be discounted if you don't show confidence.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w5.deliver"
+    },
+    {
+      "key": "gbu100.w5-warm-debate",
+      "week": 5,
+      "type": "tf",
+      "prompt": "In a debate, both sides get equal time.",
+      "explanation": "Fairness is part of the nature of debate.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w5.debate"
+    },
+    {
+      "key": "gbu100.w5-warm-persuasion",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Persuasion can also make an opinion people already have stronger.",
+      "explanation": "The definition says \"change or reinforce\".",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w5.persuasion"
+    },
+    {
+      "key": "gbu100.w5-warm-credibility",
+      "week": 5,
+      "type": "tf",
+      "prompt": "Keeping your promises helps people trust you.",
+      "explanation": "Delivering on promises is one of the ways to earn trust.",
+      "answer": true,
+      "source": "extra",
+      "kind": "concept",
+      "difficulty": "easy",
+      "reviseLessonKey": "gbu100.w5.credibility"
     }
   ]
 }
