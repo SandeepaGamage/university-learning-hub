@@ -41,7 +41,7 @@ export default function StepDiagram({ nodes, steps, loop = false }: StepDiagramP
                 className={`flex min-h-[3.25rem] w-full items-center justify-center rounded-xl border px-3 py-2 text-center text-sm ${fade} ${
                   on
                     ? 'border-2 border-accent-600 bg-accent-100 font-bold text-slate-900 dark:border-accent-400 dark:bg-accent-900/60 dark:text-white'
-                    : 'border-slate-300 bg-white font-medium text-slate-700 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200'
+                    : 'border-slate-300 bg-white/70 font-medium text-slate-700 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200'
                 }`}
               >
                 {n.label}

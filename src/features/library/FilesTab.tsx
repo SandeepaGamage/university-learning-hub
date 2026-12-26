@@ -256,7 +256,7 @@ function Preview({ doc, getLink, onClose }: { doc: StudyDocument; getLink: (d: S
   }, [doc, getLink, onClose])
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-2 sm:p-6" role="dialog" aria-modal="true" aria-labelledby={titleId} onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="card flex max-h-full w-full max-w-4xl flex-col overflow-hidden">
+      <div className="glass-pop flex max-h-full w-full max-w-4xl rounded-2xl flex-col overflow-hidden">
         <div className="flex items-center gap-3 border-b border-slate-200 p-3 dark:border-slate-800">
           <h2 id={titleId} className="min-w-0 flex-1 truncate font-bold">
             {doc.name}

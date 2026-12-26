@@ -195,6 +195,8 @@ export function useApplyTheme(): boolean {
   const dark = useEffectiveDark(theme)
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark)
+    // The strip around the phone's clock matches the page.
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#08090d' : '#eef1f6')
   }, [dark])
   return dark
 }

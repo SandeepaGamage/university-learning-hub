@@ -111,17 +111,17 @@ export function TAccount({ title, dr = [], cr = [], bal, tone }) {
   const rows = Math.max(dr.length, cr.length, 1)
   const toneCls = tone === 'a' ? 'border-sky-400' : tone === 'l' ? 'border-amber-400' : tone === 'o' ? 'border-violet-400' : tone === 'r' ? 'border-emerald-400' : tone === 'e' ? 'border-rose-400' : 'border-slate-400'
   return (
-    <div className="min-w-[200px] rounded-xl border border-slate-200 bg-white p-3 text-sm dark:border-slate-800 dark:bg-slate-900">
+    <div className="min-w-[200px] rounded-xl border border-slate-200 bg-white/60 p-3 text-sm dark:border-slate-800 dark:bg-slate-900">
       <div className={`border-b-2 pb-1 text-center font-bold ${toneCls}`}>{title}</div>
       <div className="grid grid-cols-2">
         <div className={`border-r-2 pr-2 ${toneCls}`}>
-          <div className="py-0.5 text-center text-[10px] font-bold uppercase tracking-wider text-slate-400">Debit</div>
+          <div className="py-0.5 text-center text-[11px] font-bold uppercase tracking-wider text-slate-400">Debit</div>
           {Array.from({ length: rows }).map((_, i) => (
             <TRow key={i} item={dr[i]} />
           ))}
         </div>
         <div className="pl-2">
-          <div className="py-0.5 text-center text-[10px] font-bold uppercase tracking-wider text-slate-400">Credit</div>
+          <div className="py-0.5 text-center text-[11px] font-bold uppercase tracking-wider text-slate-400">Credit</div>
           {Array.from({ length: rows }).map((_, i) => (
             <TRow key={i} item={cr[i]} />
           ))}
@@ -155,7 +155,7 @@ function TRow({ item, bold }) {
 export function Statement({ name, title, period, lines }) {
   return (
     <div className="my-4 overflow-x-auto">
-      <div className="min-w-[340px] max-w-xl rounded-xl border border-slate-200 bg-white text-sm dark:border-slate-800 dark:bg-slate-900">
+      <div className="min-w-[340px] max-w-xl rounded-xl border border-slate-200 bg-white/60 text-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="rounded-t-xl bg-brand-700 px-4 py-2 text-center text-white">
           <div className="font-bold">{name}</div>
           <div>{title}</div>

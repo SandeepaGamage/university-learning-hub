@@ -74,7 +74,7 @@ export default function SudokuGame() {
               aria-selected={sel === i}
               onClick={() => setSel(i)}
               className={`grid aspect-square place-items-center text-lg tabular-nums sm:text-xl ${c % 3 === 2 && c < 8 ? 'border-r-2 border-r-slate-700 dark:border-r-slate-300' : 'border-r border-r-slate-300 dark:border-r-slate-700'} ${r % 3 === 2 && r < 8 ? 'border-b-2 border-b-slate-700 dark:border-b-slate-300' : 'border-b border-b-slate-300 dark:border-b-slate-700'} ${
-                sel === i ? 'bg-accent-200 dark:bg-accent-800' : sel !== null && v && grid[sel] === v ? 'bg-accent-100 dark:bg-accent-900/60' : related.has(i) ? 'bg-slate-100 dark:bg-slate-800' : 'bg-white dark:bg-slate-900'
+                sel === i ? 'bg-accent-200 dark:bg-accent-800' : sel !== null && v && grid[sel] === v ? 'bg-accent-100 dark:bg-accent-900/60' : related.has(i) ? 'bg-slate-100 dark:bg-slate-800' : 'bg-white/60 dark:bg-slate-900'
               } ${clashes.has(i) && !given ? 'text-rose-600 dark:text-rose-400' : given ? 'font-extrabold' : 'font-semibold text-accent-700 dark:text-accent-300'}`}
             >
               {v || ''}

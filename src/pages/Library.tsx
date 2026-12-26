@@ -242,7 +242,7 @@ function CollectButton({ refId, title }: { refId: LibraryRef; title: string }) {
         <span className="hidden sm:inline">{inCount ? `In ${inCount}` : 'Collect'}</span>
       </button>
       {open && (
-        <div id={id} className="card absolute right-0 top-full z-20 mt-1 w-64 p-3 shadow-lg">
+        <div id={id} className="glass-pop absolute right-0 top-full z-20 mt-1 w-64 rounded-2xl p-3">
           <div className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500">Collections</div>
           {list.length ? (
             <ul className="max-h-48 space-y-1 overflow-y-auto">

@@ -14,7 +14,7 @@ export function UpdatePrompt() {
   })
   if (!needRefresh && !offlineReady) return null
   return (
-    <div role="status" className="flex flex-wrap items-center justify-center gap-3 bg-accent-50 px-4 py-2 text-sm text-accent-900 dark:bg-accent-950/50 dark:text-accent-100">
+    <div role="status" className="flex flex-wrap items-center justify-center gap-x-3 bg-accent-50 px-4 py-2 text-sm text-accent-900 dark:bg-accent-950/50 dark:text-accent-100">
       {needRefresh ? (
         <>
           <span>A new version of the Learning Hub is ready.</span>

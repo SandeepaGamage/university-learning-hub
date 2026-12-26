@@ -59,7 +59,7 @@ export function BreakBar() {
       className={`mb-6 flex flex-wrap items-center gap-3 rounded-2xl px-4 py-3 text-sm ${long ? 'bg-amber-50 text-amber-950 dark:bg-amber-950/30 dark:text-amber-100' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'}`}
     >
       <Icon name="clock" className="h-5 w-5 shrink-0" />
-      <span className="min-w-0 flex-1" aria-live="polite">
+      <span className="min-w-[12rem] flex-1" aria-live="polite">
         {long ? `You've been on a break for ${mins} minutes. Ready to get back to it?` : mins < 1 ? 'Break started. A short break helps you remember more.' : `On a break for ${mins} minute${mins === 1 ? '' : 's'}.`}
       </span>
       <Link to={study.to} onClick={endBreak} className="btn-primary">

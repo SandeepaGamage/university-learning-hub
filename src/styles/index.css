@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Minimal black-and-white theme. The accent is a grey scale: solid accent fills (500-700) are
+/* Black-and-white glass theme. The accent is a grey scale: solid accent fills (500-700) are
    near-black in light mode and near-white in dark mode; tints (50-400, 800-950) stay the same so
    existing light/dark pairs such as `bg-accent-50 dark:bg-accent-900/40` keep working. */
 :root {
@@ -15,29 +15,40 @@
   --c-demand: #2563eb; --c-supply: #ea580c; --c-alt: #16a34a; --c-purple: #9333ea;
   --c-pink: #db2777; --c-teal: #0d9488; --c-muted: #94a3b8;
 
-  /* Skeuomorphic surfaces: everything looks like a physical object (paper desk, raised cards,
-     pressable keys, sunken wells), still in black and white. */
-  --sk-page: #ecebe8;
-  --sk-grain-opacity: 0.35;
-  --sk-raised-top: #ffffff; --sk-raised-bottom: #f3f3f1; --sk-edge: #cfcfcb;
-  --sk-highlight: rgb(255 255 255 / 0.9);
-  --sk-shadow: 0 1px 1px rgb(0 0 0 / 0.06), 0 2px 4px rgb(0 0 0 / 0.06), 0 10px 24px -12px rgb(0 0 0 / 0.25);
-  --sk-key-top: #3b3b3b; --sk-key-bottom: #050505; --sk-key-text: #fff; --sk-key-edge: #000;
-  --sk-key-shine: rgb(255 255 255 / 0.22);
-  --sk-well: #e4e3e0; --sk-well-shadow: inset 0 2px 3px rgb(0 0 0 / 0.16), inset 0 -1px 0 rgb(255 255 255 / 0.8);
-  --sk-bar-top: #fbfbfa; --sk-bar-bottom: #e6e5e2;
+  /* Glass surfaces: see-through panels with a light edge, over soft patches of colour. */
+  --page: #eef1f6;
+  --page-glow:
+    radial-gradient(min(38rem, 100vw) 34rem at 8% 6%, rgb(150 190 245 / 0.6), transparent 70%),
+    radial-gradient(min(34rem, 100vw) 32rem at 96% 22%, rgb(250 200 170 / 0.55), transparent 70%),
+    radial-gradient(min(40rem, 100vw) 36rem at 78% 96%, rgb(150 220 205 / 0.55), transparent 70%),
+    radial-gradient(min(32rem, 100vw) 30rem at 4% 92%, rgb(205 190 245 / 0.5), transparent 70%);
+  --glass: rgb(255 255 255 / 0.55); --glass-edge: rgb(255 255 255 / 0.85); --glass-line: rgb(15 23 42 / 0.12);
+  --glass-shine: rgb(255 255 255 / 0.95);
+  --glass-shadow: 0 1px 2px rgb(30 41 59 / 0.06), 0 12px 32px -12px rgb(30 41 59 / 0.22);
+  --glass-strong: rgb(255 255 255 / 0.82); --glass-bar: rgb(255 255 255 / 0.62);
+  --glass-solid: #ffffff;
+  --glass-key: rgb(255 255 255 / 0.6); --glass-key-hover: rgb(255 255 255 / 0.9);
+  --glass-well: rgb(255 255 255 / 0.5); --glass-groove: rgb(15 23 42 / 0.12);
+  --key: rgb(10 10 12 / 0.88); --key-hover: rgb(10 10 12 / 0.75); --key-text: #fff; --key-shine: rgb(255 255 255 / 0.28);
+  --text-quiet: 77 77 77; --text-faint: 85 85 85;
 }
 .dark {
   --accent-500: 212 212 212; --accent-600: 245 245 245; --accent-700: 255 255 255;
-  --sk-page: #0b0b0b;
-  --sk-grain-opacity: 0.18;
-  --sk-raised-top: #232323; --sk-raised-bottom: #161616; --sk-edge: #000;
-  --sk-highlight: rgb(255 255 255 / 0.08);
-  --sk-shadow: 0 1px 1px rgb(0 0 0 / 0.5), 0 3px 6px rgb(0 0 0 / 0.45), 0 12px 28px -12px rgb(0 0 0 / 0.9);
-  --sk-key-top: #ffffff; --sk-key-bottom: #cfcfcf; --sk-key-text: #000; --sk-key-edge: #8a8a8a;
-  --sk-key-shine: rgb(255 255 255 / 0.9);
-  --sk-well: #080808; --sk-well-shadow: inset 0 2px 4px rgb(0 0 0 / 0.9), inset 0 -1px 0 rgb(255 255 255 / 0.06);
-  --sk-bar-top: #1d1d1d; --sk-bar-bottom: #101010;
+  --page: #08090d;
+  --page-glow:
+    radial-gradient(min(38rem, 100vw) 34rem at 8% 6%, rgb(45 85 165 / 0.5), transparent 70%),
+    radial-gradient(min(34rem, 100vw) 32rem at 96% 22%, rgb(150 75 55 / 0.38), transparent 70%),
+    radial-gradient(min(40rem, 100vw) 36rem at 78% 96%, rgb(20 115 105 / 0.42), transparent 70%),
+    radial-gradient(min(32rem, 100vw) 30rem at 4% 92%, rgb(95 65 165 / 0.42), transparent 70%);
+  --glass: rgb(255 255 255 / 0.07); --glass-edge: rgb(255 255 255 / 0.14); --glass-line: rgb(255 255 255 / 0.16);
+  --glass-shine: rgb(255 255 255 / 0.16);
+  --glass-shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 16px 36px -14px rgb(0 0 0 / 0.7);
+  --glass-strong: rgb(24 26 33 / 0.84); --glass-bar: rgb(12 13 18 / 0.62);
+  --glass-solid: #17181d;
+  --glass-key: rgb(255 255 255 / 0.1); --glass-key-hover: rgb(255 255 255 / 0.18);
+  --glass-well: rgb(0 0 0 / 0.28); --glass-groove: rgb(255 255 255 / 0.14);
+  --key: rgb(255 255 255 / 0.92); --key-hover: rgb(255 255 255 / 0.8); --key-text: #000; --key-shine: #fff;
+  --text-quiet: 205 205 205; --text-faint: 184 184 184;
   --chart-axis: #94a3b8; --chart-grid: #1e293b; --chart-text: #cbd5e1;
   --c-demand: #60a5fa; --c-supply: #fb923c; --c-alt: #4ade80; --c-purple: #c084fc;
   --c-pink: #f472b6; --c-teal: #2dd4bf; --c-muted: #64748b;
@@ -45,75 +56,80 @@
 
 @layer base {
   html { -webkit-tap-highlight-color: transparent; font-family: var(--font-read, Lexend, system-ui, sans-serif); }
-  body { @apply text-neutral-900 antialiased dark:text-neutral-100; background-color: var(--sk-page); }
-  /* Fine paper grain over the whole page, drawn once and fixed so it doesn't scroll. */
-  body::before {
-    content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: var(--sk-grain-opacity);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
+  body { @apply break-words text-neutral-900 antialiased dark:text-neutral-100; background-color: var(--page); }
+  /* Soft patches of colour behind the glass, drawn once and fixed so they don't scroll. */
+  body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background-image: var(--page-glow); }
+  /* Icons keep their size when the text beside them needs the room. */
+  button > svg, a > svg { flex-shrink: 0; }
   h1, h2, h3, h4 { @apply tracking-tight text-black dark:text-white; }
   ::selection { @apply bg-accent-200 dark:bg-accent-800; }
   :focus-visible { @apply outline-none ring-2 ring-black ring-offset-2 ring-offset-white dark:ring-white dark:ring-offset-black; }
 }
 
 @layer components {
-  /* Raised card: lit from above, with a bright top edge and a soft shadow on the desk. */
+  /* Glass card. It has no backdrop blur on purpose: the page behind it is already soft, and blurring
+     every card makes phones scroll slowly and traps menus that open inside a card. */
   .card {
     @apply rounded-2xl border;
-    border-color: var(--sk-edge);
-    background-image: linear-gradient(to bottom, var(--sk-raised-top), var(--sk-raised-bottom));
-    box-shadow: inset 0 1px 0 var(--sk-highlight), var(--sk-shadow);
+    border-color: var(--glass-edge);
+    background-color: var(--glass);
+    box-shadow: inset 0 1px 0 var(--glass-shine), var(--glass-shadow);
+  }
+  /* Frosted panel for things that open on top of other content: menus, pop-ups, dialogs. */
+  .glass-pop {
+    border: 1px solid var(--glass-edge);
+    background-color: var(--glass-strong);
+    box-shadow: inset 0 1px 0 var(--glass-shine), 0 0 0 1px rgb(0 0 0 / 0.06), 0 24px 48px -12px rgb(0 0 0 / 0.4);
+    -webkit-backdrop-filter: blur(20px) saturate(1.6);
+    backdrop-filter: blur(20px) saturate(1.6);
+  }
+  /* The top bar. Its frost sits on ::before so that the menu inside the bar can blur the page too. */
+  .glass-bar { padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+  .glass-bar::before {
+    content: ''; position: absolute; inset: 0; z-index: -1;
+    border-bottom: 1px solid var(--glass-line);
+    background-color: var(--glass-bar);
+    -webkit-backdrop-filter: blur(18px) saturate(1.6);
+    backdrop-filter: blur(18px) saturate(1.6);
   }
   .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
-  /* Primary: a glossy key that presses down when clicked. */
+  /* Primary: dark glass (light glass in dark mode), so the main action always stands out. */
   .btn-primary {
-    @apply btn border;
-    color: var(--sk-key-text);
-    border-color: var(--sk-key-edge);
-    background-image: linear-gradient(to bottom, var(--sk-key-top), var(--sk-key-bottom));
-    box-shadow: inset 0 1px 0 var(--sk-key-shine), 0 1px 0 rgb(0 0 0 / 0.25), 0 3px 6px -2px rgb(0 0 0 / 0.45);
-    text-shadow: 0 -1px 0 rgb(0 0 0 / 0.25);
+    @apply btn border border-transparent;
+    color: var(--key-text);
+    background-color: var(--key);
+    box-shadow: inset 0 1px 0 var(--key-shine), 0 6px 16px -6px rgb(0 0 0 / 0.45);
   }
-  .dark .btn-primary { text-shadow: 0 1px 0 rgb(255 255 255 / 0.6); }
-  .btn-primary:hover { filter: brightness(1.12); }
-  .dark .btn-primary:hover { filter: brightness(0.94); }
-  .btn-primary:active, .btn-soft:active { transform: translateY(1px); box-shadow: inset 0 2px 4px rgb(0 0 0 / 0.35); }
-  /* Secondary: a light raised key. */
+  .btn-primary:hover { background-color: var(--key-hover); }
+  .btn-primary:active, .btn-soft:active { transform: translateY(1px); }
+  /* Secondary: clear glass. */
   .btn-soft {
     @apply btn border text-black dark:text-white;
-    border-color: var(--sk-edge);
-    background-image: linear-gradient(to bottom, var(--sk-raised-top), var(--sk-raised-bottom));
-    box-shadow: inset 0 1px 0 var(--sk-highlight), 0 1px 2px rgb(0 0 0 / 0.12);
+    border-color: var(--glass-line);
+    background-color: var(--glass-key);
+    box-shadow: inset 0 1px 0 var(--glass-shine);
   }
-  .btn-soft:hover { filter: brightness(0.97); }
-  .dark .btn-soft:hover { filter: brightness(1.2); }
+  .btn-soft:hover { background-color: var(--glass-key-hover); }
   .btn-ghost { @apply btn text-slate-600 hover:bg-black/5 dark:text-slate-300 dark:hover:bg-white/10; }
-  /* Inputs are sunken wells. */
   .input {
     @apply w-full rounded-xl border px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-black/30 dark:focus:ring-white/40;
-    border-color: var(--sk-edge);
-    background-color: var(--sk-well);
-    box-shadow: var(--sk-well-shadow);
+    border-color: rgb(115 115 115 / 0.6);
+    background-color: var(--glass-well);
   }
-  /* The top bar: a satin strip with a bright upper edge. */
-  .sk-bar {
-    border-bottom: 1px solid var(--sk-edge);
-    background-image: linear-gradient(to bottom, var(--sk-bar-top), var(--sk-bar-bottom));
-    box-shadow: inset 0 1px 0 var(--sk-highlight), 0 2px 6px -2px rgb(0 0 0 / 0.25);
-  }
+  /* The list a select opens is drawn by the system and needs a solid colour. */
+  select.input option { background-color: var(--glass-solid); }
   /* A groove that progress fills. */
-  .sk-well { background-color: var(--sk-well); box-shadow: var(--sk-well-shadow); }
-  /* Round or square push buttons used for the learning path. */
-  .sk-knob {
-    border: 1px solid var(--sk-edge);
-    background-image: linear-gradient(to bottom, var(--sk-raised-top), var(--sk-raised-bottom));
-    box-shadow: inset 0 1px 0 var(--sk-highlight), 0 4px 0 var(--sk-edge), 0 6px 10px -2px rgb(0 0 0 / 0.3);
+  .glass-well { background-color: var(--glass-groove); }
+  /* Round or square glass buttons used for the learning path. */
+  .glass-knob {
+    border: 1px solid var(--glass-edge);
+    background-color: var(--glass);
+    box-shadow: inset 0 1px 0 var(--glass-shine), 0 8px 20px -8px rgb(0 0 0 / 0.35);
   }
-  .sk-knob-dark {
-    border: 1px solid var(--sk-key-edge);
-    color: var(--sk-key-text);
-    background-image: linear-gradient(to bottom, var(--sk-key-top), var(--sk-key-bottom));
-    box-shadow: inset 0 1px 0 var(--sk-key-shine), 0 4px 0 var(--sk-key-edge), 0 6px 10px -2px rgb(0 0 0 / 0.4);
+  .glass-knob-dark {
+    color: var(--key-text);
+    background-color: var(--key);
+    box-shadow: inset 0 1px 0 var(--key-shine), 0 8px 20px -8px rgb(0 0 0 / 0.5);
   }
   .prose-lesson { @apply max-w-none text-slate-700 dark:text-slate-300; font-size: 0.97rem; line-height: var(--read-leading, 1.8); }
   .prose-lesson p { @apply my-3; }
@@ -144,13 +160,29 @@ html.hc .card, html.hc .input, html.hc .border-slate-200, html.hc .border-slate-
 html.hc.dark .card, html.hc.dark .input, html.hc.dark .border-slate-700, html.hc.dark .border-slate-800 { border-color: #cbd5e1; }
 html.hc a:not(.btn):not(.btn-primary):not(.btn-soft):not(.btn-ghost):not(.card) { text-decoration: underline; text-underline-offset: 2px; }
 html.hc :focus-visible { box-shadow: 0 0 0 4px #000; }
-html.hc body::before { display: none; }
-html.hc body { background-color: #fff; }
-html.hc.dark body { background-color: #000; }
+html.hc { --page: #fff; --glass: #fff; --glass-strong: #fff; --glass-bar: #fff; --glass-key: #fff; --glass-key-hover: #e5e5e5; --glass-well: #fff; --glass-line: #334155; --glass-edge: #334155; --key: #000; --key-hover: #262626; --page-glow: none; }
+html.hc.dark { --page: #000; --glass: #0a0a0a; --glass-strong: #0a0a0a; --glass-bar: #000; --glass-key: #0a0a0a; --glass-key-hover: #333; --glass-well: #000; --glass-line: #cbd5e1; --glass-edge: #cbd5e1; --key: #fff; --key-hover: #d4d4d4; }
+
+/* Devices that ask for less transparency, or can't blur, get solid menus and a solid top bar. */
+@media (prefers-reduced-transparency: reduce) {
+  :root { --glass: var(--glass-solid); --glass-strong: var(--glass-solid); --glass-bar: var(--glass-solid); --page-glow: none; }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --glass-strong: var(--glass-solid); --glass-bar: var(--glass-solid); }
+}
+
+/* Touch screens: controls big enough for a finger. Game boards keep their square cells. */
+@media (pointer: coarse) {
+  :where(button, select, .btn, .btn-primary, .btn-soft, .btn-ghost):where(:not([role='grid'] *, .absolute)) { min-height: 2.5rem; min-width: 2.5rem; }
+  /* iPhones zoom the whole page when a field with text under 16px is tapped. */
+  input:not([type='checkbox'], [type='radio'], [type='range']), select, textarea { font-size: 1rem !important; }
+}
+/* Keep content clear of the notch when a phone is held sideways, and of the home bar. */
+#main { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
 html.hc.dark :focus-visible { box-shadow: 0 0 0 4px #fff; }
 
 /* Solid accent fills with white text flip to white with black text in dark mode. */
-.dark .text-white:is(.bg-accent-500, .bg-accent-600, .bg-accent-700) { color: #000; }
+.dark .text-white:is(.bg-accent-500, .bg-accent-600, .bg-accent-700, .bg-brand-500, .bg-brand-600, .bg-brand-700) { color: #000; }
 
 /* Focus reading: everything around the lesson is hidden until it is switched off. */
 html.focus-reading [data-chrome] { display: none !important; }

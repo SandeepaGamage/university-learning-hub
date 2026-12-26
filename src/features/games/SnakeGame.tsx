@@ -62,7 +62,7 @@ export default function SnakeGame() {
       </div>
       <div ref={board} className="grid touch-none gap-px overflow-hidden rounded-2xl bg-slate-200 p-1 dark:bg-slate-900" style={{ gridTemplateColumns: `repeat(${s.size}, minmax(0, 1fr))` }} aria-label={`Snake board. Food eaten: ${s.score}`} role="img">
         {Array.from({ length: s.size * s.size }, (_, i) => (
-          <div key={i} className={`aspect-square rounded-[3px] ${i === s.body[0] ? 'bg-emerald-700 dark:bg-emerald-400' : body.has(i) ? 'bg-emerald-500' : i === s.food ? 'bg-rose-500' : 'bg-white dark:bg-slate-800'}`} />
+          <div key={i} className={`aspect-square rounded-[3px] ${i === s.body[0] ? 'bg-emerald-700 dark:bg-emerald-400' : body.has(i) ? 'bg-emerald-500' : i === s.food ? 'bg-rose-500' : 'bg-white/70 dark:bg-slate-800'}`} />
         ))}
       </div>
       <p className="mt-2 text-center text-xs text-slate-500">{running ? 'Arrow keys, swipes or the buttons steer.' : 'Press an arrow key, swipe or tap a button to start.'}</p>

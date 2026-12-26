@@ -411,7 +411,7 @@ export function PricingManager() {
         ).map(([label, v]) => (
           <div key={label} className="grid grid-cols-[5.5rem_1fr_4rem] items-center gap-2 text-sm">
             <span className="font-medium">{label}</span>
-            <span className="sk-well relative h-4 rounded">
+            <span className="glass-well relative h-4 rounded">
               <span className="absolute inset-y-0 left-1/2 w-px bg-slate-400" />
               <span className={`absolute inset-y-0 rounded-sm ${v < 0 ? 'right-1/2' : 'left-1/2'} ${label === 'Revenue' ? (v < 0 ? 'bg-rose-600' : 'bg-emerald-600') : 'bg-accent-600'}`} style={{ width: `${Math.min(50, (Math.abs(v) / 24) * 50)}%` }} />
             </span>

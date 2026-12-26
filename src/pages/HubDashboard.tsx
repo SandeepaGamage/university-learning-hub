@@ -130,7 +130,7 @@ export function HubDashboard() {
                 <div className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl text-center ${days <= 3 ? 'bg-rose-50 text-rose-700 dark:bg-rose-950/50 dark:text-rose-300' : 'bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200'}`}>
                   <div>
                     <div className="text-lg font-extrabold leading-none tabular-nums">{days}</div>
-                    <div className="text-[10px] font-semibold">{days === 1 ? 'day' : 'days'}</div>
+                    <div className="text-[11px] font-semibold">{days === 1 ? 'day' : 'days'}</div>
                   </div>
                 </div>
                 <div className="min-w-0">
